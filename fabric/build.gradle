@@ -1,0 +1,173 @@
+apply plugin: 'fabric-loom'
+
+base {
+    archivesName = rootProject.archives_base_name
+}
+
+ext.shippedJar = 'remapJar'
+ext.offlineChecksInCheck = true
+apply from: rootProject.file('gradle/shared.gradle')
+
+loom {
+    accessWidenerPath = file("src/main/resources/wynnchayuan.accessWidener")
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    // Mod Menu 的 API（只在編譯時用，見下面的 modCompileOnly）
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+    // Wynntils 用 Mojang 官方名稱編譯，我們跟著用，才不會出現對不上的型別
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_version}"
+
+    // Wynntils 只發佈到 Modrinth / CurseForge，沒有任何 Maven 發佈設定，
+    // 所以只能吃本機 jar。modCompileOnly 會讓 Loom 自動把 intermediary
+    // 重映射成 Mojang 名稱。把 fabric 版 jar 放進 libs/ 即可。
+    //
+    // 不要改用 maven.modrinth:wynntils:v4.2.8 —— 看起來可行，實測是壞的：
+    // Modrinth 的 fabric 與 neoforge 兩個版本共用同一個 version_number，
+    // 該座標實際會抓到 NeoForge jar（已驗證：回傳的檔案含 neoforge.mods.toml
+    // 而非 fabric.mod.json）。詳見 README。
+    modCompileOnly fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-fabric*.jar'])
+
+    // Mod Menu：只拿它的介面來編譯 ModMenuEntry，不打包、也不要求玩家安裝。
+    // 沒裝 Mod Menu 的人那個類別根本不會被載入（見該類別的說明）。
+    modCompileOnly "com.terraformersmc:modmenu:${rootProject.modmenu_version}"
+
+    implementation "org.tukaani:xz:${rootProject.xz_version}"
+    include "org.tukaani:xz:${rootProject.xz_version}"
+}
+
+// 少了 Wynntils jar 的話，錯誤會是一長串「找不到 com.wynntils.*」，很難看出真正原因。
+// 這裡先擋下來並講清楚該做什麼。
+tasks.register('checkWynntilsJar') {
+    // 在設定階段就把路徑拿好：執行階段不能再碰 project（configuration cache）
+    def libsDir = rootProject.file('libs')
+    doLast {
+        def jars = (libsDir.listFiles() ?: [] as File[]).findAll {
+            it.name ==~ /wynntils-.*-fabric.*\.jar/
+        }
+        if (jars.isEmpty()) {
+            throw new GradleException(
+                "libs/ 裡找不到 Wynntils 的 fabric jar。\n" +
+                "請從 https://modrinth.com/mod/wynntils/versions 下載 fabric 版\n" +
+                "（檔名形如 wynntils-4.2.8-fabric+MC-1.21.11.jar）放進 libs/。\n" +
+                "注意要 fabric 版，不是 neoforge 版。")
+        }
+        jars.each { jar ->
+            def isFabric = new java.util.zip.ZipFile(jar).withCloseable {
+                it.getEntry('fabric.mod.json') != null
+            }
+            if (!isFabric) {
+                throw new GradleException(
+                    "${jar.name} 不是 fabric jar（缺少 fabric.mod.json）。\n" +
+                    "很可能誤下載成 NeoForge 版，請換成 fabric 版。")
+            }
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn 'checkWynntilsJar' }
+
+processResources {
+    // 執行階段不能再碰 project（configuration cache），版本號先取出來
+    def modVersion = project.version
+    inputs.property "version", modVersion
+    filesMatching("fabric.mod.json") {
+        // escapeBackslash 一定要開。
+        //
+        // expand 走的是 Groovy 的樣板引擎，它會把反斜線加 n 當成「換行的
+        // 跳脫」而不是兩個字元——於是 description 裡那一個跳脫在 jar 裡變成
+        // 真的換行，而 JSON 的字串不能有真的換行。結果是 fabric.mod.json
+        // 解析失敗、模組整個載不起來，而原始碼看起來完全正常。
+        expand(["version": modVersion]) {
+            it.escapeBackslash = true
+        }
+    }
+
+    // 產生出來的 fabric.mod.json 一定要是合法 JSON。
+    //
+    // 上面那個跳脫問題是「原始碼對、產生物壞」，唯一看得到的地方就是這裡。
+    // 少了這道檢查，壞掉的 jar 會一路發到 CurseForge 上才被發現——
+    // 而玩家看到的是模組沒出現在列表裡，沒有任何錯誤訊息指向這個檔。
+    doLast {
+        def built = new File(destinationDir, 'fabric.mod.json')
+        if (built.exists()) {
+            try {
+                new groovy.json.JsonSlurper().parseText(built.text)
+            } catch (Exception e) {
+                throw new GradleException(
+                    "產生出來的 fabric.mod.json 不是合法 JSON：${e.message}"
+                    + "　多半是 description 裡的跳脫被 expand 吃掉了，"
+                    + "見上面 escapeBackslash 那段說明。")
+            }
+        }
+    }
+}
+
+tasks.register('probeNoteColour', JavaExec) {
+    group = 'verification'
+    description = '括號註解在譯文裡拿到什麼顏色（診斷用）'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.wynnchayuan.translate.NoteColourProbe'
+}
+
+tasks.register('probeStatLabels', JavaExec) {
+    group = 'verification'
+    description = '看那幾行技能屬性到底查成什麼（診斷用，不判對錯）'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.wynnchayuan.translate.StatLabelProbe'
+}
+
+
+// 量表，不掛 check：台詞逐字打出來時，第一個中文之前已經打了幾個英文字元
+tasks.register('runDialogueLeadAudit', JavaExec) {
+    group = 'verification'
+    description = '量表：對話第一個中文出現之前打了幾個英文字元（-Plang=、-Pevery=、-Psamples=true）'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.wynnchayuan.render.DialogueLeadAudit'
+    systemProperty 'wcy.lang', findProperty('lang') ?: 'zh_tw'
+    systemProperty 'wcy.every', findProperty('every') ?: '1'
+    systemProperty 'wcy.samples', findProperty('samples') ?: 'false'
+    systemProperty 'wcy.quest', findProperty('quest') ?: ''
+    systemProperty 'wcy.dump', findProperty('dump') ?: ''
+    systemProperty 'wcy.only', findProperty('only') ?: ''
+    systemProperty 'wcy.msPerChar', findProperty('msPerChar') ?: '40'
+    systemProperty 'wcy.variant', findProperty('variant') ?: ''
+}
+
+tasks.register('goldenDump', JavaExec) {
+    group = 'verification'
+    dependsOn 'testClasses'
+    classpath = sourceSets.test.runtimeClasspath
+    description = '把翻譯輸出攤成逐行快照，重構前後比對用（tools/golden-diff.py）'
+    mainClass = 'com.wynnchayuan.golden.TranslationGoldenDump'
+    maxHeapSize = '4g'
+    def out = providers.gradleProperty('golden.out')
+            .orElse(layout.buildDirectory.file('golden/golden.txt').get().asFile.path).get()
+    def corpus = providers.gradleProperty('golden.corpus')
+            .orElse(rootProject.file('src/main/resources/assets/wynnchayuan/translations').path).get()
+    def samples = providers.gradleProperty('golden.samples').orElse('').get()
+    args([out, corpus] + samples.tokenize(File.pathSeparator))
+}
+
+tasks.register('hotPathBench', JavaExec) {
+    group = 'verification'
+    dependsOn 'testClasses'
+    classpath = sourceSets.test.runtimeClasspath
+    description = '離線量翻譯熱路徑的 ns/op 與配置量（不在 check 裡）'
+    mainClass = 'com.wynnchayuan.golden.HotPathBench'
+    maxHeapSize = '4g'
+    def corpus = providers.gradleProperty('bench.corpus')
+            .orElse(rootProject.file('src/main/resources/assets/wynnchayuan/translations').path).get()
+    def samples = providers.gradleProperty('bench.samples').orElse('').get()
+    def jfr = providers.gradleProperty('bench.jfr').orElse('').get()
+    if (!jfr.isEmpty()) {
+        jvmArgs "-XX:StartFlightRecording=filename=${jfr},settings=profile"
+    }
+    args([corpus] + samples.tokenize(File.pathSeparator))
+}

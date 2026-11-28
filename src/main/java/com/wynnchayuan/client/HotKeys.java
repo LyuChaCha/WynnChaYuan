@@ -1,10 +1,8 @@
 package com.wynnchayuan.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.EditBox;
@@ -51,10 +49,11 @@ public final class HotKeys {
     }
 
     private static void listenToScreens() {
-        ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
+        Platform platform = Platform.get();
+        platform.afterScreenInit(screen -> {
             // afterKeyPress 只在畫面沒吃鍵時跑，背包與 Wynntils 會吃鍵
-            ScreenKeyboardEvents.beforeKeyPress(screen).register(HotKeys::pressed);
-            ScreenKeyboardEvents.afterKeyPress(screen).register(HotKeys::pressed);
+            platform.screen(screen).beforeKeyPress(event -> pressed(screen, event));
+            platform.screen(screen).afterKeyPress(event -> pressed(screen, event));
         });
     }
 
@@ -94,7 +93,7 @@ public final class HotKeys {
 
     private static boolean held(Minecraft client, KeyMapping mapping) {
         try {
-            InputConstants.Key bound = KeyBindingHelper.getBoundKeyOf(mapping);
+            InputConstants.Key bound = Platform.get().boundKey(mapping);
             if (client == null || client.getWindow() == null || bound == null
                     || bound.getType() != InputConstants.Type.KEYSYM || bound.getValue() < 0) {
                 return false;
@@ -109,7 +108,7 @@ public final class HotKeys {
         if (mapping == null) {
             return false;
         }
-        InputConstants.Key key = KeyBindingHelper.getBoundKeyOf(mapping);
+        InputConstants.Key key = Platform.get().boundKey(mapping);
         return key != null && key.getValue() != InputConstants.UNKNOWN.getValue();
     }
 
@@ -121,7 +120,7 @@ public final class HotKeys {
         if (!hasKey(mapping)) {
             return null;
         }
-        InputConstants.Key mine = KeyBindingHelper.getBoundKeyOf(mapping);
+        InputConstants.Key mine = Platform.get().boundKey(mapping);
         Minecraft mc = Minecraft.getInstance();
         if (mc == null || mc.options == null) {
             return null;
@@ -130,7 +129,7 @@ public final class HotKeys {
             if (other == mapping) {
                 continue;
             }
-            InputConstants.Key theirs = KeyBindingHelper.getBoundKeyOf(other);
+            InputConstants.Key theirs = Platform.get().boundKey(other);
             if (theirs != null && theirs.getType() == mine.getType()
                     && theirs.getValue() == mine.getValue()) {
                 return Component.translatable(other.getName()).getString();

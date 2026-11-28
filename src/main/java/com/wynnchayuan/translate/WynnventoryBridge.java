@@ -1,7 +1,7 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.WynnChaYuan;
-import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.locale.Language;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
@@ -32,7 +32,7 @@ public final class WynnventoryBridge {
     public static boolean installed() {
         Boolean known = installed;
         if (known == null) {
-            installed = known = FabricLoader.getInstance().isModLoaded("wynnventory");
+            installed = known = Platform.get().isModLoaded("wynnventory");
         }
         return known;
     }

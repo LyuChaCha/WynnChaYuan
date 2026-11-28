@@ -68,7 +68,8 @@ def prepare_base(ref: str, base: Path) -> None:
             else:
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(src, dst)
-        task = TASK.search((ROOT / "build.gradle").read_text(encoding="utf-8"))
+        script = ROOT / "fabric" / "build.gradle"
+        task = TASK.search((script if script.exists() else ROOT / "build.gradle").read_text(encoding="utf-8"))
         with open(base / "build.gradle", "a", encoding="utf-8") as f:
             f.write("\n" + task.group(0))
 

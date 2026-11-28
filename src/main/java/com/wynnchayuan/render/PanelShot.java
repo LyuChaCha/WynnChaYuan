@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.platform.Platform;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.ConfigFolder;
@@ -9,8 +10,6 @@ import com.wynnchayuan.client.ShotScreen;
 import com.wynnchayuan.client.T;
 import com.wynnchayuan.client.Toasts;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -52,8 +51,8 @@ public final class PanelShot {
             return;
         }
         try {
-            ShotLog.write(ConfigFolder.debugDir(FabricLoader.getInstance()
-                    .getConfigDir().resolve(WynnChaYuan.MOD_ID)), config, stage);
+            ShotLog.write(ConfigFolder.debugDir(Platform.get()
+                    .configDir().resolve(WynnChaYuan.MOD_ID)), config, stage);
         } catch (Throwable t) {
             ErrorDebug.note("PanelShot#log", null, t);
         }
@@ -62,7 +61,7 @@ public final class PanelShot {
     public static void bind(KeyMapping mapping) {
         String where = "?";
         try {
-            var key = KeyBindingHelper.getBoundKeyOf(mapping);
+            var key = Platform.get().boundKey(mapping);
             if (key != null) {
                 where = key.getName();
             }
