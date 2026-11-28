@@ -28,53 +28,58 @@
   },
   "Pirate's Trove#002": {
    "src": "This first riddle goes like so: Toward the sunset, among northern flowers shaded by quartz.",
-   "dst": "最初の謎はこうだ。「日の沈む方、石英に陰る北の花々の間に」。",
+   "dst": "{c:#FFFFFF}最初の謎はこうだ。{c2}「日の沈む方、石英に陰る北の花々の間に」{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "Stage 1",
    "speaker": "Damiral",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c:#FFFFFF}This first riddle goes like so:{c2}Toward the sunset, among northern flowers shaded by quartz.{/}"
   },
   "Pirate's Trove#003": {
    "src": "How is your search going? I've written the first clue into your book. I've heard that the others are engraved on blocks of black stone; maybe you should look for those.",
-   "dst": "探索はどうだ？最初の手がかりはお前の本に書いておいた。残りは黒い石のブロックに刻まれているらしい。それを探してみるといい。",
+   "dst": "探索はどうだ？最初の手がかりはお前の本に書いておいた。残りは{c2}黒い石のブロック{/}に刻まれているらしいからそれを探してみるといい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Damiral",
+   "source": "captured",
+   "note":"{c2}on blocks of black stone{/}"
   },
   "Pirate's Trove#004": {
    "src": "A message is carved into the pedestal: In a place of identity, above the leaves and between the glass",
-   "dst": "台座に言葉が刻まれている:「鑑定の場所にて、葉の上、ガラスの間に」",
+   "dst": "{c:#FFFFFF}台座に言葉が刻まれている:{c2}「鑑定の場所にて、葉の上、ガラスの間に」{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c:#FFFFFF}A message is carved into the pedestal:{c2}In a place of identity, above the leaves and between the glass{/}"
   },
   "Pirate's Trove#005": {
    "src": "A message is carved into the obsidian: In an emerald fountain, surrounded by the wealth of the villagers",
-   "dst": "黒曜石に言葉が刻まれている:「エメラルドの泉の中、村人たちの富に囲まれて」",
+   "dst": "{c:#FFFFFF}黒曜石に言葉が刻まれている:{c2}「エメラルドの泉の中、村人たちの富に囲まれて」{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c:#FFFFFF}A message is carved into the pedestal:{c2}In an emerald fountain, surrounded by the wealth of the villagers{/}"
   },
   "Pirate's Trove#006": {
    "src": "A message is carved into the obsidian: Beneath the cowl of an eastern titan, keeping watch over our heads",
-   "dst": "黒曜石に言葉が刻まれている:「東の巨人の頭巾の下、我らの頭上を見守る」",
+   "dst": "{c:#FFFFFF}黒曜石に言葉が刻まれている:{c2}「東の巨人の頭巾の下、我らの頭上を見守る」{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c:#FFFFFF}A message is carved into the pedestal:{c2}Beneath the cowl of an eastern titan, keeping watch over our heads{/}"
   },
   "Pirate's Trove#007": {
    "src": "Talk to Damiral, outside {p} at [-{~}, {~}, -{~}]",
@@ -128,13 +133,14 @@
   },
   "Pirate's Trove#012": {
    "src": "I do wish you good luck, adventurer! Remember, everything you need to solve the clues should be found somewhere inside {p}.",
-   "dst": "幸運を祈るぞ、冒険者！いいか、手がかりを解くのに必要なものは、すべて {p} の中のどこかにあるはずだ。",
+   "dst": "幸運を祈るぞ、冒険者！いいか、手がかりを解くのに必要なものは、すべて {c2}{p} の中のどこかにあるはずだ{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "Stage 1",
    "speaker": "Damiral",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}should be found somewhere inside {p}{/}"
   },
   "Pirate's Trove#013": {
    "src": "Clue I: Toward the sunset, among northern flowers shaded by quartz",
@@ -205,6 +211,26 @@
    "stage": "Stage 5",
    "speaker": "Damiral",
    "source": "wiki"
+  },
+  "Pirate's Trove#020": {
+   "src": "Talk to Damiral inside of the trove",
+   "dst": "宝庫の中にある Damiral と話す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Pirate's Trove",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Pirate's Trove#021": {
+   "src": "...what's with that look? I never told you what the split was going to be, small-nose. If you're disappointed, there's plenty more folks looking to swind- Er, pay for your services.",
+   "dst": "…その顔は何だ？　分け前がどうなるかなんて、俺が言った覚えはないぞ、小鼻。がっかりしてるなら、君のサービスをだまし取ろう……えっと、お金を払おうとしてる連中は他にも山ほどいるさ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Pirate's Trove",
+   "stage": "",
+   "speaker": "Damiral",
+   "source": "capture"
   }
  }
 }
