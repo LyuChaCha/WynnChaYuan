@@ -21,6 +21,7 @@ import com.wynnchayuan.listener.ScoreboardListener;
 import com.wynnchayuan.listener.TitleListener;
 import com.wynnchayuan.listener.TrackerListener;
 import com.wynnchayuan.listener.WorldReset;
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.render.Boxes;
 import com.wynnchayuan.render.DialogueStartLog;
 import com.wynnchayuan.render.DialogueTint;
@@ -40,36 +41,22 @@ import com.wynnchayuan.translate.TranslationCache;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynnchayuan.translate.TranslationUpdate;
 import com.wynntils.core.WynntilsMod;
-import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.fabricmc.fabric.api.client.message.v1.ClientSendMessageEvents;
-import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
-import net.fabricmc.fabric.api.event.player.UseBlockCallback;
-import net.fabricmc.fabric.api.event.player.UseEntityCallback;
-import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.InteractionResult;
 
 import java.nio.file.Path;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 
-public final class WynnChaYuan implements ClientModInitializer {
+public final class WynnChaYuan {
 
     public static final String MOD_ID = "wynnchayuan";
     public static final String MOD_NAME = "WynnChaYuan";
 
     public static String version() {
-        return FabricLoader.getInstance().getModContainer(MOD_ID)
-                .map(c -> c.getMetadata().getVersion().getFriendlyString())
-                .orElse("?");
+        return Platform.get().modVersion(MOD_ID).orElse("?");
     }
 
     private static CaptureStore store;
@@ -111,9 +98,9 @@ public final class WynnChaYuan implements ClientModInitializer {
         return translations;
     }
 
-    @Override
-    public void onInitializeClient() {
-        Path dir = FabricLoader.getInstance().getConfigDir().resolve(MOD_ID);
+    public static void start() {
+        Platform platform = Platform.get();
+        Path dir = platform.configDir().resolve(MOD_ID);
         configDir = dir;
         ConfigFolder.tidy(dir);
         TranslationCache.modVersion = version();
@@ -165,10 +152,10 @@ public final class WynnChaYuan implements ClientModInitializer {
         // CLIENT_STARTED 之前，跟隨遊戲語言的玩家語言還沒定
 
         // Wynntils event bus 在 WynntilsMod.init() 才建立
-        ClientLifecycleEvents.CLIENT_STARTED.register(client -> registerWithWynntils());
-        ClientLifecycleEvents.CLIENT_STARTED.register(ModKeys::releaseOldDefaultKeys);
+        platform.onClientStarted(client -> registerWithWynntils());
+        platform.onClientStarted(ModKeys::releaseOldDefaultKeys);
 
-        ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
+        platform.onClientStarted(client -> {
             LanguageLayers.settleAutoLanguage();
             store.useLanguage(language);
             ModNetwork.startNetworked();
@@ -186,32 +173,21 @@ public final class WynnChaYuan implements ClientModInitializer {
             ModLog.info("指令註冊失敗，其餘功能照常：" + t);
         }
         try {
-            UseEntityCallback.EVENT.register((player, world, hand, entity, hit) -> {
-                        if (world.isClientSide()) {
-                            ConversationPartner.clicked(entity);
-                        }
-                        return InteractionResult.PASS;
-                    });
-            UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
-                        if (world.isClientSide()) {
-                            ConversationPartner.blockClicked();
-                        }
-                        return InteractionResult.PASS;
-                    });
+            platform.onEntityClicked(ConversationPartner::clicked);
+            platform.onBlockClicked(ConversationPartner::blockClicked);
         } catch (Throwable t) {
             ModLog.info("點擊監聽註冊失敗，說話者只看名牌：" + t);
         }
 
-        ClientPlayConnectionEvents.DISCONNECT.register(
-                (handler, client) -> client.execute(WorldReset::reset));
+        platform.onDisconnect(client -> client.execute(WorldReset::reset));
 
-        ScreenEvents.AFTER_INIT.register((client, screen, w, h) -> {
-            ScreenEvents.afterRender(screen).register(
-                    (s, graphics, mx, my, delta) ->
+        platform.afterScreenInit(screen -> {
+            platform.screen(screen).afterRender(
+                    (graphics, mx, my, delta) ->
                             RenderListener.renderAfterScreen(graphics, mx, my));
             // KeyMapping.consumeClick() 只在沒有畫面時有事件
         });
-        HudElementRegistry.addLast(
+        platform.addHud(
                 Identifier.fromNamespaceAndPath(MOD_ID, "dialogue"),
                 (graphics, tickCounter) -> RenderListener.renderHud(graphics));
 
@@ -272,7 +248,7 @@ public final class WynnChaYuan implements ClientModInitializer {
     }
 
     private static void registerWithWynntils() {
-        if (!FabricLoader.getInstance().isModLoaded("wynntils")) {
+        if (!Platform.get().isModLoaded("wynntils")) {
             ModLog.info("找不到 Wynntils，停用收集功能");
             return;
         }
@@ -287,7 +263,7 @@ public final class WynnChaYuan implements ClientModInitializer {
             WynntilsMod.registerEventListener(new ChatListener());
             WynntilsMod.registerEventListener(new TitleListener());
             WynntilsMod.registerEventListener(new MarketListener());
-            ClientSendMessageEvents.MODIFY_CHAT.register(MarketListener::rewrite);
+            Platform.get().rewriteOutgoingChat(MarketListener::rewrite);
             MarketPicker.register();
             ChatLogButton.register();
             ModLog.info("已掛上 Wynntils 事件，開始收集");

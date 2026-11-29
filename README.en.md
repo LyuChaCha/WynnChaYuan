@@ -7,7 +7,7 @@
 繁體中文：**[README.md](README.md)**
 
 WynnChaYuan is an open-source, non-profit project that translates Wynncraft into other languages (a
-client-side Fabric 1.21.11 mod). It puts the English in the game into your language, and **whether the
+client-side Fabric/NeoForge 1.21.11 mod). It puts the English in the game into your language, and **whether the
 original stays is up to you**: the translation can sit in a panel beside it, or be written in its place.
 
 **It will always be free. There will never be a "pay to get the full translation or features" tier.**
@@ -161,11 +161,13 @@ Traditional Chinese leads for now; the other languages are filled in after it.
 | Requirement | Version |
 |---|---|
 | Minecraft | 1.21.11 |
-| Loader | Fabric |
-| Dependencies | [Wynntils](https://modrinth.com/mod/wynntils) 4.2+, [Fabric API](https://modrinth.com/mod/fabric-api) |
+| Loader | Fabric / NeoForge |
+| Dependencies | [Wynntils](https://modrinth.com/mod/wynntils) 4.2+, [Fabric API](https://modrinth.com/mod/fabric-api) (Fabric only) |
 
 1. Download the jar: [GitHub Releases](https://github.com/LyuChaCha/WynnChaYuan/releases/latest) ·
-   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan)
+   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan).
+   On Fabric get `wynnchayuan-fabric-<version>.jar`, on NeoForge get `wynnchayuan-neoforge-<version>.jar`
+   (the `wynnchayuan-<version>.jar` on Releases without a loader name is there for the in-game update of older versions; it is the same file as the Fabric one).
 2. Put it in `mods/`. In game, type `/wcy` in chat or open the settings from Mod Menu.
 
 When a new version comes out, the game tells you and the Update button swaps it in; translations do not wait for a new version, see "Translations update themselves" above.
@@ -175,7 +177,7 @@ When a new version comes out, the game tells you and the Update button swaps it 
 | Mod | Status | Notes |
 |---|---|---|
 | [Wynntils](https://modrinth.com/mod/wynntils) 4.2+ | **Required** | Item, quest and chat data all come through it; its own screens (content book, map, quest and cave names) are translated too |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | **Required** | |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | **Required** (Fabric only) | |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | Optional, supported | Adds a configure button to the mod list |
 | [WynnMarketSearch](https://modrinth.com/mod/wynnmarketsearch) | Optional, supported | Its search panel finds items by translated name and shows the translation next to the English name; what gets sent is still the English name |
 | [Wynnventory](https://modrinth.com/mod/wynnventory) | Optional, supported | Its price box, reward screen and settings screen are translated too (item names follow the "Translate item names" setting); hold Shift to see the original. The price box is placed by the tooltip that is actually shown, and with "anchor tooltips" on the item tooltip moves clear of it. The switch only appears in the settings when it is installed |
@@ -249,9 +251,9 @@ To try your own translations in game: set Settings → Translation source to **L
 gradle build
 ```
 
-Requires JDK 21. Wynntils has no Maven coordinates: download the **Fabric** jar from
+Requires JDK 21. Wynntils has no Maven coordinates: download the **Fabric and NeoForge** jars from
 [Modrinth](https://modrinth.com/mod/wynntils/versions) into `libs/` first (the build stops and tells
-you if it is missing). Corpus checks: `python tools/validate.py`.
+you if one is missing; `gradle :fabric:build` builds Fabric alone and needs only the Fabric jar). Corpus checks: `python tools/validate.py`.
 
 ## Sponsoring
 

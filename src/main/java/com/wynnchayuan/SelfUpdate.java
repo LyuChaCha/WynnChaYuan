@@ -4,14 +4,14 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.wynnchayuan.client.T;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.fabricmc.loader.api.FabricLoader;
+import com.wynnchayuan.platform.Loader;
+import com.wynnchayuan.platform.Platform;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.MutableComponent;
 
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -26,6 +26,8 @@ import java.time.Duration;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
@@ -61,7 +63,11 @@ public final class SelfUpdate {
     }
 
     static String assetUrl(String version) {
-        return BASE + "v" + version + "/wynnchayuan-" + version + ".jar";
+        return assetUrl(Platform.get().loader(), version);
+    }
+
+    static String assetUrl(Loader loader, String version) {
+        return BASE + "v" + version + "/" + loader.assetName(version);
     }
 
     static boolean plausibleVersion(String version) {
@@ -111,17 +117,7 @@ public final class SelfUpdate {
 
     private static String originOf() {
         try {
-            return FabricLoader.getInstance().getModContainer(WynnChaYuan.MOD_ID).map(mod -> {
-                        var origin = mod.getOrigin();
-                        String paths;
-                        try {
-                            paths = String.valueOf(origin.getPaths());
-                        } catch (Throwable t) {
-                            paths = "（沒有路徑：" + t.getClass().getSimpleName() + "）";
-                        }
-                        return origin.getKind() + " " + paths;
-                    })
-                    .orElse("（找不到模組）");
+            return Platform.get().modOrigin(WynnChaYuan.MOD_ID);
         } catch (Throwable t) {
             return t.toString();
         }
@@ -129,10 +125,7 @@ public final class SelfUpdate {
 
     static Path ownJar() {
         try {
-            return FabricLoader.getInstance().getModContainer(WynnChaYuan.MOD_ID)
-                    .map(mod -> mod.getOrigin().getPaths())
-                    .filter(paths -> paths.size() == 1)
-                    .map(paths -> paths.get(0))
+            return Platform.get().modJar(WynnChaYuan.MOD_ID)
                     .filter(path -> Files.isRegularFile(path)
                             && path.getFileName().toString().endsWith(".jar"))
                     .orElse(null);
@@ -143,7 +136,11 @@ public final class SelfUpdate {
     }
 
     static Path holding(Path configDir, String version) {
-        return configDir.resolve("update").resolve("wynnchayuan-" + version + ".jar");
+        return holding(configDir, version, Platform.get().loader());
+    }
+
+    static Path holding(Path configDir, String version, Loader loader) {
+        return configDir.resolve("update").resolve(loader.assetName(version));
     }
 
     public static synchronized void start(String version) {
@@ -244,21 +241,49 @@ public final class SelfUpdate {
     }
 
     static boolean isRelease(Path jar, String version) {
+        return isRelease(jar, version, Platform.get().loader());
+    }
+
+    static boolean isRelease(Path jar, String version, Loader loader) {
         try (ZipFile zip = new ZipFile(jar.toFile())) {
-            ZipEntry entry = zip.getEntry("fabric.mod.json");
+            ZipEntry entry = zip.getEntry(loader.descriptor());
             if (entry == null) {
                 return false;
             }
-            try (InputStreamReader reader = new InputStreamReader(
-                    zip.getInputStream(entry), StandardCharsets.UTF_8)) {
-                JsonObject mod = JsonParser.parseReader(reader).getAsJsonObject();
-                return WynnChaYuan.MOD_ID.equals(mod.get("id").getAsString())
-                        && version.equals(mod.get("version").getAsString());
+            String descriptor;
+            try (InputStream in = zip.getInputStream(entry)) {
+                descriptor = new String(in.readAllBytes(), StandardCharsets.UTF_8);
             }
+            return switch (loader) {
+                case FABRIC -> fabricRelease(descriptor, version);
+                case NEOFORGE -> neoForgeRelease(descriptor, version);
+            };
         } catch (Throwable t) {
             ErrorDebug.note("SelfUpdate#isRelease", null, t);
             return false;
         }
+    }
+
+    private static boolean fabricRelease(String descriptor, String version) {
+        JsonObject mod = JsonParser.parseString(descriptor).getAsJsonObject();
+        return WynnChaYuan.MOD_ID.equals(mod.get("id").getAsString())
+                && version.equals(mod.get("version").getAsString());
+    }
+
+    private static final Pattern TOML_MOD_ID = Pattern.compile("(?m)^\\s*modId\\s*=\\s*\"([^\"]*)\"");
+    private static final Pattern TOML_VERSION = Pattern.compile("(?m)^\\s*version\\s*=\\s*\"([^\"]*)\"");
+
+    private static boolean neoForgeRelease(String toml, String version) {
+        int start = toml.indexOf("[[mods]]");
+        if (start < 0) {
+            return false;
+        }
+        int end = toml.indexOf("[[", start + "[[mods]]".length());
+        String mod = toml.substring(start, end < 0 ? toml.length() : end);
+        Matcher id = TOML_MOD_ID.matcher(mod);
+        Matcher ver = TOML_VERSION.matcher(mod);
+        return id.find() && WynnChaYuan.MOD_ID.equals(id.group(1))
+                && ver.find() && version.equals(ver.group(1));
     }
 
     public static void applyPending() {
@@ -289,26 +314,36 @@ public final class SelfUpdate {
     }
 
     public static Path leftover(Path configDir, String running) {
+        return leftover(configDir, running, Platform.get().loader());
+    }
+
+    static Path leftover(Path configDir, String running, Loader loader) {
         try {
             Path dir = configDir.resolve("update");
             if (!Files.isDirectory(dir)) {
                 return null;
             }
             Path found = null;
-            try (var files = Files.list(dir)) {
-                for (Path file : (Iterable<Path>) files::iterator) {
-                    String name = file.getFileName().toString();
-                    if (!name.startsWith("wynnchayuan-") || !name.endsWith(".jar")) {
-                        Files.deleteIfExists(file);
-                        continue;
+            String foundVersion = null;
+            List<Path> files;
+            try (var listing = Files.list(dir)) {
+                files = listing.sorted().toList();
+            }
+            for (Path file : files) {
+                String version = Loader.versionOf(file.getFileName().toString()).orElse(null);
+                if (version == null || version.equals(running) || !isRelease(file, version, loader)) {
+                    Files.deleteIfExists(file);
+                    continue;
+                }
+                if (found == null || Releases.isNewer(version, foundVersion)
+                        || version.equals(foundVersion) && file.equals(holding(configDir, version, loader))) {
+                    if (found != null) {
+                        Files.deleteIfExists(found);
                     }
-                    String version = name.substring("wynnchayuan-".length(),
-                            name.length() - ".jar".length());
-                    if (version.equals(running) || !isRelease(file, version)) {
-                        Files.deleteIfExists(file);
-                    } else {
-                        found = file;
-                    }
+                    found = file;
+                    foundVersion = version;
+                } else {
+                    Files.deleteIfExists(file);
                 }
             }
             return found;

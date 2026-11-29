@@ -1,7 +1,8 @@
-package com.wynnchayuan.client;
+package com.wynnchayuan.fabric;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
+import com.wynnchayuan.client.SettingsScreen;
 
 public final class ModMenuEntry implements ModMenuApi {
 
