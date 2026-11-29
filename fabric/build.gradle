@@ -1,7 +1,7 @@
 apply plugin: 'fabric-loom'
 
 base {
-    archivesName = rootProject.archives_base_name
+    archivesName = "${rootProject.archives_base_name}-fabric"
 }
 
 ext.shippedJar = 'remapJar'

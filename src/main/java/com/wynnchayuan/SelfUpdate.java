@@ -136,7 +136,11 @@ public final class SelfUpdate {
     }
 
     static Path holding(Path configDir, String version) {
-        return configDir.resolve("update").resolve("wynnchayuan-" + version + ".jar");
+        return holding(configDir, version, Platform.get().loader());
+    }
+
+    static Path holding(Path configDir, String version, Loader loader) {
+        return configDir.resolve("update").resolve(loader.assetName(version));
     }
 
     public static synchronized void start(String version) {
@@ -310,26 +314,36 @@ public final class SelfUpdate {
     }
 
     public static Path leftover(Path configDir, String running) {
+        return leftover(configDir, running, Platform.get().loader());
+    }
+
+    static Path leftover(Path configDir, String running, Loader loader) {
         try {
             Path dir = configDir.resolve("update");
             if (!Files.isDirectory(dir)) {
                 return null;
             }
             Path found = null;
-            try (var files = Files.list(dir)) {
-                for (Path file : (Iterable<Path>) files::iterator) {
-                    String name = file.getFileName().toString();
-                    if (!name.startsWith("wynnchayuan-") || !name.endsWith(".jar")) {
-                        Files.deleteIfExists(file);
-                        continue;
+            String foundVersion = null;
+            List<Path> files;
+            try (var listing = Files.list(dir)) {
+                files = listing.sorted().toList();
+            }
+            for (Path file : files) {
+                String version = Loader.versionOf(file.getFileName().toString()).orElse(null);
+                if (version == null || version.equals(running) || !isRelease(file, version, loader)) {
+                    Files.deleteIfExists(file);
+                    continue;
+                }
+                if (found == null || Releases.isNewer(version, foundVersion)
+                        || version.equals(foundVersion) && file.equals(holding(configDir, version, loader))) {
+                    if (found != null) {
+                        Files.deleteIfExists(found);
                     }
-                    String version = name.substring("wynnchayuan-".length(),
-                            name.length() - ".jar".length());
-                    if (version.equals(running) || !isRelease(file, version)) {
-                        Files.deleteIfExists(file);
-                    } else {
-                        found = file;
-                    }
+                    found = file;
+                    foundVersion = version;
+                } else {
+                    Files.deleteIfExists(file);
                 }
             }
             return found;

@@ -161,7 +161,9 @@ WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（
 | 前置 | [Wynntils](https://modrinth.com/mod/wynntils) 4.2 以上、[Fabric API](https://modrinth.com/mod/fabric-api) |
 
 1. 下載 jar：[GitHub Releases](https://github.com/LyuChaCha/WynnChaYuan/releases/latest) ·
-   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan)
+   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan)。
+   Fabric 下載 `wynnchayuan-fabric-<版本>.jar`，NeoForge 下載 `wynnchayuan-neoforge-<版本>.jar`
+   （Releases 上沒有載入器名字的 `wynnchayuan-<版本>.jar` 是給舊版遊戲內更新用的，內容跟 Fabric 那顆一樣）。
 2. 放進 `mods/`。進遊戲後在聊天輸入 `/wcy`，或從 Mod Menu 開設定。
 
 之後有新版時，遊戲裡會提示，按「直接更新」就能換上；譯文則不必等新版，見上面的「譯文自動更新」。
