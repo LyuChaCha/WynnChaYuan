@@ -248,53 +248,58 @@
   },
   "Star Thief#024": {
    "src": "What's that noise...?",
-   "dst": "今の音は何…？",
+   "dst": "{c1}今の音は何…？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}What's that noise...?{/}"
   },
   "Star Thief#025": {
    "src": "It's coming from the west.",
-   "dst": "西の方から聞こえる。",
+   "dst": "{c2}西{/}の方から聞こえる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}It's coming from the{c2}west.{/}"
   },
   "Star Thief#026": {
    "src": "What was that? It seems to have landed nearby, maybe you should go investigate.",
-   "dst": "今のは何だ？近くに落ちたようだ。調べに行ってみるといいかもしれない。",
+   "dst": "{c1}今のは何だ？近くに落ちたようだ。調べに行ってみるといいかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}What was that? It seems to have landed nearby, maybe you should go investigate.{/}"
   },
   "Star Thief#027": {
    "src": "It seems like the meteor crashed into a cave.",
-   "dst": "隕石は洞窟に落ちたようだ。",
+   "dst": "{c1}隕石は洞窟に落ちたようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}It seems like the meteor crashed into a cave.{/}"
   },
   "Star Thief#028": {
    "src": "The meteor shard is radiating an odd and unfamiliar magical energy",
-   "dst": "隕石の欠片から、奇妙で見慣れない魔力が放たれている",
+   "dst": "{c1}隕石の欠片から、奇妙で見慣れない魔力が放たれている{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The meteor shard is radiating an odd and unfamiliar magical energy{/}"
   },
   "Star Thief#029": {
    "src": "Thank you again for your help!",
@@ -304,6 +309,36 @@
    "quest": "Star Thief",
    "stage": "",
    "speaker": "Agent",
+   "source": "captured"
+  },
+  "Star Thief#030": {
+   "src": "The cave is collapsing! Find a way out, quickly.",
+   "dst": "洞窟が崩れ落ちている！　早く脱出する方法を見つけよう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#031": {
+   "src": "Someone stole a piece of meteorite. It's unstable and dangerous...",
+   "dst": "誰かが隕石の一片を盗んだ。それは不安定で危険なもので……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#032": {
+   "src": "A weird trail leads off to the east, maybe you can retrieve the meteor if you follow it?",
+   "dst": "東へと続く奇妙な道がある。その道をたどれば、隕石を取り戻せるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }
