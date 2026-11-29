@@ -1,7 +1,7 @@
 {
  "_meta": {
   "quest": "Pirate's Trove",
-  "count": 20,
+  "count": 22,
   "translated": 20,
   "note": "一个任务一个文件。改完跑 tools/quest-bundle.py。"
  },
@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
-   "speaker": "",
+   "speaker": "Damiral",
    "source": "captured"
   },
   "Pirate's Trove#004": {
@@ -205,6 +205,26 @@
    "stage": "Stage 5",
    "speaker": "Damiral",
    "source": "wiki"
+  },
+  "Pirate's Trove#020": {
+   "src": "Talk to Damiral inside of the trove",
+   "dst": "",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Pirate's Trove",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Pirate's Trove#021": {
+   "src": "...what's with that look? I never told you what the split was going to be, small-nose. If you're disappointed, there's plenty more folks looking to swind- Er, pay for your services.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Pirate's Trove",
+   "stage": "",
+   "speaker": "Damiral",
+   "source": "captured"
   }
  }
 }

@@ -4,7 +4,7 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "es_es",
-  "count": 25081,
+  "count": 25083,
   "translated": 24942,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
@@ -135431,7 +135431,7 @@
    "kind": "dialogue",
    "quest": "Pirate's Trove",
    "stage": "",
-   "speaker": "",
+   "speaker": "Damiral",
    "source": "captured"
   },
   "Pirate's Trove#004": {
@@ -135593,6 +135593,26 @@
    "stage": "Stage 5",
    "speaker": "Damiral",
    "source": "wiki"
+  },
+  "Pirate's Trove#020": {
+   "src": "Talk to Damiral inside of the trove",
+   "dst": "",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Pirate's Trove",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Pirate's Trove#021": {
+   "src": "...what's with that look? I never told you what the split was going to be, small-nose. If you're disappointed, there's plenty more folks looking to swind- Er, pay for your services.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Pirate's Trove",
+   "stage": "",
+   "speaker": "Damiral",
+   "source": "captured"
   },
   "Pit of the Dead (Quest)#001": {
    "src": "Would you like to hear the tale of the pit of the dead?",
