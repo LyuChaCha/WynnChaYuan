@@ -1,8 +1,11 @@
 package com.wynnchayuan;
 
+import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.arguments.StringArgumentType;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import com.mojang.brigadier.builder.RequiredArgumentBuilder;
 import com.wynnchayuan.client.T;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import com.wynnchayuan.platform.Platform;
 import net.minecraft.client.Minecraft;
 
 final class ModCommands {
@@ -14,39 +17,37 @@ final class ModCommands {
     static volatile boolean openPositionsNextTick = false;
 
     static void registerCommand() {
-        ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> {
-                    for (String name : new String[] {"wynnchayuan", "wcy"}) {
-                        dispatcher.register(
-                                ClientCommandManager.literal(name).executes(context -> {
-                                            openSettingsNextTick = true;
-                                            return 1;
-                                        })
-                                        .then(ClientCommandManager.literal("pos")
-                                                .executes(context -> {
-                                                    openPositionsNextTick = true;
-                                                    return 1;
-                                                }))
-                                        .then(ClientCommandManager.literal("update")
-                                                .executes(context -> {
-                                                    SelfUpdate.startFromChat(
-                                                            Minecraft.getInstance());
-                                                    return 1;
-                                                }))
-                                        .then(ClientCommandManager.literal("link")
-                                                .executes(context -> {
-                                                    say("chat.link.usage");
-                                                    return 1;
-                                                })
-                                                .then(ClientCommandManager
-                                                        .argument("code", com.mojang.brigadier.arguments
-                                                                .StringArgumentType.word())
-                                                        .executes(context -> {
-                                                            linkAccount(com.mojang.brigadier.arguments
-                                                                    .StringArgumentType.getString(context, "code"));
-                                                            return 1;
-                                                        }))));
-                    }
-                });
+        Platform.get().registerCommands(ModCommands::register);
+    }
+
+    private static <S> void register(CommandDispatcher<S> dispatcher) {
+        for (String name : new String[] {"wynnchayuan", "wcy"}) {
+            dispatcher.register(LiteralArgumentBuilder.<S>literal(name)
+                    .executes(context -> {
+                        openSettingsNextTick = true;
+                        return 1;
+                    })
+                    .then(LiteralArgumentBuilder.<S>literal("pos")
+                            .executes(context -> {
+                                openPositionsNextTick = true;
+                                return 1;
+                            }))
+                    .then(LiteralArgumentBuilder.<S>literal("update")
+                            .executes(context -> {
+                                SelfUpdate.startFromChat(Minecraft.getInstance());
+                                return 1;
+                            }))
+                    .then(LiteralArgumentBuilder.<S>literal("link")
+                            .executes(context -> {
+                                say("chat.link.usage");
+                                return 1;
+                            })
+                            .then(RequiredArgumentBuilder.<S, String>argument("code", StringArgumentType.word())
+                                    .executes(context -> {
+                                        linkAccount(StringArgumentType.getString(context, "code"));
+                                        return 1;
+                                    }))));
+        }
     }
 
     private static void linkAccount(String code) {

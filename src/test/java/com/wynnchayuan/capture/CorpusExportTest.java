@@ -145,16 +145,14 @@ public final class CorpusExportTest {
                 "wynnchayuan.com");
         List<String> senders = new ArrayList<>();
         Set<String> hosts = new TreeSet<>();
-        try (Stream<Path> files = Files.walk(Path.of("src/main/java"))) {
-            for (Path file : files.filter(p -> p.toString().endsWith(".java")).toList()) {
-                String text = Files.readString(file, StandardCharsets.UTF_8);
-                if (send.matcher(text).find()) {
-                    senders.add(file.getFileName().toString());
-                }
-                Matcher m = host.matcher(text);
-                while (m.find()) {
-                    hosts.add(m.group(1));
-                }
+        for (Path file : modSources()) {
+            String text = Files.readString(file, StandardCharsets.UTF_8);
+            if (send.matcher(text).find()) {
+                senders.add(file.getFileName().toString());
+            }
+            Matcher m = host.matcher(text);
+            while (m.find()) {
+                hosts.add(m.group(1));
             }
         }
         check("★ 模組原始碼裡會把資料送出去的只有 Presence 系列（實際 " + senders + "）",
@@ -162,11 +160,9 @@ public final class CorpusExportTest {
                         "Presence.java", "PresenceAccount.java", "PresenceLogin.java")));
         String registry = "://wynnchayuan.com";
         List<String> callers = new ArrayList<>();
-        try (Stream<Path> sources = Files.walk(Path.of("src/main/java"))) {
-            for (Path file : sources.filter(p -> p.toString().endsWith(".java")).toList()) {
-                if (Files.readString(file, StandardCharsets.UTF_8).contains(registry)) {
-                    callers.add(file.getFileName().toString());
-                }
+        for (Path file : modSources()) {
+            if (Files.readString(file, StandardCharsets.UTF_8).contains(registry)) {
+                callers.add(file.getFileName().toString());
             }
         }
         check("★ 連到登記站的也只有 Presence（實際 " + callers + "）",
@@ -176,6 +172,20 @@ public final class CorpusExportTest {
                 allowed.containsAll(hosts));
         check("CorpusUpload 不在了", !Files.exists(
                 Path.of("src/main/java/com/wynnchayuan/capture/CorpusUpload.java")));
+    }
+
+    private static List<Path> modSources() throws Exception {
+        List<Path> out = new ArrayList<>();
+        for (String root : new String[] {"src/main/java", "fabric/src/main/java", "neoforge/src/main/java"}) {
+            Path dir = Path.of(root);
+            if (!Files.isDirectory(dir)) {
+                continue;
+            }
+            try (Stream<Path> files = Files.walk(dir)) {
+                files.filter(p -> p.toString().endsWith(".java")).sorted().forEach(out::add);
+            }
+        }
+        return out;
     }
 
     private static JsonObject parse(Path file) throws Exception {

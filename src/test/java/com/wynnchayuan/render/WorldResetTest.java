@@ -51,8 +51,10 @@ public final class WorldResetTest {
         check("目前任務清掉", CurrentQuest.get() == null);
 
         check("斷線時也會重設",
-                source("WynnChaYuan.java").contains("ClientPlayConnectionEvents.DISCONNECT")
-                && source("WynnChaYuan.java").contains("WorldReset::reset"));
+                source("WynnChaYuan.java").contains("onDisconnect(")
+                && source("WynnChaYuan.java").contains("WorldReset::reset")
+                && loaderSource("fabric", "FabricPlatform.java").contains("ClientPlayConnectionEvents.DISCONNECT")
+                && loaderSource("neoforge", "NeoForgePlatform.java").contains("ClientPlayerNetworkEvent.LoggingOut"));
         check("換世界時走同一個入口",
                 source("listener/TrackerListener.java").contains("WorldReset.reset()"));
 
@@ -84,6 +86,10 @@ public final class WorldResetTest {
 
     private static String source(String file) throws Exception {
         return Files.readString(Path.of("src/main/java/com/wynnchayuan", file), StandardCharsets.UTF_8);
+    }
+
+    private static String loaderSource(String loader, String file) throws Exception {
+        return Files.readString(Path.of(loader, "src/main/java/com/wynnchayuan", loader, file), StandardCharsets.UTF_8);
     }
 
     private static void set(Class<?> owner, String field, Object value) throws Exception {

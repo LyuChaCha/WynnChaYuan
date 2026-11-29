@@ -1,10 +1,10 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.platform.Platform;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.fabricmc.loader.api.FabricLoader;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -28,7 +28,7 @@ public final class ThirdPartyLiterals {
 
     public static void load(Path configDir) {
         active = groups(read(configDir),
-                id -> FabricLoader.getInstance().isModLoaded(id),
+                Platform.get()::isModLoaded,
                 ThirdPartyLiterals::classPresent);
     }
 

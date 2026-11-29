@@ -6,8 +6,9 @@ import com.wynnchayuan.ModNetwork;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ChatButtons;
 import com.wynnchayuan.client.T;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
-import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import com.wynnchayuan.platform.Platform;
+import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.ClickEvent;
@@ -117,12 +118,14 @@ public final class TranslationUpdate {
     private static volatile boolean fetching;
 
     public static void registerCommand() {
-        ClientCommandRegistrationCallback.EVENT
-                .register((dispatcher, registry) -> dispatcher.register(
-                        ClientCommandManager.literal(COMMAND).executes(ctx -> {
-                                    update(Minecraft.getInstance());
-                                    return 1;
-                                })));
+        Platform.get().registerCommands(TranslationUpdate::command);
+    }
+
+    private static <S> void command(CommandDispatcher<S> dispatcher) {
+        dispatcher.register(LiteralArgumentBuilder.<S>literal(COMMAND).executes(ctx -> {
+            update(Minecraft.getInstance());
+            return 1;
+        }));
     }
 
     private static void update(Minecraft client) {
