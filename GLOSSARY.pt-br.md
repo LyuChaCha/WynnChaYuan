@@ -46,7 +46,7 @@ Label form: `Arquétipo X`, `Arquétipo X:`, `Mín. de arquétipo X:` (as es_es 
 | Fallen | Caído | Warrior |
 | Battle Monk | Monge de batalha | Warrior |
 | Paladin | Paladino | Warrior |
-| Sharpshooter | Atirador certeiro | Archer. Not "de elite": Elite is a Lootrun word |
+| Sharpshooter | Franco-atirador | Archer. Not "de elite": Elite is a Lootrun word |
 | Trapper | Armadilheiro | Archer |
 | Boltslinger | Lança-raios | Archer |
 | Shadestepper | Passa-sombras | Assassin |
