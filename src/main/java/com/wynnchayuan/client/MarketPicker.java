@@ -2,14 +2,13 @@ package com.wynnchayuan.client;
 
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.listener.MarketListener;
+import com.wynnchayuan.platform.Platform;
+import com.wynnchayuan.platform.ScreenHooks;
 import com.wynnchayuan.render.Colors;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.MarketSearch;
 import com.wynnchayuan.translate.TranslationStore;
 
-import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenMouseEvents;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
@@ -33,7 +32,7 @@ public final class MarketPicker {
 
     // Fabric 重新 init 時會清掉畫面上的事件，每次都要重接
     public static void register() {
-        ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
+        Platform.get().afterScreenInit(screen -> {
             if (screen instanceof ChatScreen chat) {
                 attach(chat);
             }
@@ -42,12 +41,10 @@ public final class MarketPicker {
 
     private static void attach(ChatScreen chat) {
         State state = new State(chat);
-        ScreenEvents.afterRender(chat).register(
-                (screen, g, mouseX, mouseY, partial) -> state.render(g, mouseX, mouseY));
-        ScreenMouseEvents.allowMouseClick(chat).register(
-                (screen, event) -> !state.click(event.x(), event.y()));
-        ScreenKeyboardEvents.allowKeyPress(chat).register(
-                (screen, event) -> !state.key(event.key()));
+        ScreenHooks hooks = Platform.get().screen(chat);
+        hooks.afterRender((g, mouseX, mouseY, partial) -> state.render(g, mouseX, mouseY));
+        hooks.allowMouseClick(event -> !state.click(event.x(), event.y()));
+        hooks.allowKeyPress(event -> !state.key(event.key()));
     }
 
     private static final class State {

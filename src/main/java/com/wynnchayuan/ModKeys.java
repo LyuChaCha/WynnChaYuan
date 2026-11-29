@@ -10,6 +10,7 @@ import com.wynnchayuan.client.SettingsScreen;
 import com.wynnchayuan.client.T;
 import com.wynnchayuan.client.Toasts;
 import com.wynnchayuan.listener.LiveRefresh;
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.listener.RenderListener;
 import com.wynnchayuan.render.Badges;
 import com.wynnchayuan.render.FpsLog;
@@ -18,8 +19,6 @@ import com.wynnchayuan.render.PanelsHidden;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynnchayuan.translate.TranslationUpdate;
 import com.wynnchayuan.translate.WynnventoryBridge;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -33,19 +32,20 @@ final class ModKeys {
     private ModKeys() {}
 
     private static final KeyMapping.Category KEY_CATEGORY =
-            KeyMapping.Category.register(
+            Platform.get().keyCategory(
                     Identifier.fromNamespaceAndPath(WynnChaYuan.MOD_ID, "main"));
 
     static void registerKeyBind() {
-        WynnChaYuan.openSettingsKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
+        Platform platform = Platform.get();
+        WynnChaYuan.openSettingsKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.openSettings",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
-        WynnChaYuan.screenshotKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
+        WynnChaYuan.screenshotKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.screenshot",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
-        WynnChaYuan.hidePanelsKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
+        WynnChaYuan.hidePanelsKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.hidePanels",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
@@ -54,7 +54,7 @@ final class ModKeys {
         HotKeys.add(WynnChaYuan.hidePanelsKey, ModKeys::flipPanels);
 
         if (WynnventoryBridge.installed()) {
-            ClientTickEvents.END_CLIENT_TICK.register(client -> {
+            platform.onClientTick(client -> {
                 ModConfig c = WynnChaYuan.config();
                 TranslationStore store = WynnChaYuan.translations();
                 if (c == null || store == null) {
@@ -65,17 +65,17 @@ final class ModKeys {
             });
         }
 
-        ClientTickEvents.END_CLIENT_TICK.register(FpsLog::tick);
+        platform.onClientTick(FpsLog::tick);
 
-        ClientTickEvents.END_CLIENT_TICK.register(PlayerDataFilter::tick);
+        platform.onClientTick(PlayerDataFilter::tick);
 
-        ClientTickEvents.END_CLIENT_TICK.register(client -> LiveRefresh.tick());
+        platform.onClientTick(client -> LiveRefresh.tick());
 
-        ClientTickEvents.END_CLIENT_TICK.register(
+        platform.onClientTick(
                 client -> FirstRunScreen.clientTick());
-        ClientTickEvents.END_CLIENT_TICK.register(
+        platform.onClientTick(
                 client -> NoticeScreen.clientTick());
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
+        platform.onClientTick(client -> {
             while (WynnChaYuan.openSettingsKey.consumeClick()) {
                 client.setScreen(new SettingsScreen());
             }
@@ -134,7 +134,7 @@ final class ModKeys {
     }
 
     private static boolean unbindIf(KeyMapping mapping, int key) {
-        InputConstants.Key bound = KeyBindingHelper.getBoundKeyOf(mapping);
+        InputConstants.Key bound = Platform.get().boundKey(mapping);
         if (bound == null || bound.getType() != InputConstants.Type.KEYSYM
                 || bound.getValue() != key) {
             return false;

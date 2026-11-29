@@ -1,8 +1,8 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.ThirdPartyField;
 import com.wynnchayuan.WynnChaYuan;
-import net.fabricmc.loader.api.FabricLoader;
 
 import java.util.HashSet;
 import java.util.Locale;
@@ -24,7 +24,7 @@ public final class WmsBridge {
     public static boolean installed() {
         Boolean known = installed;
         if (known == null) {
-            installed = known = FabricLoader.getInstance().isModLoaded("wms");
+            installed = known = Platform.get().isModLoaded("wms");
         }
         return known;
     }

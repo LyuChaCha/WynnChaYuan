@@ -1,11 +1,11 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.listener.RenderListener;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.SpaceOffset;
-import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -24,7 +24,7 @@ public final class WynnModTooltip {
     public static boolean installed() {
         Boolean known = installed;
         if (known == null) {
-            installed = known = FabricLoader.getInstance().isModLoaded("wynnmod");
+            installed = known = Platform.get().isModLoaded("wynnmod");
         }
         return known;
     }

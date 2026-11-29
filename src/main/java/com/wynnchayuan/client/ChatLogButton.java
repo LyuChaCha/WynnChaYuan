@@ -4,12 +4,9 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.ChatLogView;
 import com.wynnchayuan.client.ui.Icons;
 import com.wynnchayuan.client.ui.Ui;
+import com.wynnchayuan.platform.Platform;
+import com.wynnchayuan.platform.ScreenHooks;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
-import net.fabricmc.fabric.api.client.screen.v1.ScreenMouseEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.ChatScreen;
@@ -28,16 +25,12 @@ public final class ChatLogButton {
     private ChatLogButton() {}
 
     public static void register() {
-        ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
+        Platform.get().afterScreenInit(screen -> {
             if (screen instanceof ChatScreen chat) {
                 attach(chat);
             }
         });
-        HudElementRegistry.replaceElement(VanillaHudElements.CHAT, chat -> (g, tick) -> {
-            if (!coversChat()) {
-                chat.render(g, tick);
-            }
-        });
+        Platform.get().hideChatWhen(ChatLogButton::coversChat);
     }
 
     private static boolean coversChat() {
@@ -47,14 +40,14 @@ public final class ChatLogButton {
     private static void attach(ChatScreen chat) {
         ChatLogHost host = new ChatLogHost(chat.getFont(), () -> open = false, true);
         ChatLogView view = new ChatLogView(CanvasScreen.SHELL, host);
-        ScreenEvents.afterRender(chat).register(
-                (s, g, mouseX, mouseY, partial) -> render(chat, view, g, mouseX, mouseY));
-        ScreenEvents.afterTick(chat).register(s -> {
+        ScreenHooks hooks = Platform.get().screen(chat);
+        hooks.afterRender((g, mouseX, mouseY, partial) -> render(chat, view, g, mouseX, mouseY));
+        hooks.afterTick(() -> {
             if (active()) {
                 host.tick(view);
             }
         });
-        ScreenMouseEvents.allowMouseClick(chat).register((s, event) -> {
+        hooks.allowMouseClick(event -> {
             float[] b = pill(chat, event.x(), event.y());
             if (b != null) {
                 if (event.button() == 1) {
@@ -69,7 +62,7 @@ public final class ChatLogButton {
             }
             return !(active() && view.mouseDown(event.x(), event.y(), event.button()));
         });
-        ScreenMouseEvents.allowMouseDrag(chat).register((s, event, dx, dy) -> {
+        hooks.allowMouseDrag((event, dx, dy) -> {
             if (press != null) {
                 if (dragged != null || Math.abs(event.x() - press[0]) + Math.abs(event.y() - press[1]) > 3) {
                     dragged = new float[] {(float) event.x() - press[2], (float) event.y() - press[3]};
@@ -78,25 +71,25 @@ public final class ChatLogButton {
             }
             return !(active() && view.mouseDrag(event.x(), event.y()));
         });
-        ScreenMouseEvents.allowMouseRelease(chat).register((s, event) -> {
+        hooks.allowMouseRelease(event -> {
             if (press != null) {
                 release(chat);
                 return false;
             }
             return !(active() && view.mouseUp());
         });
-        ScreenEvents.remove(chat).register(s -> {
+        hooks.onRemove(() -> {
             press = null;
             dragged = null;
         });
-        ScreenMouseEvents.allowMouseScroll(chat).register((s, x, y, h, v) -> {
+        hooks.allowMouseScroll((x, y, h, v) -> {
             if (active() && view.inside(x, y)) {
                 view.scroll(v);
                 return false;
             }
             return true;
         });
-        ScreenKeyboardEvents.allowKeyPress(chat).register((s, event) -> {
+        hooks.allowKeyPress(event -> {
             boolean ctrl = (event.modifiers() & (2 | 8)) != 0;
             return !(active() && view.key(event.key(), ctrl));
         });

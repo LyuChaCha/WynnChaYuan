@@ -1,0 +1,86 @@
+apply plugin: 'net.neoforged.moddev'
+
+base {
+    archivesName = "${rootProject.archives_base_name}-neoforge"
+}
+
+ext.shippedJar = 'jar'
+ext.offlineChecksInCheck = false
+apply from: rootProject.file('gradle/shared.gradle')
+
+neoForge {
+    version = rootProject.neoforge_version
+
+    mods {
+        wynnchayuan {
+            sourceSet sourceSets.main
+        }
+    }
+
+    runs {
+        client {
+            client()
+            gameDirectory = file('run')
+        }
+    }
+}
+
+// 原版的語言檔與資源在 MDG 另一個只在執行期的 jar 裡，離線測試要讀
+sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+
+dependencies {
+    compileOnly fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-neoforge*.jar'])
+
+    jarJar(implementation("org.tukaani:xz")) {
+        version {
+            strictly "[${rootProject.xz_version},)"
+            prefer rootProject.xz_version
+        }
+    }
+}
+
+tasks.register('checkWynntilsJar') {
+    def libsDir = rootProject.file('libs')
+    doLast {
+        def jars = (libsDir.listFiles() ?: [] as File[]).findAll {
+            it.name ==~ /wynntils-.*-neoforge.*\.jar/
+        }
+        if (jars.isEmpty()) {
+            throw new GradleException(
+                "libs/ 裡找不到 Wynntils 的 neoforge jar。\n" +
+                "請從 https://modrinth.com/mod/wynntils/versions 下載 neoforge 版\n" +
+                "（檔名形如 wynntils-4.2.16-neoforge+MC-1.21.11.jar）放進 libs/。")
+        }
+        jars.each { jar ->
+            def isNeoForge = new java.util.zip.ZipFile(jar).withCloseable {
+                it.getEntry('META-INF/neoforge.mods.toml') != null
+            }
+            if (!isNeoForge) {
+                throw new GradleException("${jar.name} 不是 neoforge jar（缺少 META-INF/neoforge.mods.toml）。")
+            }
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn 'checkWynntilsJar' }
+
+// 開發用：runClient 前把 libs/ 的 Wynntils 放進 run/mods
+tasks.register('stageWynntils', Copy) {
+    from(fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-neoforge*.jar']))
+    into file('run/mods')
+}
+tasks.matching { it.name == 'runClient' }.configureEach { dependsOn 'stageWynntils' }
+
+processResources {
+    def modVersion = project.version
+    inputs.property "version", modVersion
+    filesMatching("META-INF/neoforge.mods.toml") {
+        expand(["version": modVersion])
+    }
+    doLast {
+        def built = new File(destinationDir, 'META-INF/neoforge.mods.toml')
+        def text = built.text
+        if (text.contains('${') || !(text =~ /(?m)^version\s*=\s*"\Q${modVersion}\E"/)) {
+            throw new GradleException("產生出來的 neoforge.mods.toml 版本沒有填好（應該是 ${modVersion}）")
+        }
+    }
+}
