@@ -46,7 +46,7 @@ Label form: `Arquétipo X`, `Arquétipo X:`, `Mín. de arquétipo X:` (as es_es 
 | Fallen | Caído | Warrior |
 | Battle Monk | Monge de batalha | Warrior |
 | Paladin | Paladino | Warrior |
-| Sharpshooter | Atirador certeiro | Archer. Not "de elite": Elite is a Lootrun word |
+| Sharpshooter | Franco-atirador | Archer. Not "de elite": Elite is a Lootrun word |
 | Trapper | Armadilheiro | Archer |
 | Boltslinger | Lança-raios | Archer |
 | Shadestepper | Passa-sombras | Assassin |
@@ -169,7 +169,7 @@ Damage stats are built from pieces. Pattern: **Dano + [de ataque principal / de 
 | `%` (item line) | ` %` | `Dano de Fogo %` |
 | `Raw` (item line) | ` (valor fixo)` | `Dano de Fogo (valor fixo)` |
 | `X:%` (ability tree line) | `Porcentagem de x:` | `Air Damage:%` = Porcentagem de dano de Ar: |
-| Defence (elemental) | Defesa de X / Defesa elemental | |
+| Defence (elemental) | Defesa contra X / Defesa elemental | `Fire Defence` = Defesa contra Fogo |
 
 | English | pt_br | Notes |
 |---|---|---|
