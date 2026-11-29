@@ -6,7 +6,7 @@
 
 English: **[README.en.md](README.en.md)**
 
-WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（Fabric 1.21.11 的客戶端模組），會把遊戲裡的英文換成你的語言，**原文要不要留著由你自己決定**：譯文可以顯示在旁邊的面板，也可以直接寫進原本的位置。
+WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（Fabric／NeoForge 1.21.11 的客戶端模組），會把遊戲裡的英文換成你的語言，**原文要不要留著由你自己決定**：譯文可以顯示在旁邊的面板，也可以直接寫進原本的位置。
 
 **它會一直免費。以後也不會出現「付費才能用完整翻譯／功能」這種事。**
 
@@ -157,11 +157,13 @@ WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（
 | 需求 | 版本 |
 |---|---|
 | Minecraft | 1.21.11 |
-| 載入器 | Fabric |
-| 前置 | [Wynntils](https://modrinth.com/mod/wynntils) 4.2 以上、[Fabric API](https://modrinth.com/mod/fabric-api) |
+| 載入器 | Fabric／NeoForge |
+| 前置 | [Wynntils](https://modrinth.com/mod/wynntils) 4.2 以上、[Fabric API](https://modrinth.com/mod/fabric-api)（只有 Fabric 要） |
 
 1. 下載 jar：[GitHub Releases](https://github.com/LyuChaCha/WynnChaYuan/releases/latest) ·
-   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan)
+   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan)。
+   Fabric 下載 `wynnchayuan-fabric-<版本>.jar`，NeoForge 下載 `wynnchayuan-neoforge-<版本>.jar`
+   （Releases 上沒有載入器名字的 `wynnchayuan-<版本>.jar` 是給舊版遊戲內更新用的，內容跟 Fabric 那顆一樣）。
 2. 放進 `mods/`。進遊戲後在聊天輸入 `/wcy`，或從 Mod Menu 開設定。
 
 之後有新版時，遊戲裡會提示，按「直接更新」就能換上；譯文則不必等新版，見上面的「譯文自動更新」。
@@ -171,7 +173,7 @@ WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（
 | 模組 | 關係 | 說明 |
 |---|---|---|
 | [Wynntils](https://modrinth.com/mod/wynntils) 4.2 以上 | **必要** | 物品、任務、聊天的資料都從它來；它自己的畫面（綜合頁面、地圖、任務與洞穴名稱）也會翻 |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | **必要** | |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | **必要**（只有 Fabric） | |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | 選裝，有支援 | 模組清單上多一顆設定按鈕 |
 | [WynnMarketSearch](https://modrinth.com/mod/wynnmarketsearch) | 選裝，有支援 | 它的搜尋面板打譯名也找得到，結果列在英文名旁邊附上譯名；送出去的仍是英文名 |
 | [Wynnventory](https://modrinth.com/mod/wynnventory) | 選裝，有支援 | 它的價格框、獎勵畫面與設定畫面也翻成譯文（物品名跟著「翻譯物品名稱」的設定）；按住 Shift 看原文。價格框照實際顯示的物品說明擺放，開了「固定在左側」時物品說明會讓開。有裝才會在設定裡出現開關 |
@@ -243,7 +245,7 @@ gradle build
 ```
 
 需要 JDK 21。Wynntils 沒有 Maven 座標，要先從 [Modrinth](https://modrinth.com/mod/wynntils/versions)
-下載 **Fabric 版** jar 放進 `libs/`（缺了建置會停下並說明）。語料檢查：`python tools/validate.py`。
+下載 **Fabric 版與 NeoForge 版** jar 放進 `libs/`（缺了建置會停下並說明；只建 Fabric 用 `gradle :fabric:build`，只要 Fabric 版那份）。語料檢查：`python tools/validate.py`。
 
 ## 贊助
 
