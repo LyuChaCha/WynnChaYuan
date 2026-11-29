@@ -169,7 +169,7 @@ Damage stats are built from pieces. Pattern: **Dano + [de ataque principal / de 
 | `%` (item line) | ` %` | `Dano de Fogo %` |
 | `Raw` (item line) | ` (valor fixo)` | `Dano de Fogo (valor fixo)` |
 | `X:%` (ability tree line) | `Porcentagem de x:` | `Air Damage:%` = Porcentagem de dano de Ar: |
-| Defence (elemental) | Defesa de X / Defesa elemental | |
+| Defence (elemental) | Defesa contra X / Defesa elemental | `Fire Defence` = Defesa contra Fogo |
 
 | English | pt_br | Notes |
 |---|---|---|
