@@ -36,7 +36,7 @@ ASSETS = ROOT / "src/main/resources/assets/wynnchayuan"
 FONTS = ASSETS / "font/actionbar"
 SHEETS = ASSETS / "textures/font/selector"
 CORPUS = ASSETS / "translations"
-FALLBACK = ASSETS / "font/unifont_th_vi.otf"
+FALLBACK = ASSETS / "font/unifont_th_vi.ttf"
 
 MARKER = "\x01"
 
