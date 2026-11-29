@@ -8,13 +8,14 @@
  "entries": {
   "Clearing the Camps#000": {
    "src": "The orc chiefs seem to hide in the camps with green flags - search the plains, and return once they're subdued!",
-   "dst": "オークの族長たちは緑の旗の野営地に隠れているようだ。平原を探し、制圧したら戻ってこい！",
+   "dst": "オークの族長たちは{c2}緑の旗{/}の野営地に隠れているようだ。平原を探し、制圧したら戻ってこい！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Captain Kymer",
+   "source": "captured",
+   "note":"{c2}green flags{/}"
   },
   "Clearing the Camps#001": {
    "src": "Did you hear about the requests from the Villagers we've gotten? They say these 'Orcs' and 'Goblins' are threatening their towns and cities.",
@@ -38,23 +39,25 @@
   },
   "Clearing the Camps#003": {
    "src": "Our scouts have identified three 'chief' orcs in the area- Elisu, Ceifko, and Veltu. Though, strangely, Veltu is always surrounded by goblins...",
-   "dst": "斥候がこの辺りで「族長」のオークを三体見つけた。Elisu、Ceifko、Veltu だ。妙なことに Veltu はいつもゴブリンに囲まれている…",
+   "dst": "斥候がこの辺りで「族長」のオークを三体見つけた。{c2}Elisu{/}、{c2}Ceifko{/}、{c2}Veltu{/} だ。妙なことに Veltu はいつもゴブリンに囲まれている…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "Stage 1",
    "speaker": "Captain Kymer",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}Elisu{/}, {c2}Ceifko{/}, and {c2}Veltu{/}."
   },
   "Clearing the Camps#004": {
    "src": "Well, whatever the case, we're needed to defend {p} here. Can you handle the chiefs? They seem to hide in the camps with green flags - search the plains, and return once they're dealt with!",
-   "dst": "ともかく、我々はここで {p} を守らねばならん。族長どもを任せられるか？緑の旗の野営地に潜んでいるらしい。平原を探し、片付けたら戻ってくれ！",
+   "dst": "ともかく、我々はここで {p} を守らねばならん。族長どもを任せられるか？{c2}緑の旗{/}の野営地に潜んでいるらしい。平原を探し、片付けたら戻ってくれ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "Stage 1",
    "speaker": "Captain Kymer",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}green flags{/}"
   },
   "Clearing the Camps#005": {
    "src": "That's...harsher than I intended, but it works... Not like the Villagers care if they're dead or alive, as long as they're dealt with. I have your share of the reward here.",
@@ -148,13 +151,25 @@
   },
   "Clearing the Camps#014": {
    "src": "The next major settlement is {p}, in the swamp up north, but I hear the swamp ogres are a lot tougher than the plains' fare. I'd stick around here and train up, first.",
-   "dst": "次の大きな集落は北の沼地にある {p} だが、沼のオーガは平原の連中よりずっと手強いと聞く。まずはここで鍛えるといい。",
+   "dst": "次の大きな集落は北の沼地にある {c2}{p}{/} だが、沼のオーガは平原の連中よりずっと手強いと聞く。まずはここで鍛えるといい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "Stage 3",
    "speaker": "Captain Kymer",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}{p}{/}"
+  },
+  "Clearing the Camps#015": {
+   "src": "I wish you the best of luck in your travels.",
+   "dst": "旅の幸運を祈っている。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Clearing the Camps",
+   "stage": "Stage 3",
+   "speaker": "Captain Kymer",
+   "source": "wiki",
+   "note":""
   }
  }
 }
