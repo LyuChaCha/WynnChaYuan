@@ -128,13 +128,14 @@
   },
   "An Iron Heart Part I#012": {
    "src": "It's shed a trail of scrap, as you can see. Please, follow the trail of scrap and keep it from causing anyone more damage!",
-   "dst": "ご覧の通り、残骸の跡を残しています。どうか跡をたどって、これ以上誰かを傷つけないよう止めてください！",
+   "dst": "ご覧の通り、{c2}残骸の跡{/}を残しています。どうか{c2}跡をたどって{/}、これ以上誰かを傷つけないよう止めてください！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part I",
    "stage": "Stage 1",
    "speaker": "Duvale",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}follow the trail of scrap{/}"
   },
   "An Iron Heart Part I#013": {
    "src": "Find the defective Guard Golem in the mountain at [-{~}, {~}, -{~}]",
@@ -254,6 +255,27 @@
    "quest": "An Iron Heart Part I",
    "stage": "Stage 3",
    "speaker": "???",
+   "source": "captured"
+  },
+  "An Iron Heart Part I#031": {
+   "src": "That golem is a danger to everything around it. Please, follow the trail of scrap and keep it from causing anyone more damage!",
+   "dst": "そのゴーレムは、周囲のあらゆるものに危険をもたらします。どうか、{c2}残骸の跡をたどって{/}、これ以上誰にも被害が及ばないようにしてください！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "Stage 1",
+   "speaker": "Duvale",
+   "source": "captured",
+   "note":"{c2}follow the trail of scrap{/}"
+  },
+  "An Iron Heart Part I#032": {
+   "src": "I think I'll write an anonymous letter instead. If those rumors about the factory are true, keeping myself secret might be important...",
+   "dst": "やはり匿名の手紙を書くことにしよう。あの工場の噂が本当なら、自分の正体を隠しておくことが大事かもしれない……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part I",
+   "stage": "",
+   "speaker": "Duvale",
    "source": "captured"
   }
  }
