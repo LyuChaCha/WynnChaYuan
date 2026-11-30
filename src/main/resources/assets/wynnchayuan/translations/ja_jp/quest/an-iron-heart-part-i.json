@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "An Iron Heart Part I",
-  "count": 26,
-  "translated": 26,
+  "count": 27,
+  "translated": 27,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -128,7 +128,7 @@
   },
   "An Iron Heart Part I#012": {
    "src": "It's shed a trail of scrap, as you can see. Please, follow the trail of scrap and keep it from causing anyone more damage!",
-   "dst": "ご覧の通り、残骸の跡を残しています。どうか跡をたどって、これ以上誰かを傷つけないよう止めてください！",
+   "dst": "ご覧の通り、{c2}残骸の跡{/}を残しています。どうか{c2}跡をたどって{/}、これ以上誰かを傷つけないよう止めてください！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part I",
@@ -138,7 +138,7 @@
   },
   "An Iron Heart Part I#013": {
    "src": "That golem is a danger to everything around it. Please, follow the trail of scrap and keep it from causing anyone more damage!",
-   "dst": "そのゴーレムは、周囲のあらゆるものに危険をもたらします。どうか、スクラップの跡をたどって、これ以上誰にも被害が及ばないようにしてください！",
+   "dst": "そのゴーレムは、周囲のあらゆるものに危険をもたらします。どうか、{c2}残骸の跡をたどって{/}、これ以上誰にも被害が及ばないようにしてください！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part I",
@@ -247,6 +247,16 @@
    "source": "wiki"
   },
   "An Iron Heart Part I#024": {
+   "src": "I think I'll write an anonymous letter instead. If those rumors about the factory are true, keeping myself secret might be important...",
+   "dst": "やはり匿名の手紙を書くことにしよう。あの工場の噂が本当なら、自分の正体を隠しておくことが大事かもしれない……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part I",
+   "stage": "Stage 4",
+   "speaker": "Duvale",
+   "source": "captured"
+  },
+  "An Iron Heart Part I#025": {
    "src": "Til then, here. Consider this your reward for helping me out, brave Human. Good luck out there.",
    "dst": "それまで、これを。助けてくれたお礼です、勇敢な人間さん。道中お気をつけて。",
    "role": "desc",
@@ -256,7 +266,7 @@
    "speaker": "Duvale",
    "source": "wiki"
   },
-  "An Iron Heart Part I#025": {
+  "An Iron Heart Part I#026": {
    "src": "...I am... What's my...name...? I had one...",
    "dst": "……私は…… 私の……名前は……何だ？以前は持っていたのに……",
    "role": "desc",
