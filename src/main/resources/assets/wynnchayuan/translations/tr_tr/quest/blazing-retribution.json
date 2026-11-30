@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Blazing Retribution",
-  "count": 45,
-  "translated": 45,
+  "count": 52,
+  "translated": 46,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。",
   "review": {
    "translator": "claude",
@@ -17,7 +17,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Jackson",
    "source": "captured"
   },
   "Blazing Retribution#001": {
@@ -111,7 +111,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#010": {
-   "src": "Report the attack to Detective Jackson at [-{~}, {~}, -{~}]",
+   "src": "Report the attack to Detective Jackson [-{~}, {~}, -{~}]",
    "dst": "Saldırıyı [-{~}, {~}, -{~}] konumundaki Dedektif Jackson'a bildir",
    "role": "desc",
    "kind": "objective",
@@ -311,7 +311,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#030": {
-   "src": "Find the hidden camp in the water near Piere's house at [-{~}, {~}, -{~}]",
+   "src": "Find the hidden camp in the water near Piere's house [-{~}, {~}, -{~}]",
    "dst": "[-{~}, {~}, -{~}] konumunda, Piere'in evinin yakınında sudaki gizli kampı bul",
    "role": "desc",
    "kind": "objective",
@@ -391,7 +391,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#038": {
-   "src": "That looks like the axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
+   "src": "That looks like the Axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
    "dst": "Bana {p} Baltası gibi görünüyor! Mavi cila, dokununca sıcak- aferin! Hangi Ork şefi çalmış?",
    "role": "desc",
    "kind": "dialogue",
@@ -447,7 +447,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Blazing Retribution#044": {
@@ -458,6 +458,76 @@
    "quest": "Blazing Retribution",
    "stage": "Stage 7",
    "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#045": {
+   "src": "This does not seem like the weapon. It's just a heavy-looking wooden stick.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#046": {
+   "src": "This does not seem like the weapon. It's just a potato..?",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#047": {
+   "src": "This camp doesn't seem to have the weapon either. Maybe Detective Jackson knows what to do next?",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#048": {
+   "src": "The wall has opened up...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#049": {
+   "src": "Come to think of it, was that Poxper using... No, he couldn't have been casting magic, he had to have just been using the Axe's runewords...",
+   "dst": "Şimdi düşünüyorum da, o Poxper şeyi mi kullanıyordu... Hayır, büyü yapıyor olamaz, sadece Balta'nın rün sözcüklerini kullanıyor olmalıydı...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#050": {
+   "src": "...wait, how would he have known the runewords? Are those orcs smarter than we've given them credit for...?",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#051": {
+   "src": "On one hand, I'm glad it was just a fluke. On the other, I still lost my house, and all my things...",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Piere",
    "source": "captured"
   }
  }

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Blazing Retribution",
-  "count": 45,
-  "translated": 45,
+  "count": 52,
+  "translated": 52,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Jackson",
    "source": "captured"
   },
   "Blazing Retribution#001": {
@@ -38,7 +38,7 @@
   },
   "Blazing Retribution#003": {
    "src": "Oh sweet baby bovine, my house, what am I going to do? Wait, who are you?",
-   "dst": "ああ牛の神様、俺の家が… どうすりゃいい？待て、あんた誰だ？",
+   "dst": "ああ牛神様、俺の家が… どうすりゃいい？待て、あんた誰だ？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -98,7 +98,7 @@
   },
   "Blazing Retribution#009": {
    "src": "I believe Detective Jackson is by his cart \"planning his next move.\" He's not far from here. Just continue past my farm!",
-   "dst": "Jackson 探偵は荷車のそばで「次の一手を練ってる」はずだ。遠くないよ。俺の農場を抜けて進めばいい！",
+   "dst": "Jackson 探偵は荷車のそばで「次の一手を練ってる」はずだ。遠くないよ。{c2}俺の農場を抜けて進めばいい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -107,7 +107,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#010": {
-   "src": "Report the attack to Detective Jackson at [-{~}, {~}, -{~}]",
+   "src": "Report the attack to Detective Jackson [-{~}, {~}, -{~}]",
    "dst": "[-{~}, {~}, -{~}] の Jackson 探偵に襲撃を報告する",
    "role": "desc",
    "kind": "objective",
@@ -198,7 +198,7 @@
   },
   "Blazing Retribution#019": {
    "src": "Sablestone is to the north, and Loamsprout to the south. They will be guarded, so don't be afraid to knock some heads.",
-   "dst": "Sablestone は北、Loamsprout は南だ。見張りがいるから、遠慮なく頭を叩いてやれ。",
+   "dst": "{c1}Sablestone は北、Loamsprout は南だ。見張りがいるから、遠慮なく頭を叩いてやれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -298,7 +298,7 @@
   },
   "Blazing Retribution#029": {
    "src": "I- I can't believe it, that has to be the one! AFTER THAT ORC, NOW!!",
-   "dst": "し、信じられん、あれに違いない！あのオークを追え、今すぐ！！",
+   "dst": "し、信じられん、あれに違いない！{c2}あのオークを追え、今すぐ！！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -307,8 +307,8 @@
    "source": "wiki"
   },
   "Blazing Retribution#030": {
-   "src": "Find the hidden camp in the water near Piere's house at [-{~}, {~}, -{~}]",
-   "dst": "[-{~}, {~}, -{~}] の Piere の家の近く、水中に隠された野営地を見つける",
+   "src": "Find the hidden camp in the water near Piere's house [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] の Piere の家の近くにある水中に隠された野営地を見つける",
    "role": "desc",
    "kind": "objective",
    "quest": "Blazing Retribution",
@@ -387,7 +387,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#038": {
-   "src": "That looks like the axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
+   "src": "That looks like the Axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
    "dst": "どう見ても {p} の斧だ！青い仕上げに、触れると熱い――よくやった！どのオークの親玉が盗んでいた？",
    "role": "desc",
    "kind": "dialogue",
@@ -438,12 +438,12 @@
   },
   "Blazing Retribution#043": {
    "src": "Jackson is twiddling his thumbs off to the southeast. Just continue past my farm!",
-   "dst": "Jackson なら南東のほうで暇を持て余してるよ。俺の農場を抜けて進めばいい！",
+   "dst": "Jackson なら南東のほうで暇を持て余してるよ。{c2}俺の農場を抜けて進めばいい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Blazing Retribution#044": {
@@ -454,6 +454,76 @@
    "quest": "Blazing Retribution",
    "stage": "Stage 7",
    "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#045": {
+   "src": "This does not seem like the weapon. It's just a heavy-looking wooden stick.",
+   "dst": "これは武器には見えない。ただ、重そうに見える木の棒に過ぎない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#046": {
+   "src": "This does not seem like the weapon. It's just a potato..?",
+   "dst": "これは武器には見えない。ただのジャガイモ…？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#047": {
+   "src": "This camp doesn't seem to have the weapon either. Maybe Detective Jackson knows what to do next?",
+   "dst": "このキャンプにもその武器はないようだ。Jackson 探偵は、これからどうすればいいか知っているのだろうか？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#048": {
+   "src": "The wall has opened up...",
+   "dst": "壁が開いた……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#049": {
+   "src": "Come to think of it, was that Poxper using... No, he couldn't have been casting magic, he had to have just been using the Axe's runewords...",
+   "dst": "そういえば、あの Poxper が使っていたのは…いや、魔法を唱えていたはずはない。斧のルーンワードを使っていただけに違いない…",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#050": {
+   "src": "...wait, how would he have known the runewords? Are those orcs smarter than we've given them credit for...?",
+   "dst": "……ちょっと待て、あいつはどうやってルーンワードを知ったんだ？　あのオークたちは、俺たちが思っていたより賢いのか……？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#051": {
+   "src": "On one hand, I'm glad it was just a fluke. On the other, I still lost my house, and all my things...",
+   "dst": "一方で、ただの偶然だったのは良かったと思う。でも、その一方で、家も持ち物もすべて失ってしまったし……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Piere",
    "source": "captured"
   }
  }

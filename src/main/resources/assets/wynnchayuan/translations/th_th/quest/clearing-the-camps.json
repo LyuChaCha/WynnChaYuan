@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Clearing the Camps",
-  "count": 15,
-  "translated": 15,
+  "count": 16,
+  "translated": 16,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "",
-   "speaker": "",
+   "speaker": "Captain Kymer",
    "source": "captured"
   },
   "Clearing the Camps#001": {
@@ -155,6 +155,16 @@
    "stage": "Stage 3",
    "speaker": "Captain Kymer",
    "source": "wiki"
+  },
+  "Clearing the Camps#015": {
+   "src": "I wish you the best of luck in your travels.",
+   "dst": "ขอให้โชคดีในการเดินทางนะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Clearing the Camps",
+   "stage": "Stage 3",
+   "speaker": "Captain Kymer",
+   "source": "captured"
   }
  }
 }
