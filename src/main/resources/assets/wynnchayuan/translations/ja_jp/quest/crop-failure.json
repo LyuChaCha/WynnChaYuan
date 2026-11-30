@@ -18,7 +18,7 @@
   },
   "Crop Failure#001": {
    "src": "Wha- You think those oats over there look fine?! Pff. Yeah, right.",
-   "dst": "な…あっちの Oats は平気に見えるだと？！フン。冗談だろ。",
+   "dst": "な…あっちのオーツ麦は平気に見えるだと？！フン。冗談だろ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Crop Failure",
@@ -63,18 +63,19 @@
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "",
-   "speaker": "",
+   "speaker": "Anast",
    "source": "captured"
   },
   "Crop Failure#006": {
    "src": "He's in the blue and gray tent by the bank. I don't care how you do it, but get my money back and we'll split it half-and-half, deal?",
-   "dst": "銀行のそばの青と灰色のテントにいる。やり方は任せる、金を取り返したら山分けだ、いいな？",
+   "dst": "{c2}銀行のそばの青と灰色のテント{/}にいる。やり方は任せる、金を取り返したら山分けだ、いいな？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "Stage 2",
    "speaker": "Anast",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}blue and gray tent by the bank.{/}"
   },
   "Crop Failure#007": {
    "src": "Since he obviously ain't gonna be listenin' to me anytime soon, lemme tell you what the issue is with my fertilizer...",
@@ -103,7 +104,7 @@
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "",
-   "speaker": "",
+   "speaker": "Doubiss",
    "source": "captured"
   },
   "Crop Failure#010": {
@@ -138,13 +139,14 @@
   },
   "Crop Failure#013": {
    "src": "The cave is on the little hill, next to the crypt. Careful ya don't go trippin' over a gravestone, now!",
-   "dst": "洞窟は地下墓地の隣の小さな丘の上だ。墓石につまずかねえよう気をつけな！",
+   "dst": "洞窟は{c2}地下墓地の隣{/}の小さな丘の上だ。墓石につまずかねえよう気をつけな！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "Stage 3",
    "speaker": "Doubiss",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}next to the crypt{/}"
   },
   "Crop Failure#014": {
    "src": "The buggers stick to the mountain caves. They don't come down this far usually...s'pose there's an exception fer everything.",
@@ -173,7 +175,7 @@
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "",
-   "speaker": "",
+   "speaker": "Anast",
    "source": "captured"
   },
   "Crop Failure#017": {
@@ -193,7 +195,7 @@
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "",
-   "speaker": "",
+   "speaker": "Anast",
    "source": "captured"
   },
   "Crop Failure#019": {
@@ -317,14 +319,15 @@
    "source": "wiki"
   },
   "Crop Failure#031": {
-   "src": "If that's the case, go grab a scythe and try harvesting those Oats yourself!!",
-   "dst": "そう思うなら、鎌を持ってきて自分であの Oats を刈ってみろ！！",
+   "src": "If that's the case, go grab a scythe and try harvesting those oats yourself!!",
+   "dst": "{c:#FFFFFF}そう思うなら、{c2}鎌を持ってきて{c:#FFFFFF}自分であの {c2}オーツ麦を刈ってみろ{c:#FFFFFF}！！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Crop Failure",
    "stage": "Stage 1",
    "speaker": "Anast",
-   "source": "wiki"
+   "source": "capture",
+   "note":"{c:#FFFFFF}If that's the case, go{c2}grab a scythe and try harvesting those oats{c:#FFFFFF}yourself!!{/}"
   },
   "Crop Failure#032": {
    "src": "Go on, do it! I dare you! See how good they really are!!",
@@ -338,7 +341,7 @@
   },
   "Crop Failure#033": {
    "src": "Gather [{~} Oats] from around Anast.",
-   "dst": "Anast の周りで [{~} Oats] を集める。",
+   "dst": "Anast の周りで [{~} オーツ麦] を集める。",
    "role": "desc",
    "kind": "objective",
    "quest": "Crop Failure",
@@ -408,7 +411,7 @@
   },
   "Crop Failure#040": {
    "src": "Oh. Oh, goodie. That idiot farmer's sendin' ya to get his money back, ain't he? Sweet baby bovine, this is ridiculous...",
-   "dst": "ほう。ほう、なるほど。あの間抜けな農夫が金を取り返しに寄越したんだろ？牛の神様よ、馬鹿馬鹿しいったらありゃしねえ…",
+   "dst": "ほう。ほう、なるほど。あの間抜けな農夫が金を取り返しに寄越したんだろ？牛神様よ、馬鹿馬鹿しいったらありゃしねえ…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Crop Failure",
@@ -467,8 +470,8 @@
    "source": "wiki"
   },
   "Crop Failure#046": {
-   "src": "Kill the slimes in the aquifer and bring back [Polluted Slime] to Anast.",
-   "dst": "帯水層のスライムを倒し、[Polluted Slime] を Anast に届ける。",
+   "src": "Kill the slimes in the aquifer and bring back [Polluted Sludge] to Anast.",
+   "dst": "帯水層のスライムを倒し、[Polluted Sludge] を Anast に届ける。",
    "role": "desc",
    "kind": "objective",
    "quest": "Crop Failure",
@@ -565,6 +568,38 @@
    "stage": "",
    "speaker": "Doubiss",
    "source": "captured"
+  },
+  "Crop Failure#056": {
+   "src": "Talk to Anast in {p}, at [-{~}, {~}, -{~}]",
+   "dst": "{p} にいる Anast ([-{~}, {~}, -{~}]) と話す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Crop Failure",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Crop Failure#057": {
+   "src": "Look around and gather some oats for me, will you...",
+   "dst": "あたりを見て、{c2}オーツ麦を集めてきて{/}くれないか…",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Crop Failure",
+   "stage": "",
+   "speaker": "Anast",
+   "source": "captured",
+   "note":"{c2}gather some oats{/}"
+  },
+  "Crop Failure#058": {
+   "src": "I heard the salesman... Why don't you go check the aquifer out then.",
+   "dst": "あの販売員の話を聞いたんだが……それなら、その帯水層を実際に見に行ったらどうだ？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Crop Failure",
+   "stage": "",
+   "speaker": "Anast",
+   "source": "captured",
+   "note":"{c2}gather some oats{/}"
   }
  }
 }
