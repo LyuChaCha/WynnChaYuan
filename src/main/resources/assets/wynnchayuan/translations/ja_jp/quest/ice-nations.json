@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Ice Nations",
    "stage": "",
-   "speaker": "",
+   "speaker": "Adigard",
    "source": "captured"
   },
   "Ice Nations#005": {
@@ -118,13 +118,14 @@
   },
   "Ice Nations#011": {
    "src": "Would you mind helping us? Talk to Hallfred about this treaty. He lives on another ice island nearby.",
-   "dst": "手を貸してくれないか？条約について Hallfred と話してくれ。近くの別の氷の島に住んでいる。",
+   "dst": "手を貸してくれないか？条約について Hallfred と話してくれ。{c2}近くの別の氷の島に住んでいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Ice Nations",
    "stage": "Stage 1",
    "speaker": "Adigard",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}He lives on another ice island nearby.{/}"
   },
   "Ice Nations#012": {
    "src": "Talk to Hallfred about the peace treaty",
@@ -178,17 +179,18 @@
   },
   "Ice Nations#017": {
    "src": "Pure gold, very valuable and rare! Tell him I'll be waiting for it. And none of that silly story again.",
-   "dst": "純金だ、貴重で希少なんだ！待ってると伝えろ。あのくだらん作り話はもう無しだぞ。",
+   "dst": "純金だ、貴重で希少なんだ！{c2}待ってると伝えろ。{/}あのくだらん作り話はもう無しだぞ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Ice Nations",
    "stage": "Stage 2",
    "speaker": "Hallfred",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Tell him I'll be waiting for it.{/}"
   },
   "Ice Nations#018": {
-   "src": "Talk back to Adigard about Hallfred's response",
-   "dst": "Hallfred の返事を Adigard に伝える",
+   "src": "Talk back to Adigard about Hallfred's response at [{~}, {~}, -{~}]",
+   "dst": "Hallfred の返事を [{~}, {~}, -{~}] にいる Adigard に伝える",
    "role": "desc",
    "kind": "objective",
    "quest": "Ice Nations",
@@ -248,13 +250,14 @@
   },
   "Ice Nations#024": {
    "src": "Sail north. That is where they attacked us many years ago. It should be easy to find, I'm sure they are anchored there in glory... Thank you.",
-   "dst": "北へ航海してくれ。何年も前に奴らが我々を襲った場所だ。見つけやすいはずだ、きっと堂々と停泊している…ありがとう。",
+   "dst": "{c2}北へ航海してくれ。何年も前に奴らが我々を襲った場所だ。見つけやすいはずだ、きっと堂々と停泊している…頼んだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Ice Nations",
    "stage": "Stage 3",
    "speaker": "Adigard",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Sail north. That is where they attacked us many years ago. It should be easy to find, I'm sure they are anchored there in glory... Thank you.{/}"
   },
   "Ice Nations#025": {
    "src": "Find the ghost ship and bring back [Ancient Treasure] to Hallfred",
@@ -314,6 +317,16 @@
    "quest": "Ice Nations",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  }, 
+  "Ice Nations#031": {
+   "src": "Thank you so much for bringing peace between our nations!",
+   "dst": "私たちの国に平和をもたらしてくれて、本当にありがとう！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Ice Nations",
+   "stage": "",
+   "speaker": "Adigard",
    "source": "captured"
   }
  }
