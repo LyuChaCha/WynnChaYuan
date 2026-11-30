@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25083,
-  "translated": 25080,
+  "count": 25097,
+  "translated": 25094,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -41361,7 +41361,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Jackson",
    "source": "captured"
   },
   "Blazing Retribution#001": {
@@ -41386,7 +41386,7 @@
   },
   "Blazing Retribution#003": {
    "src": "Oh sweet baby bovine, my house, what am I going to do? Wait, who are you?",
-   "dst": "ああ牛の神様、俺の家が… どうすりゃいい？待て、あんた誰だ？",
+   "dst": "ああ牛神様、俺の家が… どうすりゃいい？待て、あんた誰だ？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -41446,7 +41446,7 @@
   },
   "Blazing Retribution#009": {
    "src": "I believe Detective Jackson is by his cart \"planning his next move.\" He's not far from here. Just continue past my farm!",
-   "dst": "Jackson 探偵は荷車のそばで「次の一手を練ってる」はずだ。遠くないよ。俺の農場を抜けて進めばいい！",
+   "dst": "Jackson 探偵は荷車のそばで「次の一手を練ってる」はずだ。遠くないよ。{c2}俺の農場を抜けて進めばいい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -41455,7 +41455,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#010": {
-   "src": "Report the attack to Detective Jackson at [-{~}, {~}, -{~}]",
+   "src": "Report the attack to Detective Jackson [-{~}, {~}, -{~}]",
    "dst": "[-{~}, {~}, -{~}] の Jackson 探偵に襲撃を報告する",
    "role": "desc",
    "kind": "objective",
@@ -41546,7 +41546,7 @@
   },
   "Blazing Retribution#019": {
    "src": "Sablestone is to the north, and Loamsprout to the south. They will be guarded, so don't be afraid to knock some heads.",
-   "dst": "Sablestone は北、Loamsprout は南だ。見張りがいるから、遠慮なく頭を叩いてやれ。",
+   "dst": "{c1}Sablestone は北、Loamsprout は南だ。見張りがいるから、遠慮なく頭を叩いてやれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -41646,7 +41646,7 @@
   },
   "Blazing Retribution#029": {
    "src": "I- I can't believe it, that has to be the one! AFTER THAT ORC, NOW!!",
-   "dst": "し、信じられん、あれに違いない！あのオークを追え、今すぐ！！",
+   "dst": "し、信じられん、あれに違いない！{c2}あのオークを追え、今すぐ！！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
@@ -41655,8 +41655,8 @@
    "source": "wiki"
   },
   "Blazing Retribution#030": {
-   "src": "Find the hidden camp in the water near Piere's house at [-{~}, {~}, -{~}]",
-   "dst": "[-{~}, {~}, -{~}] の Piere の家の近く、水中に隠された野営地を見つける",
+   "src": "Find the hidden camp in the water near Piere's house [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] の Piere の家の近くにある水中に隠された野営地を見つける",
    "role": "desc",
    "kind": "objective",
    "quest": "Blazing Retribution",
@@ -41735,7 +41735,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#038": {
-   "src": "That looks like the axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
+   "src": "That looks like the Axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
    "dst": "どう見ても {p} の斧だ！青い仕上げに、触れると熱い――よくやった！どのオークの親玉が盗んでいた？",
    "role": "desc",
    "kind": "dialogue",
@@ -41786,12 +41786,12 @@
   },
   "Blazing Retribution#043": {
    "src": "Jackson is twiddling his thumbs off to the southeast. Just continue past my farm!",
-   "dst": "Jackson なら南東のほうで暇を持て余してるよ。俺の農場を抜けて進めばいい！",
+   "dst": "Jackson なら南東のほうで暇を持て余してるよ。{c2}俺の農場を抜けて進めばいい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Blazing Retribution#044": {
@@ -41802,6 +41802,76 @@
    "quest": "Blazing Retribution",
    "stage": "Stage 7",
    "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#045": {
+   "src": "This does not seem like the weapon. It's just a heavy-looking wooden stick.",
+   "dst": "これは武器には見えない。ただ、重そうに見える木の棒に過ぎない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#046": {
+   "src": "This does not seem like the weapon. It's just a potato..?",
+   "dst": "これは武器には見えない。ただのジャガイモ…？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#047": {
+   "src": "This camp doesn't seem to have the weapon either. Maybe Detective Jackson knows what to do next?",
+   "dst": "このキャンプにもその武器はないようだ。Jackson 探偵は、これからどうすればいいか知っているのだろうか？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#048": {
+   "src": "The wall has opened up...",
+   "dst": "壁が開いた……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#049": {
+   "src": "Come to think of it, was that Poxper using... No, he couldn't have been casting magic, he had to have just been using the Axe's runewords...",
+   "dst": "そういえば、あの Poxper が使っていたのは…いや、魔法を唱えていたはずはない。斧のルーンワードを使っていただけに違いない…",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#050": {
+   "src": "...wait, how would he have known the runewords? Are those orcs smarter than we've given them credit for...?",
+   "dst": "……ちょっと待て、あいつはどうやってルーンワードを知ったんだ？　あのオークたちは、俺たちが思っていたより賢いのか……？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#051": {
+   "src": "On one hand, I'm glad it was just a fluke. On the other, I still lost my house, and all my things...",
+   "dst": "一方で、ただの偶然だったのは良かったと思う。でも、その一方で、家も持ち物もすべて失ってしまったし……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Bob's Lost Soul#000": {
@@ -51733,12 +51803,12 @@
   },
   "Clearing the Camps#000": {
    "src": "The orc chiefs seem to hide in the camps with green flags - search the plains, and return once they're subdued!",
-   "dst": "オークの族長たちは緑の旗の野営地に隠れているようだ。平原を探し、制圧したら戻ってこい！",
+   "dst": "オークの族長たちは{c2}緑の旗{/}の野営地に隠れているようだ。平原を探し、制圧したら戻ってこい！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "",
-   "speaker": "",
+   "speaker": "Captain Kymer",
    "source": "captured"
   },
   "Clearing the Camps#001": {
@@ -51763,7 +51833,7 @@
   },
   "Clearing the Camps#003": {
    "src": "Our scouts have identified three 'chief' orcs in the area- Elisu, Ceifko, and Veltu. Though, strangely, Veltu is always surrounded by goblins...",
-   "dst": "斥候がこの辺りで「族長」のオークを三体見つけた。Elisu、Ceifko、Veltu だ。妙なことに Veltu はいつもゴブリンに囲まれている…",
+   "dst": "斥候がこの辺りで「族長」のオークを三体見つけた。{c2}Elisu{/}、{c2}Ceifko{/}、{c2}Veltu{/} だ。妙なことに Veltu はいつもゴブリンに囲まれている…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
@@ -51773,7 +51843,7 @@
   },
   "Clearing the Camps#004": {
    "src": "Well, whatever the case, we're needed to defend {p} here. Can you handle the chiefs? They seem to hide in the camps with green flags - search the plains, and return once they're dealt with!",
-   "dst": "ともかく、我々はここで {p} を守らねばならん。族長どもを任せられるか？緑の旗の野営地に潜んでいるらしい。平原を探し、片付けたら戻ってくれ！",
+   "dst": "ともかく、我々はここで {p} を守らねばならん。族長どもを任せられるか？{c2}緑の旗{/}の野営地に潜んでいるらしい。平原を探し、片付けたら戻ってくれ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
@@ -51873,13 +51943,23 @@
   },
   "Clearing the Camps#014": {
    "src": "The next major settlement is {p}, in the swamp up north, but I hear the swamp ogres are a lot tougher than the plains' fare. I'd stick around here and train up, first.",
-   "dst": "次の大きな集落は北の沼地にある {p} だが、沼のオーガは平原の連中よりずっと手強いと聞く。まずはここで鍛えるといい。",
+   "dst": "次の大きな集落は北の沼地にある {c2}{p}{/} だが、沼のオーガは平原の連中よりずっと手強いと聞く。まずはここで鍛えるといい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "Stage 3",
    "speaker": "Captain Kymer",
    "source": "wiki"
+  },
+  "Clearing the Camps#015": {
+   "src": "I wish you the best of luck in your travels.",
+   "dst": "旅の幸運を祈っている。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Clearing the Camps",
+   "stage": "Stage 3",
+   "speaker": "Captain Kymer",
+   "source": "captured"
   },
   "Cluck Cluck#000": {
    "src": "Have you taken care of Cluckles yet? If you can't find him, I hid him in my basement.",
@@ -95263,22 +95343,22 @@
   },
   "Heart of Llevigar#000": {
    "src": "Were you bein' literal when you said there was a bug in the system? I swear I hear something crawling around down here all of the sudden.",
-   "dst": "システムに虫がいるって、文字どおりの意味だったのか？誓って言うが、急にこの下で何かが這い回る音が聞こえるんだ。",
+   "dst": "システムにバグがあるって、文字どおりの意味だったのか？誓って言うが、急にこの下で何かが這い回る音が聞こえるんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#001": {
    "src": "Oh, that experience gave me gray hairs... I sincerely hope there won't ever be bugs in the system like that for the rest of my life.",
-   "dst": "ああ、あの一件で白髪が増えたよ…この先一生、システムにあんな虫が出ないことを心から願う。",
+   "dst": "ああ、あの一件で白髪が増えたよ…この先一生、システムにあんなバグが出ないことを心から願う。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zenam",
    "source": "captured"
   },
   "Heart of Llevigar#002": {
@@ -95313,12 +95393,12 @@
   },
   "Heart of Llevigar#005": {
    "src": "Come on now, hurry! There is an entrance to the power plant opposite the bank, go there and meet with the Head Engineer already!",
-   "dst": "ほら、早く！銀行の向かいに発電所への入口がある、そこで技師長に会ってきて！",
+   "dst": "ほら、早く！{c2}銀行の向かい{/}に発電所への入口がある、そこで{c2}技師長に会ってきて{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zenam",
    "source": "captured"
   },
   "Heart of Llevigar#006": {
@@ -95333,12 +95413,12 @@
   },
   "Heart of Llevigar#007": {
    "src": "I have to stay put here, so get through the system and find the reset button for me. These holes in the walls are tunnels that'll lead you around the generator rooms!",
-   "dst": "俺はここを離れられん。だからシステムを抜けてリセットボタンを探してくれ。壁のこの穴はトンネルで、発電機室を回れるようになってる！",
+   "dst": "俺はここを離れられん。だからシステムを抜けて{c2}リセットボタンを探してくれ{/}。{c2}壁のこの穴{/}はトンネルで、発電機室を回れるようになってる！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#008": {
@@ -95358,17 +95438,17 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#010": {
    "src": "D'you really care about getting his name right, or what? Anyways, the exit's through the water cooling system back the way you got here, it hooks up to the sewer exit.",
-   "dst": "名前を正しく言うのがそんなに大事か？とにかく、出口はお前が来た道の水冷システムの先で、下水道の出口につながってる。",
+   "dst": "名前を正しく言うのがそんなに大事か？とにかく、出口は{c2}お前が来た道{/}の水冷システムの先で、下水道の出口につながってる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#011": {
@@ -95392,7 +95472,7 @@
    "source": "wiki"
   },
   "Heart of Llevigar#013": {
-   "src": "Aaah, no no no! This doesn't make any sense, what in the world is going on?! Nothing's working!",
+   "src": "Aaah, no no NO! This doesn't make any sense, what in the world is going on?! Nothing's working!",
    "dst": "ああっ、だめだめだめ！意味が分からない、一体どうなってるんだ！？何も動かない！",
    "role": "desc",
    "kind": "dialogue",
@@ -95423,7 +95503,7 @@
   },
   "Heart of Llevigar#016": {
    "src": "We don't have much time until full meltdown! There is an entrance to the power plant opposite the bank, go there and meet with the Head Engineer!",
-   "dst": "完全なメルトダウンまで時間がない！銀行の向かいに発電所への入口がある、そこで技師長に会って！",
+   "dst": "完全なメルトダウンまで時間がない！{c2}銀行の向かい{/}に発電所への入口がある、そこで{c2}技師長に会って{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
@@ -95432,7 +95512,7 @@
    "source": "wiki"
   },
   "Heart of Llevigar#017": {
-   "src": "Enter the sewers opposite of the bank of {p}.",
+   "src": "Enter the sewers opposite the bank of {p}",
    "dst": "{p} の銀行の向かいから下水道に入る。",
    "role": "desc",
    "kind": "objective",
@@ -95493,7 +95573,7 @@
   },
   "Heart of Llevigar#023": {
    "src": "So that's your job- get through the system and find the reset button. These holes'll lead you around the generator rooms. Better get going!",
-   "dst": "そこでお前の仕事だ――システムを抜けてリセットボタンを探せ。この穴を通れば発電機室を回れる。さっさと行け！",
+   "dst": "そこでお前の仕事だ――システムを抜けて{c2}リセットボタンを探せ{/}。この穴を通れば発電機室を回れる。さっさと行け！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
@@ -95662,14 +95742,34 @@
    "source": "wiki"
   },
   "Heart of Llevigar#040": {
-   "src": "I still can't believe it, a human has done my job and taken my emeralds... Just because I lost my keys...",
-   "dst": "まだ信じられない、人間が私の仕事をしてエメラルドを持っていった…鍵をなくしただけで…",
+   "src": "I still can't believe it... a human did my job and took my emeralds... Just because I lost my keys...",
+   "dst": "まだ信じられない…人間が私の仕事をしてエメラルドを持っていった…鍵をなくしただけで…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "Stage 9",
    "speaker": "Electromagic Expert",
    "source": "wiki"
+  },
+  "Heart of Llevigar#041": {
+   "src": "You can hear a soft humming coming from the walls.",
+   "dst": "壁の向こうから、かすかなハミングが聞こえてくる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Heart of Llevigar",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Heart of Llevigar#042": {
+   "src": "You feel powerful electricity rushing through your body as you enter the room.",
+   "dst": "その部屋に入ると、体中に強烈な電気が駆け巡るのを感じる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Heart of Llevigar",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
   },
   "Hollow Serenity#000": {
    "src": "A cold touch shivers down your spine...",
@@ -168263,7 +168363,7 @@
   },
   "Star Thief#024": {
    "src": "What's that noise...?",
-   "dst": "今の音は何…？",
+   "dst": "{c1}今の音は何…？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
@@ -168273,7 +168373,7 @@
   },
   "Star Thief#025": {
    "src": "It's coming from the west.",
-   "dst": "西の方から聞こえる。",
+   "dst": "{c2}西{/}の方から聞こえる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
@@ -168283,7 +168383,7 @@
   },
   "Star Thief#026": {
    "src": "What was that? It seems to have landed nearby, maybe you should go investigate.",
-   "dst": "今のは何だ？近くに落ちたようだ。調べに行ってみるといいかもしれない。",
+   "dst": "{c1}今のは何だ？近くに落ちたようだ。調べに行ってみるといいかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
@@ -168293,7 +168393,7 @@
   },
   "Star Thief#027": {
    "src": "It seems like the meteor crashed into a cave.",
-   "dst": "隕石は洞窟に落ちたようだ。",
+   "dst": "{c1}隕石は洞窟に落ちたようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
@@ -168303,7 +168403,7 @@
   },
   "Star Thief#028": {
    "src": "The meteor shard is radiating an odd and unfamiliar magical energy",
-   "dst": "隕石の欠片から、奇妙で見慣れない魔力が放たれている",
+   "dst": "{c1}隕石の欠片から、奇妙で見慣れない魔力が放たれている{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Star Thief",
@@ -168319,6 +168419,46 @@
    "quest": "Star Thief",
    "stage": "",
    "speaker": "Agent",
+   "source": "captured"
+  },
+  "Star Thief#030": {
+   "src": "The cave is collapsing! Find a way out, quickly.",
+   "dst": "洞窟が崩れ落ちている！　早く脱出する方法を見つけよう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#031": {
+   "src": "Someone stole a piece of meteorite. It's unstable and dangerous...",
+   "dst": "誰かが隕石の一片を盗んだ。それは不安定で危険なもので……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#032": {
+   "src": "A weird trail leads off to the east, maybe you can retrieve the meteor if you follow it?",
+   "dst": "東へと続く奇妙な道がある。その道をたどれば、隕石を取り戻せるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#033": {
+   "src": "You shouldn't go in there, it's very unstable.",
+   "dst": "とても不安定だからあそこには入らないほうがいい。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "Supply and Delivery#000": {

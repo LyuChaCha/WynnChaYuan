@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "zh_cn",
-  "count": 25083,
-  "translated": 24744,
+  "count": 25097,
+  "translated": 24745,
   "note": "任务对话。这个文件是<b>生成物</b>——请改 quest/ 下面对应任务的文件，再跑 tools/quest-bundle.py。直接改这里，下次会被覆盖掉。"
  },
  "entries": {
@@ -41093,7 +41093,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Jackson",
    "source": "captured"
   },
   "Blazing Retribution#001": {
@@ -41187,7 +41187,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#010": {
-   "src": "Report the attack to Detective Jackson at [-{~}, {~}, -{~}]",
+   "src": "Report the attack to Detective Jackson [-{~}, {~}, -{~}]",
    "dst": "向 [-{~}, {~}, -{~}] 的 Jackson 侦探报告这次袭击",
    "role": "desc",
    "kind": "objective",
@@ -41387,7 +41387,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#030": {
-   "src": "Find the hidden camp in the water near Piere's house at [-{~}, {~}, -{~}]",
+   "src": "Find the hidden camp in the water near Piere's house [-{~}, {~}, -{~}]",
    "dst": "在 [-{~}, {~}, -{~}] 的 Piere 家附近水里找到隐藏营地",
    "role": "desc",
    "kind": "objective",
@@ -41467,7 +41467,7 @@
    "source": "wiki"
   },
   "Blazing Retribution#038": {
-   "src": "That looks like the axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
+   "src": "That looks like the Axe of {p} to me! Blue finish, hot to the touch- well done! What Orc boss had stolen it?",
    "dst": "在我看来这就是 {p} 之斧！蓝色的表面，摸起来烫手——干得好！偷走它的是哪个兽人头目？",
    "role": "desc",
    "kind": "dialogue",
@@ -41523,7 +41523,7 @@
    "kind": "dialogue",
    "quest": "Blazing Retribution",
    "stage": "",
-   "speaker": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Blazing Retribution#044": {
@@ -41534,6 +41534,76 @@
    "quest": "Blazing Retribution",
    "stage": "Stage 7",
    "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#045": {
+   "src": "This does not seem like the weapon. It's just a heavy-looking wooden stick.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#046": {
+   "src": "This does not seem like the weapon. It's just a potato..?",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#047": {
+   "src": "This camp doesn't seem to have the weapon either. Maybe Detective Jackson knows what to do next?",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#048": {
+   "src": "The wall has opened up...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Blazing Retribution",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Blazing Retribution#049": {
+   "src": "Come to think of it, was that Poxper using... No, he couldn't have been casting magic, he had to have just been using the Axe's runewords...",
+   "dst": "说起来，那个 Poxper 用的是……不，他不可能是在施法，他一定只是用了那把斧头上的符文咒语……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#050": {
+   "src": "...wait, how would he have known the runewords? Are those orcs smarter than we've given them credit for...?",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Detective Jackson",
+   "source": "captured"
+  },
+  "Blazing Retribution#051": {
+   "src": "On one hand, I'm glad it was just a fluke. On the other, I still lost my house, and all my things...",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Blazing Retribution",
+   "stage": "",
+   "speaker": "Piere",
    "source": "captured"
   },
   "Bob's Lost Soul#000": {
@@ -51421,7 +51491,7 @@
    "kind": "dialogue",
    "quest": "Clearing the Camps",
    "stage": "",
-   "speaker": "",
+   "speaker": "Captain Kymer",
    "source": "captured"
   },
   "Clearing the Camps#001": {
@@ -51563,6 +51633,16 @@
    "stage": "Stage 3",
    "speaker": "Captain Kymer",
    "source": "wiki"
+  },
+  "Clearing the Camps#015": {
+   "src": "I wish you the best of luck in your travels.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Clearing the Camps",
+   "stage": "Stage 3",
+   "speaker": "Captain Kymer",
+   "source": "captured"
   },
   "Cluck Cluck#000": {
    "src": "Have you taken care of Cluckles yet? If you can't find him, I hid him in my basement.",
@@ -94629,7 +94709,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#001": {
@@ -94639,7 +94719,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zenam",
    "source": "captured"
   },
   "Heart of Llevigar#002": {
@@ -94679,7 +94759,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zenam",
    "source": "captured"
   },
   "Heart of Llevigar#006": {
@@ -94699,7 +94779,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#008": {
@@ -94719,7 +94799,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#010": {
@@ -94729,7 +94809,7 @@
    "kind": "dialogue",
    "quest": "Heart of Llevigar",
    "stage": "",
-   "speaker": "",
+   "speaker": "Head Engineer",
    "source": "captured"
   },
   "Heart of Llevigar#011": {
@@ -94753,7 +94833,7 @@
    "source": "wiki"
   },
   "Heart of Llevigar#013": {
-   "src": "Aaah, no no no! This doesn't make any sense, what in the world is going on?! Nothing's working!",
+   "src": "Aaah, no no NO! This doesn't make any sense, what in the world is going on?! Nothing's working!",
    "dst": "啊啊，不不不！这完全说不通，到底是怎么回事？！什么都不能用了！",
    "role": "desc",
    "kind": "dialogue",
@@ -94793,7 +94873,7 @@
    "source": "wiki"
   },
   "Heart of Llevigar#017": {
-   "src": "Enter the sewers opposite of the bank of {p}.",
+   "src": "Enter the sewers opposite the bank of {p}",
    "dst": "进入 {p} 银行对面的下水道。",
    "role": "desc",
    "kind": "objective",
@@ -95023,7 +95103,7 @@
    "source": "wiki"
   },
   "Heart of Llevigar#040": {
-   "src": "I still can't believe it, a human has done my job and taken my emeralds... Just because I lost my keys...",
+   "src": "I still can't believe it... a human did my job and took my emeralds... Just because I lost my keys...",
    "dst": "我还是不敢相信，一个人类干了我的活，还拿走了我的绿宝石……就因为我把钥匙弄丢了……",
    "role": "desc",
    "kind": "dialogue",
@@ -95031,6 +95111,26 @@
    "stage": "Stage 9",
    "speaker": "Electromagic Expert",
    "source": "wiki"
+  },
+  "Heart of Llevigar#041": {
+   "src": "You can hear a soft humming coming from the walls.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Heart of Llevigar",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Heart of Llevigar#042": {
+   "src": "You feel powerful electricity rushing through your body as you enter the room.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Heart of Llevigar",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
   },
   "Hollow Serenity#000": {
    "src": "A cold touch shivers down your spine...",
@@ -167335,6 +167435,46 @@
    "quest": "Star Thief",
    "stage": "",
    "speaker": "Agent",
+   "source": "captured"
+  },
+  "Star Thief#030": {
+   "src": "The cave is collapsing! Find a way out, quickly.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#031": {
+   "src": "Someone stole a piece of meteorite. It's unstable and dangerous...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#032": {
+   "src": "A weird trail leads off to the east, maybe you can retrieve the meteor if you follow it?",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Star Thief#033": {
+   "src": "You shouldn't go in there, it's very unstable.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Star Thief",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "Supply and Delivery#000": {
