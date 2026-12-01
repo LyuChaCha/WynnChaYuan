@@ -207,6 +207,7 @@ public final class UpgradeSafetyTest {
         expected.addProperty("dialogueCover", true);
         expected.addProperty("translationsEnabled", true);
         expected.addProperty("abilityNamesOriginal", false);
+        expected.addProperty("statsOriginal", false);
         expected.remove("badgeStyle");
         expected.remove("showBadges");
         expected.addProperty("privacyConsent", "UNKNOWN");

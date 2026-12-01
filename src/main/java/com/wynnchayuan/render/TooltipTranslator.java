@@ -1,7 +1,6 @@
 package com.wynnchayuan.render;
 
 import com.wynnchayuan.capture.CardDump;
-import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.capture.OverflowAudit;
 import com.wynnchayuan.capture.SelfNames;
@@ -101,6 +100,7 @@ final class TooltipTranslator {
 
         boolean[] hit = new boolean[n];
         boolean[] nameList = new boolean[n];
+        boolean[] keptStats = KeptStats.of(styled, store);
 
         int i = 0;
         List<int[]> spans = new ArrayList<>(n);
@@ -169,6 +169,13 @@ final class TooltipTranslator {
                 holdScope.set(i >= 2);
                 nameScope.set(itemRows && i < 2);
                 titleScope.set(lootrunTitle && i == 0);
+                if (keptStats[i]) {
+                    nameList[i] = true;
+                    spans.add(new int[] {i, i + 1, out.size(), out.size() + 1});
+                    out.add(LineTranslator.untranslated(styled.get(i)));
+                    i++;
+                    continue;
+                }
                 GuessListRow.Row listRow = abilityPanel ? null
                         : GuessListRow.of(styled.get(i), store);
                 if (listRow != null) {
@@ -184,7 +191,7 @@ final class TooltipTranslator {
                     i++;
                     continue;
                 }
-                int longest = Math.min(store.maxBlockLines(), n - i);
+                int longest = KeptStats.freeRun(keptStats, i, store.maxBlockLines());
                 List<Component> block = null;
                 int used = 0;
                 for (int len = longest; len >= 2 && block == null; len--) {
@@ -260,9 +267,7 @@ final class TooltipTranslator {
                 plain.add("");
                 continue;
             }
-            String text = GlyphSplitter
-                    .stripGlyphChars(TooltipShape.visibleText(styled.get(k))).strip();
-            plain.add(text.substring(TranslationStore.indentOf(text)).strip());
+            plain.add(TooltipShape.plainRow(styled.get(k)));
         }
         if (TooltipShape.evenOut(plain, hit)) {
             out = regroup(out, spans, styled, plain, hit);
@@ -274,7 +279,7 @@ final class TooltipTranslator {
         if (!anyTranslated) {
             return List.of();
         }
-        if (anyMissed(styled, hit, namesKept, store)) {
+        if (anyMissed(styled, hit, namesKept, store, keptStats)) {
             TooltipDebug.dumpPartial(tooltip, out, hit);
         }
         out.replaceAll(LineTranslator::unslantAll);
@@ -333,8 +338,13 @@ final class TooltipTranslator {
 
     static boolean anyMissed(List<StyledText> styled, boolean[] hit, int namesKept,
                              TranslationStore store) {
+        return anyMissed(styled, hit, namesKept, store, new boolean[hit.length]);
+    }
+
+    private static boolean anyMissed(List<StyledText> styled, boolean[] hit, int namesKept,
+                                     TranslationStore store, boolean[] kept) {
         for (int k = Math.max(0, namesKept); k < hit.length && k < styled.size(); k++) {
-            if (hit[k]) {
+            if (hit[k] || (k < kept.length && kept[k])) {
                 continue;
             }
             String template = LineParts.of(styled.get(k)).template();

@@ -140,6 +140,7 @@ public final class WynnChaYuan {
         translations.setNameMode(config.itemNames());
         translations.setPageNameMode(config.pageNames());
         translations.setAbilityNamesWithOriginal(config.abilityNamesOriginal());
+        translations.setStatsOriginal(config.statsOriginal());
         store.knowsTranslations(LanguageLayers::alreadyTranslated);
         store.knowsSources(LanguageLayers::alreadyCollected);
         store.knowsWhere(Whereabouts::now);

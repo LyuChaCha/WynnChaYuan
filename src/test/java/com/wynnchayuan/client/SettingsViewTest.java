@@ -892,7 +892,8 @@ public final class SettingsViewTest {
                     segment("items.names", 2, new Row.Tone[] {rp, bo, off}, "mode.on", "items.names.both", "mode.off")
                             .near(Preview.Spot.TOOLTIP),
                     segment("items.pages", 0, new Row.Tone[] {rp, bo, off}, "mode.on", "items.names.both", "mode.off"),
-                    toggle("items.abilitynames", true, null).tone(bo));
+                    toggle("items.abilitynames", true, null).tone(bo),
+                    toggle("items.statsoriginal", false, null));
             List<Row> place = List.of(
                     segment("panel.anchor", 0, new Row.Tone[] {pl, pl}, "mode.follow", "mode.pinned"),
                     action("panel.place", "button.adjust"),

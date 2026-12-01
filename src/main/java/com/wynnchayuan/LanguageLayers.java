@@ -70,6 +70,7 @@ public final class LanguageLayers {
         WynnChaYuan.translations.setNameMode(WynnChaYuan.config.itemNames());
         WynnChaYuan.translations.setPageNameMode(WynnChaYuan.config.pageNames());
         WynnChaYuan.translations.setAbilityNamesWithOriginal(WynnChaYuan.config.abilityNamesOriginal());
+        WynnChaYuan.translations.setStatsOriginal(WynnChaYuan.config.statsOriginal());
         if (!WynnChaYuan.config.translationsEnabled()) {
             WynnChaYuan.translations.loadAll(List.of());
             UnappliedAudit.clear();
