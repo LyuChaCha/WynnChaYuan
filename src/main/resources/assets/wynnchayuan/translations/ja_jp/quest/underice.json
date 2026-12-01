@@ -1,14 +1,14 @@
 {
  "_meta": {
   "quest": "Underice",
-  "count": 63,
-  "translated": 63,
+  "count": 66,
+  "translated": 66,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
   "Underice#000": {
    "src": "Where is the [Breathing Helmet I] I asked you for?",
-   "dst": "頼んでおいた [Breathing Helmet I] はどこだ？",
+   "dst": "頼んでおいた {c2}[Breathing Helmet I]{/} はどこだ？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gernald",
    "source": "captured"
   },
   "Underice#003": {
@@ -78,7 +78,7 @@
   },
   "Underice#007": {
    "src": "Would you mind coming back with a [Breathing Helmet I]? I think that should be everything you need.",
-   "dst": "[Breathing Helmet I] を持ってきてくれないか？それさえあれば十分だと思う。",
+   "dst": "{c2}[Breathing Helmet I] {/}を持ってきてくれないか？それさえあれば十分だと思う。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -98,7 +98,7 @@
   },
   "Underice#009": {
    "src": "What is this thing supposed to be? You know, I would really appreciate your help, but this [Breathing Helmet I] does not look like it's going to keep you protected.",
-   "dst": "これは何のつもりだ？手伝ってくれるのは本当にありがたいが、この [Breathing Helmet I] じゃ身を守れそうにない。",
+   "dst": "これは何のつもりだ？手伝ってくれるのは本当にありがたいが、この {c2}[Breathing Helmet I]{/} じゃ身を守れそうにない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -108,7 +108,7 @@
   },
   "Underice#010": {
    "src": "Would you mind heading to our local armour merchant and buying one of our [Breathing Helmet II]? I don't want you to drown. Just come back with the helmet and I will tell you about my problem.",
-   "dst": "地元の防具商人から [Breathing Helmet II] を買ってきてくれないか？溺れられちゃ困る。ヘルメットを持ってきたら、問題を話そう。",
+   "dst": "地元の防具商人から {c2}[Breathing Helmet II]{/} を買ってきてくれないか？溺れられちゃ困る。ヘルメットを持ってきたら、問題を話そう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -168,7 +168,7 @@
   },
   "Underice#016": {
    "src": "If you want to help us and the villagers, just follow the stream that flows into this lake to the south, you will find the best fishing ground there. The pufferfish should be around there too.",
-   "dst": "俺たちと村人を助けたいなら、この湖に流れ込む川を南へたどれ。最高の釣り場がある。フグもその辺りにいるはずだ。",
+   "dst": "俺たちと村人を助けたいなら、{c2}この湖に流れ込む川を南へたどれ{/}。最高の釣り場がある。フグもその辺りにいるはずだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -198,7 +198,7 @@
   },
   "Underice#019": {
    "src": "Sadly Strato is no longer alive. He used to work and live at the woodcutting camp northwest of {p}. We always met here, caught fish and told each other stories. I really miss those times...",
-   "dst": "残念ながら Strato はもうおらん。{p} の北西にある伐採キャンプで働き、暮らしておった。わしらはいつもここで会い、魚を釣って話をしたものじゃ。あの頃が懐かしい…",
+   "dst": "残念ながら Strato はもうおらん。{c2}{p} の北西にある伐採キャンプ{/}で働き、暮らしておった。わしらはいつもここで会い、魚を釣って話をしたものじゃ。あの頃が懐かしい…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -217,8 +217,8 @@
    "source": "wiki"
   },
   "Underice#021": {
-   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish and then give it to Calamaro or Gernald",
-   "dst": "{p} の北西の伐採キャンプで餌を手に入れ、魚を釣って Calamaro か Gernald に渡す",
+   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish at the dock and then give it to Calamaro or Gernald",
+   "dst": "{p} の北西の伐採キャンプで餌を手に入れ、埠頭で魚を釣って Calamaro か Gernald に渡す",
    "role": "desc",
    "kind": "objective",
    "quest": "Underice",
@@ -247,7 +247,7 @@
    "source": "wiki"
   },
   "Underice#024": {
-   "src": "You found a pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
+   "src": "You found the pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
    "dst": "フグを見つけたか！こんな小さい物で問題が解決するとはな。すぐに魚を戻し始めるが、まずは熱いスープだ。手伝いの礼にこれを受け取ってくれ。",
    "role": "desc",
    "kind": "dialogue",
@@ -257,7 +257,7 @@
    "source": "wiki"
   },
   "Underice#025": {
-   "src": "You can trade it at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
+   "src": "You can trade it in at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
    "dst": "そこの店で交換できる、すぐわかるはずだ。最後に忠告だ、あのヌルヌルした魚は食べないほうがいい。",
    "role": "desc",
    "kind": "dialogue",
@@ -573,7 +573,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fredris",
    "source": "captured"
   },
   "Underice#057": {
@@ -583,12 +583,12 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Squidward",
    "source": "captured"
   },
   "Underice#058": {
    "src": "However we don't have to fight over the fish in the lake, we just need a [Mythic Everlasting Pufferfish], that would be enough, nothing else. We never wanted to steal the fish.",
-   "dst": "だが湖の魚を奪い合う必要はない。[Mythic Everlasting Pufferfish] が一匹あればそれで十分だ。魚を盗みたかったわけじゃない。",
+   "dst": "だが湖の魚を奪い合う必要はない。{c2}[Mythic Everlasting Pufferfish]{/} が一匹あればそれで十分だ。魚を盗みたかったわけじゃない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -598,7 +598,7 @@
   },
   "Underice#059": {
    "src": "You're searching a [Mythic Everlasting Pufferfish]? Hmm I heard that name before, my friend, Strato, told me about it years ago. If I remember correctly it is infinite, you can feed every single person in all the provinces from this single fish.",
-   "dst": "[Mythic Everlasting Pufferfish] を探しとるのか？ふむ、聞いたことがある。友の Strato が昔話してくれた。確か尽きることのない魚で、その一匹で全地方の人々を養えるそうじゃ。",
+   "dst": "{c2}[Mythic Everlasting Pufferfish]{/} を探しとるのか？ふむ、聞いたことがある。友の Strato が昔話してくれた。確か尽きることのない魚で、その一匹で全地方の人々を養えるそうじゃ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
@@ -629,6 +629,36 @@
   "Underice#062": {
    "src": "I wish we could have avoided this whole scenario.",
    "dst": "こんなことにならずに済めばよかったのに。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "Calamaro",
+   "source": "captured"
+  },
+  "Underice#063": {
+   "src": "Find out what the issue under the lake is...",
+   "dst": "湖の底で何が起きているのか、その真相を突き止めよう……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#064": {
+   "src": "{#}{#}\n{#} Use Bait  to Fish\n\nRecommended Level: {~}\n\ntribute [Legendary Shallow Diver]",
+   "dst": "{#}{#}\n{#} 餌を使って魚を釣る\n\n推奨レベル: {~}\n\n貢物 [伝説の浅瀬潜り]",
+   "role": "desc",
+   "kind": "Floating Text",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#065": {
+   "src": "I need your help, come back to me when you are level {~}! Also bring a [Breathing Helmet] if you can!",
+   "dst": "助けてほしいんだ。レベル{~}になったら、また戻ってきてくれ！ 可能なら、{c2}[Breathing Helmet]{/}も持ってきてくれ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
