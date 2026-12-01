@@ -88,23 +88,25 @@
   },
   "The House of Twain (Quest)#008": {
    "src": "Unravel the secrets of the mansion and help me uncover the secrets of my heritage. Bring me [{~} Twain Journal].",
-   "dst": "屋敷の謎を解き、私の一族のルーツを明かしてほしい。[{~} Twain の日誌] を持ってきてくれ。",
+   "dst": "屋敷の謎を解き、私の一族のルーツを明かしてほしい。{c3}[{~} Twain の日誌]{/} を{c2}持ってきてくれ{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The House of Twain (Quest)",
    "stage": "Stage 1",
    "speaker": "Twendle",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Bring me{c3}[{~} Twain Journal]{/}"
   },
   "The House of Twain (Quest)#009": {
    "src": "This book has been hidden within the depths of the mansion and is protected by far more than puzzles or walls.",
-   "dst": "その本は屋敷の奥深くに隠され、仕掛けや壁よりはるかに厄介なものに守られている。",
+   "dst": "その本は{c2}屋敷の奥深くに隠され{/}、仕掛けや壁よりはるかに厄介なものに守られている。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The House of Twain (Quest)",
    "stage": "Stage 1",
    "speaker": "Twendle",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}hidden within the depths of the mansion{/}"
   },
   "The House of Twain (Quest)#010": {
    "src": "I believe the spirits that now haunt the mansion will do anything to protect the book. I'm sure they think it's their own, and the secrets it hides.",
@@ -158,13 +160,14 @@
   },
   "The House of Twain (Quest)#015": {
    "src": "I know uncovering the truth is never easy, but keep trying, please bring me [{~} Twain Journal].",
-   "dst": "真相を明らかにするのが容易でないのは分かっているが、どうか続けてほしい。[{~} Twain の日誌] を持ってきてくれ。",
+   "dst": "真相を明らかにするのが容易でないのは分かっているが、どうか続けてほしい。{c2}[{~} Twain の日誌] {/}を持ってきてくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The House of Twain (Quest)",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Twendle",
+   "source": "captured",
+   "note":"{c2}[{~} Twain Journal]{/}"
   },
   "The House of Twain (Quest)#016": {
    "src": "Talk to Twendle at the House of Twain at [{~}, {~}, -{~}]",
@@ -174,6 +177,26 @@
    "quest": "The House of Twain (Quest)",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "The House of Twain (Quest)#017": {
+   "src": "{#} Only the head of a spirit can enter this domain.",
+   "dst": "{#} この領域に入ることができるのは、精霊の頭部のみである。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "The House of Twain (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The House of Twain (Quest)#018": {
+   "src": "Thank you again for all of your help!",
+   "dst": "いろいろ助けてくれて、改めてありがとう！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The House of Twain (Quest)",
+   "stage": "",
+   "speaker": "Twendle",
    "source": "captured"
   }
  }
