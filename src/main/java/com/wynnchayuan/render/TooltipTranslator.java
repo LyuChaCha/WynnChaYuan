@@ -169,13 +169,6 @@ final class TooltipTranslator {
                 holdScope.set(i >= 2);
                 nameScope.set(itemRows && i < 2);
                 titleScope.set(lootrunTitle && i == 0);
-                if (keptStats[i]) {
-                    nameList[i] = true;
-                    spans.add(new int[] {i, i + 1, out.size(), out.size() + 1});
-                    out.add(LineTranslator.untranslated(styled.get(i)));
-                    i++;
-                    continue;
-                }
                 GuessListRow.Row listRow = abilityPanel ? null
                         : GuessListRow.of(styled.get(i), store);
                 if (listRow != null) {
@@ -191,7 +184,7 @@ final class TooltipTranslator {
                     i++;
                     continue;
                 }
-                int longest = KeptStats.freeRun(keptStats, i, store.maxBlockLines());
+                int longest = Math.min(store.maxBlockLines(), n - i);
                 List<Component> block = null;
                 int used = 0;
                 for (int len = longest; len >= 2 && block == null; len--) {
@@ -228,6 +221,13 @@ final class TooltipTranslator {
                     if (para != null) {
                         CardDump.note(tooltip, styled, para, store);
                     }
+                }
+                if (keptStats[i]) {
+                    nameList[i] = true;
+                    spans.add(new int[] {i, i + 1, out.size(), out.size() + 1});
+                    out.add(LineTranslator.untranslated(styled.get(i)));
+                    i++;
+                    continue;
                 }
                 Component translated =
                         !abilityPanel && !(ownName && i < 2)

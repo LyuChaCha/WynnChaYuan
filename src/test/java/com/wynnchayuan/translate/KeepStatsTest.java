@@ -60,6 +60,7 @@ public final class KeepStatsTest {
             gearTooltip(store);
             abilityNode(store);
             characterInfo(store);
+            wholeCard();
         } finally {
             LineTranslator.measureForTest = null;
             store.setStatsOriginal(false);
@@ -236,6 +237,35 @@ public final class KeepStatsTest {
                         + SpaceOffset.encode(150)).withStyle(WYNN))
                 .append(Component.literal(value).withStyle(WYNN));
         return StyledText.fromComponent(row);
+    }
+
+    private static void wholeCard() throws Exception {
+        Path extra = Files.createTempDirectory("wcy-keep-stats-card");
+        Files.writeString(extra.resolve("misc.json"), """
+                {
+                  "Zzyzx Blessing\n+{~} Mana Steal\n+{~} Main Attack Damage\nClick to Choose":
+                    "測試祝福\n+{~} 魔力竊取\n+{~} 普攻傷害\n點擊選擇"
+                }
+                """, java.nio.charset.StandardCharsets.UTF_8);
+        TranslationStore store = new TranslationStore();
+        store.loadAll(List.of(Path.of("src/main/resources/assets/wynnchayuan/translations",
+                Languages.DEFAULT), extra));
+        List<Component> card = new ArrayList<>();
+        card.add(Component.literal("Zzyzx Blessing"));
+        card.add(Component.literal("+4 Mana Steal"));
+        card.add(Component.literal("+120 Main Attack Damage"));
+        card.add(Component.literal("Click to Choose"));
+        check("前提：卡片裡的數值列本身算屬性列",
+                StatRows.isStat(StyledText.fromComponent(card.get(1)), store));
+
+        store.setStatsOriginal(false);
+        List<Component> off = TooltipPanel.translateLines(card, store);
+        store.setStatsOriginal(true);
+        List<Component> on = TooltipPanel.translateLines(card, store);
+        dump(card, on);
+        check("前提：關著時整段卡片翻得出來（" + row(off, 0) + "）", row(off, 0).contains("測試祝福"));
+        check("★ 整段卡片：開著跟關著結果相同，不會拆成半中半英", text(on).equals(text(off)));
+        check("整段卡片：數值列跟著整段翻（" + row(on, 1) + "）", row(on, 1).contains("魔力竊取"));
     }
 
     private static String row(List<Component> out, int i) {

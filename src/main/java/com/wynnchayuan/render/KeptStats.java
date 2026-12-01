@@ -30,12 +30,4 @@ final class KeptStats {
         }
         return kept;
     }
-
-    static int freeRun(boolean[] kept, int from, int limit) {
-        int end = from;
-        while (end < kept.length && end - from < limit && !kept[end]) {
-            end++;
-        }
-        return end - from;
-    }
 }
