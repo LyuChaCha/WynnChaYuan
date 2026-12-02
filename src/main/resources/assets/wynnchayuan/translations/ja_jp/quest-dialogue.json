@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25093,
-  "translated": 25091,
+  "count": 25112,
+  "translated": 25110,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -16,7 +16,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -62,12 +62,12 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
    "src": "You might want to leave.",
-   "dst": "立ち去ったほうがいい。",
+   "dst": "{c2}立ち去る{/}べきだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -77,7 +77,7 @@
   },
   "A Grave Mistake#006": {
    "src": "There is nothing in this graveyard.",
-   "dst": "この墓地には何もない。",
+   "dst": "{c2}この{/}墓地には何もない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -87,7 +87,7 @@
   },
   "A Grave Mistake#007": {
    "src": "This place is private.",
-   "dst": "ここは私有地だ。",
+   "dst": "{c2}ここは{/}私有地だ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -96,6 +96,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;立ち. ,去れ;. .,と; :言っ, .,た; .だろ';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;言っ. ,た;.",
    "role": "desc",
@@ -105,7 +115,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "警告はしたぞ…",
    "role": "desc",
@@ -115,7 +125,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "ああ、腕が… また外れ…",
    "role": "desc",
@@ -125,7 +135,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "俺の腕… どこ…？ 腕がいる… どこかに置い… 上の階…？",
    "role": "desc",
@@ -135,7 +145,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "この見捨てられた地に入るなと警告したはずだ。",
    "role": "desc",
@@ -145,7 +155,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "これで分かったか？",
    "role": "desc",
@@ -155,7 +165,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "彼らはここにいるほうが安全なのだ。",
    "role": "desc",
@@ -165,17 +175,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
-   "dst": ".Alem;' に:, '戻れ;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
+   "dst": ".Alem;' のところに:, ' 戻れ;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "おお… ああ… また獲物か… ようこそ… 名乗りを急ぐ必要はない… … これからは時間がたっぷりあるのだからな…",
    "role": "desc",
@@ -185,7 +195,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "なにしろ… お前は墓穴に落ちたのだから… だが、少しは寛いでもらおう… さて、どこからかじろうか？！",
    "role": "desc",
@@ -194,6 +204,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "{c3}[{~}, {~}, -{~}]{c2} ., に;.  '近づ:, . くな;,  ,.;  ':,{/}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:立ち' .去れ;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "強い霊的な力が墓地へと引き寄せ、その場所から徒歩以外の方法で立ち去ることは不可能になっている。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "昔、ある男がいた。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "霊の成仏を助けた人。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "しかし、彼はそれでもなお",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "死すべき者だった。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'立ち, :去れ.; .と; '言っ;. ,た' .だろ;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "このドアは鍵がかかっているようだ。もしかすると、鍵を使えば開くかもしれない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "ようやく一息つける。Alem なら、何が起きたのか説明してくれるかもしれない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "墓地へと向かう霊的な引力が弱まり、移動が楽になる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   },
   "A Headless History#000": {
    "src": "These crates contain equipment made for exploring, but nothing suspicious.",
@@ -41946,7 +42066,7 @@
   },
   "Bob's Lost Soul#009": {
    "src": "Rumors have spread that a tomb lies somewhere east of {p}, but I've never been able to find it. This is where I need you to help me out, yeah?",
-   "dst": "{p} の東のどこかに墓があるって噂なんだが、俺には見つけられなかった。そこで手を貸してほしいんだ、いいか？",
+   "dst": "{c2}{p} の東のどこかに墓がある{/}って噂なんだが、俺には見つけられなかった。そこで手を貸してほしいんだ、いいか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -41956,7 +42076,7 @@
   },
   "Bob's Lost Soul#010": {
    "src": "Do you think you could help me out here? Search around that area, and report back to me if you see anything noteworthy.",
-   "dst": "頼めるか？あの辺りを探して、何か気になるものを見つけたら報告してくれ。",
+   "dst": "頼めるか？{c2}あの辺りを探して{/}、何か気になるものを見つけたら報告してくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42046,7 +42166,7 @@
   },
   "Bob's Lost Soul#019": {
    "src": "He lives in {p}, a small town close to {p}. Go meet him, I'll wait for your return.",
-   "dst": "あいつは {p} に住んでる。{p} の近くの小さな町だ。会いに行ってくれ。俺はここで待ってる。",
+   "dst": "{c1}あいつは {p} に住んでる。{p} の近くの小さな町だ。会いに行ってくれ。俺はここで待ってる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42055,6 +42175,16 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#020": {
+   "src": "Talk to the sorcerer Wedyf in {p} at [{~}, {~}, -{~}]",
+   "dst": "{p} の魔術師 Wedyf ([{~}, {~}, -{~}])と話す。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#021": {
    "src": "Talk to the sorcerer Wedyf in {p}.",
    "dst": "{p} の魔術師 Wedyf と話す。",
    "role": "desc",
@@ -42064,7 +42194,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#021": {
+  "Bob's Lost Soul#022": {
    "src": "Welcome traveler. Are you looking for something?",
    "dst": "ようこそ、旅の方。何かお探しかな？",
    "role": "desc",
@@ -42074,7 +42204,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#022": {
+  "Bob's Lost Soul#023": {
    "src": "Ooh, it has been a long time since I've released an undead...",
    "dst": "おお、アンデッドを解放するのは久しぶりだ…",
    "role": "desc",
@@ -42084,7 +42214,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#023": {
+  "Bob's Lost Soul#024": {
    "src": "The spirit of your dead friend must still be somewhere in this world. This is why we are unable to get close to his body. Soul magic works in mysterious ways.",
    "dst": "亡き友の魂は、まだこの世界のどこかにあるはずだ。だから遺体に近づけないのだよ。魂の魔法は不可思議に働くものだ。",
    "role": "desc",
@@ -42094,7 +42224,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#024": {
+  "Bob's Lost Soul#025": {
    "src": "Don't worry, I can do it. I've heard a little bit of Bob's story before. What a tragedy. His own infallible protection used against him...",
    "dst": "心配いらない、私にならできる。Bob の話は少し聞いたことがある。なんという悲劇だ。自らの完璧な守りが、己に向けられるとは…",
    "role": "desc",
@@ -42104,7 +42234,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#025": {
+  "Bob's Lost Soul#026": {
    "src": "...Anyways, there's no need to lament on the past. Now, we need two items. The first is something from Bob himself. The other is the last thing that made his blood drop.",
    "dst": "…まあ、過去を嘆いても仕方ない。さて、必要な物は二つ。一つは Bob 本人に由来する物。もう一つは、彼が最後に血を流す原因になった物だ。",
    "role": "desc",
@@ -42114,7 +42244,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#026": {
+  "Bob's Lost Soul#027": {
    "src": "Out past the other side of {p} there are two farm houses with an old cave inbetween then. An old florist used to live there, she has a rose that Bob had once cut himself on.",
    "dst": "{p} の向こう側を抜けると、農家が二軒あり、その間に古い洞窟がある。昔そこに花屋の女が住んでいて、Bob がかつて指を切ったバラを持っている。",
    "role": "desc",
@@ -42124,7 +42254,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#027": {
+  "Bob's Lost Soul#028": {
    "src": "I will warn you, though; she was corrupted some time ago. It may not be that easy to take the rose, so do be prepared.",
    "dst": "ただし警告しておく。彼女は少し前に腐敗してしまった。バラを奪うのは簡単ではないだろう、備えておきなさい。",
    "role": "desc",
@@ -42134,19 +42264,9 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#028": {
-   "src": "Secondly... something of Bob's. I've heard rumors of a visage of him wandering around {p}, perhaps you can find something of use from it? Killing enemies in the {p} region may be worth your time, as well.",
-   "dst": "次に… Bob の物だ。彼の幻影が {p} をさまよっているという噂を聞いた。そこから何か役立つ物が手に入るかもしれない。{p} 地方で敵を倒すのも、やってみる価値があるだろう。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Bob's Lost Soul",
-   "stage": "Stage 4",
-   "speaker": "Wedyf",
-   "source": "wiki"
-  },
   "Bob's Lost Soul#029": {
-   "src": "Bring me [{~} Rose] and [{~} Bob's Tear].",
-   "dst": "[{~} Rose] と [{~} Bob の涙] を持ってきてくれ。",
+   "src": "Secondly... something of Bob's. I've heard rumors of a visage of him wandering around {p}, perhaps you can find something of use from it? Killing enemies in the {p} region may be worth your time, as well.",
+   "dst": "次に… Bob の物だ。彼の幻影が {p} をさまよっているという噂を聞いた。{c2}そこから何か役立つ物が手に入るかもしれない{/}。{p} 地方で敵を倒すのも、やってみる価値があるだろう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42155,6 +42275,26 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#030": {
+   "src": "Bring me [{~} Rose] and [{~} Bob's Tear].",
+   "dst": "{c2}[{~} Rose] {c1}と {c2}[{~} Bob の涙]{c1} を持ってきてくれ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 4",
+   "speaker": "Wedyf",
+   "source": "wiki"
+  },
+  "Bob's Lost Soul#031": {
+   "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the florist around [{~}, {~}, -{~}] to Wedyf",
+   "dst": "{p} の [{~1} Bob の涙] と、花屋付近 ([{~3}, {~4}, -{~5}]) にある [{~2} Rose] を Wedyf に届ける",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#032": {
    "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the house in the {p} forest around [{~}, {~}, -{~}] to Wedyf",
    "dst": "{p} の [{~1} Bob の涙] と、{p} の森の [{~3}, {~4}, -{~5}] 付近の家にある [{~2} Rose] を Wedyf に届ける",
    "role": "desc",
@@ -42164,7 +42304,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#031": {
+  "Bob's Lost Soul#033": {
    "src": "Great, you got everything.",
    "dst": "よし、全部そろったね。",
    "role": "desc",
@@ -42174,7 +42314,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#032": {
+  "Bob's Lost Soul#034": {
    "src": "Although... I might have forgot to tell you about something else too...",
    "dst": "しかし… もう一つ伝え忘れていたことがあるかもしれない…",
    "role": "desc",
@@ -42184,7 +42324,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#033": {
+  "Bob's Lost Soul#035": {
    "src": "We also need a part of the soul of your dead friend.",
    "dst": "亡き友の魂の一部も必要なのだ。",
    "role": "desc",
@@ -42194,27 +42334,27 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#034": {
-   "src": "This is something I unfortunately cannot do myself. There is a blacksmith close to {p} who does this kind of stuff.",
-   "dst": "残念ながら、これは私にはできない。{p} の近くに、こういう仕事をする鍛冶屋がいる。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Bob's Lost Soul",
-   "stage": "Stage 5",
-   "speaker": "Wedyf",
-   "source": "wiki"
-  },
-  "Bob's Lost Soul#035": {
-   "src": "He can extract the soul from someone's weapon. Very useful in those situations. Go talk to him.",
-   "dst": "彼は武器から魂を抜き出せるのだ。こういう時に実に便利だ。話をしに行きなさい。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Bob's Lost Soul",
-   "stage": "Stage 5",
-   "speaker": "Wedyf",
-   "source": "wiki"
-  },
   "Bob's Lost Soul#036": {
+   "src": "This is something I unfortunately cannot do myself. There is a blacksmith close to {p} who does this kind of stuff.",
+   "dst": "残念ながら、これは私にはできない。{c2}{p} の近く{/}に、こういう仕事をする{c2}鍛冶屋{/}がいる。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
+   "source": "wiki"
+  },
+  "Bob's Lost Soul#037": {
+   "src": "He can extract the soul from someone's weapon. Very useful in those situations. Go talk to him.",
+   "dst": "彼は武器から魂を抜き出せるのだ。こういう時に実に便利だ。{c2}話をしに行きなさい{/}。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
+   "source": "wiki"
+  },
+  "Bob's Lost Soul#038": {
    "src": "Bring me the soul, and I'll be able to remove the spell preventing you from entering the tomb.",
    "dst": "魂を持ってきてくれれば、墓に入るのを阻む呪文を解いてあげよう。",
    "role": "desc",
@@ -42224,7 +42364,17 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#037": {
+  "Bob's Lost Soul#039": {
+   "src": "Talk to the blacksmith near [{~}, {~}, -{~}] about Bob's lost soul",
+   "dst": "[{~}, {~}, -{~}] にいる鍛冶屋に Bob の失われた魂について話す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#040": {
    "src": "Talk to the blacksmith in the small settlement southwest of {p} at [{~}, {~}, -{~}] about Bob's lost soul",
    "dst": "{p} の南西、[{~}, {~}, -{~}] の小集落の鍛冶屋に Bob の失われた魂について話す",
    "role": "desc",
@@ -42234,7 +42384,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#038": {
+  "Bob's Lost Soul#041": {
    "src": "What can I do for ya?",
    "dst": "何か用かい？",
    "role": "desc",
@@ -42244,7 +42394,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#039": {
+  "Bob's Lost Soul#042": {
    "src": "Oh yes! I can extract the soul from weapons!",
    "dst": "ああ、そうとも！武器から魂を抜き出せるぜ！",
    "role": "desc",
@@ -42254,9 +42404,9 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#040": {
+  "Bob's Lost Soul#043": {
    "src": "Bring me the weapons of your friend, and I'll see if I can do something with it!",
-   "dst": "友達の武器を持ってきな。何ができるか見てやるよ！",
+   "dst": "{c1}友達の武器を持ってきな。何ができるか見てやるよ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42264,7 +42414,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#041": {
+  "Bob's Lost Soul#044": {
    "src": "Oh it's... those weapons. Well, if you know what you're doing...",
    "dst": "ああ、それは… あの武器か。まあ、分かってやってるならいいが…",
    "role": "desc",
@@ -42274,9 +42424,9 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#042": {
+  "Bob's Lost Soul#045": {
    "src": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shears] will do the trick.",
-   "dst": "[{~} Depressing Stick]、[{~} Depressing Spear]、[{~} Depressing Bow]、[{~} Depressing Shears] があればいける。",
+   "dst": "{c1}[{~} Depressing Stick]、[{~} Depressing Spear]、[{~} Depressing Bow]、[{~} Depressing Shears] があればいける。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42284,9 +42434,9 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#043": {
+  "Bob's Lost Soul#046": {
    "src": "Be careful with the weapons, you will only get [ONE] of each. If you lose one, you will have to ask around if anyone has a spare.",
-   "dst": "武器の扱いには気をつけな。それぞれ [ひとつ] しか手に入らない。なくしたら、予備を持ってる奴を探し回ることになるぜ。",
+   "dst": "武器の扱いには気をつけな。それぞれ {c2}[ひとつ]{/} しか手に入らない。なくしたら、予備を持ってる奴を探し回ることになるぜ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42294,7 +42444,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#044": {
+  "Bob's Lost Soul#047": {
    "src": "Maybe someone will be selling one on the Trade Market in {p}, who knows.",
    "dst": "{p} のトレードマーケットで誰かが売ってるかもな。知らんけど。",
    "role": "desc",
@@ -42304,7 +42454,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#045": {
+  "Bob's Lost Soul#048": {
    "src": "My apprentice over there has traveled around a lot, they might know where the items are, but I warn you, they are a little bit quirky.",
    "dst": "あそこの弟子はあちこち旅してきたから、ありかを知ってるかもしれん。ただ、ちょっと変わり者だから覚悟しな。",
    "role": "desc",
@@ -42314,7 +42464,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#046": {
+  "Bob's Lost Soul#049": {
    "src": "Weapons of the depressed kind? Oh, of course, of course, I know of the set! Around {p}, I hear they are kept.",
    "dst": "憂いの武器とな？おお、もちろん、もちろん、その一式なら知っている！{p} の辺りにあると聞く。",
    "role": "desc",
@@ -42324,7 +42474,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#047": {
+  "Bob's Lost Soul#050": {
    "src": "An army of Linx you must clear, in a cave you shall find this spear!",
    "dst": "Linx の軍勢を打ち倒せ、洞窟の奥に槍がある！",
    "role": "desc",
@@ -42334,7 +42484,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#048": {
+  "Bob's Lost Soul#051": {
    "src": "To a skilled archer you must go, best her in a lumberyard and you will have her bow!",
    "dst": "弓の名手を訪ねゆけ、材木置き場で打ち負かせば、その弓はお前のもの！",
    "role": "desc",
@@ -42344,7 +42494,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#049": {
+  "Bob's Lost Soul#052": {
    "src": "On an altar, effervescence leers, complete the sacrifice and you will gain your shears...",
    "dst": "祭壇の上で泡がにらむ、生け贄を捧げ終えれば、ハサミはお前のもの…",
    "role": "desc",
@@ -42354,7 +42504,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#050": {
+  "Bob's Lost Soul#053": {
    "src": "In the forest, a house frozen in spikes thick, outsmart the contraption and be gifted a stick!",
    "dst": "森の中、厚い棘に凍りついた家、仕掛けを出し抜けば、棒を授かる！",
    "role": "desc",
@@ -42364,7 +42514,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#051": {
+  "Bob's Lost Soul#054": {
    "src": "But beware, beware! Danger lies ahead, and will try to halt you in your stead!",
    "dst": "だが用心、用心！行く手に危険が待ち、お前を足止めしようとするぞ！",
    "role": "desc",
@@ -42374,7 +42524,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#052": {
+  "Bob's Lost Soul#055": {
    "src": "Bring [{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shear] to the Blacksmith.",
    "dst": "[{~} Depressing Stick]、[{~} Depressing Spear]、[{~} Depressing Bow]、[{~} Depressing Shear] を鍛冶屋に届ける。",
    "role": "desc",
@@ -42384,7 +42534,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#053": {
+  "Bob's Lost Soul#056": {
    "src": "Yo, what's up, bud?",
    "dst": "よう、元気かい、相棒？",
    "role": "desc",
@@ -42394,7 +42544,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#054": {
+  "Bob's Lost Soul#057": {
    "src": "I've just been hangin' down here working on my teleportation device. The teleporters got partially frozen over, but I'm pretty damn sure they still work.",
    "dst": "ここの下でずっと転送装置をいじってたんだ。転送台が一部凍っちまったけど、まだ動くのは間違いないと思うぜ。",
    "role": "desc",
@@ -42404,7 +42554,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#055": {
+  "Bob's Lost Soul#058": {
    "src": "Hey, if you want to test it out, be my guest! You can use the teleporter core next to me to start it.",
    "dst": "なあ、試したいなら遠慮なくどうぞ！俺の横の転送コアで起動できるぜ。",
    "role": "desc",
@@ -42414,7 +42564,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#056": {
+  "Bob's Lost Soul#059": {
    "src": "Right click with it while on the center of the iced over teleporter chamber, and it will teleport you in a direction over to the next chamber.",
    "dst": "凍った転送室の真ん中でそれを持って右クリックすると、ある方向の次の転送室へテレポートする。",
    "role": "desc",
@@ -42424,7 +42574,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#057": {
+  "Bob's Lost Soul#060": {
    "src": "It will then teleport you again in a direction {~} degrees clockwise, and it will keep doin' that forever.",
    "dst": "そのあとまた時計回りに {~} 度ずれた方向へ飛ばされて、それがずっと続くんだ。",
    "role": "desc",
@@ -42434,7 +42584,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#058": {
+  "Bob's Lost Soul#061": {
    "src": "Some of the ice walls have holes in them, and I believe if you use the teleporter core correctly you will be able to make it to the other side where the gold platform is.",
    "dst": "氷の壁にはいくつか穴が開いてる。転送コアを正しく使えば、金の足場がある向こう側までたどり着けるはずだ。",
    "role": "desc",
@@ -42444,7 +42594,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#059": {
+  "Bob's Lost Soul#062": {
    "src": "The core is unstable, though, and it will break if you run too far away. Keep that in mind, yeah?",
    "dst": "でもコアは不安定でな、離れすぎると壊れちまう。覚えといてくれよ？",
    "role": "desc",
@@ -42454,7 +42604,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#060": {
+  "Bob's Lost Soul#063": {
    "src": "Oh, and I left an old wand of mine down at the gold platform. The thing was very depressing, though, so it ain't too much of an issue. But hey, if you can get to it, it's all yours, bud, free of cost!",
    "dst": "ああそれと、金の足場に古い杖を置いてきたんだ。すごく陰気な代物だから、別に惜しくはない。でもまあ、取れたらタダでお前のもんだぜ、相棒！",
    "role": "desc",
@@ -42464,7 +42614,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#061": {
+  "Bob's Lost Soul#064": {
    "src": "... Hi again. I see you got the weapons.",
    "dst": "…また会ったな。武器を手に入れたか。",
    "role": "desc",
@@ -42474,7 +42624,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#062": {
+  "Bob's Lost Soul#065": {
    "src": "These weapons emanate so much sadness... I'm sure you heard about Bob's story...",
    "dst": "この武器、ものすごい悲しみを放ってる… Bob の話は聞いてるよな…",
    "role": "desc",
@@ -42484,7 +42634,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#063": {
+  "Bob's Lost Soul#066": {
    "src": "Here is the soul. It's a little bit crushed, but it can do the trick.",
    "dst": "ほら、魂だ。ちょっと潰れてるが、役には立つ。",
    "role": "desc",
@@ -42494,7 +42644,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#064": {
+  "Bob's Lost Soul#067": {
    "src": "Good luck on your quest. Bob was a great hero, anything to help him is good in my book.",
    "dst": "探索の成功を祈るよ。Bob は偉大な英雄だった。あいつの助けになることなら、何だって大歓迎さ。",
    "role": "desc",
@@ -42504,7 +42654,17 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#065": {
+  "Bob's Lost Soul#068": {
+   "src": "Return to Wedyf at [{~}, {~}, -{~}] with [{~} Bob's Crushed Soul] to break the spell",
+   "dst": "[{~}, {~}, -{~}] にいる Wedyf のもとへ、[{~} Bob's Crushed Soul] を持って戻り、呪文を解く",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#069": {
    "src": "Bring back [{~} Bob's Crushed Soul] to Wedyf.",
    "dst": "[{~} Bob's Crushed Soul] を Wedyf に持ち帰る。",
    "role": "desc",
@@ -42514,7 +42674,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#066": {
+  "Bob's Lost Soul#070": {
    "src": "I'm glad to see you again.",
    "dst": "また会えてうれしいよ。",
    "role": "desc",
@@ -42524,7 +42684,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#067": {
+  "Bob's Lost Soul#071": {
    "src": "I only need a part of the soul, you can keep the rest.",
    "dst": "必要なのは魂の一部だけだ。残りは持っていていい。",
    "role": "desc",
@@ -42534,7 +42694,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#068": {
+  "Bob's Lost Soul#072": {
    "src": "Give me a minute, I need to concentrate...",
    "dst": "少し時間をくれ、集中しないと…",
    "role": "desc",
@@ -42544,7 +42704,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#069": {
+  "Bob's Lost Soul#073": {
    "src": "... . .. .",
    "dst": "…。…。",
    "role": "desc",
@@ -42554,7 +42714,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#070": {
+  "Bob's Lost Soul#074": {
    "src": "..... .. ..... . . . . ...",
    "dst": "…… … ……。。。。 …",
    "role": "desc",
@@ -42564,9 +42724,9 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#071": {
+  "Bob's Lost Soul#075": {
    "src": "It is done. You should be able to enter the tomb now. Be careful.",
-   "dst": "終わった。これで墓に入れるはずだ。気をつけて。",
+   "dst": "{c:#FFFFFF}終わった。{c2}これで墓に入れるはずだ{c:#FFFFFF}。気をつけて。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
@@ -42574,7 +42734,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#072": {
+  "Bob's Lost Soul#076": {
    "src": "Find Bob's corpse in his tomb.",
    "dst": "墓の中で Bob の遺体を見つける。",
    "role": "desc",
@@ -42584,7 +42744,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#073": {
+  "Bob's Lost Soul#077": {
+   "src": "Report back what you've seen to Tarod at [-{~}, {~}, -{~}]",
+   "dst": "見たことを [-{~}, {~}, -{~}] にいる Tarod に報告する",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#078": {
    "src": "Report back what you've seen to Tarod",
    "dst": "見たことを Tarod に報告する",
    "role": "desc",
@@ -42594,7 +42764,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#074": {
+  "Bob's Lost Soul#079": {
    "src": "You're back... Has he... has he finally been put to rest?",
    "dst": "戻ったか… あいつは… ついに眠れたのか？",
    "role": "desc",
@@ -42604,7 +42774,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#075": {
+  "Bob's Lost Soul#080": {
    "src": "It's... hard to hear, knowing that my old friend is really gone, this time, but... I'm happy he won't have to suffer on this war-torn world for another second.",
    "dst": "こたえるな… 古い友人が今度こそ本当に逝ったと知るのは。でも… この戦乱の世界で、あいつがもう一秒も苦しまずに済むのは嬉しいよ。",
    "role": "desc",
@@ -42614,7 +42784,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#076": {
+  "Bob's Lost Soul#081": {
    "src": "...I want you to have something. This is his old battle chesplate; he gave it to me a few days before he vanished. I think if he were still here, he'd want you to have this. Please, take good care of it for me...",
    "dst": "…これを受け取ってほしい。あいつの古い戦闘用の胸当てだ。消える数日前に俺に預けてくれた。あいつがまだいたら、あんたに持っててほしいと思うはずだ。頼む、大事にしてやってくれ…",
    "role": "desc",
@@ -42624,27 +42794,27 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#077": {
+  "Bob's Lost Soul#082": {
    "src": "Out past the other side of {p}, near {p}, there are some arches in the mountains. An old florist lives in a house close by. She has a rose that Bob had once cut himself on.",
    "dst": "{p} の向こう側を抜けた先、{p} の近くの山にいくつかのアーチがある。そのそばの家に年老いた花屋が住んでいて、Bob がかつて指を切ったバラを持っている。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "Wedyf",
    "source": "captured"
   },
-  "Bob's Lost Soul#078": {
+  "Bob's Lost Soul#083": {
    "src": "Anyway, my apprentice over there has traveled around a lot, they might know where you can find the items for yourself, but I warn you, they are a little bit quirky.",
    "dst": "ともかく、あそこの弟子はあちこち旅してきたから、自分で品物を手に入れられる場所を知ってるかもしれん。ただ、ちょっと変わり者だから覚悟しな。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "The Blacksmith",
    "source": "captured"
   },
-  "Bob's Lost Soul#079": {
+  "Bob's Lost Soul#084": {
    "src": "Hi! My name is Batelu, I've been studying those strange symbols on the walls for quite a while now.",
    "dst": "やあ！私は Batelu。壁のあの奇妙な記号をもうずいぶん長いこと研究してるんだ。",
    "role": "desc",
@@ -42654,7 +42824,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#080": {
+  "Bob's Lost Soul#085": {
    "src": "I've learned a lot about Bob. Unfortunately, I do not think I am the person you are looking for.",
    "dst": "Bob についてはいろいろ分かってきた。でも残念だけど、私は君が探している人じゃないと思う。",
    "role": "desc",
@@ -42664,7 +42834,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#081": {
+  "Bob's Lost Soul#086": {
    "src": "If you are looking for Bob's corpse, it's under the stairs in the icy chamber. Talk to me when you are level {~}, I've got some work for you.",
    "dst": "Bob の遺体を探してるなら、氷の部屋の階段の下だよ。レベル {~} になったらまた話しかけて。頼みたい仕事があるんだ。",
    "role": "desc",
@@ -42674,7 +42844,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#082": {
+  "Bob's Lost Soul#087": {
    "src": "Thank you for your help. I'm sure Bob thanks you too... wherever he is.",
    "dst": "手伝ってくれてありがとう。Bob もきっと感謝してるよ…今どこにいるにしても。",
    "role": "desc",
@@ -42682,6 +42852,26 @@
    "quest": "Bob's Lost Soul",
    "stage": "",
    "speaker": "Tarod",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#088": {
+   "src": "A strange force prevents you from entering. You can hear some soft laments in the distance...",
+   "dst": "奇妙な力が立ち入りを阻んでいる。遠くから、かすかな嘆きの声が聞こえてくる……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#089": {
+   "src": "How is your quest coming along? I am still waiting for the items I asked of you.",
+   "dst": "お願いした物はまだ届いてないけど、任務は順調に進んでる？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
    "source": "captured"
   },
   "Brothers Return#000": {

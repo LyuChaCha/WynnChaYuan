@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "th_th",
-  "count": 25093,
-  "translated": 25091,
+  "count": 25112,
+  "translated": 25110,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -16,7 +16,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -62,7 +62,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
@@ -96,6 +96,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;ข้า. ,บอกแล้ว;. .,ว่า; :ให้, .,อยู่; .ห่างๆ';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;ข้า. ,บอกแล้ว;.",
    "role": "desc",
@@ -105,7 +115,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "ข้าเตือนเจ้าแล้ว...",
    "role": "desc",
@@ -115,7 +125,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "โอ๊ย แขนข้า.. มันกลับ...",
    "role": "desc",
@@ -125,7 +135,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "แขนข้าหาย.. ไปไหน.? ข้าต้องใช้แ... มันอยู่ที่ไหนสัก... ชั้นบน?",
    "role": "desc",
@@ -135,7 +145,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "เจ้าถูกเตือนแล้วว่าอย่าเข้ามาในที่ต้องสาปนี้",
    "role": "desc",
@@ -145,7 +155,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "เข้าใจแล้วหรือยัง?",
    "role": "desc",
@@ -155,7 +165,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "พวกเขาปลอดภัยกว่าเมื่ออยู่ที่นี่",
    "role": "desc",
@@ -165,17 +175,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
    "dst": ".กลับ;' ไปหา:, 'Alem;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "อู้.. โอ้... เหยื่ออีกราย... ยินดีต้อนรับ... ไม่ต้องแนะนำตัวให้เสียเวลา... ... ตอนนี้เจ้ามีเวลาเหลือพอดีแล้วล่ะ...",
    "role": "desc",
@@ -185,7 +195,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "ก็นะ... เจ้าเพิ่งตกลงไปในหลุมศพ... แต่มาทำให้สบายขึ้นสักหน่อยเถอะ... จะกัดตรงไหนก่อนดีล่ะ?!",
    "role": "desc",
@@ -194,6 +204,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "., อย่า;.  'เข้า:, . ใกล้;,  ,.; [{~}, {~}, -{~}] ':,",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:อยู่' .ห่างๆ;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "พลังวิญญาณอันแรงกล้าดึงคุณเข้าหาสุสาน ทำให้ออกจากบริเวณนี้ได้ด้วยการเดินเท่านั้น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "กาลครั้งหนึ่ง มีชายผู้หนึ่ง",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "ผู้ช่วยให้วิญญาณได้ไปสู่สุคติ",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "ทว่าเขาก็ยังคงเป็น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "ปุถุชนผู้ต้องตาย",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'ข้า, :บอก.; .เจ้า; 'แล้ว;. ,ให้อยู่' .ห่างๆ;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "ประตูนี้ดูเหมือนจะถูกล็อกอยู่ บางทีอาจใช้กุญแจได้...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "ในที่สุดคุณก็หายใจได้อีกครั้ง บางที Alem อาจอธิบายได้ว่าเกิดอะไรขึ้น...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "แรงดึงดูดทางวิญญาณที่ดึงเข้าหาสุสานหมดฤทธิ์ลง ทำให้เดินทางได้สะดวกขึ้น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   },
   "A Headless History#000": {
    "src": "These crates contain equipment made for exploring, but nothing suspicious.",
@@ -41787,6 +41907,16 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#020": {
+   "src": "Talk to the sorcerer Wedyf in {p} at [{~}, {~}, -{~}]",
+   "dst": "คุยกับพ่อมด Wedyf ที่ {p} ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#021": {
    "src": "Talk to the sorcerer Wedyf in {p}.",
    "dst": "คุยกับพ่อมด Wedyf ที่ {p}",
    "role": "desc",
@@ -41796,7 +41926,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#021": {
+  "Bob's Lost Soul#022": {
    "src": "Welcome traveler. Are you looking for something?",
    "dst": "ยินดีต้อนรับ นักเดินทาง กำลังหาอะไรอยู่หรือ?",
    "role": "desc",
@@ -41806,7 +41936,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#022": {
+  "Bob's Lost Soul#023": {
    "src": "Ooh, it has been a long time since I've released an undead...",
    "dst": "โอ้ นานแล้วที่ข้าไม่ได้ปลดปล่อยผีดิบ...",
    "role": "desc",
@@ -41816,7 +41946,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#023": {
+  "Bob's Lost Soul#024": {
    "src": "The spirit of your dead friend must still be somewhere in this world. This is why we are unable to get close to his body. Soul magic works in mysterious ways.",
    "dst": "วิญญาณเพื่อนที่ตายของเจ้าคงยังอยู่ที่ไหนสักแห่งในโลกนี้ เราจึงเข้าใกล้ร่างเขาไม่ได้ เวทวิญญาณนั้นลึกลับนัก",
    "role": "desc",
@@ -41826,7 +41956,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#024": {
+  "Bob's Lost Soul#025": {
    "src": "Don't worry, I can do it. I've heard a little bit of Bob's story before. What a tragedy. His own infallible protection used against him...",
    "dst": "ไม่ต้องห่วง ข้าทำได้ ข้าเคยได้ยินเรื่องของ Bob มาบ้าง ช่างน่าเศร้า เกราะคุ้มกันที่ไร้ช่องโหว่ของเขาเองถูกใช้เล่นงานเขา...",
    "role": "desc",
@@ -41836,7 +41966,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#025": {
+  "Bob's Lost Soul#026": {
    "src": "...Anyways, there's no need to lament on the past. Now, we need two items. The first is something from Bob himself. The other is the last thing that made his blood drop.",
    "dst": "...ช่างเถอะ ไม่ต้องคร่ำครวญถึงอดีต ตอนนี้เราต้องการของสองอย่าง อย่างแรกคือของของ Bob เอง อีกอย่างคือสิ่งสุดท้ายที่ทำให้เขาเลือดตก",
    "role": "desc",
@@ -41846,7 +41976,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#026": {
+  "Bob's Lost Soul#027": {
    "src": "Out past the other side of {p} there are two farm houses with an old cave inbetween then. An old florist used to live there, she has a rose that Bob had once cut himself on.",
    "dst": "เลยอีกฝั่งของ {p} ไป มีบ้านไร่สองหลังกับถ้ำเก่าอยู่ตรงกลาง คนขายดอกไม้แก่ๆ เคยอยู่ที่นั่น นางมีกุหลาบที่ Bob เคยโดนบาด",
    "role": "desc",
@@ -41856,7 +41986,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#027": {
+  "Bob's Lost Soul#028": {
    "src": "I will warn you, though; she was corrupted some time ago. It may not be that easy to take the rose, so do be prepared.",
    "dst": "แต่ข้าเตือนไว้ก่อน นางถูกทำให้แปดเปื้อนไปนานแล้ว การเอากุหลาบมาอาจไม่ง่าย เตรียมตัวให้ดี",
    "role": "desc",
@@ -41866,7 +41996,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#028": {
+  "Bob's Lost Soul#029": {
    "src": "Secondly... something of Bob's. I've heard rumors of a visage of him wandering around {p}, perhaps you can find something of use from it? Killing enemies in the {p} region may be worth your time, as well.",
    "dst": "อย่างที่สอง... ของของ Bob ข้าได้ยินข่าวลือว่ามีภาพของเขาเดินเตร่อยู่แถว {p} บางทีเจ้าอาจได้ของมีประโยชน์จากมัน? การฆ่าศัตรูในแถบ {p} ก็อาจคุ้มเวลาเช่นกัน",
    "role": "desc",
@@ -41876,7 +42006,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#029": {
+  "Bob's Lost Soul#030": {
    "src": "Bring me [{~} Rose] and [{~} Bob's Tear].",
    "dst": "เอา [{~} Rose] กับ [{~} Bob's Tear] มา",
    "role": "desc",
@@ -41886,7 +42016,17 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#030": {
+  "Bob's Lost Soul#031": {
+   "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the florist around [{~}, {~}, -{~}] to Wedyf",
+   "dst": "นำ [{~} Bob's Tear] จาก {p} และ [{~} Rose] จากคนขายดอกไม้แถว [{~}, {~}, -{~}] ไปให้ Wedyf",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#032": {
    "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the house in the {p} forest around [{~}, {~}, -{~}] to Wedyf",
    "dst": "นำ [{~} Bob's Tear] จาก {p} และ [{~} Rose] จากบ้านในป่า {p} แถว [{~}, {~}, -{~}] ไปให้ Wedyf",
    "role": "desc",
@@ -41896,7 +42036,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#031": {
+  "Bob's Lost Soul#033": {
    "src": "Great, you got everything.",
    "dst": "ดี เจ้าได้ครบแล้ว",
    "role": "desc",
@@ -41906,7 +42046,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#032": {
+  "Bob's Lost Soul#034": {
    "src": "Although... I might have forgot to tell you about something else too...",
    "dst": "แต่... ข้าอาจลืมบอกเรื่องอื่นไปด้วย...",
    "role": "desc",
@@ -41916,7 +42056,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#033": {
+  "Bob's Lost Soul#035": {
    "src": "We also need a part of the soul of your dead friend.",
    "dst": "เรายังต้องการเศษวิญญาณของเพื่อนที่ตายของเจ้า",
    "role": "desc",
@@ -41926,7 +42066,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#034": {
+  "Bob's Lost Soul#036": {
    "src": "This is something I unfortunately cannot do myself. There is a blacksmith close to {p} who does this kind of stuff.",
    "dst": "น่าเสียดายที่ข้าทำเองไม่ได้ มีช่างตีเหล็กใกล้ {p} ที่ทำงานแบบนี้",
    "role": "desc",
@@ -41936,7 +42076,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#035": {
+  "Bob's Lost Soul#037": {
    "src": "He can extract the soul from someone's weapon. Very useful in those situations. Go talk to him.",
    "dst": "เขาสกัดวิญญาณจากอาวุธของใครก็ได้ มีประโยชน์มากในกรณีแบบนี้ ไปคุยกับเขาสิ",
    "role": "desc",
@@ -41946,7 +42086,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#036": {
+  "Bob's Lost Soul#038": {
    "src": "Bring me the soul, and I'll be able to remove the spell preventing you from entering the tomb.",
    "dst": "เอาวิญญาณมาให้ข้า แล้วข้าจะถอนเวทที่กันไม่ให้เจ้าเข้าสุสานได้",
    "role": "desc",
@@ -41956,7 +42096,17 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#037": {
+  "Bob's Lost Soul#039": {
+   "src": "Talk to the blacksmith near [{~}, {~}, -{~}] about Bob's lost soul",
+   "dst": "คุยกับช่างตีเหล็กแถว [{~}, {~}, -{~}] เรื่องวิญญาณที่หายไปของ Bob",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#040": {
    "src": "Talk to the blacksmith in the small settlement southwest of {p} at [{~}, {~}, -{~}] about Bob's lost soul",
    "dst": "คุยกับช่างตีเหล็กในชุมชนเล็กๆ ทางตะวันตกเฉียงใต้ของ {p} ที่ [{~}, {~}, -{~}] เรื่องวิญญาณที่หายไปของ Bob",
    "role": "desc",
@@ -41966,7 +42116,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#038": {
+  "Bob's Lost Soul#041": {
    "src": "What can I do for ya?",
    "dst": "มีอะไรให้ช่วยล่ะ?",
    "role": "desc",
@@ -41976,7 +42126,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#039": {
+  "Bob's Lost Soul#042": {
    "src": "Oh yes! I can extract the soul from weapons!",
    "dst": "อ้อ ใช่! ฉันสกัดวิญญาณจากอาวุธได้!",
    "role": "desc",
@@ -41986,7 +42136,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#040": {
+  "Bob's Lost Soul#043": {
    "src": "Bring me the weapons of your friend, and I'll see if I can do something with it!",
    "dst": "เอาอาวุธของเพื่อนคุณมา แล้วจะดูว่าทำอะไรได้บ้าง!",
    "role": "desc",
@@ -41996,7 +42146,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#041": {
+  "Bob's Lost Soul#044": {
    "src": "Oh it's... those weapons. Well, if you know what you're doing...",
    "dst": "อ้อ มัน... อาวุธพวกนั้น ก็ ถ้าคุณรู้ว่ากำลังทำอะไร...",
    "role": "desc",
@@ -42006,7 +42156,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#042": {
+  "Bob's Lost Soul#045": {
    "src": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shears] will do the trick.",
    "dst": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] และ [{~} Depressing Shears] ก็พอ",
    "role": "desc",
@@ -42016,7 +42166,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#043": {
+  "Bob's Lost Soul#046": {
    "src": "Be careful with the weapons, you will only get [ONE] of each. If you lose one, you will have to ask around if anyone has a spare.",
    "dst": "ระวังอาวุธด้วย จะได้แค่อย่างละ [ONE] ถ้าทำหาย ต้องไปถามว่ามีใครมีสำรองไหม",
    "role": "desc",
@@ -42026,7 +42176,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#044": {
+  "Bob's Lost Soul#047": {
    "src": "Maybe someone will be selling one on the Trade Market in {p}, who knows.",
    "dst": "อาจมีคนขายอยู่ที่ตลาดใน {p} ก็ได้ ใครจะรู้",
    "role": "desc",
@@ -42036,7 +42186,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#045": {
+  "Bob's Lost Soul#048": {
    "src": "My apprentice over there has traveled around a lot, they might know where the items are, but I warn you, they are a little bit quirky.",
    "dst": "ศิษย์ฉันตรงนั้นเดินทางมาเยอะ อาจรู้ว่าของอยู่ไหน แต่เตือนไว้ก่อน แปลกๆ นิดหน่อยนะ",
    "role": "desc",
@@ -42046,7 +42196,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#046": {
+  "Bob's Lost Soul#049": {
    "src": "Weapons of the depressed kind? Oh, of course, of course, I know of the set! Around {p}, I hear they are kept.",
    "dst": "อาวุธหม่นหมองรึ? รู้สิ รู้สิ ชุดนั้นรู้ดี! แถว {p} ว่ากันว่าเก็บไว้ที่นี่",
    "role": "desc",
@@ -42056,7 +42206,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#047": {
+  "Bob's Lost Soul#050": {
    "src": "An army of Linx you must clear, in a cave you shall find this spear!",
    "dst": "กองทัพ Linx ต้องกวาดล้าง ในถ้ำมีหอกวางไว้ข้าง!",
    "role": "desc",
@@ -42066,7 +42216,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#048": {
+  "Bob's Lost Soul#051": {
    "src": "To a skilled archer you must go, best her in a lumberyard and you will have her bow!",
    "dst": "ไปหานักธนูฝีมือดี ชนะนางที่ลานไม้ ธนูเป็นของเจ้าทันที!",
    "role": "desc",
@@ -42076,7 +42226,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#049": {
+  "Bob's Lost Soul#052": {
    "src": "On an altar, effervescence leers, complete the sacrifice and you will gain your shears...",
    "dst": "บนแท่นบูชา ฟองฟู่แอบจ้องอยู่ ทำพิธีให้ครบ รับกรรไกรไปหนึ่งคู่...",
    "role": "desc",
@@ -42086,7 +42236,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#050": {
+  "Bob's Lost Soul#053": {
    "src": "In the forest, a house frozen in spikes thick, outsmart the contraption and be gifted a stick!",
    "dst": "ในป่า บ้านเยือกแข็งมีหนามหนา ชนะกลไกให้ได้ แล้วไม้จะตามมา!",
    "role": "desc",
@@ -42096,7 +42246,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#051": {
+  "Bob's Lost Soul#054": {
    "src": "But beware, beware! Danger lies ahead, and will try to halt you in your stead!",
    "dst": "แต่ระวัง ระวัง! ภัยรออยู่ข้างหน้า และจะคอยขัดขวางเจ้าทุกครา!",
    "role": "desc",
@@ -42106,7 +42256,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#052": {
+  "Bob's Lost Soul#055": {
    "src": "Bring [{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shear] to the Blacksmith.",
    "dst": "นำ [{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] และ [{~} Depressing Shear] ไปให้ช่างตีเหล็ก",
    "role": "desc",
@@ -42116,7 +42266,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#053": {
+  "Bob's Lost Soul#056": {
    "src": "Yo, what's up, bud?",
    "dst": "ว่าไง เพื่อน?",
    "role": "desc",
@@ -42126,7 +42276,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#054": {
+  "Bob's Lost Soul#057": {
    "src": "I've just been hangin' down here working on my teleportation device. The teleporters got partially frozen over, but I'm pretty damn sure they still work.",
    "dst": "ฉันมาสิงอยู่ข้างล่างนี่ ทำเครื่องเทเลพอร์ตอยู่ เครื่องเทเลพอร์ตโดนน้ำแข็งเกาะไปบางส่วน แต่มั่นใจโคตรๆ ว่ายังใช้ได้",
    "role": "desc",
@@ -42136,7 +42286,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#055": {
+  "Bob's Lost Soul#058": {
    "src": "Hey, if you want to test it out, be my guest! You can use the teleporter core next to me to start it.",
    "dst": "เฮ้ ถ้าอยากลองก็เชิญเลย! ใช้แกนเทเลพอร์ตข้างๆ ฉันเพื่อเริ่มได้",
    "role": "desc",
@@ -42146,7 +42296,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#056": {
+  "Bob's Lost Soul#059": {
    "src": "Right click with it while on the center of the iced over teleporter chamber, and it will teleport you in a direction over to the next chamber.",
    "dst": "คลิกขวาด้วยมันตอนยืนอยู่กลางห้องเทเลพอร์ตที่เป็นน้ำแข็ง แล้วมันจะส่งคุณไปตามทิศหนึ่งยังห้องถัดไป",
    "role": "desc",
@@ -42156,7 +42306,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#057": {
+  "Bob's Lost Soul#060": {
    "src": "It will then teleport you again in a direction {~} degrees clockwise, and it will keep doin' that forever.",
    "dst": "แล้วมันจะส่งคุณไปอีกครั้งในทิศที่หมุนตามเข็มนาฬิกา {~} องศา และจะทำแบบนั้นไปเรื่อยๆ ไม่มีวันหยุด",
    "role": "desc",
@@ -42166,7 +42316,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#058": {
+  "Bob's Lost Soul#061": {
    "src": "Some of the ice walls have holes in them, and I believe if you use the teleporter core correctly you will be able to make it to the other side where the gold platform is.",
    "dst": "กำแพงน้ำแข็งบางอันมีรู และฉันเชื่อว่าถ้าใช้แกนเทเลพอร์ตถูกวิธี คุณจะไปถึงอีกฝั่งที่มีแท่นทองได้",
    "role": "desc",
@@ -42176,7 +42326,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#059": {
+  "Bob's Lost Soul#062": {
    "src": "The core is unstable, though, and it will break if you run too far away. Keep that in mind, yeah?",
    "dst": "แต่แกนมันไม่เสถียรนะ ถ้าวิ่งไปไกลเกินจะพัง จำไว้ล่ะ โอเค?",
    "role": "desc",
@@ -42186,7 +42336,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#060": {
+  "Bob's Lost Soul#063": {
    "src": "Oh, and I left an old wand of mine down at the gold platform. The thing was very depressing, though, so it ain't too much of an issue. But hey, if you can get to it, it's all yours, bud, free of cost!",
    "dst": "อ้อ แล้วฉันทิ้งคทาเก่าไว้ที่แท่นทองด้วย มันหดหู่สุดๆ เลยไม่ใช่เรื่องใหญ่ แต่เฮ้ ถ้าไปถึงก็เอาไปเลย เพื่อน ฟรี!",
    "role": "desc",
@@ -42196,7 +42346,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#061": {
+  "Bob's Lost Soul#064": {
    "src": "... Hi again. I see you got the weapons.",
    "dst": "... สวัสดีอีกครั้ง ได้อาวุธมาแล้วสินะ",
    "role": "desc",
@@ -42206,7 +42356,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#062": {
+  "Bob's Lost Soul#065": {
    "src": "These weapons emanate so much sadness... I'm sure you heard about Bob's story...",
    "dst": "อาวุธพวกนี้แผ่ความเศร้าออกมามากเหลือเกิน... คุณคงเคยได้ยินเรื่องของ Bob...",
    "role": "desc",
@@ -42216,7 +42366,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#063": {
+  "Bob's Lost Soul#066": {
    "src": "Here is the soul. It's a little bit crushed, but it can do the trick.",
    "dst": "นี่วิญญาณ บุบไปหน่อย แต่ใช้ได้",
    "role": "desc",
@@ -42226,7 +42376,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#064": {
+  "Bob's Lost Soul#067": {
    "src": "Good luck on your quest. Bob was a great hero, anything to help him is good in my book.",
    "dst": "ขอให้โชคดีกับเควส Bob เป็นวีรบุรุษผู้ยิ่งใหญ่ อะไรที่ช่วยเขาได้ก็ดีทั้งนั้น",
    "role": "desc",
@@ -42236,7 +42386,17 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#065": {
+  "Bob's Lost Soul#068": {
+   "src": "Return to Wedyf at [{~}, {~}, -{~}] with [{~} Bob's Crushed Soul] to break the spell",
+   "dst": "กลับไปหา Wedyf ที่ [{~}, {~}, -{~}] พร้อม [{~} Bob's Crushed Soul] เพื่อสลายคาถา",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#069": {
    "src": "Bring back [{~} Bob's Crushed Soul] to Wedyf.",
    "dst": "นำ [{~} Bob's Crushed Soul] กลับไปให้ Wedyf",
    "role": "desc",
@@ -42246,7 +42406,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#066": {
+  "Bob's Lost Soul#070": {
    "src": "I'm glad to see you again.",
    "dst": "ดีใจที่ได้เจอเจ้าอีก",
    "role": "desc",
@@ -42256,7 +42416,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#067": {
+  "Bob's Lost Soul#071": {
    "src": "I only need a part of the soul, you can keep the rest.",
    "dst": "ข้าต้องการแค่ส่วนหนึ่งของวิญญาณ ที่เหลือเจ้าเก็บไว้ได้",
    "role": "desc",
@@ -42266,7 +42426,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#068": {
+  "Bob's Lost Soul#072": {
    "src": "Give me a minute, I need to concentrate...",
    "dst": "ขอเวลาสักครู่ ข้าต้องตั้งสมาธิ...",
    "role": "desc",
@@ -42276,7 +42436,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#069": {
+  "Bob's Lost Soul#073": {
    "src": "... . .. .",
    "dst": "... . .. .",
    "role": "desc",
@@ -42286,7 +42446,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#070": {
+  "Bob's Lost Soul#074": {
    "src": "..... .. ..... . . . . ...",
    "dst": "..... .. ..... . . . . ...",
    "role": "desc",
@@ -42296,7 +42456,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#071": {
+  "Bob's Lost Soul#075": {
    "src": "It is done. You should be able to enter the tomb now. Be careful.",
    "dst": "เสร็จแล้ว ตอนนี้เจ้าน่าจะเข้าสุสานได้ ระวังตัวด้วย",
    "role": "desc",
@@ -42306,7 +42466,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#072": {
+  "Bob's Lost Soul#076": {
    "src": "Find Bob's corpse in his tomb.",
    "dst": "หาศพของ Bob ในสุสานของเขา",
    "role": "desc",
@@ -42316,7 +42476,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#073": {
+  "Bob's Lost Soul#077": {
+   "src": "Report back what you've seen to Tarod at [-{~}, {~}, -{~}]",
+   "dst": "กลับไปรายงานสิ่งที่เห็นให้ Tarod ที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#078": {
    "src": "Report back what you've seen to Tarod",
    "dst": "กลับไปรายงานสิ่งที่เห็นให้ Tarod",
    "role": "desc",
@@ -42326,7 +42496,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#074": {
+  "Bob's Lost Soul#079": {
    "src": "You're back... Has he... has he finally been put to rest?",
    "dst": "คุณกลับมา... เขา... เขาได้พักผ่อนแล้วใช่ไหม?",
    "role": "desc",
@@ -42336,7 +42506,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#075": {
+  "Bob's Lost Soul#080": {
    "src": "It's... hard to hear, knowing that my old friend is really gone, this time, but... I'm happy he won't have to suffer on this war-torn world for another second.",
    "dst": "มัน... ฟังแล้วทำใจยาก ที่รู้ว่าเพื่อนเก่าจากไปจริงๆ คราวนี้ แต่... ผมดีใจที่เขาไม่ต้องทนทุกข์ในโลกที่สงครามย่ำยีนี้อีกแม้แต่วินาทีเดียว",
    "role": "desc",
@@ -42346,7 +42516,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#076": {
+  "Bob's Lost Soul#081": {
    "src": "...I want you to have something. This is his old battle chesplate; he gave it to me a few days before he vanished. I think if he were still here, he'd want you to have this. Please, take good care of it for me...",
    "dst": "...ผมอยากให้คุณรับอะไรบางอย่าง นี่คือเกราะอกสำหรับรบตัวเก่าของเขา เขาให้ผมไว้ไม่กี่วันก่อนหายตัวไป ถ้าเขายังอยู่ เขาคงอยากให้คุณรับไว้ ได้โปรดดูแลมันให้ดีด้วย...",
    "role": "desc",
@@ -42356,27 +42526,27 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#077": {
+  "Bob's Lost Soul#082": {
    "src": "Out past the other side of {p}, near {p}, there are some arches in the mountains. An old florist lives in a house close by. She has a rose that Bob had once cut himself on.",
    "dst": "เลยอีกฝั่งของ {p} ไป ใกล้ {p} มีซุ้มโค้งอยู่ในภูเขา คนขายดอกไม้แก่ๆ อาศัยในบ้านใกล้ๆ นางมีกุหลาบที่ Bob เคยโดนบาด",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "Wedyf",
    "source": "captured"
   },
-  "Bob's Lost Soul#078": {
+  "Bob's Lost Soul#083": {
    "src": "Anyway, my apprentice over there has traveled around a lot, they might know where you can find the items for yourself, but I warn you, they are a little bit quirky.",
    "dst": "ยังไงก็ตาม ศิษย์ฉันตรงนั้นเดินทางมาเยอะ อาจรู้ว่าคุณจะไปหาของพวกนั้นเองได้ที่ไหน แต่เตือนไว้ก่อน แปลกๆ นิดหน่อยนะ",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "The Blacksmith",
    "source": "captured"
   },
-  "Bob's Lost Soul#079": {
+  "Bob's Lost Soul#084": {
    "src": "Hi! My name is Batelu, I've been studying those strange symbols on the walls for quite a while now.",
    "dst": "สวัสดี! ฉันชื่อ Batelu ฉันศึกษาสัญลักษณ์แปลกๆ บนผนังพวกนั้นมานานแล้ว",
    "role": "desc",
@@ -42386,7 +42556,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#080": {
+  "Bob's Lost Soul#085": {
    "src": "I've learned a lot about Bob. Unfortunately, I do not think I am the person you are looking for.",
    "dst": "ฉันได้เรียนรู้เรื่อง Bob มามาก แต่น่าเสียดาย ฉันไม่คิดว่าเป็นคนที่คุณตามหา",
    "role": "desc",
@@ -42396,7 +42566,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#081": {
+  "Bob's Lost Soul#086": {
    "src": "If you are looking for Bob's corpse, it's under the stairs in the icy chamber. Talk to me when you are level {~}, I've got some work for you.",
    "dst": "ถ้าคุณตามหาศพ Bob มันอยู่ใต้บันไดในห้องเยือกแข็ง มาคุยกับฉันตอนเลเวล {~} ฉันมีงานให้ทำ",
    "role": "desc",
@@ -42406,7 +42576,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#082": {
+  "Bob's Lost Soul#087": {
    "src": "Thank you for your help. I'm sure Bob thanks you too... wherever he is.",
    "dst": "ขอบคุณที่ช่วย Bob ก็คงขอบคุณคุณเช่นกัน... ไม่ว่าเขาจะอยู่ที่ไหน",
    "role": "desc",
@@ -42414,6 +42584,26 @@
    "quest": "Bob's Lost Soul",
    "stage": "",
    "speaker": "Tarod",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#088": {
+   "src": "A strange force prevents you from entering. You can hear some soft laments in the distance...",
+   "dst": "พลังประหลาดขัดขวางไม่ให้คุณเข้าไป คุณได้ยินเสียงคร่ำครวญแผ่วเบาแว่วมาแต่ไกล...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#089": {
+   "src": "How is your quest coming along? I am still waiting for the items I asked of you.",
+   "dst": "เควสของเจ้าเป็นอย่างไรบ้าง? ข้ายังรอของที่ขอเจ้าไว้อยู่นะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
    "source": "captured"
   },
   "Brothers Return#000": {

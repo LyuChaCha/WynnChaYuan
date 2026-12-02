@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "A Grave Mistake",
-  "count": 18,
-  "translated": 18,
+  "count": 30,
+  "translated": 30,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -59,7 +59,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
@@ -93,6 +93,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;我. ,說過了;. .,叫你; :離, .,遠; .一點';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;我. ,說過了;.",
    "role": "desc",
@@ -102,7 +112,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "我警告過你了……",
    "role": "desc",
@@ -112,7 +122,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "噢，我的手……又開……",
    "role": "desc",
@@ -122,7 +132,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "我……手臂在哪？我需要我的……我記得放……樓上？",
    "role": "desc",
@@ -132,7 +142,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "早就警告過你，別踏進這片被遺棄的地方。",
    "role": "desc",
@@ -142,7 +152,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "現在你明白了嗎？",
    "role": "desc",
@@ -152,7 +162,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "他們待在這裡比較安全。",
    "role": "desc",
@@ -162,17 +172,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
    "dst": ".回;'去:.找, 'Alem;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "喔……噢……又一個犧牲者……歡迎……用不著急著自我介紹了……你現在多的是時間……",
    "role": "desc",
@@ -182,7 +192,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "畢竟……你才剛掉進一座墳墓……不過，我們可以舒服一點……先從哪裡咬起好呢？！",
    "role": "desc",
@@ -191,6 +201,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "., 不要;.  '靠:, . 近;,  ,.; [{~}, {~}, -{~}] ':,",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:離' .遠點;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "一股強大的靈力將你拉向墓園，除了步行之外，你無法以任何方式離開這一帶。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "從前，有一個人，",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "他幫助亡魂安息，",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "然而他終究",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "難逃一死。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'我, :說過了.; .叫你; '離;. ,遠' .一點;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "這扇門似乎上了鎖。也許能用鑰匙打開……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "你終於能再喘口氣了。也許 Alem 能解釋發生了什麼事……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "墓園的靈力牽引失去了效力，移動變得輕鬆多了。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

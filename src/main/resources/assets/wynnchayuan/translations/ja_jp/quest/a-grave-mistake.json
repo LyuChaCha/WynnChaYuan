@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "A Grave Mistake",
-  "count": 18,
-  "translated": 18,
+  "count": 30,
+  "translated": 30,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -59,12 +59,12 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
    "src": "You might want to leave.",
-   "dst": "立ち去ったほうがいい。",
+   "dst": "{c2}立ち去る{/}べきだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -74,7 +74,7 @@
   },
   "A Grave Mistake#006": {
    "src": "There is nothing in this graveyard.",
-   "dst": "この墓地には何もない。",
+   "dst": "{c2}この{/}墓地には何もない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -84,7 +84,7 @@
   },
   "A Grave Mistake#007": {
    "src": "This place is private.",
-   "dst": "ここは私有地だ。",
+   "dst": "{c2}ここは{/}私有地だ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Grave Mistake",
@@ -93,6 +93,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;立ち. ,去れ;. .,と; :言っ, .,た; .だろ';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;言っ. ,た;.",
    "role": "desc",
@@ -102,7 +112,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "警告はしたぞ…",
    "role": "desc",
@@ -112,7 +122,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "ああ、腕が… また外れ…",
    "role": "desc",
@@ -122,7 +132,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "俺の腕… どこ…？ 腕がいる… どこかに置い… 上の階…？",
    "role": "desc",
@@ -132,7 +142,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "この見捨てられた地に入るなと警告したはずだ。",
    "role": "desc",
@@ -142,7 +152,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "これで分かったか？",
    "role": "desc",
@@ -152,7 +162,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "彼らはここにいるほうが安全なのだ。",
    "role": "desc",
@@ -162,17 +172,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
-   "dst": ".Alem;' に:, '戻れ;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
+   "dst": ".Alem;' のところに:, ' 戻れ;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "おお… ああ… また獲物か… ようこそ… 名乗りを急ぐ必要はない… … これからは時間がたっぷりあるのだからな…",
    "role": "desc",
@@ -182,7 +192,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "なにしろ… お前は墓穴に落ちたのだから… だが、少しは寛いでもらおう… さて、どこからかじろうか？！",
    "role": "desc",
@@ -191,6 +201,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "{c3}[{~}, {~}, -{~}]{c2} ., に;.  '近づ:, . くな;,  ,.;  ':,{/}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:立ち' .去れ;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "強い霊的な力が墓地へと引き寄せ、その場所から徒歩以外の方法で立ち去ることは不可能になっている。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "昔、ある男がいた。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "霊の成仏を助けた人。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "しかし、彼はそれでもなお",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "死すべき者だった。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'立ち, :去れ.; .と; '言っ;. ,た' .だろ;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "このドアは鍵がかかっているようだ。もしかすると、鍵を使えば開くかもしれない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "ようやく一息つける。Alem なら、何が起きたのか説明してくれるかもしれない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "墓地へと向かう霊的な引力が弱まり、移動が楽になる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }
