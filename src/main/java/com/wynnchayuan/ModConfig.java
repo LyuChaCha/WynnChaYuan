@@ -80,6 +80,8 @@ public final class ModConfig {
 
     boolean abilityNamesOriginal = true;
 
+    boolean statsOriginal = false;
+
     ShotMode shotMode = ShotMode.KEY;
 
     public enum ShotMode { KEY, OFF }
@@ -533,6 +535,16 @@ public final class ModConfig {
         abilityNamesOriginal = !abilityNamesOriginal;
         save();
         return abilityNamesOriginal;
+    }
+
+    public boolean statsOriginal() {
+        return statsOriginal;
+    }
+
+    public boolean toggleStatsOriginal() {
+        statsOriginal = !statsOriginal;
+        save();
+        return statsOriginal;
     }
 
     public boolean chatCopy() {

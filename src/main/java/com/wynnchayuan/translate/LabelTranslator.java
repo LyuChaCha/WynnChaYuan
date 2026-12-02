@@ -3,6 +3,7 @@ package com.wynnchayuan.translate;
 import com.wynnchayuan.capture.Broadcasts;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.render.KeptStats;
 import com.wynntils.core.text.PartStyle;
 import com.wynntils.core.text.StyledText;
 import com.wynntils.core.text.StyledTextPart;
@@ -26,6 +27,10 @@ final class LabelTranslator {
     private LabelTranslator() {}
 
     static Component translateFloating(StyledText label, TranslationStore store) {
+        return KeptStats.inLabel(label, floating(label, store), store);
+    }
+
+    private static Component floating(StyledText label, TranslationStore store) {
         LineParts parts = LineParts.of(label);
         String scoped = store.labelLookup(parts.template());
         if (scoped != null && !scoped.isBlank()) {
@@ -76,6 +81,10 @@ final class LabelTranslator {
     }
 
     static Component translateLabel(StyledText label, TranslationStore store) {
+        return KeptStats.inLabel(label, label(label, store), store);
+    }
+
+    private static Component label(StyledText label, TranslationStore store) {
         LineParts parts = LineParts.of(label);
         if (parts.template().isBlank() || !GlyphSplitter.hasLetter(parts.template())) {
             return null;
