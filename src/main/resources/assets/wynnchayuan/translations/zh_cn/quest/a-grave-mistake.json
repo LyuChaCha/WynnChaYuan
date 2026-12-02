@@ -1,7 +1,7 @@
 {
  "_meta": {
   "quest": "A Grave Mistake",
-  "count": 18,
+  "count": 30,
   "translated": 18,
   "note": "一个任务一个文件。改完跑 tools/quest-bundle.py。"
  },
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -59,7 +59,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
@@ -93,6 +93,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": "",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;我. ,说过;.",
    "role": "desc",
@@ -102,7 +112,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "我警告过你了……",
    "role": "desc",
@@ -112,7 +122,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "噢，我的手臂.. 它回……",
    "role": "desc",
@@ -122,7 +132,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "我的手臂.. 去哪.了？我需要我的手…… 我放在某个地…… 楼上？",
    "role": "desc",
@@ -132,7 +142,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "早就警告过你，不要进入这个被遗弃的地方。",
    "role": "desc",
@@ -142,7 +152,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "现在你明白了吗？",
    "role": "desc",
@@ -152,7 +162,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "他们在这里更安全。",
    "role": "desc",
@@ -162,17 +172,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
    "dst": ".回去;' 找:, 'Alem;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "噢.. 噢…… 又一个受害者…… 欢迎…… 不必急着自我介绍…… …… 你现在的时间刚刚好……",
    "role": "desc",
@@ -182,7 +192,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "毕竟…… 你刚掉进了坟墓…… 不过，让我们弄得舒服点…… 我先咬哪里好呢？！",
    "role": "desc",
@@ -191,6 +201,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

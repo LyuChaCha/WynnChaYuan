@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "A Grave Mistake",
-  "count": 18,
-  "translated": 18,
+  "count": 30,
+  "translated": 30,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -59,7 +59,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
@@ -93,6 +93,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;ข้า. ,บอกแล้ว;. .,ว่า; :ให้, .,อยู่; .ห่างๆ';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;ข้า. ,บอกแล้ว;.",
    "role": "desc",
@@ -102,7 +112,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "ข้าเตือนเจ้าแล้ว...",
    "role": "desc",
@@ -112,7 +122,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "โอ๊ย แขนข้า.. มันกลับ...",
    "role": "desc",
@@ -122,7 +132,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "แขนข้าหาย.. ไปไหน.? ข้าต้องใช้แ... มันอยู่ที่ไหนสัก... ชั้นบน?",
    "role": "desc",
@@ -132,7 +142,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "เจ้าถูกเตือนแล้วว่าอย่าเข้ามาในที่ต้องสาปนี้",
    "role": "desc",
@@ -142,7 +152,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "เข้าใจแล้วหรือยัง?",
    "role": "desc",
@@ -152,7 +162,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "พวกเขาปลอดภัยกว่าเมื่ออยู่ที่นี่",
    "role": "desc",
@@ -162,17 +172,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
    "dst": ".กลับ;' ไปหา:, 'Alem;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "อู้.. โอ้... เหยื่ออีกราย... ยินดีต้อนรับ... ไม่ต้องแนะนำตัวให้เสียเวลา... ... ตอนนี้เจ้ามีเวลาเหลือพอดีแล้วล่ะ...",
    "role": "desc",
@@ -182,7 +192,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "ก็นะ... เจ้าเพิ่งตกลงไปในหลุมศพ... แต่มาทำให้สบายขึ้นสักหน่อยเถอะ... จะกัดตรงไหนก่อนดีล่ะ?!",
    "role": "desc",
@@ -191,6 +201,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "., อย่า;.  'เข้า:, . ใกล้;,  ,.; [{~}, {~}, -{~}] ':,",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:อยู่' .ห่างๆ;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "พลังวิญญาณอันแรงกล้าดึงคุณเข้าหาสุสาน ทำให้ออกจากบริเวณนี้ได้ด้วยการเดินเท่านั้น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "กาลครั้งหนึ่ง มีชายผู้หนึ่ง",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "ผู้ช่วยให้วิญญาณได้ไปสู่สุคติ",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "ทว่าเขาก็ยังคงเป็น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "ปุถุชนผู้ต้องตาย",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'ข้า, :บอก.; .เจ้า; 'แล้ว;. ,ให้อยู่' .ห่างๆ;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "ประตูนี้ดูเหมือนจะถูกล็อกอยู่ บางทีอาจใช้กุญแจได้...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "ในที่สุดคุณก็หายใจได้อีกครั้ง บางที Alem อาจอธิบายได้ว่าเกิดอะไรขึ้น...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "แรงดึงดูดทางวิญญาณที่ดึงเข้าหาสุสานหมดฤทธิ์ลง ทำให้เดินทางได้สะดวกขึ้น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

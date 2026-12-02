@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ru_ru",
-  "count": 25093,
-  "translated": 25091,
+  "count": 25112,
+  "translated": 25110,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -16,7 +16,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured",
    "similar": {
     "text": "I have nothing more to say.",
@@ -62,7 +62,7 @@
    "kind": "dialogue",
    "quest": "A Grave Mistake",
    "stage": "",
-   "speaker": "",
+   "speaker": "Alem",
    "source": "captured"
   },
   "A Grave Mistake#005": {
@@ -96,6 +96,16 @@
    "source": "wiki"
   },
   "A Grave Mistake#008": {
+   "src": ".;I. ,told;. .,you; :to, .,stay; .away';",
+   "dst": ".;Я. ,говорил;. .,тебе; :не, .,подходить; .сюда';",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#009": {
    "src": ".;I. ,told;.",
    "dst": ".;Я. ,говорил;.",
    "role": "desc",
@@ -105,7 +115,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "A Grave Mistake#009": {
+  "A Grave Mistake#010": {
    "src": "I have warned you...",
    "dst": "Я тебя предупреждал...",
    "role": "desc",
@@ -115,7 +125,7 @@
    "speaker": "Alem",
    "source": "wiki"
   },
-  "A Grave Mistake#010": {
+  "A Grave Mistake#011": {
    "src": "Oh, my arm.. It's ba...",
    "dst": "Ох, рука.. Опять от...",
    "role": "desc",
@@ -125,7 +135,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#011": {
+  "A Grave Mistake#012": {
    "src": "Where di.. my arm.? I need my a... I had it somewh... upstairs?",
    "dst": "Где мо.. рука.? Мне нужна ру... Я её где-то... наверху?",
    "role": "desc",
@@ -135,7 +145,7 @@
    "speaker": "XXXXXXX",
    "source": "wiki"
   },
-  "A Grave Mistake#012": {
+  "A Grave Mistake#013": {
    "src": "You were warned not to enter this forsaken place.",
    "dst": "Тебя предупреждали не входить в это проклятое место.",
    "role": "desc",
@@ -145,7 +155,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "A Grave Mistake#013": {
+  "A Grave Mistake#014": {
    "src": "Do you understand now?",
    "dst": "Теперь понимаешь?",
    "role": "desc",
@@ -155,7 +165,7 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#014": {
+  "A Grave Mistake#015": {
    "src": "They are safer here.",
    "dst": "Здесь им безопаснее.",
    "role": "desc",
@@ -165,17 +175,17 @@
    "speaker": "Mael",
    "source": "wiki"
   },
-  "A Grave Mistake#015": {
-   "src": ".Return;' to:, 'Alem;,",
+  "A Grave Mistake#016": {
+   "src": ".Return;' to:, ' Alem;,",
    "dst": ".Вернись;' к:, 'Alem;,",
    "role": "desc",
    "kind": "objective",
    "quest": "A Grave Mistake",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "A Grave Mistake#016": {
+  "A Grave Mistake#017": {
    "src": "Ooh.. oh... another victim... Welcome... there is no need for a quick introduction... ... you will have just time enough now...",
    "dst": "Ох.. ох... ещё одна жертва... Добро пожаловать... представляться не нужно... ... времени тебе как раз хватит...",
    "role": "desc",
@@ -185,7 +195,7 @@
    "speaker": "Skull",
    "source": "wiki"
   },
-  "A Grave Mistake#017": {
+  "A Grave Mistake#018": {
    "src": "After all... you just fell into a grave... but, let us make it a little comfortable... where shall I bite first?!",
    "dst": "В конце концов... тебя угораздило упасть в могилу... но устроимся поудобнее... откуда бы начать кусать?!",
    "role": "desc",
@@ -194,6 +204,116 @@
    "stage": "Stage 3",
    "speaker": "Skull",
    "source": "wiki"
+  },
+  "A Grave Mistake#019": {
+   "src": "., STAY;.  'AWAY:, . FROM;,  ,.; [{~}, {~}, -{~}] ':,",
+   "dst": "., ДЕРЖИСЬ;.  'ПОДАЛЬШЕ:, . ОТ;,  ,.; [{~}, {~}, -{~}] ':,",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#020": {
+   "src": "{#} ,:Stay' .away;:",
+   "dst": "{#} ,:Держись' .подальше;:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#021": {
+   "src": "A strong spiritual force pulls you towards the graveyard, making it impossible to leave the area any other way than walking.",
+   "dst": "Мощная духовная сила тянет тебя к кладбищу, и покинуть это место можно только пешком.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#022": {
+   "src": "Once, there was a man,",
+   "dst": "Жил-был человек,",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#023": {
+   "src": "who helped the spirits pass on,",
+   "dst": "что помогал духам уйти в иной мир,",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#024": {
+   "src": "however he was still",
+   "dst": "но всё же он был",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#025": {
+   "src": "mortal.",
+   "dst": "смертен.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#026": {
+   "src": "'I, :told.; .you; 'to;. ,stay' .away;",
+   "dst": "'Я, :говорил.; .тебе; 'не;. ,подходить' .сюда;",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#027": {
+   "src": "This door appears to be locked. Perhaps a key could be used...",
+   "dst": "Похоже, эта дверь заперта. Может, подойдёт ключ...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#028": {
+   "src": "You can finally take a breath again. Maybe Alem can explain what happened...",
+   "dst": "Наконец можно перевести дух. Может, Alem объяснит, что случилось...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Grave Mistake#029": {
+   "src": "The spiritual pull towards the graveyard loses its effect, making travelling easier.",
+   "dst": "Духовное притяжение кладбища ослабевает, и передвигаться становится легче.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Grave Mistake",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   },
   "A Headless History#000": {
    "src": "These crates contain equipment made for exploring, but nothing suspicious.",
@@ -41787,6 +41907,16 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#020": {
+   "src": "Talk to the sorcerer Wedyf in {p} at [{~}, {~}, -{~}]",
+   "dst": "Поговори с колдуном Wedyf в {p}, в [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#021": {
    "src": "Talk to the sorcerer Wedyf in {p}.",
    "dst": "Поговори с колдуном Wedyf в {p}.",
    "role": "desc",
@@ -41796,7 +41926,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#021": {
+  "Bob's Lost Soul#022": {
    "src": "Welcome traveler. Are you looking for something?",
    "dst": "Добро пожаловать, путник. Вы что-то ищете?",
    "role": "desc",
@@ -41806,7 +41936,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#022": {
+  "Bob's Lost Soul#023": {
    "src": "Ooh, it has been a long time since I've released an undead...",
    "dst": "О-о, давненько я не освобождал нежить...",
    "role": "desc",
@@ -41816,7 +41946,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#023": {
+  "Bob's Lost Soul#024": {
    "src": "The spirit of your dead friend must still be somewhere in this world. This is why we are unable to get close to his body. Soul magic works in mysterious ways.",
    "dst": "Дух вашего умершего друга всё ещё где-то в этом мире. Потому мы и не можем подойти к его телу. Магия душ непостижима.",
    "role": "desc",
@@ -41826,7 +41956,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#024": {
+  "Bob's Lost Soul#025": {
    "src": "Don't worry, I can do it. I've heard a little bit of Bob's story before. What a tragedy. His own infallible protection used against him...",
    "dst": "Не волнуйтесь, я справлюсь. Я кое-что слышал о судьбе Bob. Какая трагедия. Его же безупречная защита обернулась против него...",
    "role": "desc",
@@ -41836,7 +41966,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#025": {
+  "Bob's Lost Soul#026": {
    "src": "...Anyways, there's no need to lament on the past. Now, we need two items. The first is something from Bob himself. The other is the last thing that made his blood drop.",
    "dst": "...Впрочем, незачем горевать о прошлом. Нужны два предмета. Первый - вещь самого Bob. Второй - то, что последним пролило его кровь.",
    "role": "desc",
@@ -41846,7 +41976,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#026": {
+  "Bob's Lost Soul#027": {
    "src": "Out past the other side of {p} there are two farm houses with an old cave inbetween then. An old florist used to live there, she has a rose that Bob had once cut himself on.",
    "dst": "За дальним краем {p} стоят две фермы, а между ними старая пещера. Там жила цветочница; у неё роза, о которую Bob однажды порезался.",
    "role": "desc",
@@ -41856,7 +41986,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#027": {
+  "Bob's Lost Soul#028": {
    "src": "I will warn you, though; she was corrupted some time ago. It may not be that easy to take the rose, so do be prepared.",
    "dst": "Но предупреждаю: её давно поразила Скверна. Забрать розу будет непросто, так что подготовьтесь.",
    "role": "desc",
@@ -41866,7 +41996,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#028": {
+  "Bob's Lost Soul#029": {
    "src": "Secondly... something of Bob's. I've heard rumors of a visage of him wandering around {p}, perhaps you can find something of use from it? Killing enemies in the {p} region may be worth your time, as well.",
    "dst": "Второе... вещь Bob. Говорят, у {p} бродит его призрачный облик, может, с него что-то добудете? Стоит и поохотиться на врагов в районе {p}.",
    "role": "desc",
@@ -41876,7 +42006,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#029": {
+  "Bob's Lost Soul#030": {
    "src": "Bring me [{~} Rose] and [{~} Bob's Tear].",
    "dst": "Принесите мне [{~} Роза] и [{~} Слеза Bob].",
    "role": "desc",
@@ -41886,7 +42016,17 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#030": {
+  "Bob's Lost Soul#031": {
+   "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the florist around [{~}, {~}, -{~}] to Wedyf",
+   "dst": "Принеси Wedyf [{~} Слеза Bob] из {p} и [{~} Роза] от цветочницы у [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#032": {
    "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the house in the {p} forest around [{~}, {~}, -{~}] to Wedyf",
    "dst": "Принеси Wedyf [{~} Слеза Bob] из {p} и [{~} Роза] из дома в лесу {p} у [{~}, {~}, -{~}]",
    "role": "desc",
@@ -41896,7 +42036,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#031": {
+  "Bob's Lost Soul#033": {
    "src": "Great, you got everything.",
    "dst": "Отлично, всё на месте.",
    "role": "desc",
@@ -41906,7 +42046,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#032": {
+  "Bob's Lost Soul#034": {
    "src": "Although... I might have forgot to tell you about something else too...",
    "dst": "Хотя... кажется, я забыл сказать ещё кое о чём...",
    "role": "desc",
@@ -41916,7 +42056,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#033": {
+  "Bob's Lost Soul#035": {
    "src": "We also need a part of the soul of your dead friend.",
    "dst": "Нам нужна и частица души вашего умершего друга.",
    "role": "desc",
@@ -41926,7 +42066,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#034": {
+  "Bob's Lost Soul#036": {
    "src": "This is something I unfortunately cannot do myself. There is a blacksmith close to {p} who does this kind of stuff.",
    "dst": "Увы, этого я сам не умею. Недалеко от {p} есть кузнец, который занимается такими делами.",
    "role": "desc",
@@ -41936,7 +42076,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#035": {
+  "Bob's Lost Soul#037": {
    "src": "He can extract the soul from someone's weapon. Very useful in those situations. Go talk to him.",
    "dst": "Он умеет извлекать души из оружия. В таких случаях очень полезно. Поговорите с ним.",
    "role": "desc",
@@ -41946,7 +42086,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#036": {
+  "Bob's Lost Soul#038": {
    "src": "Bring me the soul, and I'll be able to remove the spell preventing you from entering the tomb.",
    "dst": "Принесите мне душу, и я сниму заклятие, что не пускает вас в гробницу.",
    "role": "desc",
@@ -41956,7 +42096,17 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#037": {
+  "Bob's Lost Soul#039": {
+   "src": "Talk to the blacksmith near [{~}, {~}, -{~}] about Bob's lost soul",
+   "dst": "Поговори с кузнецом у [{~}, {~}, -{~}] о потерянной душе Bob",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#040": {
    "src": "Talk to the blacksmith in the small settlement southwest of {p} at [{~}, {~}, -{~}] about Bob's lost soul",
    "dst": "Поговори с кузнецом о потерянной душе Bob в поселении к юго-западу от {p}, в [{~}, {~}, -{~}]",
    "role": "desc",
@@ -41966,7 +42116,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#038": {
+  "Bob's Lost Soul#041": {
    "src": "What can I do for ya?",
    "dst": "Чем могу помочь?",
    "role": "desc",
@@ -41976,7 +42126,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#039": {
+  "Bob's Lost Soul#042": {
    "src": "Oh yes! I can extract the soul from weapons!",
    "dst": "О да! Я умею извлекать души из оружия!",
    "role": "desc",
@@ -41986,7 +42136,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#040": {
+  "Bob's Lost Soul#043": {
    "src": "Bring me the weapons of your friend, and I'll see if I can do something with it!",
    "dst": "Принеси мне оружие своего друга, и я посмотрю, что можно сделать!",
    "role": "desc",
@@ -41996,7 +42146,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#041": {
+  "Bob's Lost Soul#044": {
    "src": "Oh it's... those weapons. Well, if you know what you're doing...",
    "dst": "О, это... то самое оружие. Что ж, если знаешь, что делаешь...",
    "role": "desc",
@@ -42006,7 +42156,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#042": {
+  "Bob's Lost Soul#045": {
    "src": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shears] will do the trick.",
    "dst": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] и [{~} Depressing Shears] - вот что нужно.",
    "role": "desc",
@@ -42016,7 +42166,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#043": {
+  "Bob's Lost Soul#046": {
    "src": "Be careful with the weapons, you will only get [ONE] of each. If you lose one, you will have to ask around if anyone has a spare.",
    "dst": "Береги оружие: каждого будет лишь [ОДНО]. Потеряешь - придётся искать, у кого есть запасное.",
    "role": "desc",
@@ -42026,7 +42176,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#044": {
+  "Bob's Lost Soul#047": {
    "src": "Maybe someone will be selling one on the Trade Market in {p}, who knows.",
    "dst": "Может, кто-то продаёт такое на Торговой площадке в {p}, кто знает.",
    "role": "desc",
@@ -42036,7 +42186,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#045": {
+  "Bob's Lost Soul#048": {
    "src": "My apprentice over there has traveled around a lot, they might know where the items are, but I warn you, they are a little bit quirky.",
    "dst": "Мой ученик вон там много странствовал, может, знает, где эти вещи. Но предупреждаю: он немного чудной.",
    "role": "desc",
@@ -42046,7 +42196,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#046": {
+  "Bob's Lost Soul#049": {
    "src": "Weapons of the depressed kind? Oh, of course, of course, I know of the set! Around {p}, I hear they are kept.",
    "dst": "Оружие печали? О, конечно, конечно, знаю этот набор! Хранят его, слыхал я, у {p}.",
    "role": "desc",
@@ -42056,7 +42206,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#047": {
+  "Bob's Lost Soul#050": {
    "src": "An army of Linx you must clear, in a cave you shall find this spear!",
    "dst": "В пещере орду Linx разбей - и копьё найдёшь скорей!",
    "role": "desc",
@@ -42066,7 +42216,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#048": {
+  "Bob's Lost Soul#051": {
    "src": "To a skilled archer you must go, best her in a lumberyard and you will have her bow!",
    "dst": "К искусной лучнице ступай, на лесопилке её обыграй - и лук её забирай!",
    "role": "desc",
@@ -42076,7 +42226,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#049": {
+  "Bob's Lost Soul#052": {
    "src": "On an altar, effervescence leers, complete the sacrifice and you will gain your shears...",
    "dst": "На алтаре пузырится злой туман; свершишь обряд - и ножницы в карман...",
    "role": "desc",
@@ -42086,7 +42236,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#050": {
+  "Bob's Lost Soul#053": {
    "src": "In the forest, a house frozen in spikes thick, outsmart the contraption and be gifted a stick!",
    "dst": "В лесу дом в шипах густых промёрз до дна; перехитри механизм - и палка тебе дана!",
    "role": "desc",
@@ -42096,7 +42246,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#051": {
+  "Bob's Lost Soul#054": {
    "src": "But beware, beware! Danger lies ahead, and will try to halt you in your stead!",
    "dst": "Но берегись, берегись! Опасность впереди - попробует тебя остановить в пути!",
    "role": "desc",
@@ -42106,7 +42256,7 @@
    "speaker": "Apprentice",
    "source": "wiki"
   },
-  "Bob's Lost Soul#052": {
+  "Bob's Lost Soul#055": {
    "src": "Bring [{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shear] to the Blacksmith.",
    "dst": "Принеси кузнецу [{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] и [{~} Depressing Shear].",
    "role": "desc",
@@ -42116,7 +42266,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#053": {
+  "Bob's Lost Soul#056": {
    "src": "Yo, what's up, bud?",
    "dst": "Йо, как жизнь, дружище?",
    "role": "desc",
@@ -42126,7 +42276,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#054": {
+  "Bob's Lost Soul#057": {
    "src": "I've just been hangin' down here working on my teleportation device. The teleporters got partially frozen over, but I'm pretty damn sure they still work.",
    "dst": "Сижу тут внизу, вожусь со своим телепортом. Телепорты частично обледенели, но я чертовски уверен, что они работают.",
    "role": "desc",
@@ -42136,7 +42286,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#055": {
+  "Bob's Lost Soul#058": {
    "src": "Hey, if you want to test it out, be my guest! You can use the teleporter core next to me to start it.",
    "dst": "Эй, хочешь проверить - пожалуйста! Запусти его ядром телепорта, что рядом со мной.",
    "role": "desc",
@@ -42146,7 +42296,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#056": {
+  "Bob's Lost Soul#059": {
    "src": "Right click with it while on the center of the iced over teleporter chamber, and it will teleport you in a direction over to the next chamber.",
    "dst": "Встань в центр обледенелой камеры и нажми ПКМ с ядром - оно перенесёт тебя в каком-то направлении к следующей камере.",
    "role": "desc",
@@ -42156,7 +42306,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#057": {
+  "Bob's Lost Soul#060": {
    "src": "It will then teleport you again in a direction {~} degrees clockwise, and it will keep doin' that forever.",
    "dst": "Затем оно снова перенесёт тебя, повернув на {~} градусов по часовой, и так без конца.",
    "role": "desc",
@@ -42166,7 +42316,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#058": {
+  "Bob's Lost Soul#061": {
    "src": "Some of the ice walls have holes in them, and I believe if you use the teleporter core correctly you will be able to make it to the other side where the gold platform is.",
    "dst": "В некоторых ледяных стенах есть дыры, и если правильно пользоваться ядром, ты доберёшься на ту сторону, к золотой платформе.",
    "role": "desc",
@@ -42176,7 +42326,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#059": {
+  "Bob's Lost Soul#062": {
    "src": "The core is unstable, though, and it will break if you run too far away. Keep that in mind, yeah?",
    "dst": "Только ядро нестабильно и сломается, если отбежишь слишком далеко. Имей в виду, лады?",
    "role": "desc",
@@ -42186,7 +42336,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#060": {
+  "Bob's Lost Soul#063": {
    "src": "Oh, and I left an old wand of mine down at the gold platform. The thing was very depressing, though, so it ain't too much of an issue. But hey, if you can get to it, it's all yours, bud, free of cost!",
    "dst": "А, и я оставил у золотой платформы свой старый жезл. Штука была жутко унылая, так что не жалко. Но если доберёшься - он твой, дружище, даром!",
    "role": "desc",
@@ -42196,7 +42346,7 @@
    "speaker": "Markque The Wizard",
    "source": "wiki"
   },
-  "Bob's Lost Soul#061": {
+  "Bob's Lost Soul#064": {
    "src": "... Hi again. I see you got the weapons.",
    "dst": "...Снова привет. Вижу, оружие у тебя.",
    "role": "desc",
@@ -42206,7 +42356,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#062": {
+  "Bob's Lost Soul#065": {
    "src": "These weapons emanate so much sadness... I'm sure you heard about Bob's story...",
    "dst": "От этого оружия веет такой печалью... Историю Bob ты наверняка знаешь...",
    "role": "desc",
@@ -42216,7 +42366,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#063": {
+  "Bob's Lost Soul#066": {
    "src": "Here is the soul. It's a little bit crushed, but it can do the trick.",
    "dst": "Вот душа. Немного раздавлена, но сгодится.",
    "role": "desc",
@@ -42226,7 +42376,7 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#064": {
+  "Bob's Lost Soul#067": {
    "src": "Good luck on your quest. Bob was a great hero, anything to help him is good in my book.",
    "dst": "Удачи в задании. Bob был великим героем, и помочь ему - дело доброе.",
    "role": "desc",
@@ -42236,7 +42386,17 @@
    "speaker": "The Blacksmith",
    "source": "wiki"
   },
-  "Bob's Lost Soul#065": {
+  "Bob's Lost Soul#068": {
+   "src": "Return to Wedyf at [{~}, {~}, -{~}] with [{~} Bob's Crushed Soul] to break the spell",
+   "dst": "Вернись к Wedyf в [{~}, {~}, -{~}] с [{~} Bob's Crushed Soul], чтобы снять заклятие",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#069": {
    "src": "Bring back [{~} Bob's Crushed Soul] to Wedyf.",
    "dst": "Отнеси [{~} Bob's Crushed Soul] обратно Wedyf.",
    "role": "desc",
@@ -42246,7 +42406,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#066": {
+  "Bob's Lost Soul#070": {
    "src": "I'm glad to see you again.",
    "dst": "Рад снова вас видеть.",
    "role": "desc",
@@ -42256,7 +42416,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#067": {
+  "Bob's Lost Soul#071": {
    "src": "I only need a part of the soul, you can keep the rest.",
    "dst": "Мне нужна лишь часть души, остальное оставьте себе.",
    "role": "desc",
@@ -42266,7 +42426,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#068": {
+  "Bob's Lost Soul#072": {
    "src": "Give me a minute, I need to concentrate...",
    "dst": "Дайте минуту, мне нужно сосредоточиться...",
    "role": "desc",
@@ -42276,7 +42436,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#069": {
+  "Bob's Lost Soul#073": {
    "src": "... . .. .",
    "dst": "... . .. .",
    "role": "desc",
@@ -42286,7 +42446,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#070": {
+  "Bob's Lost Soul#074": {
    "src": "..... .. ..... . . . . ...",
    "dst": "..... .. ..... . . . . ...",
    "role": "desc",
@@ -42296,7 +42456,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#071": {
+  "Bob's Lost Soul#075": {
    "src": "It is done. You should be able to enter the tomb now. Be careful.",
    "dst": "Готово. Теперь вы сможете войти в гробницу. Будьте осторожны.",
    "role": "desc",
@@ -42306,7 +42466,7 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#072": {
+  "Bob's Lost Soul#076": {
    "src": "Find Bob's corpse in his tomb.",
    "dst": "Найди тело Bob в его гробнице.",
    "role": "desc",
@@ -42316,7 +42476,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#073": {
+  "Bob's Lost Soul#077": {
+   "src": "Report back what you've seen to Tarod at [-{~}, {~}, -{~}]",
+   "dst": "Расскажи Tarod в [-{~}, {~}, -{~}] об увиденном",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#078": {
    "src": "Report back what you've seen to Tarod",
    "dst": "Расскажи Tarod об увиденном",
    "role": "desc",
@@ -42326,7 +42496,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Bob's Lost Soul#074": {
+  "Bob's Lost Soul#079": {
    "src": "You're back... Has he... has he finally been put to rest?",
    "dst": "Ты здесь... Он... он наконец обрёл покой?",
    "role": "desc",
@@ -42336,7 +42506,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#075": {
+  "Bob's Lost Soul#080": {
    "src": "It's... hard to hear, knowing that my old friend is really gone, this time, but... I'm happy he won't have to suffer on this war-torn world for another second.",
    "dst": "Тяжело... это слышать: старого друга правда больше нет. Но... я рад, что он больше не мучится в этом истерзанном войной мире.",
    "role": "desc",
@@ -42346,7 +42516,7 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#076": {
+  "Bob's Lost Soul#081": {
    "src": "...I want you to have something. This is his old battle chesplate; he gave it to me a few days before he vanished. I think if he were still here, he'd want you to have this. Please, take good care of it for me...",
    "dst": "...Хочу кое-что тебе отдать. Это его старый боевой нагрудник; он отдал его мне за пару дней до исчезновения. Будь он здесь, он отдал бы его тебе. Прошу, береги его...",
    "role": "desc",
@@ -42356,27 +42526,27 @@
    "speaker": "Tarod",
    "source": "wiki"
   },
-  "Bob's Lost Soul#077": {
+  "Bob's Lost Soul#082": {
    "src": "Out past the other side of {p}, near {p}, there are some arches in the mountains. An old florist lives in a house close by. She has a rose that Bob had once cut himself on.",
    "dst": "За дальним краем {p}, возле {p}, в горах есть несколько арок. Неподалёку в доме живёт старая цветочница. У неё роза, о которую Bob однажды порезался.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "Wedyf",
    "source": "captured"
   },
-  "Bob's Lost Soul#078": {
+  "Bob's Lost Soul#083": {
    "src": "Anyway, my apprentice over there has traveled around a lot, they might know where you can find the items for yourself, but I warn you, they are a little bit quirky.",
    "dst": "В общем, мой ученик вон там много странствовал, может, подскажет, где самому найти эти вещи. Но предупреждаю: он немного чудной.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "The Blacksmith",
    "source": "captured"
   },
-  "Bob's Lost Soul#079": {
+  "Bob's Lost Soul#084": {
    "src": "Hi! My name is Batelu, I've been studying those strange symbols on the walls for quite a while now.",
    "dst": "Привет! Меня зовут Batelu, я уже довольно давно изучаю эти странные символы на стенах.",
    "role": "desc",
@@ -42386,7 +42556,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#080": {
+  "Bob's Lost Soul#085": {
    "src": "I've learned a lot about Bob. Unfortunately, I do not think I am the person you are looking for.",
    "dst": "Я многое узнал о Bob. К сожалению, думаю, я не тот, кого ты ищешь.",
    "role": "desc",
@@ -42396,7 +42566,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#081": {
+  "Bob's Lost Soul#086": {
    "src": "If you are looking for Bob's corpse, it's under the stairs in the icy chamber. Talk to me when you are level {~}, I've got some work for you.",
    "dst": "Если ищешь тело Bob, оно под лестницей в ледяном зале. Поговори со мной, когда достигнешь {~} уровня, у меня будет для тебя работа.",
    "role": "desc",
@@ -42406,7 +42576,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Bob's Lost Soul#082": {
+  "Bob's Lost Soul#087": {
    "src": "Thank you for your help. I'm sure Bob thanks you too... wherever he is.",
    "dst": "Спасибо за помощь. Уверен, Bob тоже тебе благодарен... где бы он ни был.",
    "role": "desc",
@@ -42414,6 +42584,26 @@
    "quest": "Bob's Lost Soul",
    "stage": "",
    "speaker": "Tarod",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#088": {
+   "src": "A strange force prevents you from entering. You can hear some soft laments in the distance...",
+   "dst": "Странная сила не даёт тебе войти. Вдали слышны тихие стенания...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#089": {
+   "src": "How is your quest coming along? I am still waiting for the items I asked of you.",
+   "dst": "Как продвигается ваше задание? Я всё ещё жду предметы, о которых просил.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
    "source": "captured"
   },
   "Brothers Return#000": {
