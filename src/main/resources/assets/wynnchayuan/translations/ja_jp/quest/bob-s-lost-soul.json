@@ -98,23 +98,25 @@
   },
   "Bob's Lost Soul#009": {
    "src": "Rumors have spread that a tomb lies somewhere east of {p}, but I've never been able to find it. This is where I need you to help me out, yeah?",
-   "dst": "{p} の東のどこかに墓があるって噂なんだが、俺には見つけられなかった。そこで手を貸してほしいんだ、いいか？",
+   "dst": "{c2}{p} の東のどこかに墓がある{/}って噂なんだが、俺には見つけられなかった。そこで手を貸してほしいんだ、いいか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 1",
    "speaker": "Tarod",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}tomb lies somewhere east of {p}{/}"
   },
   "Bob's Lost Soul#010": {
    "src": "Do you think you could help me out here? Search around that area, and report back to me if you see anything noteworthy.",
-   "dst": "頼めるか？あの辺りを探して、何か気になるものを見つけたら報告してくれ。",
+   "dst": "頼めるか？{c2}あの辺りを探して{/}、何か気になるものを見つけたら報告してくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 1",
    "speaker": "Tarod",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Search around that area{/}"
   },
   "Bob's Lost Soul#011": {
    "src": "I'd be eternally grateful if you could help me uncover my old friend's true story.",
@@ -198,17 +200,18 @@
   },
   "Bob's Lost Soul#019": {
    "src": "He lives in {p}, a small town close to {p}. Go meet him, I'll wait for your return.",
-   "dst": "あいつは {p} に住んでる。{p} の近くの小さな町だ。会いに行ってくれ。俺はここで待ってる。",
+   "dst": "{c1}あいつは {p} に住んでる。{p} の近くの小さな町だ。会いに行ってくれ。俺はここで待ってる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 3",
    "speaker": "Tarod",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}He lives in {p}, a small town close to {p}. Go meet him, I'll wait for your return.{/}"
   },
   "Bob's Lost Soul#020": {
-   "src": "Talk to the sorcerer Wedyf in {p}.",
-   "dst": "{p} の魔術師 Wedyf と話す。",
+   "src": "Talk to the sorcerer Wedyf in {p} at [{~}, {~}, -{~}]",
+   "dst": "{p} の魔術師 Wedyf ([{~}, {~}, -{~}])と話す。",
    "role": "desc",
    "kind": "objective",
    "quest": "Bob's Lost Soul",
@@ -266,16 +269,6 @@
    "speaker": "Wedyf",
    "source": "wiki"
   },
-  "Bob's Lost Soul#026": {
-   "src": "Out past the other side of {p} there are two farm houses with an old cave inbetween then. An old florist used to live there, she has a rose that Bob had once cut himself on.",
-   "dst": "{p} の向こう側を抜けると、農家が二軒あり、その間に古い洞窟がある。昔そこに花屋の女が住んでいて、Bob がかつて指を切ったバラを持っている。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Bob's Lost Soul",
-   "stage": "Stage 4",
-   "speaker": "Wedyf",
-   "source": "wiki"
-  },
   "Bob's Lost Soul#027": {
    "src": "I will warn you, though; she was corrupted some time ago. It may not be that easy to take the rose, so do be prepared.",
    "dst": "ただし警告しておく。彼女は少し前に腐敗してしまった。バラを奪うのは簡単ではないだろう、備えておきなさい。",
@@ -288,27 +281,29 @@
   },
   "Bob's Lost Soul#028": {
    "src": "Secondly... something of Bob's. I've heard rumors of a visage of him wandering around {p}, perhaps you can find something of use from it? Killing enemies in the {p} region may be worth your time, as well.",
-   "dst": "次に… Bob の物だ。彼の幻影が {p} をさまよっているという噂を聞いた。そこから何か役立つ物が手に入るかもしれない。{p} 地方で敵を倒すのも、やってみる価値があるだろう。",
+   "dst": "次に… Bob の物だ。彼の幻影が {p} をさまよっているという噂を聞いた。{c2}そこから何か役立つ物が手に入るかもしれない{/}。{p} 地方で敵を倒すのも、やってみる価値があるだろう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 4",
    "speaker": "Wedyf",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}perhaps you can find something of use from it?{/}"
   },
   "Bob's Lost Soul#029": {
    "src": "Bring me [{~} Rose] and [{~} Bob's Tear].",
-   "dst": "[{~} Rose] と [{~} Bob の涙] を持ってきてくれ。",
+   "dst": "{c2}[{~} Rose] {c1}と {c2}[{~} Bob の涙]{c1} を持ってきてくれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 4",
    "speaker": "Wedyf",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Bring me{c2}[{~} Rose]{c1}and{c2}[{~} Bob's Tear]{c1}.{/}"
   },
   "Bob's Lost Soul#030": {
-   "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the house in the {p} forest around [{~}, {~}, -{~}] to Wedyf",
-   "dst": "{p} の [{~1} Bob の涙] と、{p} の森の [{~3}, {~4}, -{~5}] 付近の家にある [{~2} Rose] を Wedyf に届ける",
+   "src": "Bring [{~} Bob's Tear] from {p} and [{~} Rose] from the florist around [{~}, {~}, -{~}] to Wedyf",
+   "dst": "{p} の [{~1} Bob の涙] と、花屋付近 ([{~3}, {~4}, -{~5}]) にある [{~2} Rose] を Wedyf に届ける",
    "role": "desc",
    "kind": "objective",
    "quest": "Bob's Lost Soul",
@@ -348,23 +343,25 @@
   },
   "Bob's Lost Soul#034": {
    "src": "This is something I unfortunately cannot do myself. There is a blacksmith close to {p} who does this kind of stuff.",
-   "dst": "残念ながら、これは私にはできない。{p} の近くに、こういう仕事をする鍛冶屋がいる。",
+   "dst": "残念ながら、これは私にはできない。{c2}{p} の近く{/}に、こういう仕事をする{c2}鍛冶屋{/}がいる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 5",
    "speaker": "Wedyf",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}a blacksmith close to {p}{/}"
   },
   "Bob's Lost Soul#035": {
    "src": "He can extract the soul from someone's weapon. Very useful in those situations. Go talk to him.",
-   "dst": "彼は武器から魂を抜き出せるのだ。こういう時に実に便利だ。話をしに行きなさい。",
+   "dst": "彼は武器から魂を抜き出せるのだ。こういう時に実に便利だ。{c2}話をしに行きなさい{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 5",
    "speaker": "Wedyf",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Go talk to him.{/}"
   },
   "Bob's Lost Soul#036": {
    "src": "Bring me the soul, and I'll be able to remove the spell preventing you from entering the tomb.",
@@ -377,8 +374,8 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#037": {
-   "src": "Talk to the blacksmith in the small settlement southwest of {p} at [{~}, {~}, -{~}] about Bob's lost soul",
-   "dst": "{p} の南西、[{~}, {~}, -{~}] の小集落の鍛冶屋に Bob の失われた魂について話す",
+   "src": "Talk to the blacksmith near [{~}, {~}, -{~}] about Bob's lost soul",
+   "dst": "[{~}, {~}, -{~}] にいる鍛冶屋に Bob の失われた魂について話す",
    "role": "desc",
    "kind": "objective",
    "quest": "Bob's Lost Soul",
@@ -408,13 +405,14 @@
   },
   "Bob's Lost Soul#040": {
    "src": "Bring me the weapons of your friend, and I'll see if I can do something with it!",
-   "dst": "友達の武器を持ってきな。何ができるか見てやるよ！",
+   "dst": "{c1}友達の武器を持ってきな。何ができるか見てやるよ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 6",
    "speaker": "The Blacksmith",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Bring me the weapons of your friend, and I'll see if I can do something with it!{/}"
   },
   "Bob's Lost Soul#041": {
    "src": "Oh it's... those weapons. Well, if you know what you're doing...",
@@ -428,23 +426,25 @@
   },
   "Bob's Lost Soul#042": {
    "src": "[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shears] will do the trick.",
-   "dst": "[{~} Depressing Stick]、[{~} Depressing Spear]、[{~} Depressing Bow]、[{~} Depressing Shears] があればいける。",
+   "dst": "{c1}[{~} Depressing Stick]、[{~} Depressing Spear]、[{~} Depressing Bow]、[{~} Depressing Shears] があればいける。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 6",
    "speaker": "The Blacksmith",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}[{~} Depressing Stick], [{~} Depressing Spear], [{~} Depressing Bow] and [{~} Depressing Shears] will do the trick.{/}"
   },
   "Bob's Lost Soul#043": {
    "src": "Be careful with the weapons, you will only get [ONE] of each. If you lose one, you will have to ask around if anyone has a spare.",
-   "dst": "武器の扱いには気をつけな。それぞれ [ひとつ] しか手に入らない。なくしたら、予備を持ってる奴を探し回ることになるぜ。",
+   "dst": "武器の扱いには気をつけな。それぞれ {c2}[ひとつ]{/} しか手に入らない。なくしたら、予備を持ってる奴を探し回ることになるぜ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 6",
    "speaker": "The Blacksmith",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}[ONE]{/} [ONE] は太字"
   },
   "Bob's Lost Soul#044": {
    "src": "Maybe someone will be selling one on the Trade Market in {p}, who knows.",
@@ -657,8 +657,8 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#065": {
-   "src": "Bring back [{~} Bob's Crushed Soul] to Wedyf.",
-   "dst": "[{~} Bob's Crushed Soul] を Wedyf に持ち帰る。",
+   "src": "Return to Wedyf at [{~}, {~}, -{~}] with [{~} Bob's Crushed Soul] to break the spell",
+   "dst": "[{~}, {~}, -{~}] にいる Wedyf のもとへ、[{~} Bob's Crushed Soul] を持って戻り、呪文を解く",
    "role": "desc",
    "kind": "objective",
    "quest": "Bob's Lost Soul",
@@ -718,13 +718,14 @@
   },
   "Bob's Lost Soul#071": {
    "src": "It is done. You should be able to enter the tomb now. Be careful.",
-   "dst": "終わった。これで墓に入れるはずだ。気をつけて。",
+   "dst": "{c:#FFFFFF}終わった。{c2}これで墓に入れるはずだ{c:#FFFFFF}。気をつけて。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "Stage 8",
    "speaker": "Wedyf",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c:#FFFFFF}It is done.{c2}You should be able to enter the tomb now.{c:#FFFFFF}Be careful."
   },
   "Bob's Lost Soul#072": {
    "src": "Find Bob's corpse in his tomb.",
@@ -737,8 +738,8 @@
    "source": "wiki"
   },
   "Bob's Lost Soul#073": {
-   "src": "Report back what you've seen to Tarod",
-   "dst": "見たことを Tarod に報告する",
+   "src": "Report back what you've seen to Tarod at [-{~}, {~}, -{~}]",
+   "dst": "見たことを [-{~}, {~}, -{~}] にいる Tarod に報告する",
    "role": "desc",
    "kind": "objective",
    "quest": "Bob's Lost Soul",
@@ -783,7 +784,7 @@
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "Wedyf",
    "source": "captured"
   },
   "Bob's Lost Soul#078": {
@@ -793,7 +794,7 @@
    "kind": "dialogue",
    "quest": "Bob's Lost Soul",
    "stage": "",
-   "speaker": "",
+   "speaker": "The Blacksmith",
    "source": "captured"
   },
   "Bob's Lost Soul#079": {
@@ -834,6 +835,26 @@
    "quest": "Bob's Lost Soul",
    "stage": "",
    "speaker": "Tarod",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#083": {
+   "src": "A strange force prevents you from entering. You can hear some soft laments in the distance...",
+   "dst": "奇妙な力が立ち入りを阻んでいる。遠くから、かすかな嘆きの声が聞こえてくる……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Bob's Lost Soul#084": {
+   "src": "How is your quest coming along? I am still waiting for the items I asked of you.",
+   "dst": "お願いした物はまだ届いてないけど、任務は順調に進んでる？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Bob's Lost Soul",
+   "stage": "Stage 5",
+   "speaker": "Wedyf",
    "source": "captured"
   }
  }
