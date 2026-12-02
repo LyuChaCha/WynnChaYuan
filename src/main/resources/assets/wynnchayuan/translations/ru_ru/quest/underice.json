@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Underice",
-  "count": 63,
-  "translated": 63,
+  "count": 66,
+  "translated": 66,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gernald",
    "source": "captured"
   },
   "Underice#003": {
@@ -217,8 +217,8 @@
    "source": "wiki"
   },
   "Underice#021": {
-   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish and then give it to Calamaro or Gernald",
-   "dst": "Добудь наживку в лагере лесорубов к северо-западу от {p}, поймай рыбу и отдай её Calamaro или Gernald",
+   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish at the dock and then give it to Calamaro or Gernald",
+   "dst": "Добудь наживку в лагере лесорубов к северо-западу от {p}, поймай рыбу у причала и отдай её Calamaro или Gernald",
    "role": "desc",
    "kind": "objective",
    "quest": "Underice",
@@ -247,7 +247,7 @@
    "source": "wiki"
   },
   "Underice#024": {
-   "src": "You found a pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
+   "src": "You found the pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
    "dst": "Фугу нашлась! Кто бы подумал, что такая мелочь решит нашу беду. Сейчас же начну возвращать рыбу, но сперва сварим горячего супа. Прими это в награду за помощь.",
    "role": "desc",
    "kind": "dialogue",
@@ -257,7 +257,7 @@
    "source": "wiki"
   },
   "Underice#025": {
-   "src": "You can trade it at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
+   "src": "You can trade it in at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
    "dst": "Обменять можно в лавке вон там, её не пропустишь. И последний совет: эту склизкую рыбу лучше не ешь.",
    "role": "desc",
    "kind": "dialogue",
@@ -573,7 +573,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fredris",
    "source": "captured"
   },
   "Underice#057": {
@@ -583,7 +583,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Squidward",
    "source": "captured"
   },
   "Underice#058": {
@@ -629,6 +629,36 @@
   "Underice#062": {
    "src": "I wish we could have avoided this whole scenario.",
    "dst": "Жаль, что всего этого нельзя было избежать.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "Calamaro",
+   "source": "captured"
+  },
+  "Underice#063": {
+   "src": "Find out what the issue under the lake is...",
+   "dst": "Выясни, что за беда творится под озером...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#064": {
+   "src": "{#}{#}\n{#} Use Bait  to Fish\n\nRecommended Level: {~}\n\ntribute [Legendary Shallow Diver]",
+   "dst": "{#}{#}\n{#} Ловите рыбу на наживку\n\nРекомендуемый уровень: {~}\n\nподношение [Легендарный ныряльщик отмелей]",
+   "role": "desc",
+   "kind": "Floating Text",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#065": {
+   "src": "I need your help, come back to me when you are level {~}! Also bring a [Breathing Helmet] if you can!",
+   "dst": "Мне нужна твоя помощь, возвращайся, когда достигнешь {~} уровня! И, если сможешь, принеси [Breathing Helmet]!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Ice Nations",
-  "count": 31,
-  "translated": 31,
+  "count": 33,
+  "translated": 33,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Ice Nations",
    "stage": "",
-   "speaker": "",
+   "speaker": "Adigard",
    "source": "captured"
   },
   "Ice Nations#005": {
@@ -314,6 +314,26 @@
    "quest": "Ice Nations",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Ice Nations#031": {
+   "src": "Talk back to Adigard about Hallfred's response at [{~}, {~}, -{~}]",
+   "dst": "Berichte Adigard bei [{~}, {~}, -{~}] von Hallfreds Antwort",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Ice Nations",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Ice Nations#032": {
+   "src": "Thank you so much for bringing peace between our nations!",
+   "dst": "Vielen, vielen Dank, dass du Frieden zwischen unseren Völkern gestiftet hast!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Ice Nations",
+   "stage": "",
+   "speaker": "Adigard",
    "source": "captured"
   }
  }

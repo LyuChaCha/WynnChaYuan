@@ -1,7 +1,7 @@
 {
  "_meta": {
   "quest": "Underice",
-  "count": 63,
+  "count": 66,
   "translated": 63,
   "note": "一个任务一个文件。改完跑 tools/quest-bundle.py。"
  },
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gernald",
    "source": "captured"
   },
   "Underice#003": {
@@ -217,7 +217,7 @@
    "source": "wiki"
   },
   "Underice#021": {
-   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish and then give it to Calamaro or Gernald",
+   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish at the dock and then give it to Calamaro or Gernald",
    "dst": "在 {p} 西北边的伐木营地取得鱼饵，用它钓到那条鱼，然后交给 Calamaro 或 Gernald",
    "role": "desc",
    "kind": "objective",
@@ -247,7 +247,7 @@
    "source": "wiki"
   },
   "Underice#024": {
-   "src": "You found a pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
+   "src": "You found the pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
    "dst": "你找到河豚了！谁想得到这么小的东西就能解决我们的问题。我马上就开始把鱼还回去，不过我们先喝碗热汤。请收下这个，当作你帮忙的回报。",
    "role": "desc",
    "kind": "dialogue",
@@ -257,7 +257,7 @@
    "source": "wiki"
   },
   "Underice#025": {
-   "src": "You can trade it at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
+   "src": "You can trade it in at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
    "dst": "你可以在那边的商店交易它，很好找。最后给你个忠告，你可不会想吃那条黏糊糊的鱼。",
    "role": "desc",
    "kind": "dialogue",
@@ -573,7 +573,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fredris",
    "source": "captured"
   },
   "Underice#057": {
@@ -583,7 +583,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Squidward",
    "source": "captured"
   },
   "Underice#058": {
@@ -629,6 +629,36 @@
   "Underice#062": {
    "src": "I wish we could have avoided this whole scenario.",
    "dst": "真希望我们当初能避免这一切。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "Calamaro",
+   "source": "captured"
+  },
+  "Underice#063": {
+   "src": "Find out what the issue under the lake is...",
+   "dst": "",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#064": {
+   "src": "{#}{#}\n{#} Use Bait  to Fish\n\nRecommended Level: {~}\n\ntribute [Legendary Shallow Diver]",
+   "dst": "",
+   "role": "desc",
+   "kind": "Floating Text",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#065": {
+   "src": "I need your help, come back to me when you are level {~}! Also bring a [Breathing Helmet] if you can!",
+   "dst": "",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",

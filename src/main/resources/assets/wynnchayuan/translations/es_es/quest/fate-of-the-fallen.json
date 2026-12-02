@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Fate of the Fallen",
-  "count": 84,
-  "translated": 84,
+  "count": 86,
+  "translated": 86,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#003": {
@@ -173,7 +173,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#017": {
@@ -447,8 +447,8 @@
    "source": "wiki"
   },
   "Fate of the Fallen#044": {
-   "src": "Find Theorick in the forest west of {p} [{~}, {~}, {~}].",
-   "dst": "Encuentra a Theorick en el bosque al oeste de {p} [{~}, {~}, {~}].",
+   "src": "Find Theorick in the forest west of Past {p} [{~}, {~}, {~}].",
+   "dst": "Encuentra a Theorick en el bosque al oeste del {p} del pasado [{~}, {~}, {~}].",
    "role": "desc",
    "kind": "objective",
    "quest": "Fate of the Fallen",
@@ -607,8 +607,8 @@
    "source": "wiki"
   },
   "Fate of the Fallen#060": {
-   "src": "Head to the base of the operation south of {p} [{~}, {~}, {~}].",
-   "dst": "Dirígete a la base de la operación al sur de {p} [{~}, {~}, {~}].",
+   "src": "Head to the base of the operation south of Past {p} [{~}, {~}, {~}].",
+   "dst": "Dirígete a la base de la operación al sur del {p} del pasado [{~}, {~}, {~}].",
    "role": "desc",
    "kind": "objective",
    "quest": "Fate of the Fallen",
@@ -627,7 +627,7 @@
    "source": "wiki"
   },
   "Fate of the Fallen#062": {
-   "src": "The last man that entered the portal and returned became Bak’al... But if there is even a fraction of a chance this could work, we must take it at this point.",
+   "src": "The last man that entered the portal and returned became Bak'al... But if there is even a fraction of a chance this could work, we must take it at this point.",
    "dst": "El último que entró en el portal y volvió se convirtió en Bak’al... Pero si hay la más mínima posibilidad, a estas alturas hay que aprovecharla.",
    "role": "desc",
    "kind": "dialogue",
@@ -845,6 +845,26 @@
    "stage": "Stage 9",
    "speaker": "Telvu",
    "source": "wiki"
+  },
+  "Fate of the Fallen#084": {
+   "src": "If you need to speak to Theorick, he's on a mission in the western part of the forest.",
+   "dst": "Si necesitas hablar con Theorick, está en una misión en la parte oeste del bosque.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Fate of the Fallen",
+   "stage": "Stage 5",
+   "speaker": "Psern",
+   "source": "captured"
+  },
+  "Fate of the Fallen#085": {
+   "src": "You can just follow the road west and you'll find him.",
+   "dst": "Solo tienes que seguir el camino hacia el oeste y lo encontrarás.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Fate of the Fallen",
+   "stage": "Stage 5",
+   "speaker": "Psern",
+   "source": "captured"
   }
  }
 }

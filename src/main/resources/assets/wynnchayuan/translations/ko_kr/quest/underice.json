@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Underice",
-  "count": 63,
-  "translated": 63,
+  "count": 66,
+  "translated": 66,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gernald",
    "source": "captured"
   },
   "Underice#003": {
@@ -217,8 +217,8 @@
    "source": "wiki"
   },
   "Underice#021": {
-   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish and then give it to Calamaro or Gernald",
-   "dst": "{p} 북서쪽 벌목 야영지에서 미끼를 얻고, 그것으로 물고기를 잡아 Calamaro나 Gernald에게 주세요",
+   "src": "Obtain the bait at the woodcutting camp northwest of {p}, use it to catch the fish at the dock and then give it to Calamaro or Gernald",
+   "dst": "{p} 북서쪽 벌목 야영지에서 미끼를 얻고, 그것으로 선착장에서 물고기를 잡아 Calamaro나 Gernald에게 주세요",
    "role": "desc",
    "kind": "objective",
    "quest": "Underice",
@@ -247,7 +247,7 @@
    "source": "wiki"
   },
   "Underice#024": {
-   "src": "You found a pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
+   "src": "You found the pufferfish! Who would have thought such a small thing could solve our problem. I will start bringing back the fish immediately, but first we will have a nice hot soup. Please take this as payback for your services.",
    "dst": "복어를 찾았군요! 이렇게 작은 게 우리 문제를 풀 줄 누가 알았겠어요. 당장 물고기를 돌려보내기 시작할게요. 다만 먼저 뜨끈한 국부터 끓여야겠어요. 수고해 준 값으로 이걸 받아 주세요.",
    "role": "desc",
    "kind": "dialogue",
@@ -257,7 +257,7 @@
    "source": "wiki"
   },
   "Underice#025": {
-   "src": "You can trade it at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
+   "src": "You can trade it in at the shop right over there, it's hard to miss. I will give you a last advise, you don't want to eat that slimy fish.",
    "dst": "저기 있는 가게에서 바꿀 수 있어요, 못 보고 지나칠 리 없죠. 마지막으로 조언 하나, 그 미끈한 물고기는 먹지 않는 게 좋아요.",
    "role": "desc",
    "kind": "dialogue",
@@ -573,7 +573,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fredris",
    "source": "captured"
   },
   "Underice#057": {
@@ -583,7 +583,7 @@
    "kind": "dialogue",
    "quest": "Underice",
    "stage": "",
-   "speaker": "",
+   "speaker": "Squidward",
    "source": "captured"
   },
   "Underice#058": {
@@ -629,6 +629,36 @@
   "Underice#062": {
    "src": "I wish we could have avoided this whole scenario.",
    "dst": "이 모든 상황을 피할 수 있었으면 좋았을 텐데요.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "Calamaro",
+   "source": "captured"
+  },
+  "Underice#063": {
+   "src": "Find out what the issue under the lake is...",
+   "dst": "호수 밑에 무슨 문제가 있는지 알아내세요...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#064": {
+   "src": "{#}{#}\n{#} Use Bait  to Fish\n\nRecommended Level: {~}\n\ntribute [Legendary Shallow Diver]",
+   "dst": "{#}{#}\n{#} 미끼를 사용해 낚시하세요\n\n권장 레벨: {~}\n\n공물 [전설의 얕은 물 잠수부]",
+   "role": "desc",
+   "kind": "Floating Text",
+   "quest": "Underice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Underice#065": {
+   "src": "I need your help, come back to me when you are level {~}! Also bring a [Breathing Helmet] if you can!",
+   "dst": "도움이 필요해요. {~}레벨이 되면 다시 와 주세요! 가능하면 [Breathing Helmet]도 가져와 주세요!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Underice",
