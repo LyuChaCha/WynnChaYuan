@@ -61,6 +61,8 @@ public final class KeepStatsTest {
             abilityNode(store);
             characterInfo(store);
             wholeCard();
+            raidBuff();
+            lootrunBoon();
         } finally {
             LineTranslator.measureForTest = null;
             store.setStatsOriginal(false);
@@ -244,28 +246,172 @@ public final class KeepStatsTest {
         Files.writeString(extra.resolve("misc.json"), """
                 {
                   "Zzyzx Blessing\n+{~} Mana Steal\n+{~} Main Attack Damage\nClick to Choose":
-                    "測試祝福\n+{~} 魔力竊取\n+{~} 普攻傷害\n點擊選擇"
+                    "測試祝福\n+{~} 魔力竊取\n+{~} 普攻傷害\n點擊選擇",
+                  "Zzyzx Ward\n+{~} Mana Steal\n+{~} Main Attack Damage\nClick to Choose":
+                    "測試守護：+{~} 魔力竊取\n+{~} 普攻傷害\n點擊選擇"
                 }
                 """, java.nio.charset.StandardCharsets.UTF_8);
         TranslationStore store = new TranslationStore();
         store.loadAll(List.of(Path.of("src/main/resources/assets/wynnchayuan/translations",
                 Languages.DEFAULT), extra));
-        List<Component> card = new ArrayList<>();
-        card.add(Component.literal("Zzyzx Blessing"));
-        card.add(Component.literal("+4 Mana Steal"));
-        card.add(Component.literal("+120 Main Attack Damage"));
-        card.add(Component.literal("Click to Choose"));
+
+        List<Component> card = card("Zzyzx Blessing");
         check("前提：卡片裡的數值列本身算屬性列",
                 StatRows.isStat(StyledText.fromComponent(card.get(1)), store));
-
         store.setStatsOriginal(false);
         List<Component> off = TooltipPanel.translateLines(card, store);
         store.setStatsOriginal(true);
         List<Component> on = TooltipPanel.translateLines(card, store);
         dump(card, on);
         check("前提：關著時整段卡片翻得出來（" + row(off, 0) + "）", row(off, 0).contains("測試祝福"));
-        check("★ 整段卡片：開著跟關著結果相同，不會拆成半中半英", text(on).equals(text(off)));
-        check("整段卡片：數值列跟著整段翻（" + row(on, 1) + "）", row(on, 1).contains("魔力竊取"));
+        check("前提：關著時數值列跟著整段翻（" + row(off, 1) + "）", row(off, 1).contains("魔力竊取"));
+        for (int k : new int[] {1, 2}) {
+            check("★ 整段卡片：屬性列換回原文（" + row(on, k) + "）",
+                    row(on, k).equals(card.get(k).getString()));
+            check("整段卡片：換回的列保住原文的顏色",
+                    java.util.Objects.equals(colourOf(on.get(k), "+"), colourOf(card.get(k), "+"))
+                            && java.util.Objects.equals(colourOf(on.get(k), "M"),
+                                    colourOf(card.get(k), "M")));
+        }
+        for (int k : new int[] {0, 3}) {
+            check("★ 整段卡片：其他列還是整段的譯文（" + row(on, k) + "）",
+                    on.get(k).equals(off.get(k)));
+        }
+
+        List<Component> ward = card("Zzyzx Ward");
+        store.setStatsOriginal(false);
+        List<Component> wardOff = TooltipPanel.translateLines(ward, store);
+        store.setStatsOriginal(true);
+        List<Component> wardOn = TooltipPanel.translateLines(ward, store);
+        dump(ward, wardOn);
+        check("前提：行數不同的整段也翻得出來（" + row(wardOff, 0) + "）",
+                row(wardOff, 0).contains("測試守護"));
+        check("★ 行數對不上：開著跟關著完全相同，不拆開", wardOn.equals(wardOff));
+    }
+
+    private static List<Component> card(String name) {
+        List<Component> card = new ArrayList<>();
+        card.add(Component.literal(name));
+        card.add(line("+4", WHITE, " Mana Steal", GREY));
+        card.add(line("+120", WHITE, " Main Attack Damage", GREY));
+        card.add(Component.literal("Click to Choose"));
+        return card;
+    }
+
+    private static void raidBuff() {
+        TranslationStore store = new TranslationStore();
+        store.loadAll(Path.of("src/main/resources/assets/wynnchayuan/translations", Languages.DEFAULT));
+        Style glyphA = Style.EMPTY.withFont(new FontDescription.Resource(
+                Identifier.withDefaultNamespace("raid/buff")));
+        Style glyphB = glyphA.withColor(TextColor.fromRgb(0xFFAA00));
+        Style aqua = Style.EMPTY.withColor(TextColor.fromRgb(0x55FFFF));
+        MutableComponent all = Component.empty()
+                .append(Component.literal("\uE001").withStyle(glyphA))
+                .append(Component.literal("\uE002").withStyle(glyphB))
+                .append(Component.literal("\n\n"))
+                .append(Component.literal("+450").withStyle(aqua))
+                .append(Component.literal(" Health").withStyle(GREY))
+                .append(Component.literal("\n"))
+                .append(Component.literal("+12/3s").withStyle(aqua))
+                .append(Component.literal(" Life Steal").withStyle(GREY))
+                .append(Component.literal("\n"))
+                .append(Component.literal("+90").withStyle(aqua))
+                .append(Component.literal(" Health Regen").withStyle(GREY))
+                .append(Component.literal("\n\n"))
+                .append(Component.literal(" You chose this Buff!").withStyle(PINK));
+        StyledText label = StyledText.fromComponent(all);
+        for (int path = 0; path < 2; path++) {
+            String name = path == 0 ? "raid 加持卡（就地取代）" : "raid 加持卡（注視小框）";
+            store.setStatsOriginal(false);
+            Component off = path == 0 ? LineTranslator.translateLabel(label, store)
+                                      : LineTranslator.translateFloating(label, store);
+            store.setStatsOriginal(true);
+            Component on = path == 0 ? LineTranslator.translateLabel(label, store)
+                                     : LineTranslator.translateFloating(label, store);
+            String offText = off == null ? "" : off.getString();
+            String onText = on == null ? "" : on.getString();
+            System.out.println("  " + name + " 關：" + offText.replace("\n", "⏎"));
+            System.out.println("  " + name + " 開：" + onText.replace("\n", "⏎"));
+            check(name + "：前提，關著時整段翻得出來", offText.contains("生命竊取"));
+            String[] want = all.getString().split("\n", -1);
+            String[] got = onText.split("\n", -1);
+            String[] was = offText.split("\n", -1);
+            check(name + "：行數不變", got.length == want.length);
+            if (got.length != want.length || was.length != want.length) {
+                continue;
+            }
+            for (int k = 2; k <= 4; k++) {
+                check("★ " + name + "：屬性列留英文（" + got[k] + "）", got[k].equals(want[k]));
+            }
+            check("★ " + name + "：結尾那句照樣翻（" + got[6] + "）",
+                    got[6].equals(was[6]) && !got[6].contains("chose"));
+            check(name + "：圖示列沒動", got[0].equals(was[0]));
+            check(name + "：數值是原文的青色",
+                    java.util.Objects.equals(colourOf(on, "+450"), 0x55FFFF));
+            check(name + "：屬性名是原文的灰色",
+                    java.util.Objects.equals(colourOf(on, "Life Steal"), 0xAAAAAA));
+            check(name + "：結尾那句的顏色跟關著時一樣（" + colourOf(on, got[6].strip()) + "）",
+                    colourOf(on, got[6].strip()) != null
+                            && colourOf(on, got[6].strip()).equals(colourOf(off, was[6].strip())));
+        }
+        store.setStatsOriginal(false);
+    }
+
+    private static void lootrunBoon() {
+        TranslationStore store = new TranslationStore();
+        store.loadAll(Path.of("src/main/resources/assets/wynnchayuan/translations", Languages.DEFAULT));
+        Style aqua = Style.EMPTY.withColor(TextColor.fromRgb(0x55FFFF));
+        List<Component> tip = new ArrayList<>();
+        tip.add(line("Persnickety", GREY));
+        tip.add(line(" ", GREY));
+        tip.add(line("Once you have been offered a", GREY));
+        tip.add(line("Blue or Purple Beacon more", GREY));
+        tip.add(line("than ", GREY, "20", aqua, " times this Lootrun,", GREY));
+        tip.add(line("gain ", GREY, "+5%", aqua, " Elemental Damage", GREY));
+        tip.add(line(" ", GREY));
+        tip.add(line("+13%", aqua, " Walk Speed", GREY));
+        tip.add(line("+450", aqua, " Health Regen", GREY));
+        tip.add(line(" ", GREY));
+        tip.add(line("Click to choose!", GREY));
+        store.setStatsOriginal(false);
+        List<Component> off = TooltipPanel.translateLines(tip, store);
+        store.setStatsOriginal(true);
+        List<Component> on = TooltipPanel.translateLines(tip, store);
+        dump(tip, on);
+        check("Lootrun 賜福卡：前提，關著時敘述翻得出來（" + row(off, 2) + "）",
+                !row(off, 2).contains("offered"));
+        check("Lootrun 賜福卡：行數跟關著時一樣", on.size() == off.size());
+        if (on.size() != off.size()) {
+            return;
+        }
+        List<String> changed = new ArrayList<>();
+        for (int k = 0; k < on.size(); k++) {
+            if (!on.get(k).equals(off.get(k))) {
+                changed.add(row(on, k));
+            }
+        }
+        check("★ Lootrun 賜福卡：只有兩列屬性列留英文，其他列（敘述、句中的屬性）跟關著一樣（變動的列："
+                        + changed + "）",
+                changed.equals(List.of("+13% Walk Speed", "+450 Health Regen")));
+        check("Lootrun 賜福卡：敘述是譯文", text(on).stream().anyMatch(t -> t.contains("信標")));
+        store.setStatsOriginal(false);
+    }
+
+    private static Integer colourOf(Component line, String needle) {
+        StringBuilder text = new StringBuilder();
+        List<Style> styles = new ArrayList<>();
+        line.visit((style, s) -> {
+            for (int i = 0; i < s.length(); i++) {
+                text.append(s.charAt(i));
+                styles.add(style);
+            }
+            return Optional.empty();
+        }, Style.EMPTY);
+        int at = needle.isEmpty() ? -1 : text.indexOf(needle);
+        if (at < 0 || styles.get(at).getColor() == null) {
+            return null;
+        }
+        return styles.get(at).getColor().getValue();
     }
 
     private static String row(List<Component> out, int i) {

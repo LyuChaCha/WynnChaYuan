@@ -195,6 +195,8 @@ final class TooltipTranslator {
                     used = len;
                 }
                 if (block != null) {
+                    block = KeptStats.restore(styled.subList(i, i + used), block,
+                            Arrays.copyOfRange(keptStats, i, i + used));
                     spans.add(new int[] {i, i + used, out.size(), out.size() + block.size()});
                     out.addAll(block);
                     anyTranslated = true;
