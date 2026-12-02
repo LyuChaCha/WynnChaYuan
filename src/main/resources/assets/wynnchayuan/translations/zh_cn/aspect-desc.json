@@ -4,7 +4,7 @@
   "itemNames": true,
   "lang": "zh_cn",
   "count": 230,
-  "translated": 216,
+  "translated": 230,
   "note": "Aspect 各阶的能力说明，取自 Wynntils CDN。句式重复度很高，所以是按规则转的——同一个句式永远得到同样的中文。技能名保持原样，交给技能名词表去换。dst 空着表示还没有对应的句式规则，画面上会显示灰色原文。 名称不受「翻译物品名称」开关影响——那个开关是为了让装备名保持英文，跟这里的道具无关。",
   "gearNames": false
  },
@@ -80,8 +80,8 @@
    "class": "archer"
   },
   "aspect-desc#0010": {
-   "src": "Grape Bomb deals additional damage.",
-   "dst": "Grape Bomb 造成额外伤害。",
+   "src": "Grape Bomb has reduced spread and gains +{~} {#} Area of Effect.",
+   "dst": "Grape Bomb 的散布减小，\n{#} 作用范围增加 +{~}。",
    "role": "desc",
    "aspect": "Aspect of Fragmentation Rounds",
    "class": "archer"
@@ -150,8 +150,8 @@
    "class": "archer"
   },
   "aspect-desc#0020": {
-   "src": "Increase your Snake's weakness effect by +{~}.",
-   "dst": "你的 Snake 的虚弱效果增加 +{~}。",
+   "src": "Increase your Snake's weakness and poison vulnerability effects by +{~}.",
+   "dst": "你的 Snake 的虚弱与中毒易伤效果增加 +{~}。",
    "role": "desc",
    "aspect": "Aspect of the Beastmaster",
    "class": "archer"
@@ -206,8 +206,8 @@
    "class": "archer"
   },
   "aspect-desc#0028": {
-   "src": "Snow Storm gains +{~} {#} Range.",
-   "dst": "Snow Storm 的 {#} 射程增加 +{~}。",
+   "src": "Increase Escape's velocity by {~}.",
+   "dst": "Escape 的突进速度提高 {~}。",
    "role": "desc",
    "aspect": "Aspect of the North Wind",
    "class": "archer"
@@ -262,15 +262,15 @@
    "class": "archer"
   },
   "aspect-desc#0036": {
-   "src": "Patient Hunter gains +{~} damage per second.",
-   "dst": "Patient Hunter 每秒伤害增加 +{~}。",
+   "src": "Tangled Traps deal damage +{~} faster.",
+   "dst": "Tangled Traps 造成伤害的速度加快 +{~}。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
    "class": "archer"
   },
   "aspect-desc#0037": {
-   "src": "Chilling Snare gains +{~}s {#} Duration.",
-   "dst": "Chilling Snare 的 {#} 持续时间增加 +{~} 秒。",
+   "src": "Rusted Maw gains +{~} {#} Area of Effect.",
+   "dst": "Rusted Maw 的 {#} 作用范围增加 +{~}。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
    "class": "archer"
@@ -766,8 +766,8 @@
    "class": "mage"
   },
   "aspect-desc#0108": {
-   "src": "Dawn spawns +{~} more wisps.",
-   "dst": "Dawn 多生成 +{~} 个幽光。",
+   "src": "Tangled Traps deal damage +{~} faster and gain +{~} {#} Area of Effect.",
+   "dst": "Tangled Traps 造成伤害的速度加快 +{~1}，\n{#} 作用范围增加 +{~2}。",
    "role": "desc",
    "aspect": "Mage's Embodiment of Morbid Curiosity",
    "class": "mage"
@@ -815,8 +815,8 @@
    "class": "shaman"
   },
   "aspect-desc#0115": {
-   "src": "Your Puppets and Effigies move {~} faster.",
-   "dst": "你的 Puppets 与 Effigies 移动速度加快 {~}。",
+   "src": "Your Puppets, Effigies and Nature's Jolt move {~} faster.",
+   "dst": "你的 Puppets、Effigies 与 Nature's Jolt 移动速度加快 {~}。",
    "role": "desc",
    "aspect": "Aspect of Acceleration",
    "class": "shaman"
@@ -885,8 +885,8 @@
    "class": "shaman"
   },
   "aspect-desc#0126": {
-   "src": "Mystics Masks bonus effect is increased by {~}x",
-   "dst": "Mystic Masks 的额外效果变为 {~} 倍",
+   "src": "Mystics Masks' positive buffs are {~} stronger.",
+   "dst": "Mystics Masks 的正面增益效果增强 {~}。",
    "role": "desc",
    "aspect": "Aspect of Stances",
    "class": "shaman"
@@ -1338,8 +1338,8 @@
    "role": "desc"
   },
   "blk008": {
-   "src": "Dawn spawns +{~} more wisps. Gravitational Collapse lasts +{~}s longer. Tangled Origin attacks +{~} faster.",
-   "dst": "{c1}Dawn {c2}多生成 {c3}+{~1}{c2} 个幽光。{c1}Gravitational Collapse {c2}的持续时间延长 {c3}+{~2} 秒{c2}。{c1}Tangled Origin {c2}的攻击速度加快 {c3}+{~3}{c2}。",
+   "src": "Increase the Static consumed by Aura and Zealot's Bolts by +{~}.",
+   "dst": "Aura 与 Zealot's Bolts 消耗的 Static 增加 +{~}。",
    "role": "desc"
   },
   "blk009": {
@@ -1403,8 +1403,8 @@
    "role": "desc"
   },
   "blk021": {
-   "src": "Arcane Speed gains +{~} speed per cast and +{~} maximum speed.",
-   "dst": "Arcane Speed 每次施放的速度加成增加 +{~1}，速度上限提高 +{~2}。",
+   "src": "Frost Dragon's Breath gains +{~} {#} Range.",
+   "dst": "Frost Dragon's Breath 的 {#} 射程增加 +{~}。",
    "role": "desc"
   },
   "blk022": {
@@ -1459,94 +1459,94 @@
   },
   "aspect-desc#0188": {
    "src": "Arcane Speed grants +{~} walk speed per cast and +{~} maximum speed.",
-   "dst": "",
+   "dst": "Arcane Speed 每次施放提供的移动速度增加 +{~1}，速度上限提高 +{~2}。",
    "role": "desc"
   },
   "aspect-desc#0189": {
    "src": "Buckshot spews +{~} arrows.",
-   "dst": "",
+   "dst": "Buckshot 多射出 +{~} 支箭矢。",
    "role": "desc",
    "aspect": "Aspect of the Pincushion",
    "class": "archer"
   },
   "aspect-desc#0190": {
    "src": "Dawn lasts +{~}s longer. Gravitational Collapse lasts +{~}s longer. Tangled Origin attacks +{~} faster.",
-   "dst": "",
+   "dst": "{c1}Dawn{c2} 的持续时间延长 {c3}+{~1} 秒{c2}。{c1}Gravitational Collapse{c2} 的持续时间延长 {c3}+{~2} 秒{c2}。{c1}Tangled Origin{c2} 的攻击速度加快 {c3}+{~3}{c2}。",
    "role": "desc"
   },
   "aspect-desc#0191": {
    "src": "Dawn lasts +{~}s longer.",
-   "dst": "",
+   "dst": "Dawn 的持续时间延长 +{~} 秒。",
    "role": "desc",
    "aspect": "Mage's Embodiment of Morbid Curiosity",
    "class": "mage"
   },
   "aspect-desc#0192": {
    "src": "Frost Dragon's Breath gains +{~} {#} Range.",
-   "dst": "",
+   "dst": "Frost Dragon's Breath 的 {#} 射程增加 +{~}。",
    "role": "desc",
    "aspect": "Aspect of the Ray of Frost",
    "class": "mage"
   },
   "aspect-desc#0193": {
    "src": "Grape Bomb has reduced spread and gains +{~} {#} Area of Effect.",
-   "dst": "",
+   "dst": "Grape Bomb 的散布减小，\n{#} 作用范围增加 +{~}。",
    "role": "desc",
    "aspect": "Aspect of Fragmentation Rounds",
    "class": "archer"
   },
   "aspect-desc#0194": {
    "src": "Increase Escape's velocity by {~}.",
-   "dst": "",
+   "dst": "Escape 的突进速度提高 {~}。",
    "role": "desc",
    "aspect": "Aspect of the Getaway",
    "class": "archer"
   },
   "aspect-desc#0195": {
    "src": "Increase the Static consumed by Aura and Zealot's Bolts by +{~}.",
-   "dst": "",
+   "dst": "Aura 与 Zealot's Bolts 消耗的 Static 增加 +{~}。",
    "role": "desc",
    "aspect": "Ritualist's Embodiment of the Ancestral Avatar",
    "class": "shaman"
   },
   "aspect-desc#0197": {
    "src": "Increase your Snake's weakness and poison vulnerability effects by +{~}.",
-   "dst": "",
+   "dst": "你的 Snake 的虚弱与中毒易伤效果增加 +{~}。",
    "role": "desc",
    "aspect": "Aspect of the Beastmaster",
    "class": "archer"
   },
   "aspect-desc#0198": {
    "src": "Mystics Masks' positive buffs are {~} stronger.",
-   "dst": "",
+   "dst": "Mystics Masks 的正面增益效果增强 {~}。",
    "role": "desc",
    "aspect": "Aspect of Stances",
    "class": "shaman"
   },
   "aspect-desc#0199": {
    "src": "Rusted Maw gains +{~} {#} Area of Effect.",
-   "dst": "",
+   "dst": "Rusted Maw 的 {#} 作用范围增加 +{~}。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
    "class": "archer"
   },
   "aspect-desc#0200": {
    "src": "Tangled Traps deal damage +{~} faster.",
-   "dst": "",
+   "dst": "Tangled Traps 造成伤害的速度加快 +{~}。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
    "class": "archer"
   },
   "aspect-desc#0201": {
    "src": "Tangled Traps deal damage +{~} faster and gain +{~} {#} Area of Effect.",
-   "dst": "",
+   "dst": "Tangled Traps 造成伤害的速度加快 +{~1}，\n{#} 作用范围增加 +{~2}。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
    "class": "archer"
   },
   "aspect-desc#0202": {
    "src": "Your Puppets, Effigies and Nature's Jolt move {~} faster.",
-   "dst": "",
+   "dst": "你的 Puppets、Effigies 与 Nature's Jolt 移动速度加快 {~}。",
    "role": "desc",
    "aspect": "Aspect of Acceleration",
    "class": "shaman"

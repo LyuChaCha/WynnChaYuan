@@ -5,7 +5,7 @@
   "lang": "zh_cn",
   "count": 366,
   "note": "Major ID。名称一定对得上；说明会按画面宽度自动换行，整段多半对不上，但翻名称时看得到上下文。由 tools/fetch-majorids.py 从官方 CDN 生成。",
-  "translated": 331
+  "translated": 366
  },
  "entries": {
   "Accretion Chain": {
@@ -145,7 +145,7 @@
   },
   "Displace": {
    "src": "Displace",
-   "dst": "位移",
+   "dst": "挪移",
    "role": "name"
   },
   "Divine Honor": {
@@ -455,7 +455,7 @@
   },
   "Lustrate": {
    "src": "Lustrate",
-   "dst": "净化",
+   "dst": "涤净",
    "role": "name"
   },
   "Madness": {
@@ -540,7 +540,7 @@
   },
   "Overwhelm": {
    "src": "Overwhelm",
-   "dst": "压制",
+   "dst": "压顶",
    "role": "name"
   },
   "Paragon": {
@@ -939,8 +939,8 @@
    "_raw": "Arrow and Grape Bombs gain +1 radius and phase through enemies. Bouncing Bomb has decreased velocity and gains +1 bounces, and Grape Bombs gain increased randomness and +2 projectiles."
   },
   "Split Second::desc": {
-   "src": "Aura now travels faster with Invigorating Wave unlocked, but no longer gives mana.",
-   "dst": "解锁 Invigorating Wave 后 Aura 扩散得更快，但不再提供法力。",
+   "src": "Aura now travels {~} seconds faster with Invigorating Wave unlocked, but no longer gives mana.",
+   "dst": "解锁 Invigorating Wave 后 Aura 的扩散加快 {~} 秒，但不再提供法力。",
    "role": "desc"
   },
   "Geocentrism::desc": {
@@ -1106,8 +1106,8 @@
    "_raw": "Curse instead releases a calming wave with a radius of 8 blocks. Allies affected will have their Mana Regen and Mana Steal increased by 25% for 6s."
   },
   "Pirouette::desc": {
-   "src": "Dancing Blade enhances Dash. Dashing into an enemy now vaults you upwards and resets dash as if you touched the ground.",
-   "dst": "Dancing Blade 强化 Dash。冲向敌人时会把你弹向上方，并像触地一样重置 Dash。",
+   "src": "Dashing into an enemy now vaults you upwards and resets dash as if you touched the ground.",
+   "dst": "冲向敌人时会把你弹向上方，并像触地一样重置 Dash。",
    "role": "desc"
   },
   "major-id#0208": {
@@ -1208,8 +1208,8 @@
    "_raw": "Focus gets +10% damage per stack, but caps at 2. Crepuscular Ray can be cast at 2 Focus with decreased Focus drain, launching you into the air and immobilizing you."
   },
   "major-id#0225": {
-   "src": "Foul Play will no longer slay a Mirror Clone and will still provide its effects, but Mirror Clone count is reduced to {~}. Tricks application is increased by {~}.",
-   "dst": "Foul Play 不再消耗 Mirror Clone，效果照常提供，但 Mirror Clone 数量减少至 {~}。Tricks 的施加量提高 {~}。",
+   "src": "Mirror Clone count is reduced to {~}. Foul Play will no longer slay a Mirror Clone while still providing its effects.",
+   "dst": "Mirror Clone 数量减少至 {~}。Foul Play 不再消耗 Mirror Clone，效果照常提供。",
    "role": "desc",
    "_raw": "Foul Play will no longer slay a Mirror Clone and will still provide its effects, but Mirror Clone count is reduced to 1. Tricks application is increased by 50%."
   },
@@ -1581,8 +1581,8 @@
    "role": "desc"
   },
   "major-id#0291": {
-   "src": "Tangled Traps ropes gain +{~} range, can overlap up to {~} times, and deal {#}{~}. Gain +{~} traps with {~} duration that cannot be triggered by enemies.",
-   "dst": "Tangled Traps 的绳索射程 +{~}，最多可重叠 {~} 次，并造成 {#}{~}。额外获得 +{~} 个陷阱，持续时间为 {~}，且不会被敌人触发。",
+   "src": "Barbed wires from Tangled Traps gain +{~} range, can overlap up to {~} times, and linger for +{~}s. Patient Hunter grants an additional +{~} traps.",
+   "dst": "Tangled Traps 的带刺铁丝射程 +{~1}，最多可重叠 {~2} 次，\n并额外存留 +{~3} 秒。Patient Hunter 额外提供 +{~4} 个陷阱。",
    "role": "desc",
    "_raw": "Tangled Traps ropes gain +1 range, can overlap up to 3 times, and deal 65%. Gain +12 traps with 66% duration that cannot be triggered by enemies."
   },
@@ -1784,177 +1784,177 @@
   },
   "Dust to Dust": {
    "src": "Dust to Dust",
-   "dst": "",
+   "dst": "尘归尘",
    "role": "name"
   },
   "Dust to Dust::desc": {
    "src": "Feedback Loop causes Arrow Storm to fire {~} waves of arrows, but can grant up to {~} more arrows.",
-   "dst": "",
+   "dst": "Feedback Loop 会让 Arrow Storm 射出 {~} 波箭矢，\n但最多只会额外给予 {~} 支箭。",
    "role": "desc"
   },
   "Fractured Halo": {
    "src": "Fractured Halo",
-   "dst": "",
+   "dst": "破碎光轮",
    "role": "name"
   },
   "Fractured Halo::desc": {
    "src": "Ophanim gains +{~} orbs, no longer increases mana cost and has increased fire speed, but shatters immediately upon contact.",
-   "dst": "",
+   "dst": "Ophanim 增加 +{~} 颗光球，不再提高法力消耗，\n发射速度也会提升，但光球一碰到目标就会立刻碎裂。",
    "role": "desc"
   },
   "Galvanized": {
    "src": "Galvanized",
-   "dst": "",
+   "dst": "通电",
    "role": "name"
   },
   "Galvanized::desc": {
    "src": "While Eldritch Call is active, Blood Connection can be used much further from your Totem.",
-   "dst": "",
+   "dst": "Eldritch Call 生效期间，Blood Connection 可以在\n离你的 Totem 远得多的地方使用。",
    "role": "desc"
   },
   "Gravitic Defiance": {
    "src": "Gravitic Defiance",
-   "dst": "",
+   "dst": "抗重力",
    "role": "name"
   },
   "Gravitic Defiance::desc": {
    "src": "Gravity's hold on you is weakened, allowing unrestrained movement.",
-   "dst": "",
+   "dst": "重力对你的束缚减弱，让你能不受拘束地移动。",
    "role": "desc"
   },
   "Immortal Rot": {
    "src": "Immortal Rot",
-   "dst": "",
+   "dst": "不朽之腐",
    "role": "name"
   },
   "Immortal Rot::desc": {
    "src": "For every {~} of health missing, dodging with agility ignores {~} more damage.",
-   "dst": "",
+   "dst": "每损失 {~} 生命，以敏捷闪避时就多忽略 {~} 伤害。",
    "role": "desc"
   },
   "Mayday": {
    "src": "Mayday",
-   "dst": "",
+   "dst": "求救信号",
    "role": "name"
   },
   "Mayday::desc": {
    "src": "Jasmine Bloom deals no damage but makes enemies {~} more vulnerable, and causes Swan Dive to only activate at max Momemtum, dealing {#}+{~}.",
-   "dst": "",
+   "dst": "Jasmine Bloom 不再造成伤害，但会让敌人受到的伤害增加 {~}，\n且 Swan Dive 只会在 Momentum 满层时发动，造成 {#}+{~}。",
    "role": "desc"
   },
   "Molten Rebirth": {
    "src": "Molten Rebirth",
-   "dst": "",
+   "dst": "熔火重生",
    "role": "name"
   },
   "Molten Rebirth::desc": {
    "src": "Harvester additionally restores {~} health per mark, increasing to {~} with devour.",
-   "dst": "",
+   "dst": "Harvester 每个标记额外恢复 {~} 生命，\n搭配 Devour 时提高为 {~}。",
    "role": "desc"
   },
   "Myriad Salvo": {
    "src": "Myriad Salvo",
-   "dst": "",
+   "dst": "万重齐射",
    "role": "name"
   },
   "Myriad Salvo::desc": {
    "src": "Mirror Image gains +{~} clone and casts all damage spells with Last Laugh, but losing a Mirror Clone slays all Mirror Clones simultaneously.",
-   "dst": "",
+   "dst": "Mirror Image 多出 +{~} 个 Mirror Clone，并通过 Last Laugh\n施放所有伤害法术，但只要失去一个 Mirror Clone，\n所有 Mirror Clone 都会同时消失。",
    "role": "desc"
   },
   "Negation": {
    "src": "Negation",
-   "dst": "",
+   "dst": "无效化",
    "role": "name"
   },
   "Negation::desc": {
    "src": "Whatever spell you use to exit Vanish will have no mana cost ({~} second cooldown).",
-   "dst": "",
+   "dst": "用来解除 Vanish 的法术不消耗法力(冷却 {~} 秒)。",
    "role": "desc"
   },
   "Pandemic": {
    "src": "Pandemic",
-   "dst": "",
+   "dst": "疫病流行",
    "role": "name"
   },
   "Runic Symphony": {
    "src": "Runic Symphony",
-   "dst": "",
+   "dst": "符文交响曲",
    "role": "name"
   },
   "Runic Symphony::desc": {
    "src": "Arrow Bomb gains rotating effects with each cast: {#}: Direct hits deal {#}+{~} damage and freezes for {~}s {#}: Becomes a piercing arrow with increased velocity. {#}: Gains +{~} area and {#}+{~}.",
-   "dst": "",
+   "dst": "Arrow Bomb 每次施放都会轮替效果: {#}: 直击造成 {#}+{~} 伤害，并冰冻敌人 {~} 秒。{#}: 化为飞行速度更快的穿透箭。{#}: 范围 +{~}，并获得 {#}+{~}。",
    "role": "desc"
   },
   "Seeking Totem": {
    "src": "Seeking Totem",
-   "dst": "",
+   "dst": "追随图腾",
    "role": "name"
   },
   "Seeking Totem::desc": {
    "src": "Totem moves towards you when wearing Mask of the Heretic.",
-   "dst": "",
+   "dst": "戴着 Mask of the Heretic 时，Totem 会朝你移动。",
    "role": "desc"
   },
   "Serrated Root": {
    "src": "Serrated Root",
-   "dst": "",
+   "dst": "锯齿根须",
    "role": "name"
   },
   "Serrated Root::desc": {
    "src": "Quake channels nature energy into a powerful root, travelling rapidly underground and emerging under the nearest mob for {#}{~}.",
-   "dst": "",
+   "dst": "Quake 将自然之力灌注成一道强力的根须，在地底高速穿行，\n从最近的怪物脚下窜出，造成 {#}{~}。",
    "role": "desc"
   },
   "Sigil Of Determination": {
    "src": "Sigil Of Determination",
-   "dst": "",
+   "dst": "决心印记",
    "role": "name"
   },
   "Sigil Of Determination::desc": {
    "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} your total Health Regen ID every {~}s.",
-   "dst": "",
+   "dst": "施放 Arrow Shield 时会在地面留下印记，持续 {~1} 秒(冷却 {~2} 秒)。\n印记内的队友每 {~4} 秒恢复你生命恢复词条总和的 {~3}。",
    "role": "desc"
   },
   "Sigil Of Undying": {
    "src": "Sigil Of Undying",
-   "dst": "",
+   "dst": "不朽印记",
    "role": "name"
   },
   "Sigil Of Undying::desc": {
    "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil gain {~} resistance and are healed for {~} your total Health Regen ID every {~}s.",
-   "dst": "",
+   "dst": "施放 Arrow Shield 时会在地面留下印记，持续 {~1} 秒(冷却 {~2} 秒)。\n印记内的队友获得 {~3} 抗性，并每 {~5} 秒恢复你生命恢复词条总和的 {~4}。",
    "role": "desc"
   },
   "Soulbinder": {
    "src": "Soulbinder",
-   "dst": "",
+   "dst": "缚魂者",
    "role": "name"
   },
   "Soulbinder::desc": {
    "src": "Hit enemies become Soulbound for {~}s, causing them to take damage whenever you take damage or lose health in any way - equal to {~}x the health lost.",
-   "dst": "",
+   "dst": "被击中的敌人会进入魂系状态 {~1} 秒，你受到伤害或以任何方式失去生命时，\n它们也会受到伤害，数值为你失去生命的 {~2} 倍。",
    "role": "desc"
   },
   "Thunderous Strike": {
    "src": "Thunderous Strike",
-   "dst": "",
+   "dst": "雷霆一击",
    "role": "name"
   },
   "Thunderous Strike::desc": {
    "src": "Fireworks additionally summons a lightning bolt, dealing {#}{~} and {#}{~} while stunning enemies for {~}s.",
-   "dst": "",
+   "dst": "Fireworks 会额外召唤一道闪电，造成 {#}{~} 与 {#}{~} 伤害，\n并使敌人晕眩 {~} 秒。",
    "role": "desc"
   },
   "Woe's Epithet": {
    "src": "Woe's Epithet",
-   "dst": "",
+   "dst": "哀恸之名",
    "role": "name"
   },
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
-   "dst": "",
+   "dst": "隐身时 Shadow Dance 的冷却减少 {~} 秒，Shadow Siphon 会立刻刷新 Vanish。\nSurprise Strike 的倍率降低 -{~}。",
    "role": "desc"
   }
  }

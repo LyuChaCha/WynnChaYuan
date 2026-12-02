@@ -4,7 +4,7 @@
   "itemNames": false,
   "lang": "zh_cn",
   "count": 266,
-  "translated": 224,
+  "translated": 266,
   "note": "弓箭手的技能树。按游戏里的排版顺序（页 → 行 → 列），也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -587,8 +587,8 @@
    "code": "ARCHER-P3-R04-C06"
   },
   "ability-archer#0042": {
-   "src": "Arrow Bomb will leave a trail of\nfire for {~}s. Enemies that walk\ninto it take damage every {~}s.",
-   "dst": "Arrow Bomb 会留下一道火痕，\n持续 {~1} 秒。走进火里的敌人\n每 {~2} 秒受到一次伤害。",
+   "src": "Implosion's pull is {~} weaker.",
+   "dst": "Implosion 的拉力减弱 {~}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -681,8 +681,8 @@
    "code": "ARCHER-P4-R01-C04"
   },
   "ability-archer#0049": {
-   "src": "When you hit the ground with Arrow Bomb, leave\na Trap that damages enemies. (Max {~} Traps)",
-   "dst": "用 Arrow Bomb 命中地面时，留下一个\n会对敌人造成伤害的陷阱。(最多 {~} 个陷阱)",
+   "src": "Increases your maximum Explosive Traps\nby +{~} and maximum Bear Traps by +{~}.",
+   "dst": "Explosive Trap 的数量上限提高 +{~1}，\nBear Trap 的数量上限提高 +{~2}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -957,8 +957,8 @@
    "code": "ARCHER-P4-R04-C04"
   },
   "ability-archer#0069": {
-   "src": "Your Traps will deal +{~} more damage\nfor every second it's active. (Max +{~})",
-   "dst": "陷阱每存在一秒，伤害就提高 +{~1}。\n(上限 +{~2})",
+   "src": "Casting Arrow Shield launches a Bear Trap\nthat clamps down on enemies when activated,\nlocking them in place, damaging them and\ninflicting +{~}s of Bleeding {#} (Max {~}s)\n(Max {~} Trap)",
+   "dst": "施放 Arrow Shield 会发射一个 Bear Trap，\n触发时夹住敌人，使其无法移动、\n受到伤害并流血 {#} +{~1} 秒。(最长 {~2} 秒)\n(最多 {~3} 个陷阱)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -984,8 +984,8 @@
    "code": "ARCHER-P4-R04-C06"
   },
   "ability-archer#0071": {
-   "src": "Holding Shift while casting\nwill pull any enemy you hit.",
-   "dst": "施放时按住 Shift，\n可把命中的敌人拉过来。",
+   "src": "Minefield",
+   "dst": "雷区",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1124,7 +1124,7 @@
   },
   "ability-archer#0081": {
    "src": "Windstorm",
-   "dst": "风暴",
+   "dst": "烈风",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -1217,8 +1217,8 @@
    "code": "ARCHER-P5-R01-C06"
   },
   "ability-archer#0088": {
-   "src": "Bryophyte Roots summons a Snake after\ndisappearing that will spit weakening\nvenom at aggressive enemies every {~}s. (Max {~})\nEnemies will be weakened for {~}s.",
-   "dst": "Bryophyte Roots 消失后召唤一条蛇，\n每 {~1} 秒向敌对目标喷吐一次\n削弱毒液。(上限 {~2})\n中毒的敌人会被削弱 {~3} 秒。",
+   "src": "Bleeding {#} enemies take damage every {~}s.",
+   "dst": "流血 {#} 的敌人每 {~} 秒受到一次伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1271,8 +1271,8 @@
    "code": "ARCHER-P5-R02-C00"
   },
   "ability-archer#0092": {
-   "src": "Hitting an enemy will give you a brief buff\nof +{~} Walk Speed, up to {~} per second. (Max +{~})\n-{~} of the bonus decays every second.",
-   "dst": "命中敌人时短暂获得 +{~1} 移动速度，\n每秒最多获得 {~2}。(上限 +{~3})\n该加成每秒衰减 {~4}。",
+   "src": "{#} Effect: {~} Slowness ({#}) to Enemies (Max {~})",
+   "dst": "{#} 效果: 对敌人 {~1} 减速 ({#}) (上限 {~2})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1365,8 +1365,8 @@
    "code": "ARCHER-P5-R02-C07"
   },
   "ability-archer#0099": {
-   "src": "Fire Creep becomes much stronger.",
-   "dst": "Fire Creep 大幅增强。",
+   "src": "{#} Area of Effect: {~} Block",
+   "dst": "{#} 作用范围: {~} 格",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1587,8 +1587,8 @@
    "code": "ARCHER-P5-R05-C00"
   },
   "ability-archer#0116": {
-   "src": "Windy Feet will last longer and grant a stronger\nspeed buff.",
-   "dst": "Windy Feet 的持续时间更长，\n提供的移速增益也更强。",
+   "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
+   "dst": "你的 Arrow Storm 现在每次命中\n使敌人流血 {#} +{~1} 秒。(最长 {~2} 秒)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1695,8 +1695,8 @@
    "code": "ARCHER-P5-R03-C03"
   },
   "ability-archer#0124": {
-   "src": "Your Traps will give you {~} Mana\nper second and {~} Mana\nwhen they explode.",
-   "dst": "你的陷阱每秒为你提供 {~1} 点法力，\n引爆时再额外提供 {~2} 点。",
+   "src": "Barbed Barrage",
+   "dst": "倒刺齐射",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1871,8 +1871,8 @@
    "code": "ARCHER-P6-R02-C04"
   },
   "ability-archer#0137": {
-   "src": "Arrow Shield summons a Hound that will\nattack aggressive enemies every {~}s\nand drag them towards your traps.",
-   "dst": "Arrow Shield 会召唤一只猎犬，\n每 {~} 秒攻击一次敌对目标，\n并把它们拖向你的陷阱。",
+   "src": "Arrow Storm summons a Hound that will\nattack aggressive enemies every {~}s\nand drag them towards your traps.",
+   "dst": "Arrow Storm 会召唤一只猎犬，\n每 {~} 秒攻击一次敌对目标，\n并把它们拖向你的陷阱。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1940,8 +1940,8 @@
    "code": "ARCHER-P6-R02-C08"
   },
   "ability-archer#0142": {
-   "src": "Twain's Arc charges {~} faster, and\ncan now pierce through up to {~} enemies,\ndealing reduced damage after piercing.\n(Damage is dealt as Main Attack Damage)",
-   "dst": "Twain's Arc 的蓄力速度提升 {~1}，\n并且最多可穿透 {~2} 个敌人，\n穿透之后伤害有所降低。\n(伤害按普攻伤害结算)",
+   "src": "Twain's Arc charges {~} faster, and\ncan now pierce through up to {~} enemies,\ndealing {~} less damage to secondary targets.",
+   "dst": "Twain's Arc 的蓄力速度提升 {~1}，\n并且最多可穿透 {~2} 个敌人，\n对次要目标的伤害降低 {~3}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2154,8 +2154,8 @@
    "code": "ARCHER-P7-R01-C05"
   },
   "ability-archer#0160": {
-   "src": "Increase your maximum Snakes by +{~}.\nIncrease your maximum Crows by +{~}.\nIncrease the damage of your Hound.",
-   "dst": "蛇的上限提高 +{~1}。\n乌鸦的上限提高 +{~2}。\n猎犬的伤害提高。",
+   "src": "Increase your maximum Snakes by +{~}.\nIncrease your maximum Crows by +{~}.\nIncrease your maximum Hounds by +{~}.",
+   "dst": "蛇的上限提高 +{~1}。\n乌鸦的上限提高 +{~2}。\n猎犬的上限提高 +{~3}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2196,8 +2196,8 @@
    "code": "ARCHER-P7-R02-C04"
   },
   "ability-archer#0163": {
-   "src": "Your Traps will be connected by a rope\nthat deals damage to enemies every {~}s.",
-   "dst": "你的陷阱之间会连起一条绳索，\n每 {~} 秒对敌人造成一次伤害。",
+   "src": "Your Explosive Traps will be connected by barbed wires\nthat gradually slow and damage enemies every {~}s.",
+   "dst": "你的 Explosive Trap 之间会连起带刺铁丝，\n使敌人逐渐减速，并每 {~} 秒造成一次伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2425,8 +2425,8 @@
    "code": "ARCHER-P8-R01-C00"
   },
   "ability-archer#0186": {
-   "src": "Fimbulwinter",
-   "dst": "芬布尔之冬",
+   "src": "Garrote",
+   "dst": "绞杀",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -2437,8 +2437,8 @@
    "code": "ARCHER-P8-R01-C05"
   },
   "ability-archer#0187": {
-   "src": "Enemies take additional damage after standing\ninside of Chilling Snare for {~}s.",
-   "dst": "敌人在 Chilling Snare 里站满 {~} 秒后，\n会受到额外伤害。",
+   "src": "Enemies take {~} increased damage from\nTangled Traps when it reaches maximum slow.",
+   "dst": "Tangled Traps 的减速达到上限时，\n敌人受到它的伤害提高 {~}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2630,7 +2630,7 @@
   },
   "ability-archer#0201": {
    "src": "Repel",
-   "dst": "斥退",
+   "dst": "驱退",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -2863,8 +2863,8 @@
    "code": "ARCHER-P9-R02-C01"
   },
   "ability-archer#0219": {
-   "src": "Guardian Angels will have unlimited ammunition\nand trigger Buckshot after firing {~} volleys.",
-   "dst": "Guardian Angels 的弹药无限，\n每射出 {~} 轮齐射后触发 Buckshot。",
+   "src": "Guardian Angels will have {~} additional range\nand trigger Buckshot after firing {~} volleys.",
+   "dst": "Guardian Angels 的射程增加 {~1}，\n每射出 {~2} 轮齐射后触发 Buckshot。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3001,8 +3001,8 @@
    "code": "ARCHER-P9-R03-C04"
   },
   "ability-archer#0229": {
-   "src": "Bombs will leave behind Basaltic Traps\nand occasionally Chilling Snares.",
-   "dst": "炸弹落地后会留下 Basaltic Trap，\n偶尔还会留下 Chilling Snare。",
+   "src": "Bombs will leave behind Basaltic Traps\nand occasionally Rusted Maws.",
+   "dst": "炸弹落地后会留下 Basaltic Trap，\n偶尔还会留下 Rusted Maw。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3031,8 +3031,8 @@
    "code": "ARCHER-P9-R03-C04"
   },
   "ability-archer#0231": {
-   "src": "Arrow Bomb pulls enemies together.\nIf a Trap is nearby, enemies are\npulled towards it instead.",
-   "dst": "Arrow Bomb 会把敌人聚拢到一起。\n若附近有陷阱，则改为把\n敌人拉向陷阱。",
+   "src": "Bleeding {#} enemies take damage every {~}s,\ntake increased damage from your Beasts,\nand are prioritized by them.",
+   "dst": "流血 {#} 的敌人每 {~} 秒受到一次伤害，\n受到你的野兽的伤害提高，\n并会被它们优先攻击。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3045,8 +3045,8 @@
    "code": "ARCHER"
   },
   "ability-archer#0232": {
-   "src": "Hitting an enemy will give you a brief buff\nof +{~} Walk Speed, up to +{~} per second. (Max +{~})\n-{~} of the bonus decays every second.",
-   "dst": "命中敌人时短暂获得 +{~1} 移动速度，\n每秒最多获得 +{~2}。(上限 +{~3})\n该加成每秒衰减 {~4}。",
+   "src": "The wires scale with Patient Hunter and will\nlinger for {~}s after the trap is detonated.",
+   "dst": "铁丝的效果随 Patient Hunter 提升，\n并在陷阱引爆后存留 {~} 秒。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3059,8 +3059,8 @@
    "code": "ARCHER"
   },
   "ability-archer#0233": {
-   "src": "Increases Heart Shatter's damage.",
-   "dst": "提高 Heart Shatter 的伤害。",
+   "src": "{#} Effect: +{~} Damage Bonus to Pets",
+   "dst": "{#} 效果: 对宠物 +{~} 伤害加成",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3075,7 +3075,7 @@
   },
   "ability-archer#0234": {
    "src": "Arrow Bomb will leave a trail of fire for {~}s.\nEnemies that walk into it or get hit by the bomb\nare ignited, taking damage every {~}s.",
-   "dst": "",
+   "dst": "Arrow Bomb 会留下持续 {~} 秒的火焰轨迹。\n走进火焰或被炸弹击中的敌人会被点燃，\n每 {~} 秒受到一次伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3090,7 +3090,7 @@
   },
   "ability-archer#0235": {
    "src": "When you hit the ground with Arrow Bomb, leave\nan Explosive Trap that damages enemies. (Max {~} Traps)",
-   "dst": "",
+   "dst": "用 Arrow Bomb 击中地面时，\n会留下一个对敌人造成伤害的 Explosive Trap。(最多 {~} 个陷阱)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3105,7 +3105,7 @@
   },
   "ability-archer#0236": {
    "src": "Arrow Bomb pulls enemies together.\nIf an Explosive Trap is nearby,\nenemies are pulled towards it instead.",
-   "dst": "",
+   "dst": "Arrow Bomb 会将敌人拉到一起。\n若附近有 Explosive Trap，\n则改为将敌人拉向它。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3120,7 +3120,7 @@
   },
   "ability-archer#0237": {
    "src": "Increases Arrow Bomb's damage.",
-   "dst": "",
+   "dst": "Arrow Bomb 的伤害提高。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3135,7 +3135,7 @@
   },
   "ability-archer#0238": {
    "src": "Your Explosive Traps will deal +{~} more damage\nfor every second they are active. (Max +{~})",
-   "dst": "",
+   "dst": "你的 Explosive Trap 启动后每经过一秒，\n伤害提高 +{~}。(上限 +{~})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3150,7 +3150,7 @@
   },
   "ability-archer#0239": {
    "src": "Increase your maximum Explosive Traps by +{~}.",
-   "dst": "",
+   "dst": "你的 Explosive Trap 数量上限提高 +{~}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3167,7 +3167,7 @@
   },
   "ability-archer#0240": {
    "src": "Sneaking while casting will\npull any enemy you hit.",
-   "dst": "",
+   "dst": "施放技能时潜行，\n会把击中的敌人拉向你。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3182,7 +3182,7 @@
   },
   "ability-archer#0241": {
    "src": "Controlled Blast",
-   "dst": "",
+   "dst": "精准引爆",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3194,7 +3194,7 @@
   },
   "ability-archer#0242": {
    "src": "Your Explosive Traps will not be triggered by\nenemies until Patient Hunter is fully charged\nand will not get replaced by new ones.",
-   "dst": "",
+   "dst": "在 Patient Hunter 充能完毕前，你的 Explosive Trap\n不会被敌人触发，也不会被新的陷阱取代。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3209,7 +3209,7 @@
   },
   "ability-archer#0243": {
    "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to\ndetonate all Explosive Traps inside of it.",
-   "dst": "",
+   "dst": "潜行时可以选取一片区域。\n潜行时施放 Arrow Bomb，\n可引爆区域内所有 Explosive Trap。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3224,7 +3224,7 @@
   },
   "ability-archer#0244": {
    "src": "{#} Trap Duration: -{~}s",
-   "dst": "",
+   "dst": "{#} 陷阱持续时间: -{~} 秒",
    "role": "stat",
    "kind": "term",
    "ctx": [
@@ -3237,7 +3237,7 @@
   },
   "ability-archer#0245": {
    "src": "Bryophyte Roots summons a Snake after\ndisappearing that will spit venom at\naggressive enemies every {~}s. (Max {~})",
-   "dst": "",
+   "dst": "Bryophyte Roots 消失后会召唤一条 Snake，\n每 {~1} 秒向有敌意的敌人喷吐毒液。(上限 {~2})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3252,7 +3252,7 @@
   },
   "ability-archer#0246": {
    "src": "Enemies splashed by the venom will be weakened\nand take increased poison damage for {~}s.",
-   "dst": "",
+   "dst": "被毒液溅到的敌人会陷入虚弱，\n并在 {~} 秒内受到更多毒素伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3267,7 +3267,7 @@
   },
   "ability-archer#0247": {
    "src": "ÀÀÀÀ-{~} Poison Resistance ({#}) to Enemies",
-   "dst": "",
+   "dst": "ÀÀÀÀ对敌人 -{~} 毒素抗性 ({#})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3282,7 +3282,7 @@
   },
   "ability-archer#0248": {
    "src": "{#} Splash Radius: {~} Blocks (Circle-Shaped)",
-   "dst": "",
+   "dst": "{#} 溅射半径: {~} 格 (圆形)",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -3295,7 +3295,7 @@
   },
   "ability-archer#0249": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "",
+   "dst": "击中敌人时获得短暂的 +{~} 移动速度加成，\n每秒最多触发 {~} 次。(上限 +{~})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3310,7 +3310,7 @@
   },
   "ability-archer#0250": {
    "src": "Lose {~} of the bonus each second after\nnot hitting enemies for {~} seconds.",
-   "dst": "",
+   "dst": "未击中敌人 {~2} 秒后，\n加成每秒减少 {~1}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3325,7 +3325,7 @@
   },
   "ability-archer#0251": {
    "src": "Fire Creep deals more damage and covers a larger area.",
-   "dst": "",
+   "dst": "Fire Creep 的伤害提高，覆盖范围也更大。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3340,7 +3340,7 @@
   },
   "ability-archer#0252": {
    "src": "Your Traps will give you {~} Mana when they\nactivate, scaling with Patient Hunter.",
-   "dst": "",
+   "dst": "你的陷阱触发时会为你恢复 {~} 点法力，\n数值随 Patient Hunter 提升。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3355,7 +3355,7 @@
   },
   "ability-archer#0253": {
    "src": "Windy Feet will last longer and grant a stronger\nspeed buff to you.",
-   "dst": "",
+   "dst": "Windy Feet 的持续时间更长，\n并为你提供更强的加速效果。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3370,7 +3370,7 @@
   },
   "ability-archer#0254": {
    "src": "{#} Effect: +{~} Speed Bonus (➲) to Self",
-   "dst": "",
+   "dst": "{#} 效果: 对自身 +{~} 速度加成 (➲)",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -3383,7 +3383,7 @@
   },
   "ability-archer#0255": {
    "src": "Rusted Maw",
-   "dst": "",
+   "dst": "锈蚀巨颚",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3395,7 +3395,7 @@
   },
   "ability-archer#0256": {
    "src": "Casting Arrow Shield launches a Bear Trap\nthat clamps down on enemies when activated,\nlocking them in place, damaging them and\ninflicting +{~}s of Bleeding {#} (Max {~}s)\n(Max {~} Trap)",
-   "dst": "",
+   "dst": "施放 Arrow Shield 会发射一个 Bear Trap，\n触发时夹住敌人，使其无法移动、\n受到伤害并流血 {#} +{~1} 秒。(最长 {~2} 秒)\n(最多 {~3} 个陷阱)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3410,7 +3410,7 @@
   },
   "ability-archer#0257": {
    "src": "Bleeding {#} enemies take damage every {~}s.",
-   "dst": "",
+   "dst": "流血 {#} 的敌人每 {~} 秒受到一次伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3425,7 +3425,7 @@
   },
   "ability-archer#0258": {
    "src": "Implosion's pull is {~} weaker.",
-   "dst": "",
+   "dst": "Implosion 的拉力减弱 {~}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3440,7 +3440,7 @@
   },
   "ability-archer#0259": {
    "src": "Arrow Storm summons a Hound that will\nattack aggressive enemies every {~}s\nand drag them towards your traps.",
-   "dst": "",
+   "dst": "Arrow Storm 会召唤一只猎犬，\n每 {~} 秒攻击一次敌对目标，\n并把它们拖向你的陷阱。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3455,7 +3455,7 @@
   },
   "ability-archer#0260": {
    "src": "Twain's Arc charges {~} faster, and\ncan now pierce through up to {~} enemies,\ndealing {~} less damage to secondary targets.",
-   "dst": "",
+   "dst": "Twain's Arc 的蓄力速度提升 {~1}，\n并且最多可穿透 {~2} 个敌人，\n对次要目标的伤害降低 {~3}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3470,7 +3470,7 @@
   },
   "ability-archer#0261": {
    "src": "Minefield",
-   "dst": "",
+   "dst": "雷区",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3482,7 +3482,7 @@
   },
   "ability-archer#0262": {
    "src": "Increases your maximum Explosive Traps\nby +{~} and maximum Bear Traps by +{~}.",
-   "dst": "",
+   "dst": "Explosive Trap 的数量上限提高 +{~1}，\nBear Trap 的数量上限提高 +{~2}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3497,7 +3497,7 @@
   },
   "ability-archer#0263": {
    "src": "Increase your maximum Snakes by +{~}.\nIncrease your maximum Crows by +{~}.\nIncrease your maximum Hounds by +{~}.",
-   "dst": "",
+   "dst": "蛇的上限提高 +{~1}。\n乌鸦的上限提高 +{~2}。\n猎犬的上限提高 +{~3}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3512,7 +3512,7 @@
   },
   "ability-archer#0264": {
    "src": "Your Explosive Traps will be connected by barbed wires\nthat gradually slow and damage enemies every {~}s.",
-   "dst": "",
+   "dst": "你的 Explosive Trap 之间会连起带刺铁丝，\n使敌人逐渐减速，并每 {~} 秒造成一次伤害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3527,7 +3527,7 @@
   },
   "ability-archer#0265": {
    "src": "The wires scale with Patient Hunter and will\nlinger for {~}s after the trap is detonated.",
-   "dst": "",
+   "dst": "铁丝的效果随 Patient Hunter 提升，\n并在陷阱引爆后存留 {~} 秒。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3542,7 +3542,7 @@
   },
   "ability-archer#0266": {
    "src": "{#} Effect: {~} Slowness ({#}) to Enemies (Max {~})",
-   "dst": "",
+   "dst": "{#} 效果: 对敌人 {~1} 减速 ({#}) (上限 {~2})",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -3555,7 +3555,7 @@
   },
   "ability-archer#0267": {
    "src": "{#} Area of Effect: {~} Block",
-   "dst": "",
+   "dst": "{#} 作用范围: {~} 格",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -3568,7 +3568,7 @@
   },
   "ability-archer#0268": {
    "src": "Barbed Barrage",
-   "dst": "",
+   "dst": "倒刺齐射",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3580,7 +3580,7 @@
   },
   "ability-archer#0269": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "",
+   "dst": "你的 Arrow Storm 现在每次命中\n使敌人流血 {#} +{~1} 秒。(最长 {~2} 秒)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3595,7 +3595,7 @@
   },
   "ability-archer#0270": {
    "src": "Bleeding {#} enemies take damage every {~}s,\ntake increased damage from your Beasts,\nand are prioritized by them.",
-   "dst": "",
+   "dst": "流血 {#} 的敌人每 {~} 秒受到一次伤害，\n受到你的野兽的伤害提高，\n并会被它们优先攻击。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3610,7 +3610,7 @@
   },
   "ability-archer#0271": {
    "src": "{#} Effect: +{~} Damage Bonus to Pets",
-   "dst": "",
+   "dst": "{#} 效果: 对宠物 +{~} 伤害加成",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -3623,7 +3623,7 @@
   },
   "ability-archer#0272": {
    "src": "Garrote",
-   "dst": "",
+   "dst": "绞杀",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3635,7 +3635,7 @@
   },
   "ability-archer#0273": {
    "src": "Enemies take {~} increased damage from\nTangled Traps when it reaches maximum slow.",
-   "dst": "",
+   "dst": "Tangled Traps 的减速达到上限时，\n敌人受到它的伤害提高 {~}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3650,7 +3650,7 @@
   },
   "ability-archer#0274": {
    "src": "Guardian Angels will have {~} additional range\nand trigger Buckshot after firing {~} volleys.",
-   "dst": "",
+   "dst": "Guardian Angels 的射程增加 {~1}，\n每射出 {~2} 轮齐射后触发 Buckshot。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3665,7 +3665,7 @@
   },
   "ability-archer#0275": {
    "src": "Bombs will leave behind Basaltic Traps\nand occasionally Rusted Maws.",
-   "dst": "",
+   "dst": "炸弹落地后会留下 Basaltic Trap，\n偶尔还会留下 Rusted Maw。",
    "role": "desc",
    "kind": "block",
    "ctx": [

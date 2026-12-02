@@ -4,7 +4,7 @@
   "itemNames": false,
   "lang": "zh_cn",
   "count": 242,
-  "translated": 241,
+  "translated": 242,
   "note": "法师的技能树。按游戏里的排版顺序（页 → 行 → 列），也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。",
   "_note_from_98": "我快被 AI 改的文本氣瘋了。"
@@ -2409,7 +2409,7 @@
   },
   "ability-mage#0179": {
    "src": "Halo",
-   "dst": "光环",
+   "dst": "光轮",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -2946,8 +2946,8 @@
    "code": "MAGE-P9-R02-C01"
   },
   "ability-mage#0219": {
-   "src": "The Sun will summon solar wisps that move\noutwards, damaging all enemies and healing\nall allies in their path.",
-   "dst": "太阳会召出向外移动的日光灵体，\n对路径上的所有敌人造成伤害，\n并治疗路径上的所有友军。",
+   "src": "The Sun will summon solar wisps that move\noutwards, damaging all enemies and healing\nall allies in their path.\n(Wisp can only hit the same\nenemy once every {~}s.)",
+   "dst": "太阳会召出向外移动的日光灵体，\n对路径上的所有敌人造成伤害，\n并治疗路径上的所有友军。\n(灵体每 {~} 秒只能命中同一个敌人一次。)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3334,7 +3334,7 @@
   },
   "ability-mage#0252": {
    "src": "The Sun will summon solar wisps that move\noutwards, damaging all enemies and healing\nall allies in their path.\n(Wisp can only hit the same\nenemy once every {~}s.)",
-   "dst": "",
+   "dst": "太阳会召出向外移动的日光灵体，\n对路径上的所有敌人造成伤害，\n并治疗路径上的所有友军。\n(灵体每 {~} 秒只能命中同一个敌人一次。)",
    "role": "desc",
    "kind": "block",
    "ctx": [

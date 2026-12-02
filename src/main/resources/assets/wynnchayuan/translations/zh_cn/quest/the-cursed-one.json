@@ -8,7 +8,7 @@
  "entries": {
   "The Cursed One#000": {
    "src": "[+{~} Crystal Focus]",
-   "dst": "",
+   "dst": "[+{~} 水晶媒介]",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -18,7 +18,7 @@
   },
   "The Cursed One#001": {
    "src": "[-{~} Crystal Focus]",
-   "dst": "",
+   "dst": "[-{~} 水晶媒介]",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -2497,8 +2497,8 @@
    "source": "wiki"
   },
   "The Cursed One#249": {
-   "src": "Find Zeph at near {p}.",
-   "dst": "在 {p} 附近找到 Zeph。",
+   "src": "Find Zeph at [-{~}, {~}, -{~}] near {p}.",
+   "dst": "到 {p} 附近的 [-{~1}, {~2}, -{~3}] 找到 Zeph。",
    "role": "desc",
    "kind": "objective",
    "quest": "The Cursed One",
@@ -3208,7 +3208,7 @@
   },
   "The Cursed One#522": {
    "src": "[{~}/{~}] festival activities completed.",
-   "dst": "",
+   "dst": "已完成 [{~}/{~}] 项庆典活动。",
    "role": "desc",
    "kind": "objective",
    "quest": "The Cursed One",
@@ -4048,7 +4048,7 @@
   },
   "The Cursed One#403": {
    "src": "We have also imported the faaaamed Heather Beer from the rich highlands.",
-   "dst": "我们还从富饶的高地进口了大——名鼎鼎的石南啤酒。",
+   "dst": "我们还从富饶的高地进口了大——名鼎鼎的 Heather Beer。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -4417,8 +4417,8 @@
    "source": "wiki"
   },
   "The Cursed One#440": {
-   "src": "Return to Syndra at or keep exploring the festival.",
-   "dst": "回到 Syndra 身边，或继续逛逛庆典。",
+   "src": "Return to Syndra at [-{~}, {~}, -{~}] or keep exploring the festival.",
+   "dst": "回到 [{~1}, {~2}, -{~3}] 的 Syndra 身边，或继续逛逛庆典。",
    "role": "desc",
    "kind": "objective",
    "quest": "The Cursed One",
@@ -5230,7 +5230,7 @@
   },
   "The Cursed One#521": {
    "src": "[!] Keep following the Sovereign, but don't go too close or too far from them!",
-   "dst": "",
+   "dst": "{c1}[{c2}!{c1}] {c3}继续跟着统领，但不要靠得太{c1}近{c3}，也不要离得太{c1}远{c3}！",
    "role": "desc",
    "kind": "Chat",
    "quest": "The Cursed One",

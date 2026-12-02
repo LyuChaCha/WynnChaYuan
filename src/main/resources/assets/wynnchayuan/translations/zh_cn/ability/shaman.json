@@ -4,7 +4,7 @@
   "itemNames": false,
   "lang": "zh_cn",
   "count": 300,
-  "translated": 293,
+  "translated": 300,
   "note": "萨满的技能树。按游戏里的排版顺序(页 → 行 → 列)，也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -108,8 +108,8 @@
    "code": "SHAMAN"
   },
   "ability-shaman#0358": {
-   "src": "Overcharge",
-   "dst": "过载",
+   "src": "Encore",
+   "dst": "安可",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -1359,8 +1359,8 @@
    "code": "SHAMAN-P3-R04-C00"
   },
   "ability-shaman#0025": {
-   "src": "Hitting the ground after using Haul\nwill deal damage around you.",
-   "dst": "使用 Haul 落地时\n会对身周造成伤害。",
+   "src": "{#} Area of Effect: {~} Blocks (Rectangle-Shaped)",
+   "dst": "{#} 作用范围: {~} 格 (矩形)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1673,8 +1673,8 @@
    "code": "SHAMAN-P4-R01-C08"
   },
   "ability-shaman#0053": {
-   "src": "Stagnation",
-   "dst": "滞塞",
+   "src": "Rollback",
+   "dst": "回卷",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -1685,8 +1685,8 @@
    "code": "SHAMAN-P4-R03-C00"
   },
   "ability-shaman#0054": {
-   "src": "Enemies hit by Nature's Jolt\nwill be slowed down.",
-   "dst": "被 Nature's Jolt 命中的敌人\n会被减速。",
+   "src": "Nature's Jolt rolls back after hitting\na block or reaching maximum range,\nhitting enemies on the way back.",
+   "dst": "Nature's Jolt 撞到方块或达到最大射程后\n会折返，并在回程命中敌人。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3893,8 +3893,8 @@
    "code": "SHAMAN"
   },
   "ability-shaman#0377": {
-   "src": "When entering the {#} Mask of the Heretic, regenerate\n{~} of your Mana, and gain a large Walk Speed\nboost that decays over {~}s.",
-   "dst": "戴上 {#} 苍逆假面时，恢复你 {~1} 的法力，\n并获得大幅移动速度提升，\n在 {~2} 秒内逐渐衰减。",
+   "src": "Entering the {#} Mask of the Heretic restores {~}\nof your Mana and grants a walk speed boost\nthat starts decaying over {~}s after {~}s.",
+   "dst": "戴上 {#} 苍逆假面时，恢复你 {~1} 的法力，\n并获得移动速度提升，\n{~3} 秒后开始衰减，持续 {~2} 秒。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -4033,7 +4033,7 @@
   },
   "ability-shaman#0387": {
    "src": "Hitting the ground after using Haul\nsummons a log that barrels forward,\ndamaging and slowing enemies it hits.",
-   "dst": "",
+   "dst": "使用 Haul 后落地会召唤一根向前滚动的圆木，\n对击中的敌人造成伤害并减速。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -4048,7 +4048,7 @@
   },
   "ability-shaman#0388": {
    "src": "{#} Effect: {~} Slowness to Enemies",
-   "dst": "",
+   "dst": "{#} 效果: 对敌人 {~} 减速",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -4061,7 +4061,7 @@
   },
   "ability-shaman#0389": {
    "src": "{#} Area of Effect: {~} Blocks (Rectangle-Shaped)",
-   "dst": "",
+   "dst": "{#} 作用范围: {~} 格 (矩形)",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -4074,7 +4074,7 @@
   },
   "ability-shaman#0390": {
    "src": "Rollback",
-   "dst": "",
+   "dst": "回卷",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -4086,7 +4086,7 @@
   },
   "ability-shaman#0391": {
    "src": "Nature's Jolt rolls back after hitting\na block or reaching maximum range,\nhitting enemies on the way back.",
-   "dst": "",
+   "dst": "Nature's Jolt 撞到方块或达到最大射程后\n会折返，并在回程命中敌人。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -4101,7 +4101,7 @@
   },
   "ability-shaman#0392": {
    "src": "Entering the {#} Mask of the Heretic restores {~}\nof your Mana and grants a walk speed boost\nthat starts decaying over {~}s after {~}s.",
-   "dst": "",
+   "dst": "戴上 {#} 苍逆假面时，恢复你 {~1} 的法力，\n并获得移动速度提升，\n{~3} 秒后开始衰减，持续 {~2} 秒。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -4116,7 +4116,7 @@
   },
   "ability-shaman#0393": {
    "src": "Encore",
-   "dst": "",
+   "dst": "安可",
    "role": "name",
    "kind": "term",
    "ctx": [
