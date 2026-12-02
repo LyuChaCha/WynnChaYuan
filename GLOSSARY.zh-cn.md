@@ -94,9 +94,9 @@
 | Mastery Tome | 精通书卷 | Tome 为书卷 |
 | Liquid Emeralds | 液态绿宝石 | |
 | Item Identifier | 物品鉴定师 | NPC 职业，不是「鉴定道具」 |
-| Lootrun | 掠夺长征 | 2026-10-24 定案（原本保留原文） |
-| Dungeon | 地牢 | 与 zh_tw 不同（地城） |
-| Raid | 副本 | 与 zh_tw 不同（討伐戰）。指后期需要 4 人加入的副本；一般语意的 raid／assault 仍用「突袭」 |
+| Lootrun | Lootrun | 不翻译，保留原文（2026-12-02 定案，推翻 2026-10-24 的「掠夺长征」；语料已同步） |
+| Dungeon | Dungeon | 不翻译，保留原文（2026-12-02 定案；原译「地牢」语料已同步）。zh_tw 译「地城」 |
+| Raid | Raid | 不翻译，保留原文（2026-12-02 定案；原译「副本」语料已同步）。指后期需要 4 人加入的 Raid；一般语意的 raid／assault 仍用「突袭」。zh_tw 译「討伐戰」 |
 | Quest | 任务 | |
 | Mini-Quest | 迷你任务 | |
 | Discovery | 发现 | |
@@ -220,13 +220,72 @@
 神祇（Orphion 等）用「祂」，含原文大写的 He／Him／His；Lari、Dullahan 等不是神的角色不适用（用户 2026-10-23 定案）。
 Gikyo 照原文：别人称 they 的写「他们」，Gikyo 自称 it 的写「它」（用户 2026-10-23 定案）。
 
+## 2026-12 定案补充（用户已确认）
+
+### 世界观词（与繁中同译或自定，语料已一致）
+
+| 原文 | 译文 | 备注 |
+|---|---|---|
+| the Cursed | 受诅者 | |
+| Sovereign | 统领 | |
+| the Realm of Light | 光之领域 | |
+| Homecoming | 返乡 | |
+| Leaves in the Wind | 风中之叶 | |
+| Amongst the Canopy | 树冠之间 | |
+| Blossom of Blades | 任务名「刃之绽放」／组织名「刃之花会」 | 两种译法分工并存（2026-12-02 定案，核查无同 src 冲突） |
+| the Silent Expanse | 留英文 | 地名不翻（2026-12-02 定案） |
+| Guardian of the Forest | 对话「森林守护者」，发现区域提示留英文 | 2026-12-02 定案 |
+| the Driver | 车夫 | 固定 NPC 代称（2026-12-02 定案） |
+| Pit of the Dead | 亡者之坑 | 普通名词（2026-12-02 定案） |
+| Ruined City | 留英文 | 地名（2026-12-02 定案） |
+| Wynnic fare | 留原文 | 专有名词（2026-12-02 定案） |
+
+### 技能树 2.x 新增节点（2026-12-01 定译，2026-12-02 确认）
+
+| 原文 | 译文 | 备注 |
+|---|---|---|
+| Garrote | 绞杀 | 弓箭手（繁中：絞殺索） |
+| Encore | 安可 | 萨满 |
+| Rollback | 回卷 | 萨满（繁中：回滾） |
+| Controlled Blast | 精准引爆 | 弓箭手 |
+| Rusted Maw | 锈蚀巨颚 | 弓箭手 |
+| Minefield | 雷区 | 弓箭手 |
+| Barbed Barrage | 倒刺齐射 | 弓箭手 |
+
+### 撞名改名定案（2026-12-01 定夺，2026-12-02 确认）
+
+| 原文 | 译文 | 备注 |
+|---|---|---|
+| Halo | 光轮 | 法师技能；Aura＝光环不动 |
+| Echo | 回声 | 刺客分身；Reverberance＝回响不动 |
+| Windstorm | 烈风 | 弓箭手；Tempest＝风暴不动 |
+| Repel | 驱退 | 弓箭手箭盾；Repulse＝斥退不动 |
+| Shine | 耀光 | 战士技能；Shining＝闪耀（法师状态）不动 |
+| Noxious | 毒瘴 | 该技能给的状态；技能名 Noxious Haze＝毒雾不动 |
+| Overwhelm | 压顶 | Major ID；Pressure＝压制不动 |
+| Lustrate | 涤净 | Major ID；Purification＝净化不动 |
+| Displace | 挪移 | Major ID；Displacement＝位移不动 |
+| All In | 全押 | Lootrun 项目；Desperate Measures＝孤注一掷不动 |
+
+### 一名两译选定（2026-12-01 定夺，2026-12-02 确认）
+
+| 原文 | 译文 | 备注 |
+|---|---|---|
+| Mainhand Scale | 主手词缀 | 与 Offhand「副手词缀」对齐 |
+| Rye Grains | 黑麦谷粒 | |
+| Party Finder | 组队查找 | |
+| Stackpeak Eggs | Stackpeak 蛋 | 与「Stackpeak 鹰」「Stackpeak 派」一致 |
+| Collect White Lilies | 收集白百合 | |
+| Get the Potion | 领取药水 | |
+| Beasts | 野兽 | 弓箭手召唤物统称；Pets＝宠物 |
+
 ## 一律保留原文
 
 翻了会跟其他玩家对不上话，或社群本来就讲英文。
 
 - **地名**（Ragni、Detlas、Troms…）——用 `{p}` 占位符自动处理
 - **装备与物品名称**——专有名词，翻了对不上 wiki 与交易市场
-- **Guild** 等社群通用词（Raid 不在此列，见上面的对照表）
+- **Guild**、**Dungeon**、**Raid**、**Lootrun** 等社群／系统通用词（2026-12-02 定案）
 - **职业技能名**——目前大半保留英文，见「职业内容相关」一节的说明
 
 ## 想改某个词？

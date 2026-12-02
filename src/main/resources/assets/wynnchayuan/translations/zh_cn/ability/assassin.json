@@ -4,7 +4,7 @@
   "itemNames": false,
   "lang": "zh_cn",
   "count": 238,
-  "translated": 234,
+  "translated": 238,
   "note": "刺客的技能树。按游戏里的排版顺序（页 → 行 → 列），也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -2068,7 +2068,7 @@
   },
   "ability-assassin#0151": {
    "src": "Echo",
-   "dst": "回响",
+   "dst": "回声",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -2200,8 +2200,8 @@
    "code": "ASSASSIN-P7-R01-C01"
   },
   "ability-assassin#0161": {
-   "src": "Gain +{~} Mana for every leftover Mark {#}\nwhen killing an enemy, and for every Mark {#}\nyou consume with your abilities.",
-   "dst": "击杀敌人时，它身上每剩一层印记 {#}\n就获得 +{~} 点法力；用技能消耗\n印记 {#} 时同样如此。",
+   "src": "Gain +{~} Mana for every leftover Mark {#}\nwhen killing an enemy, and for every Mark {#}\nyou consume with your abilities.\n(Max {~} Mana per second)",
+   "dst": "击杀敌人时，它身上每剩一层印记 {#}\n就获得 +{~1} 点法力；用技能消耗\n印记 {#} 时同样如此。\n(每秒最多获得 {~2} 点法力)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2446,7 +2446,7 @@
   },
   "ability-assassin#0179": {
    "src": "Smoke Bomb makes you and any allies\nbecome Noxious {#} while standing in it,\nwhich lingers after leaving the area.",
-   "dst": "站在 Smoke Bomb 里时，你与队友\n都会获得毒雾 {#}，离开之后\n仍会持续一段时间。",
+   "dst": "站在 Smoke Bomb 里时，你与队友\n都会获得毒瘴 {#}，离开之后\n仍会持续一段时间。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2461,7 +2461,7 @@
   },
   "ability-assassin#0180": {
    "src": "While Noxious {#}, deal +{~} damage to\nenemies for every debuff they have. (Max {~})\nAllies only receive {~} of the bonus.",
-   "dst": "{c1}带着{c2}毒雾 {#}{c1} 时，敌人身上每有一个减益，\n你就对它多造成 {c3}+{~1}{c1} 伤害。{c4}(上限 {~2})\n{c1}队友只获得其中 {c5}{~3}{c1}。",
+   "dst": "{c1}带着{c2}毒瘴 {#}{c1} 时，敌人身上每有一个减益，\n你就对它多造成 {c3}+{~1}{c1} 伤害。{c4}(上限 {~2})\n{c1}队友只获得其中 {c5}{~3}{c1}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2611,8 +2611,8 @@
    "code": "ASSASSIN-P7-R05-C00"
   },
   "ability-assassin#0191": {
-   "src": "Harvester will give +{~} Mana.",
-   "dst": "Harvester 多提供 +{~} 点法力。",
+   "src": "Harvester will give +{~} Mana and increase\nMana gain maximum per second by +{~}.",
+   "dst": "Harvester 多提供 +{~1} 点法力，\n并将每秒法力获取上限提高 +{~2}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2665,8 +2665,8 @@
    "code": "ASSASSIN-P8-R01-C01"
   },
   "ability-assassin#0195": {
-   "src": "Gain +{~} Walk Speed (➲)\nafter hitting a successful Backstab.",
-   "dst": "成功命中 Backstab 后\n获得 +{~} 移动速度 (➲)。",
+   "src": "Gain +{~} Walk Speed after\nhitting a successful Backstab.",
+   "dst": "成功命中 Backstab 后\n获得 +{~} 移动速度。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2788,8 +2788,8 @@
    "code": "ASSASSIN-P8-R02-C05"
   },
   "ability-assassin#0204": {
-   "src": "Gain +{~} Walk Speed (➲)\nafter losing a Mirror Clone {#}.",
-   "dst": "失去一个镜像分身 {#} 后\n获得 +{~} 移动速度 (➲)。",
+   "src": "Gain a speed boost after\nlosing a Mirror Clone {#}.",
+   "dst": "失去一个镜像分身 {#} 后\n获得移动速度提升。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3219,7 +3219,7 @@
   },
   "ability-assassin#0235": {
    "src": "Gain +{~} Mana for every leftover Mark {#}\nwhen killing an enemy, and for every Mark {#}\nyou consume with your abilities.\n(Max {~} Mana per second)",
-   "dst": "",
+   "dst": "击杀敌人时，它身上每剩一层印记 {#}\n就获得 +{~1} 点法力；用技能消耗\n印记 {#} 时同样如此。\n(每秒最多获得 {~2} 点法力)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3234,7 +3234,7 @@
   },
   "ability-assassin#0236": {
    "src": "Harvester will give +{~} Mana and increase\nMana gain maximum per second by +{~}.",
-   "dst": "",
+   "dst": "Harvester 多提供 +{~1} 点法力，\n并将每秒法力获取上限提高 +{~2}。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3249,7 +3249,7 @@
   },
   "ability-assassin#0237": {
    "src": "Gain +{~} Walk Speed after\nhitting a successful Backstab.",
-   "dst": "",
+   "dst": "成功命中 Backstab 后\n获得 +{~} 移动速度。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3264,7 +3264,7 @@
   },
   "ability-assassin#0238": {
    "src": "Gain a speed boost after\nlosing a Mirror Clone {#}.",
-   "dst": "",
+   "dst": "失去一个镜像分身 {#} 后\n获得移动速度提升。",
    "role": "desc",
    "kind": "block",
    "ctx": [
