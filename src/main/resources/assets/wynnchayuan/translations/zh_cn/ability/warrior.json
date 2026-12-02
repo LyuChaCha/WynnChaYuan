@@ -4,7 +4,7 @@
   "itemNames": false,
   "lang": "zh_cn",
   "count": 236,
-  "translated": 235,
+  "translated": 236,
   "note": "战士的技能树。按游戏里的排版顺序（页 → 行 → 列），也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -1153,8 +1153,8 @@
    "code": "WARRIOR-P5-R02-C07"
   },
   "ability-warrior#0084": {
-   "src": "Deals damage to all nearby enemies every\ntime you heal {~} of your max health.\n(Max {~} activations at once)",
-   "dst": "{c1}你每恢复最大生命的 {c2}{~1}{c1}，\n就对附近所有敌人造成一次伤害。\n{c3}(同时最多触发 {~2} 次)",
+   "src": "Deals damage to all nearby enemies every\ntime you heal {~} of your max health.\n(Max {~} activations within {~}s)",
+   "dst": "{c1}你每恢复最大生命的 {c2}{~1}{c1}，\n就对附近所有敌人造成一次伤害。\n{c3}({~3} 秒内最多触发 {~2} 次)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2622,7 +2622,7 @@
   },
   "ability-warrior#0194": {
    "src": "Shine",
-   "dst": "闪耀",
+   "dst": "耀光",
    "role": "name",
    "kind": "term",
    "ctx": [
@@ -3211,7 +3211,7 @@
   },
   "ability-warrior#0237": {
    "src": "Deals damage to all nearby enemies every\ntime you heal {~} of your max health.\n(Max {~} activations within {~}s)",
-   "dst": "",
+   "dst": "{c1}你每恢复最大生命的 {c2}{~1}{c1}，\n就对附近所有敌人造成一次伤害。\n{c3}({~3} 秒内最多触发 {~2} 次)",
    "role": "desc",
    "kind": "block",
    "ctx": [

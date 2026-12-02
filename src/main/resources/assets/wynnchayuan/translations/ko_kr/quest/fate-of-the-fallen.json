@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Fate of the Fallen",
-  "count": 84,
-  "translated": 84,
+  "count": 86,
+  "translated": 86,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#003": {
@@ -173,7 +173,7 @@
    "kind": "dialogue",
    "quest": "Fate of the Fallen",
    "stage": "",
-   "speaker": "",
+   "speaker": "Telvu",
    "source": "captured"
   },
   "Fate of the Fallen#017": {
@@ -447,8 +447,8 @@
    "source": "wiki"
   },
   "Fate of the Fallen#044": {
-   "src": "Find Theorick in the forest west of {p} [{~}, {~}, {~}].",
-   "dst": "{p} 서쪽 숲에서 Theorick을 찾으세요 [{~}, {~}, {~}].",
+   "src": "Find Theorick in the forest west of Past {p} [{~}, {~}, {~}].",
+   "dst": "과거의 {p} 서쪽 숲에서 Theorick을 찾으세요 [{~}, {~}, {~}].",
    "role": "desc",
    "kind": "objective",
    "quest": "Fate of the Fallen",
@@ -607,8 +607,8 @@
    "source": "wiki"
   },
   "Fate of the Fallen#060": {
-   "src": "Head to the base of the operation south of {p} [{~}, {~}, {~}].",
-   "dst": "{p} 남쪽의 작전 기지로 가세요 [{~}, {~}, {~}].",
+   "src": "Head to the base of the operation south of Past {p} [{~}, {~}, {~}].",
+   "dst": "과거의 {p} 남쪽의 작전 기지로 가세요 [{~}, {~}, {~}].",
    "role": "desc",
    "kind": "objective",
    "quest": "Fate of the Fallen",
@@ -627,7 +627,7 @@
    "source": "wiki"
   },
   "Fate of the Fallen#062": {
-   "src": "The last man that entered the portal and returned became Bak’al... But if there is even a fraction of a chance this could work, we must take it at this point.",
+   "src": "The last man that entered the portal and returned became Bak'al... But if there is even a fraction of a chance this could work, we must take it at this point.",
    "dst": "마지막으로 포털에 들어갔다 돌아온 자는 Bak’al이 됐다... 하지만 조금이라도 가능성이 있다면, 이제는 해 봐야 해.",
    "role": "desc",
    "kind": "dialogue",
@@ -845,6 +845,26 @@
    "stage": "Stage 9",
    "speaker": "Telvu",
    "source": "wiki"
+  },
+  "Fate of the Fallen#084": {
+   "src": "If you need to speak to Theorick, he's on a mission in the western part of the forest.",
+   "dst": "Theorick을 만나야 한다면, 그분은 숲 서쪽에서 임무를 수행 중이에요.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Fate of the Fallen",
+   "stage": "Stage 5",
+   "speaker": "Psern",
+   "source": "captured"
+  },
+  "Fate of the Fallen#085": {
+   "src": "You can just follow the road west and you'll find him.",
+   "dst": "길을 따라 서쪽으로 쭉 가시면 만날 수 있어요.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Fate of the Fallen",
+   "stage": "Stage 5",
+   "speaker": "Psern",
+   "source": "captured"
   }
  }
 }
