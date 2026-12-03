@@ -153,6 +153,9 @@ public final class NameRowTest {
                 "{#} 買好了德尼鎬 T{~}。".equals(
                         store.lookup("{#} Finished buying Dernic Pickaxe T{~}.")));
         store.setPeekPlainNames(false);
+        store.setNameMode(com.wynnchayuan.ModConfig.ItemNames.OFF);
+        check("關掉名稱時採集工具也保留原文", store.lookup("Dernic Pickaxe T{~}") == null);
+        store.setNameMode(com.wynnchayuan.ModConfig.ItemNames.ON);
         String toolAgain = row(ICON.repeat(5), "Dernic Pickaxe T12", "", store);
         check("放開之後回到譯名（實際 " + plain(toolAgain) + "）", toolAgain.contains("德尼鎬 T12"));
         check("形狀：材質＋工具＋T{~}，前後只能是圖示",
