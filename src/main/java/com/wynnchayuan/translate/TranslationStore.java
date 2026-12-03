@@ -102,6 +102,13 @@ public final class TranslationStore {
         return index.market();
     }
 
+    public boolean keepQuantityRow(String template) {
+        if (translatesNames() && !peeksPlainNames()) return false;
+        String name = MarketSearch.quantityName(template);
+        return name != null && ((!translatesNames() && index.nameRules.isItemName(name))
+                || index.nameRules.peeked(name));
+    }
+
     public boolean isPlainName(String key) {
         return index.nameRules.isPlainName(key);
     }
