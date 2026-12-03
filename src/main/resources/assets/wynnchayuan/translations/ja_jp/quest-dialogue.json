@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25112,
-  "translated": 25110,
+  "count": 25119,
+  "translated": 25117,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -92001,23 +92001,25 @@
   },
   "Frost Bite#003": {
    "src": "Hey, Guard! Do you know anything about Electromagic? Come up and take a look at the drill, would you?",
-   "dst": "よお、衛兵！電磁魔法 について何か知ってるか？上がってきてドリルを見てくれないか？",
+   "dst": "よお、衛兵！電磁魔法について何か知ってるか？{c2}上がってきてドリルを見てくれないか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 1",
    "speaker": "Eppo",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}Come up and take a look at the drill, would you?{/}"
   },
   "Frost Bite#004": {
    "src": "Now you've obtained the key, you can enter Theoricks mansion",
-   "dst": "鍵を手に入れたので、Theorick の屋敷に入れるようになった",
+   "dst": "{c1}鍵を手に入れたので、Theorick の屋敷に入れるようになった{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}{/}"
   },
   "Frost Bite#005": {
    "src": "Lets travel to the mansion together. Here, I have a carriage for it.",
@@ -92026,7 +92028,7 @@
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "",
-   "speaker": "",
+   "speaker": "Eppo",
    "source": "captured"
   },
   "Frost Bite#006": {
@@ -92151,13 +92153,14 @@
   },
   "Frost Bite#018": {
    "src": "Maybe we should get more destructive... The demolition expert, Rhudya, is further down the cave.",
-   "dst": "もっと派手な手を使うべきかもな…爆破の専門家 Rhudya が洞窟の奥にいる。",
+   "dst": "もっと派手な手を使うべきかもな…爆破の専門家 {c2}Rhudya が洞窟の奥にいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 1",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}Rhudya, is further down the cave.{/}"
   },
   "Frost Bite#019": {
    "src": "It's a long shot, but worth a try. Would you be able to get it while I clear this space?",
@@ -92191,23 +92194,25 @@
   },
   "Frost Bite#022": {
    "src": "You'll be needing this TNT then, make sure not to drop it though, whup!",
-   "dst": "それならこの TNT がいるね。落とさないでおくれよ、おっと！",
+   "dst": "{c2}それならこの TNT{c:#FFFFFF} がいるね。{c2}落とさないでおくれよ{c:#FFFFFF} 、おっと！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 2",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c:#FFFFFF} You'll be needing{c2}this TNT then, make sure not to drop it{c:#FFFFFF} , whup!{/}"
   },
   "Frost Bite#023": {
    "src": "Just travel through this cave and you'll be returned to Eppo easy-peasy!",
-   "dst": "この洞窟を抜ければ、あっという間に Eppo のところへ戻れるよ！",
+   "dst": "{c2}この洞窟を抜ければ{/}、あっという間に Eppo のところへ戻れるよ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 2",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}travel through this cave{/}"
   },
   "Frost Bite#024": {
    "src": "Return to Eppo with the tnt.",
@@ -92260,7 +92265,7 @@
    "source": "wiki"
   },
   "Frost Bite#029": {
-   "src": "I'm not sure what else we can do then...",
+   "src": "I'm not sure what else we can do then....",
    "dst": "これ以上何ができるのか…",
    "role": "desc",
    "kind": "dialogue",
@@ -92281,13 +92286,14 @@
   },
   "Frost Bite#031": {
    "src": "Did the explosive not work? I found this old mineshaft on the way back from the cave, it leads to an old lava cavern.",
-   "dst": "爆薬、効かなかったのかい？洞窟からの帰りに古い坑道を見つけてね、昔の溶岩洞に通じてるんだ。",
+   "dst": "爆薬、効かなかったのかい？洞窟からの帰りに{c2}古い坑道{/}を見つけてね、昔の溶岩洞に通じてるんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 3",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}this old mineshaft{/}"
   },
   "Frost Bite#032": {
    "src": "Might be a long shot, but this lava looks different. Why not give it a try?",
@@ -92340,8 +92346,8 @@
    "source": "wiki"
   },
   "Frost Bite#037": {
-   "src": "We believe one of these people worked for Theorick, and has a key to his mansion",
-   "dst": "この中の一人が Theorick に仕えていて、屋敷の鍵を持っているはずなんだ",
+   "src": "We believe one of these people worked for Theorick, and has a key to his mansion.",
+   "dst": "この中の一人が Theorick に仕えていて、屋敷の鍵を持っているはずなんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
@@ -92361,23 +92367,25 @@
   },
   "Frost Bite#039": {
    "src": "Right, I've dipped this stick in the magical lava. Just hold the rod and walk into the ice to melt it.",
-   "dst": "よし、この棒を魔法の溶岩に浸しておいた。棒を持って氷に入っていけば溶ける。",
+   "dst": "よし、この棒を魔法の溶岩に浸しておいた。{c2}棒を持って氷に入っていけば溶ける。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 5",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}Just hold the rod and walk into the ice to melt it.{/}"
   },
   "Frost Bite#040": {
    "src": "Look for the corpse with a key, it might be above you. Good luck!",
-   "dst": "鍵を持った遺体を探してくれ、上の方かもしれない。頼んだぞ！",
+   "dst": "{c2}鍵を持った遺体{/}を探してくれ、上の方かもしれない。頼んだぞ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 5",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}corpse with a key{/}"
   },
   "Frost Bite#041": {
    "src": "Melt the ice and find the Servant's corpse.",
@@ -92708,6 +92716,36 @@
    "stage": "Stage 9",
    "speaker": "Eppo",
    "source": "wiki"
+  },
+  "Frost Bite#074": {
+   "src": "To hop on the Minecart you need to complete the puzzle and get the lava",
+   "dst": "トロッコに乗るには、パズルを解いて溶岩を手に入れる必要がある",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Frost Bite#075": {
+   "src": "You should return to Eppo with the lava after you've completed the puzzle.",
+   "dst": "パズルを解いて、溶岩を持って Eppo のところへ戻ろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Frost Bite#076": {
+   "src": "The water is freezing to ice, maybe it opens something?",
+   "dst": "水が凍って氷になっている。もしかしたら何か開いたのかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "capture"
   },
   "General's Orders#000": {
    "src": "Speak to Private Tylas outside of Kitrios Barracks at [{~}, {~}, -{~}]",
@@ -249974,8 +250012,8 @@
    "source": "captured"
   },
   "WynnExcavation Site B#001": {
-   "src": "Bring the Yellow Crystal Shard to Excavator Lykron at [{~}, {~}, -{~}] The entrance to the cave is at [{~}, {~}, -{~}].",
-   "dst": "黄色い水晶の欠片を [{~}, {~}, -{~}] の発掘者 Lykron に届ける。洞窟の入口は [{~}, {~}, -{~}]。",
+   "src": "Bring the Yellow Crystal Shard to Excavator Lykron at [{~}, {~}, -{~}]",
+   "dst": "黄色い水晶の欠片を [{~}, {~}, -{~}] にいる発掘者 Lykron に届ける。",
    "role": "desc",
    "kind": "objective",
    "quest": "WynnExcavation Site B",
@@ -250035,13 +250073,14 @@
   },
   "WynnExcavation Site B#007": {
    "src": "He is located directly at the bottom of this cave, go speak to him, go on now! Off you go!",
-   "dst": "彼は洞窟の一番底にいます。話しに行ってください、さあ！行ってらっしゃい！",
+   "dst": "{c1}彼は洞窟の一番底にいます。話しに行ってください、さあ！行ってらっしゃい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site B",
    "stage": "Stage 1",
    "speaker": "Excavator Lykron",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}He is located directly at the bottom of this cave, go speak to him, go on now! Off you go!{/}"
   },
   "WynnExcavation Site B#008": {
    "src": "Investigate the depths of the cave",
@@ -250165,13 +250204,14 @@
   },
   "WynnExcavation Site B#020": {
    "src": "The scriptures also say something about hidden within the rocks... But we removed them all!",
-   "dst": "経典には「岩の中に隠され」とも書いてある…だが岩は全部取り除いたぞ！",
+   "dst": "経典には「{c2}岩の中に隠され{/}」とも書いてある…だが岩は全部取り除いたぞ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site B",
    "stage": "Stage 4",
    "speaker": "WynnExcavation Archaeologist",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}something about hidden within the rocks...{/}"
   },
   "WynnExcavation Site B#021": {
    "src": "Well, the writing isn't actually all that clear. It could mean virtually anything, I think one of these words means hippo! Guess we'll have to find out!",
@@ -250244,6 +250284,16 @@
    "source": "wiki"
   },
   "WynnExcavation Site B#028": {
+   "src": "Go on now! Off you go! Remember to speak to my colleague at the bottom of the cave!",
+   "dst": "さあ！行ってらっしゃい！洞窟の奥にいる私の同僚に、忘れずに話しかけてね！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 2",
+   "speaker": "Excavator Lykron",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#029": {
    "src": "I see that tricking you isn't the way to defeating you. If we ever meet again, we'll be using force and upping our security. Now I never want to see you again. Our socie- I mean company, will not tolerate your interference again.",
    "dst": "騙すのでは君を倒せないとわかりました。次に会う時は力ずくで、警備も強化します。もう二度と顔を見たくない。我らの結―いや、会社は、これ以上の干渉を許しません。",
    "role": "desc",
@@ -250252,6 +250302,33 @@
    "stage": "Stage 5",
    "speaker": "Excavator Lykron",
    "source": "wiki"
+  },
+  "WynnExcavation Site B#030": {
+   "src": "You may go further down the cave...",
+   "dst": "洞窟のさらに奥へ進んでみてもいいかもしれない……",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#031": {
+   "src": "You make your way out of the cave...",
+   "dst": "洞窟から出てきた……",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#032": {
+   "src": "And don't come back!",
+   "dst": "二度と戻ってくるな！",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "",
+   "speaker": "Excavator Lykron",
+   "source": "capture"
   },
   "WynnExcavation Site C#000": {
    "src": "Something's falling from the ceiling!",
