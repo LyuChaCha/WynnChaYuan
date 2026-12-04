@@ -17,8 +17,8 @@
    "source": "captured"
   },
   "WynnExcavation Site B#001": {
-   "src": "Bring the Yellow Crystal Shard to Excavator Lykron at [{~}, {~}, -{~}] The entrance to the cave is at [{~}, {~}, -{~}].",
-   "dst": "黄色い水晶の欠片を [{~}, {~}, -{~}] の発掘者 Lykron に届ける。洞窟の入口は [{~}, {~}, -{~}]。",
+   "src": "Bring the Yellow Crystal Shard to Excavator Lykron at [{~}, {~}, -{~}]",
+   "dst": "黄色い水晶の欠片を [{~}, {~}, -{~}] にいる発掘者 Lykron に届ける。",
    "role": "desc",
    "kind": "objective",
    "quest": "WynnExcavation Site B",
@@ -78,13 +78,14 @@
   },
   "WynnExcavation Site B#007": {
    "src": "He is located directly at the bottom of this cave, go speak to him, go on now! Off you go!",
-   "dst": "彼は洞窟の一番底にいます。話しに行ってください、さあ！行ってらっしゃい！",
+   "dst": "{c1}彼は洞窟の一番底にいます。話しに行ってください、さあ！行ってらっしゃい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site B",
    "stage": "Stage 1",
    "speaker": "Excavator Lykron",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}He is located directly at the bottom of this cave, go speak to him, go on now! Off you go!{/}"
   },
   "WynnExcavation Site B#008": {
    "src": "Investigate the depths of the cave",
@@ -208,13 +209,14 @@
   },
   "WynnExcavation Site B#020": {
    "src": "The scriptures also say something about hidden within the rocks... But we removed them all!",
-   "dst": "経典には「岩の中に隠され」とも書いてある…だが岩は全部取り除いたぞ！",
+   "dst": "経典には「{c2}岩の中に隠され{/}」とも書いてある…だが岩は全部取り除いたぞ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site B",
    "stage": "Stage 4",
    "speaker": "WynnExcavation Archaeologist",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}something about hidden within the rocks...{/}"
   },
   "WynnExcavation Site B#021": {
    "src": "Well, the writing isn't actually all that clear. It could mean virtually anything, I think one of these words means hippo! Guess we'll have to find out!",
@@ -287,6 +289,16 @@
    "source": "wiki"
   },
   "WynnExcavation Site B#028": {
+   "src": "Go on now! Off you go! Remember to speak to my colleague at the bottom of the cave!",
+   "dst": "さあ！行ってらっしゃい！洞窟の奥にいる私の同僚に、忘れずに話しかけてね！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 2",
+   "speaker": "Excavator Lykron",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#029": {
    "src": "I see that tricking you isn't the way to defeating you. If we ever meet again, we'll be using force and upping our security. Now I never want to see you again. Our socie- I mean company, will not tolerate your interference again.",
    "dst": "騙すのでは君を倒せないとわかりました。次に会う時は力ずくで、警備も強化します。もう二度と顔を見たくない。我らの結―いや、会社は、これ以上の干渉を許しません。",
    "role": "desc",
@@ -295,6 +307,33 @@
    "stage": "Stage 5",
    "speaker": "Excavator Lykron",
    "source": "wiki"
+  },
+  "WynnExcavation Site B#030": {
+   "src": "You may go further down the cave...",
+   "dst": "洞窟のさらに奥へ進んでみてもいいかもしれない……",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#031": {
+   "src": "You make your way out of the cave...",
+   "dst": "洞窟から出てきた……",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site B#032": {
+   "src": "And don't come back!",
+   "dst": "二度と戻ってくるな！",
+   "role": "desc",
+   "quest": "WynnExcavation Site B",
+   "stage": "",
+   "speaker": "Excavator Lykron",
+   "source": "capture"
   }
  }
 }

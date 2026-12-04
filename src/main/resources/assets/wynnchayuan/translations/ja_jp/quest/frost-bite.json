@@ -6,55 +6,27 @@
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
-  "Frost Bite#000": {
-   "src": "I ignored the warning at first, since the bridge is the only path into the jungle...",
-   "dst": "最初は警告を無視しました。あの橋はジャングルへの唯一の道ですから……",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Frost Bite#001": {
-   "src": "If you want to ignore the military's warning, I suppose you might benefit from buying some our stock first. Our potions are stronger than any sold in {p}, after all!",
-   "dst": "軍の警告を無視するおつもりなら、まずは私たちの在庫を買っておくと得をするかもしれません。何しろ私たちの薬は {p} で売られているどれよりも強いのですから！",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Frost Bite#002": {
-   "src": "From the look of your equipment... I'd say you might have a better chance of making it across than us.",
-   "dst": "その装備を見るに…… あなたなら私たちより渡りきれる見込みがありそうです。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
   "Frost Bite#003": {
    "src": "Hey, Guard! Do you know anything about Electromagic? Come up and take a look at the drill, would you?",
-   "dst": "よお、衛兵！電磁魔法 について何か知ってるか？上がってきてドリルを見てくれないか？",
+   "dst": "よお、衛兵！電磁魔法について何か知ってるか？{c2}上がってきてドリルを見てくれないか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 1",
    "speaker": "Eppo",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}Come up and take a look at the drill, would you?{/}"
   },
   "Frost Bite#004": {
    "src": "Now you've obtained the key, you can enter Theoricks mansion",
-   "dst": "鍵を手に入れたので、Theorick の屋敷に入れるようになった",
+   "dst": "{c1}鍵を手に入れたので、Theorick の屋敷に入れるようになった{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}{/}"
   },
   "Frost Bite#005": {
    "src": "Lets travel to the mansion together. Here, I have a carriage for it.",
@@ -63,7 +35,7 @@
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "",
-   "speaker": "",
+   "speaker": "Eppo",
    "source": "captured"
   },
   "Frost Bite#006": {
@@ -188,13 +160,14 @@
   },
   "Frost Bite#018": {
    "src": "Maybe we should get more destructive... The demolition expert, Rhudya, is further down the cave.",
-   "dst": "もっと派手な手を使うべきかもな…爆破の専門家 Rhudya が洞窟の奥にいる。",
+   "dst": "もっと派手な手を使うべきかもな…爆破の専門家 {c2}Rhudya が洞窟の奥にいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 1",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Rhudya, is further down the cave.{/}"
   },
   "Frost Bite#019": {
    "src": "It's a long shot, but worth a try. Would you be able to get it while I clear this space?",
@@ -228,23 +201,25 @@
   },
   "Frost Bite#022": {
    "src": "You'll be needing this TNT then, make sure not to drop it though, whup!",
-   "dst": "それならこの TNT がいるね。落とさないでおくれよ、おっと！",
+   "dst": "{c2}それならこの TNT{c:#FFFFFF} がいるね。{c2}落とさないでおくれよ{c:#FFFFFF} 、おっと！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 2",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c:#FFFFFF} You'll be needing{c2}this TNT then, make sure not to drop it{c:#FFFFFF} , whup!{/}"
   },
   "Frost Bite#023": {
    "src": "Just travel through this cave and you'll be returned to Eppo easy-peasy!",
-   "dst": "この洞窟を抜ければ、あっという間に Eppo のところへ戻れるよ！",
+   "dst": "{c2}この洞窟を抜ければ{/}、あっという間に Eppo のところへ戻れるよ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 2",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}travel through this cave{/}"
   },
   "Frost Bite#024": {
    "src": "Return to Eppo with the tnt.",
@@ -297,7 +272,7 @@
    "source": "wiki"
   },
   "Frost Bite#029": {
-   "src": "I'm not sure what else we can do then...",
+   "src": "I'm not sure what else we can do then....",
    "dst": "これ以上何ができるのか…",
    "role": "desc",
    "kind": "dialogue",
@@ -318,13 +293,14 @@
   },
   "Frost Bite#031": {
    "src": "Did the explosive not work? I found this old mineshaft on the way back from the cave, it leads to an old lava cavern.",
-   "dst": "爆薬、効かなかったのかい？洞窟からの帰りに古い坑道を見つけてね、昔の溶岩洞に通じてるんだ。",
+   "dst": "爆薬、効かなかったのかい？洞窟からの帰りに{c2}古い坑道{/}を見つけてね、昔の溶岩洞に通じてるんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 3",
    "speaker": "Rhudya",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}this old mineshaft{/}"
   },
   "Frost Bite#032": {
    "src": "Might be a long shot, but this lava looks different. Why not give it a try?",
@@ -377,8 +353,8 @@
    "source": "wiki"
   },
   "Frost Bite#037": {
-   "src": "We believe one of these people worked for Theorick, and has a key to his mansion",
-   "dst": "この中の一人が Theorick に仕えていて、屋敷の鍵を持っているはずなんだ",
+   "src": "We believe one of these people worked for Theorick, and has a key to his mansion.",
+   "dst": "この中の一人が Theorick に仕えていて、屋敷の鍵を持っているはずなんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
@@ -398,23 +374,25 @@
   },
   "Frost Bite#039": {
    "src": "Right, I've dipped this stick in the magical lava. Just hold the rod and walk into the ice to melt it.",
-   "dst": "よし、この棒を魔法の溶岩に浸しておいた。棒を持って氷に入っていけば溶ける。",
+   "dst": "よし、この棒を魔法の溶岩に浸しておいた。{c2}棒を持って氷に入っていけば溶ける。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 5",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Just hold the rod and walk into the ice to melt it.{/}"
   },
   "Frost Bite#040": {
    "src": "Look for the corpse with a key, it might be above you. Good luck!",
-   "dst": "鍵を持った遺体を探してくれ、上の方かもしれない。頼んだぞ！",
+   "dst": "{c2}鍵を持った遺体{/}を探してくれ、上の方かもしれない。頼んだぞ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Frost Bite",
    "stage": "Stage 5",
    "speaker": "Eppo",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}corpse with a key{/}"
   },
   "Frost Bite#041": {
    "src": "Melt the ice and find the Servant's corpse.",
@@ -745,6 +723,36 @@
    "stage": "Stage 9",
    "speaker": "Eppo",
    "source": "wiki"
+  },
+  "Frost Bite#074": {
+   "src": "To hop on the Minecart you need to complete the puzzle and get the lava",
+   "dst": "トロッコに乗るには、パズルを解いて溶岩を手に入れる必要がある",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Frost Bite#075": {
+   "src": "You should return to Eppo with the lava after you've completed the puzzle.",
+   "dst": "パズルを解いて、溶岩を持って Eppo のところへ戻ろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Frost Bite#076": {
+   "src": "The water is freezing to ice, maybe it opens something?",
+   "dst": "水が凍って氷になっている。もしかしたら何か開いたのかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Frost Bite",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }
