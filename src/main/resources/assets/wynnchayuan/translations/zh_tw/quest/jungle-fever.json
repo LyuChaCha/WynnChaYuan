@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Jungle Fever",
-  "count": 37,
-  "translated": 37,
+  "count": 41,
+  "translated": 41,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#004": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured",
    "similar": {
     "text": "It is guarded with tons of well trained Guard Golem, who can easily kill any adventurer.",
@@ -79,7 +79,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#007": {
@@ -89,7 +89,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#008": {
@@ -112,7 +112,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#011": {
+  "Jungle Fever#010": {
    "src": "Do you think you could ask the Banker at {p} if he could give me, oh I don't know, [{~} Liquified Emeralds]?",
    "dst": "你能不能去問問 {p} 的銀行行員，看他願不願意給我……嗯，比方說 [{~} 液態綠寶石]？",
    "role": "desc",
@@ -122,7 +122,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#012": {
+  "Jungle Fever#011": {
    "src": "If he has the audacity to *cough* say no... you will have to use brute force...",
    "dst": "如果他膽敢 *咳* 說不……那你就只好動點粗了……",
    "role": "desc",
@@ -132,7 +132,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#014": {
+  "Jungle Fever#012": {
    "src": "Oh, uh... I mean *cough* *cough*",
    "dst": "哦，呃……我是說 *咳* *咳*",
    "role": "desc",
@@ -142,7 +142,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#015": {
+  "Jungle Fever#013": {
    "src": "Talk to {p}'s Banker about the cure for Worid at [{~}, {~}, -{~}]",
    "dst": "前往 [{~1}, {~2}, -{~3}] 與 {p} 的銀行行員談 Worid 的解藥",
    "role": "desc",
@@ -152,7 +152,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Jungle Fever#016": {
+  "Jungle Fever#014": {
    "src": "[{~} Liquified Emeralds]? He is crazy! Liquified Emeralds cannot cure anyone from anything, except being poor!",
    "dst": "[{~} 液態綠寶石]？他瘋了！液態綠寶石治不了任何病，除了窮病！",
    "role": "desc",
@@ -162,7 +162,7 @@
    "speaker": "The Banker",
    "source": "wiki"
   },
-  "Jungle Fever#017": {
+  "Jungle Fever#015": {
    "src": "I will not participate in this pathetic fraud attempt!",
    "dst": "我才不要參與這種可笑的詐騙！",
    "role": "desc",
@@ -172,7 +172,7 @@
    "speaker": "The Banker",
    "source": "wiki"
   },
-  "Jungle Fever#018": {
+  "Jungle Fever#016": {
    "src": "Enter {p}' Emerald Stash at [{~}, {~}, -{~}]",
    "dst": "進入 [{~1}, {~2}, -{~3}] 的 {p} 綠寶石倉庫",
    "role": "desc",
@@ -182,7 +182,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Jungle Fever#019": {
+  "Jungle Fever#017": {
    "src": "Oh no! How will I ever cure my sickness without any Liquified Emeralds?... *cough*",
    "dst": "哦不！沒有液態綠寶石，我的病要怎麼治啊？……*咳*",
    "role": "desc",
@@ -192,7 +192,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#021": {
+  "Jungle Fever#018": {
    "src": "First, I need to make sure you can easily break into a bank. Try to enter {p}' Secret Stash.",
    "dst": "首先，我得確認你有辦法輕鬆闖進銀行。試著進 {p} 的祕密倉庫看看。",
    "role": "desc",
@@ -202,7 +202,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#022": {
+  "Jungle Fever#019": {
    "src": "When you're done, talk to me again. Be careful too, they might have some Guards.",
    "dst": "搞定之後再來找我。也小心一點，他們可能有守衛。",
    "role": "desc",
@@ -212,7 +212,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#023": {
+  "Jungle Fever#020": {
    "src": "Return to Worid",
    "dst": "回去找 Worid",
    "role": "desc",
@@ -222,7 +222,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Jungle Fever#024": {
+  "Jungle Fever#021": {
+   "src": "Speak to Worid inside {p}' Emerald Stash",
+   "dst": "在 {p} 綠寶石倉庫裡與 Worid 對話",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Jungle Fever",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Jungle Fever#022": {
    "src": "What? You're here already. I thought you would take too long so I just went myself.",
    "dst": "什麼？你已經到了。我以為你會弄很久，所以我就自己去了。",
    "role": "desc",
@@ -232,7 +242,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#025": {
+  "Jungle Fever#023": {
    "src": "My sickness? RIGHT. *cough* You should feel bad for forcing a sick man to do your job.",
    "dst": "我的病？對啦。*咳* 你逼一個病人幫你做事，應該覺得慚愧才對。",
    "role": "desc",
@@ -242,7 +252,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#026": {
+  "Jungle Fever#024": {
    "src": "Anyway I see you proved yourself, we can start the real thing now.",
    "dst": "總之我看你證明了自己，我們可以開始來真的了。",
    "role": "desc",
@@ -252,7 +262,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#027": {
+  "Jungle Fever#025": {
    "src": "You see, {p} has a very well guarded emerald vault named \"The Emerald Labyrinth\".",
    "dst": "是這樣的，{p} 有一座守衛森嚴的綠寶石金庫，叫做「綠寶石迷宮」。",
    "role": "desc",
@@ -262,7 +272,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#028": {
+  "Jungle Fever#026": {
    "src": "It is guarded with tons of well trained Guard Golem, who can easily kill any adventurer.",
    "dst": "那裡有一大堆訓練有素的守衛魔像看守，隨便一台都能輕鬆殺死冒險者。",
    "role": "desc",
@@ -272,7 +282,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#029": {
+  "Jungle Fever#027": {
    "src": "The Banker in the secret vault must be completely bored out of his mind, and won't mind if you find him.",
    "dst": "祕密金庫裡的那個銀行家一定無聊到快發瘋了，你去找他，他應該不會介意。",
    "role": "desc",
@@ -282,7 +292,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#030": {
+  "Jungle Fever#028": {
    "src": "Good luck with that. Haha.. I mean, *cough*.",
    "dst": "祝你好運囉。哈哈……我是說，*咳*。",
    "role": "desc",
@@ -292,7 +302,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#031": {
+  "Jungle Fever#029": {
    "src": "Infiltrate {p}'s Secret Emerald Labyrinth at [{~}, {~}, -{~}] underground and find the Banker in the Emerald Room",
    "dst": "潛入 [{~1}, {~2}, -{~3}] 地下的 {p} 祕密綠寶石迷宮，在綠寶石室找到那名銀行家",
    "role": "desc",
@@ -302,7 +312,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Jungle Fever#032": {
+  "Jungle Fever#030": {
    "src": "Oh, uh! Somebody! It has been so long since I've seen someone!",
    "dst": "哦，呃！有人！我好久好久沒見過人了！",
    "role": "desc",
@@ -312,7 +322,7 @@
    "speaker": "Almuj Banker",
    "source": "wiki"
   },
-  "Jungle Fever#033": {
+  "Jungle Fever#031": {
    "src": "Liquified Emeralds? Of course, of course! I've got tons! Here, take them.",
    "dst": "液態綠寶石？當然、當然！我這裡多的是！來，拿去吧。",
    "role": "desc",
@@ -322,7 +332,17 @@
    "speaker": "Almuj Banker",
    "source": "wiki"
   },
-  "Jungle Fever#034": {
+  "Jungle Fever#032": {
+   "src": "Hi! I'm glad to be able to speak to someone.",
+   "dst": "嗨！真高興能跟人說說話。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Jungle Fever",
+   "stage": "Stage 5",
+   "speaker": "Almuj Banker",
+   "source": "captured"
+  },
+  "Jungle Fever#033": {
    "src": "Talk to Worid at [{~}, {~}, -{~}].",
    "dst": "前往 [{~1}, {~2}, -{~3}] 與 Worid 對話。",
    "role": "desc",
@@ -332,7 +352,27 @@
    "speaker": "",
    "source": "wiki"
   },
+  "Jungle Fever#034": {
+   "src": "Talk back to Worid at [{~}, {~}, -{~}]",
+   "dst": "回到 [{~1}, {~2}, -{~3}] 與 Worid 對話",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Jungle Fever",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
   "Jungle Fever#035": {
+   "src": "It appears Worid followed you here, he seems to be near the market..",
+   "dst": "看來 Worid 跟著你來到了這裡，他好像在市場附近……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Jungle Fever",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Jungle Fever#036": {
    "src": "You are back! Wonderful!",
    "dst": "你回來了！太好了！",
    "role": "desc",
@@ -342,7 +382,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#036": {
+  "Jungle Fever#037": {
    "src": "That is a lot of money, thank you very much, I will finally be able to... *cough* to cure myself!",
    "dst": "這可是一大筆錢，真的很謝謝你，我終於可以……*咳* 把自己治好了！",
    "role": "desc",
@@ -352,7 +392,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#037": {
+  "Jungle Fever#038": {
    "src": "Here, take this part, you deserve it. I have to use most of the... *cough* money so I can heal, so I've instead paid you with a key.",
    "dst": "來，這份拿去，你應得的。錢我大部分得拿去 *咳* 治病，所以改用一把鑰匙付你。",
    "role": "desc",
@@ -362,7 +402,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#038": {
+  "Jungle Fever#039": {
    "src": "I stole- *cough* I mean, borrowed it, from our tribe's leader. Apparently it was used to lock up a great evil.",
    "dst": "那是我從我們部落首領那裡偷——*咳* 我是說借來的。聽說那是用來封印某種大邪物的。",
    "role": "desc",
@@ -372,7 +412,7 @@
    "speaker": "Worid",
    "source": "wiki"
   },
-  "Jungle Fever#039": {
+  "Jungle Fever#040": {
    "src": "Good ridda- *cough* Er... luck. Yes, good luck, adventurer!",
    "dst": "祝你早死——*咳* 呃……早日順利。對，祝你好運，冒險者！",
    "role": "desc",
