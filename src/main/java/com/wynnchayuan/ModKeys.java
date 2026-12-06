@@ -8,7 +8,6 @@ import com.wynnchayuan.client.NoticeScreen;
 import com.wynnchayuan.client.PositionScreen;
 import com.wynnchayuan.client.SettingsScreen;
 import com.wynnchayuan.client.T;
-import com.wynnchayuan.client.Toasts;
 import com.wynnchayuan.listener.LiveRefresh;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.listener.RenderListener;
@@ -51,7 +50,7 @@ final class ModKeys {
                 GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
         PanelShot.bind(WynnChaYuan.screenshotKey);
         HotKeys.add(WynnChaYuan.screenshotKey, PanelShot::request);
-        HotKeys.add(WynnChaYuan.hidePanelsKey, ModKeys::flipPanels);
+        HotKeys.hold(WynnChaYuan.hidePanelsKey, PanelsHidden::hide, PanelsHidden::show);
 
         if (WynnventoryBridge.installed()) {
             platform.onClientTick(client -> {
@@ -104,11 +103,6 @@ final class ModKeys {
             SelfUpdate.announceProgress(client);
             TranslationUpdate.tellOnce(client);
         });
-    }
-
-    private static void flipPanels() {
-        boolean hidden = PanelsHidden.toggle();
-        Toasts.show(Minecraft.getInstance(), T.c(hidden ? "panels.hidden" : "panels.shown"));
     }
 
     private static volatile boolean tellKeysReleased = false;

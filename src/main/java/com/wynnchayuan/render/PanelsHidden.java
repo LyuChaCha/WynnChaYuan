@@ -10,8 +10,11 @@ public final class PanelsHidden {
         return hidden;
     }
 
-    public static synchronized boolean toggle() {
-        hidden = !hidden;
-        return hidden;
+    public static void hide() {
+        hidden = true;
+    }
+
+    public static void show() {
+        hidden = false;
     }
 }

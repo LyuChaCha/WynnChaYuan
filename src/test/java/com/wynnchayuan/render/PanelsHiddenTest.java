@@ -37,8 +37,10 @@ public final class PanelsHiddenTest {
                 !TooltipTranslator.translateLinesCached(tooltip, store).isEmpty());
 
         check("一開始是顯示的", !PanelsHidden.hidden());
-        check("按一下變隱藏", PanelsHidden.toggle() && PanelsHidden.hidden());
-        check("再按一下回來", !PanelsHidden.toggle() && !PanelsHidden.hidden());
+        PanelsHidden.hide();
+        check("按住時隱藏", PanelsHidden.hidden());
+        PanelsHidden.show();
+        check("放開就回來", !PanelsHidden.hidden());
 
         Runnable tooltipPanel = () -> TooltipPanel.render(null, tooltip, 10, 10, store);
         Runnable dialoguePanel = () -> {
@@ -55,14 +57,15 @@ public final class PanelsHiddenTest {
         check("顯示時對話小框會去畫", !quiet(dialoguePanel));
         check("顯示時追蹤小框會去畫", !quiet(trackerPanel));
 
-        PanelsHidden.toggle();
+        PanelsHidden.hide();
         check("★ 隱藏時物品面板什麼都不畫", quiet(tooltipPanel));
         check("★ 隱藏時不推開原本的 tooltip，原文照常顯示",
                 !TooltipPanel.wouldPush(tooltip, 10, 10, store));
         check("★ 隱藏時對話與選項小框什麼都不畫", quiet(dialoguePanel));
         check("★ 隱藏時追蹤小框什麼都不畫", quiet(trackerPanel));
         check("★ 隱藏時看向名牌的小框什麼都不畫", quiet(() -> LookAtTranslator.render(null)));
-        PanelsHidden.toggle();
+        PanelsHidden.show();
+        check("放開後物品面板又會去畫", !quiet(tooltipPanel));
 
         System.out.println(failures == 0 ? "PanelsHidden: 全部通過" : "PanelsHidden: " + failures + " 項失敗");
         System.exit(failures == 0 ? 0 : 1);
