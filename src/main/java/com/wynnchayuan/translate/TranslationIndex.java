@@ -152,6 +152,28 @@ final class TranslationIndex {
         return key != null && uiLabels.contains(key.strip());
     }
 
+    final Set<String> statLabels = new HashSet<>();
+
+    void noteStatLabel(String key) {
+        String label = key.strip();
+        statLabels.add(label);
+        int digits = 0;
+        while (digits < label.length() && Character.isDigit(label.charAt(digits))) {
+            digits++;
+        }
+        if (digits > 0 && digits < label.length()) {
+            statLabels.add(label.substring(digits));
+        }
+    }
+
+    boolean isStatLabel(String word) {
+        if (word == null || word.isBlank()) {
+            return false;
+        }
+        String w = word.strip();
+        return statLabels.contains(w) || statLabels.contains(w + ":") || statLabels.contains(w + "%");
+    }
+
     private static final int MIN_TRUNCATED_LABEL = 6;
 
     public String completeUiLabel(String prefix) {
@@ -409,10 +431,7 @@ final class TranslationIndex {
             return null;
         }
         String key = template.strip();
-        if (!store.translatesNames() && nameRules.gearOnly(key)) {
-            return null;
-        }
-        if (nameRules.peeked(key)) {
+        if (nameRules.keepsOriginal(key)) {
             return null;
         }
         if (isNameRow(key)) {

@@ -104,6 +104,8 @@ final class DisplayTabs {
         rows.add(SettingsScreen.toggle("items.abilitynames", true, cfg()::abilityNamesOriginal, () ->
                 WynnChaYuan.translations().setAbilityNamesWithOriginal(
                         cfg().toggleAbilityNamesOriginal())).tone(Row.Tone.BOTH));
+        rows.add(SettingsScreen.toggle("items.statsoriginal", false, cfg()::statsOriginal, () ->
+                WynnChaYuan.translations().setStatsOriginal(cfg().toggleStatsOriginal())));
         return rows;
     }
 

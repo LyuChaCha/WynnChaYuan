@@ -35,6 +35,10 @@ final class ItemNameRules {
         return translations.store.peeksPlainNames() && (plainNameKeys.contains(key) || isToolName(key));
     }
 
+    boolean keepsOriginal(String key) {
+        return peeked(key) || (!translations.store.translatesNames() && (getsOriginal(key) || isToolName(key)));
+    }
+
     boolean isPlainName(String key) {
         return key != null && plainNameKeys.contains(key.strip());
     }

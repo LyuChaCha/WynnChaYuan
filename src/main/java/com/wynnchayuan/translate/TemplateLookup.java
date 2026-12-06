@@ -317,13 +317,17 @@ final class TemplateLookup {
         return out.toString();
     }
 
-    private static boolean isValueChar(char c) {
+    static boolean isValueChar(char c) {
         return Character.isDigit(c) || Character.isWhitespace(c)
                 || "+-±%/[](){}<>,.:~*★⇧⇩⇨❤✦✤✹✽✧'\"".indexOf(c) >= 0;
     }
 
     private static final Map<String, String> CONNECTOR_KEYS = Map.of(
             "to", "{~} to {~}", "tier", "{~} tier", "tiers", "{~} tier");
+
+    static boolean isConnectorWord(String word) {
+        return word != null && CONNECTOR_KEYS.containsKey(word.strip());
+    }
 
     private static final Pattern CONNECTOR_SLOT = Pattern.compile("\\{~\\d*}");
 

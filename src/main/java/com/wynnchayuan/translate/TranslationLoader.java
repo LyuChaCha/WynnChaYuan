@@ -195,6 +195,11 @@ final class TranslationLoader {
                         }
                     }
                 }
+                if (STAT_LABEL_FILES.contains(file.getFileName().toString())) {
+                    obj.keySet().stream()
+                            .filter(key -> !key.startsWith("_") && !key.isBlank())
+                            .forEach(translations::noteStatLabel);
+                }
             }
             translations.loadedFiles++;
             ModLog.info("載入譯文 " + file.getFileName()
@@ -211,6 +216,8 @@ final class TranslationLoader {
     }
 
     private static final String UI_LABELS = "ui-labels.json";
+
+    private static final Set<String> STAT_LABEL_FILES = Set.of(UI_LABELS, "ability-labels.json");
 
     private static final String QUEST_NAMES = "quest-name.json";
 

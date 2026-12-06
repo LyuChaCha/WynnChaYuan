@@ -92,7 +92,7 @@ public final class RenderListener {
         ModConfig config = WynnChaYuan.config();
         WynnChaYuan.translations().setNameMode(peeked(config));
         WynnChaYuan.translations().setPeekPlainNames(
-                config.shiftPeekNames() && shiftHeld());
+                config.itemNames() != ModConfig.ItemNames.OFF && config.shiftPeekNames() && shiftHeld());
         try {
             return body.get();
         } finally {
