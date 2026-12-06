@@ -82,10 +82,7 @@ final class LooseMatcher {
         if (src == null) {
             return null;
         }
-        if (!translations.store.translatesNames() && translations.nameRules.gearOnly(src)) {
-            return null;
-        }
-        if (translations.nameRules.peeked(src)) {
+        if (translations.nameRules.keepsOriginal(src)) {
             return null;
         }
         return translations.entries.get(src);

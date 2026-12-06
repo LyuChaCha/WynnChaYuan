@@ -21,7 +21,10 @@ public final class HotKeys {
 
     private record Hotkey(KeyMapping mapping, Runnable action, KeyLatch latch) {}
 
+    private record Holdkey(KeyMapping mapping, Runnable down, Runnable up, KeyHold hold) {}
+
     private static final List<Hotkey> KEYS = new CopyOnWriteArrayList<>();
+    private static final List<Holdkey> HOLDS = new CopyOnWriteArrayList<>();
 
     private HotKeys() {}
 
@@ -29,10 +32,22 @@ public final class HotKeys {
         if (mapping == null || action == null) {
             return;
         }
-        if (KEYS.isEmpty()) {
+        listenOnce();
+        KEYS.add(new Hotkey(mapping, action, new KeyLatch()));
+    }
+
+    public static synchronized void hold(KeyMapping mapping, Runnable down, Runnable up) {
+        if (mapping == null || down == null || up == null) {
+            return;
+        }
+        listenOnce();
+        HOLDS.add(new Holdkey(mapping, down, up, new KeyHold()));
+    }
+
+    private static void listenOnce() {
+        if (KEYS.isEmpty() && HOLDS.isEmpty()) {
             listenToScreens();
         }
-        KEYS.add(new Hotkey(mapping, action, new KeyLatch()));
     }
 
     public static void tick(Minecraft client) {
@@ -45,6 +60,21 @@ public final class HotKeys {
                 fire(key);
             }
             key.latch().settle(held(client, key.mapping()));
+        }
+        Screen screen = client == null ? null : client.screen;
+        boolean typing = screen != null && typing(screen);
+        boolean focused = client != null && client.isWindowActive();
+        for (Holdkey key : HOLDS) {
+            boolean clicked = false;
+            while (key.mapping().consumeClick()) {
+                clicked = true;
+            }
+            if (clicked) {
+                press(key, screen, typing);
+            }
+            if (key.hold().settle(held(client, key.mapping()), focused, screen, typing)) {
+                run(key.up(), key.mapping());
+            }
         }
     }
 
@@ -66,6 +96,29 @@ public final class HotKeys {
             } catch (Throwable t) {
                 ErrorDebug.note("HotKeys#pressed", key.mapping().getName(), t);
             }
+        }
+        for (Holdkey key : HOLDS) {
+            try {
+                if (key.mapping().matches(event)) {
+                    press(key, screen, typing(screen));
+                }
+            } catch (Throwable t) {
+                ErrorDebug.note("HotKeys#pressed", key.mapping().getName(), t);
+            }
+        }
+    }
+
+    private static void press(Holdkey key, Screen screen, boolean typing) {
+        if (key.hold().press(screen, typing)) {
+            run(key.down(), key.mapping());
+        }
+    }
+
+    private static void run(Runnable action, KeyMapping mapping) {
+        try {
+            action.run();
+        } catch (Throwable t) {
+            ErrorDebug.note("HotKeys#run", mapping.getName(), t);
         }
     }
 
@@ -94,11 +147,15 @@ public final class HotKeys {
     private static boolean held(Minecraft client, KeyMapping mapping) {
         try {
             InputConstants.Key bound = Platform.get().boundKey(mapping);
-            if (client == null || client.getWindow() == null || bound == null
-                    || bound.getType() != InputConstants.Type.KEYSYM || bound.getValue() < 0) {
+            if (client == null || client.getWindow() == null || bound == null || bound.getValue() < 0) {
                 return false;
             }
-            return InputConstants.isKeyDown(client.getWindow(), bound.getValue());
+            return switch (bound.getType()) {
+                case KEYSYM -> InputConstants.isKeyDown(client.getWindow(), bound.getValue());
+                case MOUSE -> GLFW.glfwGetMouseButton(client.getWindow().handle(), bound.getValue())
+                        == GLFW.GLFW_PRESS;
+                default -> false;
+            };
         } catch (Throwable t) {
             return false;
         }

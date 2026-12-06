@@ -131,8 +131,8 @@ public final class TranslationStoreTest {
             store.setTranslateNames(false);
             check("關掉物品名稱後，裝備名稱不翻", store.lookup("Idol") == null);
             check("關掉物品名稱後，技能名稱照翻", "流星".equals(store.lookup("Shooting Star")));
-            check("關掉物品名稱後，素材名稱照翻",
-                    "暗物質".equals(store.lookup("Dark Matter")));
+            check("關掉物品名稱後，素材名稱保留原文",
+                    store.lookup("Dark Matter") == null);
 
             store.setTranslateNames(true);
             check("開啟後裝備名稱恢復", "偶像".equals(store.lookup("Idol")));
@@ -371,7 +371,7 @@ public final class TranslationStoreTest {
         check("實際語料：打到「...」時後面還有更長的候選", real.hasLonger("..."));
 
         itemNamesAreNotSubstitutableTerms(real);
-        ingredientNamesIgnoreTheGearSwitch(real);
+        ingredientNamesFollowTheItemSwitch(real);
         buildPartNamesFollowTheGearSwitch(real);
     }
 
@@ -393,11 +393,11 @@ public final class TranslationStoreTest {
                     got != null && !got.isBlank() && !got.equals(name));
         }
         real.setTranslateNames(false);
-        check("實際語料：素材「厄運之石」仍然不受開關影響",
-                "厄運之石".equals(real.lookup("Doom Stone")));
+        check("實際語料：素材「厄運之石」也保留原文",
+                real.lookup("Doom Stone") == null);
     }
 
-    private static void ingredientNamesIgnoreTheGearSwitch(TranslationStore real) {
+    private static void ingredientNamesFollowTheItemSwitch(TranslationStore real) {
         real.setTranslateNames(false);
         String[][] pouch = {
             {"Ripe Aureate Fruit", "熟成金果"},
@@ -410,8 +410,8 @@ public final class TranslationStoreTest {
         };
         for (String[] row : pouch) {
             String got = real.lookup(row[0]);
-            check("實際語料：關著開關時素材「" + row[0] + "」照翻（拿到 " + got + "）",
-                    row[1].equals(got));
+            check("實際語料：關著開關時素材「" + row[0] + "」保留原文（拿到 " + got + "）",
+                    got == null);
         }
         check("實際語料：關著開關時裝備名稱仍然不翻",
                 real.lookup("Idol") == null);

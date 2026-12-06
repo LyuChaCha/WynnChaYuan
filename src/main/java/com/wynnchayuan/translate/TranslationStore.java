@@ -94,12 +94,36 @@ public final class TranslationStore {
         return abilityNamesWithOriginal;
     }
 
+    private volatile boolean statsOriginal = false;
+
+    public void setStatsOriginal(boolean on) {
+        if (on != statsOriginal) {
+            generation++;
+        }
+        statsOriginal = on;
+    }
+
+    public boolean statsOriginal() {
+        return statsOriginal;
+    }
+
+    boolean isStatLabel(String word) {
+        return index.isStatLabel(word);
+    }
+
     public boolean namesWithOriginal() {
         return namesWithOriginal;
     }
 
     public MarketSearch market() {
         return index.market();
+    }
+
+    public boolean keepQuantityRow(String template) {
+        if (translatesNames() && !peeksPlainNames()) return false;
+        String name = MarketSearch.quantityName(template);
+        return name != null && ((!translatesNames() && index.nameRules.isItemName(name))
+                || index.nameRules.peeked(name));
     }
 
     public boolean isPlainName(String key) {

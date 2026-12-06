@@ -53,8 +53,9 @@ public final class PlainNamePeekTest {
               !store.isPlainName("Idol") && !store.isPlainName("Used to craft weapons"));
 
         store.setNameMode(ModConfig.ItemNames.OFF);
-        check("★ F6 關掉裝備名稱時素材照常翻（實際 " + store.lookup("Acid Magma") + "）",
-              "酸性岩漿".equals(store.lookup("Acid Magma")));
+        check("★ F6 關掉物品名稱時素材保留原文（實際 " + store.lookup("Acid Magma") + "）",
+              store.lookup("Acid Magma") == null);
+        check("同名的技能仍能翻譯", "黑洞".equals(store.lookup("Black Hole")));
         check("而裝備名確實留了原文", store.lookup("Idol") == null);
         store.setNameMode(ModConfig.ItemNames.ON);
 
@@ -94,8 +95,8 @@ public final class PlainNamePeekTest {
                   "酸性岩漿".equals(store.lookup("Acid Magma")));
         }
         store.setNameMode(ModConfig.ItemNames.OFF);
-        check("★ 關掉物品名稱：素材照舊是譯名，不附原文（實際 " + store.lookup("Acid Magma") + "）",
-              "酸性岩漿".equals(store.lookup("Acid Magma")));
+        check("關掉物品名稱時材料恢復原文",
+              store.lookup("Copper Ingot") == null);
         store.setNameMode(ModConfig.ItemNames.ON);
         check("只給譯名的模式不附", "酸性岩漿".equals(store.lookup("Acid Magma")));
         check("★ 放開之後馬上回到譯名", "酸性岩漿".equals(store.lookup("Acid Magma")));
