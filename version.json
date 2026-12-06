@@ -1,11 +1,47 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latest 必須跟 gradle.properties 的 mod_version 一致，validate 會檢查。",
- "latest": "1.0.9",
+ "latest": "1.0.10",
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.10": {
+   "headline": "1.0.10: keep stats in English, hold to hide panels",
+   "items": [
+    "Added: a \"Keep stats in English\" option (F6 > Translation overview > Names, off by default). When on, stat rows on items, requirements, Character Info, ability tree values and Lootrun and raid cards stay in English; descriptions are still translated.",
+    "Changed: the key that hides the translation panels now hides them only while you hold it; let go and they come back.",
+    "Changed: with \"Item names\" off, ingredient names and ingredient pouch rows also keep the original name.",
+    "Fixed: Thai letters and Vietnamese accent marks in dialogue now show up.",
+    "Fixed: some letters on the /class screen were out of place (Turkish, Russian, Japanese, Korean, Chinese).",
+    "Changed: the Fabric file is now named wynnchayuan-fabric-<version>.jar; the in-game update picks the right file for Fabric or NeoForge.",
+    "Translations: many new and reread lines in every language (Traditional Chinese, German, French, Korean, Russian, Spanish, Portuguese, the Simplified Chinese team, Japanese contributions from yool141). These are already live without updating."
+   ],
+   "zh_tw": {
+    "headline": "1.0.10：屬性保留原文、按住隱藏面板",
+    "items": [
+     "新增：「屬性保留原文」設定（F6 > 翻譯總覽 > 名稱顯示，預設關閉）。打開後物品的屬性與需求、角色資訊、技能樹的數值、Lootrun 與 Raid 卡片的屬性列都顯示英文原文，敘述照常翻譯。",
+     "調整：暫時隱藏翻譯面板的快捷鍵改成按住才隱藏，放開就恢復。",
+     "調整：「物品名稱」關閉時，素材的名稱與素材袋也保留原名。",
+     "修正：Thai（th_th）對話裡的文字與越南文對話的附加符號原本畫不出來，現在正常顯示。",
+     "修正：/class 畫面上有些字的位置跑掉（土耳其文、俄文、日文、韓文、中文）。",
+     "調整：Fabric 版的檔名改成 wynnchayuan-fabric-<版本>.jar，遊戲內更新會依 Fabric 或 NeoForge 下載對的檔案。",
+     "譯文：各語言大量補譯與重讀（繁體中文、德文、法文、韓文、俄文、西班牙文、Português、簡體中文團隊、日文社群貢獻（感謝 yool141））。譯文不必更新模組就已生效。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.10：属性保留原文、按住隐藏面板",
+    "items": [
+     "新增：「属性保留原文」设置（F6 > 翻译总览 > 名称显示，默认关闭）。打开后物品的属性与需求、角色信息、技能树的数值、Lootrun 与 Raid 卡片的属性行都显示英文原文，描述照常翻译。",
+     "调整：暂时隐藏翻译面板的快捷键改成按住才隐藏，松开就恢复。",
+     "调整：「物品名称」关闭时，素材的名称与素材袋也保留原名。",
+     "修正：Thai（th_th）对话里的文字与越南文对话的附加符号原本画不出来，现在正常显示。",
+     "修正：/class 界面上有些字的位置跑掉（土耳其文、俄文、日文、韩文、中文）。",
+     "调整：Fabric 版的文件名改成 wynnchayuan-fabric-<版本>.jar，游戏内更新会依 Fabric 或 NeoForge 下载对的文件。",
+     "译文：各语言大量补译与重读（繁体中文、德文、法文、韩文、俄文、西班牙文、Português、简体中文团队、日文社区贡献（感谢 yool141））。译文不必更新模组就已生效。"
+    ]
+   }
+  },
   "1.0.9": {
    "headline": "1.0.9: hide panels with a key, a new position editor, a much smaller download",
    "items": [
