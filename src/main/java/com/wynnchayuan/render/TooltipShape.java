@@ -70,7 +70,12 @@ final class TooltipShape {
         return out.toString();
     }
 
-    private static boolean continues(String prev, String line) {
+    static String plainRow(StyledText line) {
+        String text = GlyphSplitter.stripGlyphChars(visibleText(line)).strip();
+        return text.substring(TranslationStore.indentOf(text)).strip();
+    }
+
+    static boolean continues(String prev, String line) {
         if (prev.isEmpty() || line.isEmpty()) {
             return false;
         }

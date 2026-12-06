@@ -80,6 +80,7 @@ final class ConfigFile {
         config.wynnMarketSearch = bool(o, "wynnMarketSearch", config.wynnMarketSearch);
         config.shiftPeekNames = bool(o, "shiftPeekNames", config.shiftPeekNames);
         config.abilityNamesOriginal = bool(o, "abilityNamesOriginal", false);
+        config.statsOriginal = bool(o, "statsOriginal", false);
         config.chatMode = enumOr(o, "chatMode", ModConfig.ChatMode.class, config.chatMode);
         Boolean overlays = boolOrNull(o, "showOverlays");
         if (overlays != null) {
@@ -330,6 +331,7 @@ final class ConfigFile {
             o.addProperty("marketSearch", config.marketSearch);
             o.addProperty("shiftPeekNames", config.shiftPeekNames);
             o.addProperty("abilityNamesOriginal", config.abilityNamesOriginal);
+            o.addProperty("statsOriginal", config.statsOriginal);
             o.addProperty("shotMode", config.shotMode.name());
             o.addProperty("nametagHoldMs", config.nametagHoldMs);
             o.addProperty("panelAnchor", config.panelAnchor.name());
