@@ -94,6 +94,23 @@ public final class TranslationStore {
         return abilityNamesWithOriginal;
     }
 
+    private volatile boolean statsOriginal = false;
+
+    public void setStatsOriginal(boolean on) {
+        if (on != statsOriginal) {
+            generation++;
+        }
+        statsOriginal = on;
+    }
+
+    public boolean statsOriginal() {
+        return statsOriginal;
+    }
+
+    boolean isStatLabel(String word) {
+        return index.isStatLabel(word);
+    }
+
     public boolean namesWithOriginal() {
         return namesWithOriginal;
     }
