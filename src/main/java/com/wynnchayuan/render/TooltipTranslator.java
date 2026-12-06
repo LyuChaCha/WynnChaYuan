@@ -111,7 +111,8 @@ final class TooltipTranslator {
                 && store.gearOwnName(gearName) != null
                 && TranslationStore.nameRowInner(partsOf.apply(
                         styled.get(0)).template()) != null;
-        if (gearName != null && !ownName && store.isBareGearName(gearName)) {
+        if (gearName != null && !ownName && (store.isBareGearName(gearName)
+                || (!store.translatesNames() || store.peeksPlainNames()) && store.isPlainName(gearName))) {
             out.add(LineTranslator.untranslated(styled.get(0)));
             spans.add(new int[] {0, 1, 0, 1});
             i = 1;
@@ -169,6 +170,12 @@ final class TooltipTranslator {
                 holdScope.set(i >= 2);
                 nameScope.set(itemRows && i < 2);
                 titleScope.set(lootrunTitle && i == 0);
+                if (!abilityPanel && store.keepQuantityRow(partsOf.apply(styled.get(i)).template())) {
+                    spans.add(new int[] {i, i + 1, out.size(), out.size() + 1});
+                    out.add(LineTranslator.untranslated(styled.get(i)));
+                    i++;
+                    continue;
+                }
                 GuessListRow.Row listRow = abilityPanel ? null
                         : GuessListRow.of(styled.get(i), store);
                 if (listRow != null) {

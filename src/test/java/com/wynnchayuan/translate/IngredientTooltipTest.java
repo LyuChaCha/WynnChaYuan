@@ -41,6 +41,28 @@ public final class IngredientTooltipTest {
             store.loadAll(dirs);
             store.setNameMode(ModConfig.ItemNames.OFF);
             run(store);
+            store.loadAll(root.resolve("zh_cn"));
+            List<Component> item = new ArrayList<>(claw());
+            item.set(0, glyphs("󰀀", "Major's Badge", "󰀀"));
+            item.set(1, glyphs("󰀀󰀀󰀀", "Major's Badge", ""));
+            List<Component> pouch = List.of(Component.literal("Ingredient Pouch"),
+                    Component.literal("41 x ").withStyle(GREY)
+                            .append(Component.literal("Major's Badge").withStyle(WHITE))
+                            .append(Component.literal("").withStyle(WYNN)));
+            for (ModConfig.ItemNames mode : List.of(ModConfig.ItemNames.ON, ModConfig.ItemNames.OFF)) {
+                store.setNameMode(mode);
+                String expected = mode == ModConfig.ItemNames.OFF ? "Major's Badge" : "少校的徽章";
+                List<Component> tooltip = com.wynnchayuan.render.TooltipPanel.translateInPlace(item, store);
+                check(mode + " 素材的兩行標題", tooltip.size() >= 2
+                        && tooltip.get(0).getString().contains(expected) && tooltip.get(1).getString().contains(expected));
+                check(mode + " 素材需求與屬性仍然翻譯", tooltip.stream()
+                        .map(Component::getString).anyMatch(row -> row.contains("制作等级"))
+                        && tooltip.stream().map(Component::getString).anyMatch(row -> row.contains("耐久度")));
+                List<Component> contents = com.wynnchayuan.render.TooltipPanel.translateInPlace(pouch, store);
+                List<Component> shown = contents.isEmpty() ? pouch : contents;
+                check(mode + " 素材袋的數量、名稱與星級", shown.stream().map(Component::getString)
+                        .anyMatch(row -> row.contains("41") && row.contains(expected) && row.contains("")));
+            }
         } finally {
             LineTranslator.measureForTest = null;
         }

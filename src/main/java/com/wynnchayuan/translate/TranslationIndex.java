@@ -431,10 +431,7 @@ final class TranslationIndex {
             return null;
         }
         String key = template.strip();
-        if (!store.translatesNames() && nameRules.gearOnly(key)) {
-            return null;
-        }
-        if (nameRules.peeked(key)) {
+        if (nameRules.keepsOriginal(key)) {
             return null;
         }
         if (isNameRow(key)) {
