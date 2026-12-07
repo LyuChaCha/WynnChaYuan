@@ -12,8 +12,8 @@
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
-   "stage": "",
-   "speaker": "",
+   "stage": "Stage 1",
+   "speaker": "Elphaba",
    "source": "captured"
   },
   "Reclaiming the House#001": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Elphaba",
    "source": "captured"
   },
   "Reclaiming the House#003": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#006": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#008": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#009": {
@@ -103,18 +103,19 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#010": {
    "src": "[{~}/{~}] Ropes cut.",
-   "dst": "[{~}/{~}] ロープを切った。",
+   "dst": "{c1}[{~}/{~}] {c2}ロープを切った。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}[{~}/{~}]{c2}Ropes cut.{/} Ropes cut.は太字"
   },
   "Reclaiming the House#011": {
    "src": "The Gavellian Army's sending reinforcements to our outpost, finally. Everything was getting too much to handle on our end.",
@@ -257,8 +258,8 @@
    "source": "wiki"
   },
   "Reclaiming the House#025": {
-   "src": "Talk to Elphaba for information on the upcoming attack.",
-   "dst": "Elphaba と話して、次の攻撃について聞く。",
+   "src": "Talk to Elphaba for more information on the attack.",
+   "dst": "Elphaba と話して、攻撃の詳細を聞く。",
    "role": "desc",
    "kind": "objective",
    "quest": "Reclaiming the House",
@@ -308,13 +309,14 @@
   },
   "Reclaiming the House#030": {
    "src": "It's a risk though, since it's so close by, but we have no other options. Meet me at the tower southeast of here so we can survey the situation.",
-   "dst": "近すぎて危険だが、ほかに手はない。ここから南東の塔で落ち合おう、状況を確かめるんだ。",
+   "dst": "近すぎて危険だが、ほかに手はない。{c2}ここから南東の塔で落ち合おう{/}、状況を確かめるんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "Stage 3",
    "speaker": "Elphaba",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Meet me at the tower southeast of here{/}"
   },
   "Reclaiming the House#031": {
    "src": "Go to the watch tower at [-{~}, {~}, -{~}] to plan the attack.",
@@ -508,13 +510,14 @@
   },
   "Reclaiming the House#050": {
    "src": "Explore the perimeter of the outpost. Try to find a way in, but be careful, okay?",
-   "dst": "前哨基地の外周を探ってくれ。中への道を探すんだ、でも気をつけて、いいな？",
+   "dst": "{c1}前哨基地の外周を探ってくれ。中への道を探すんだ、でも気をつけて、いいな？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "Stage 5",
    "speaker": "Elphaba",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Explore the perimeter of the outpost. Try to find a way in, but be careful, okay?{/}"
   },
   "Reclaiming the House#051": {
    "src": "Explore the outpost's surroundings to find another way in.",
@@ -588,13 +591,14 @@
   },
   "Reclaiming the House#058": {
    "src": "Kill the Orcish Overtakers, we'll help keep the other ones off you!",
-   "dst": "Orcish Overtaker を倒せ、他の奴らは俺たちが食い止める！",
+   "dst": "{c1}Orcish Overtaker を倒せ、他の奴らは俺たちが食い止める！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "Stage 10",
    "speaker": "Soldier",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Kill the Orcish Overtakers, we'll help keep the other ones off you!{/}"
   },
   "Reclaiming the House#059": {
    "src": "Open the gate with a spell",
@@ -608,13 +612,14 @@
   },
   "Reclaiming the House#060": {
    "src": "The Overtakers are down, the other Orcs are flailing! Open the outpost's entrance with a spell now, we've got this under control!",
-   "dst": "Overtaker は倒れた、他のオークは総崩れだ！呪文で前哨基地の入口を開けてくれ、ここは俺たちが抑える！",
+   "dst": "Overtaker は倒れた、他のオークは総崩れだ！{c2}呪文で前哨基地の入口を開けてくれ{/}、ここは俺たちが抑える！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "Stage 11",
    "speaker": "Soldier",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Open the outpost's entrance with a spell{/}"
   },
   "Reclaiming the House#061": {
    "src": "Talk to Elphaba.",
@@ -683,6 +688,106 @@
    "kind": "objective",
    "quest": "Reclaiming the House",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#068": {
+   "src": "Talk to Elphaba to find another way of entering the outpost.",
+   "dst": "Elphaba に話しかけて前哨基地に入る別の方法を探す。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#069": {
+   "src": "That orc was completely covered in mud. It seems to have left a trail of mud clods behind it... Maybe you can use that somehow.",
+   "dst": "あのオークは全身泥まみれだった。後ろに泥の塊の跡を残しているようだ……それを何かに活用できるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#070": {
+   "src": "Without the orcs to bother you, you should be able to concentrate and break this barricade with a spell...",
+   "dst": "オークに邪魔されなければ、集中して呪文でこのバリケードを破壊できるはずだ……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#071": {
+   "src": "The orcs are taking a mud bath, it looks like. Some of them you can barely even tell are orcs underneath it. Maybe you can disguise yourself!",
+   "dst": "どうやらオークたちは泥風呂に入っているようだ。中には泥に覆われていて、オークだとほとんど見分けがつかない者もいる。もしかしたら、自分も変装できるかもしれない！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#072": {
+   "src": "They didn't see you before you covered yourself in mud... and they aren't hostile! The disguise is working!",
+   "dst": "泥まみれになる前は、自分に気づかなかった……それに彼らは敵意なんて持っていない！変装がうまくいっている！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#073": {
+   "src": "You should be able to trick the guard orcs into letting you enter the outpost now!",
+   "dst": "これで、見張りのオークをだまして、前哨基地に入らせてもらえるはずだ！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#074": {
+   "src": "While covered in mud, you may enter now, the orcs do not seem to see past your disguise.",
+   "dst": "泥まみれではあるが今なら中に入ってもいい。オークたちは変装を見抜いていないようだ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#075": {
+   "src": "You can't let the orcs see you cutting the ropes, or they'll see through your disguise.",
+   "dst": "ロープを切っているところをオークに見られてはならない。そうしないと変装がばれてしまう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#076": {
+   "src": "You can't cut the rope while the orcs are looking...",
+   "dst": "オークたちが見ている間は、ロープを切れない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#077": {
+   "src": "Cast a spell to re-open the Outpost.",
+   "dst": "呪文を唱えて、前哨基地を再開させる。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 11",
    "speaker": "",
    "source": "captured"
   }
