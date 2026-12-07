@@ -128,33 +128,35 @@
   },
   "Rise of the Quartron#012": {
    "src": "Dado won't budge about the topic. Maybe Nasea has an idea to get him to confess.",
-   "dst": "Dado は口を割らない。Nasea なら白状させる手を思いつくかもしれない。",
+   "dst": "{c1}Dado は口を割らない。{c2}Nasea なら{c1}白状させる手を思いつくかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Dado won't budge about the topic. Maybe {c2}Nasea{/} has an idea to get him to confess.{/}"
   },
   "Rise of the Quartron#013": {
    "src": "Come back when you have a solid lead on the missing quartz.",
-   "dst": "消えた石英について確かな手がかりをつかんだら戻ってこい。",
+   "dst": "消えた石英について確かな手がかりをつかんだら戻ってきて。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Nasea",
    "source": "captured"
   },
   "Rise of the Quartron#014": {
    "src": "You press the flower up against his nose while he's laughing. Dado gets a big whiff of the petals, and immediately his expression goes slack.",
-   "dst": "彼が笑っている隙に、あなたはその花を鼻先へ押しつける。Dado は花びらの匂いを大きく吸い込み、たちまち表情が緩んだ。",
+   "dst": "{c1}彼が笑っている隙に、あなたはその花を鼻先へ押しつける。Dado は花びらの匂いを大きく吸い込み、たちまち表情が緩んだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}You press the flower up against his nose while he's laughing. Dado gets a big whiff of the petals, and immediately his expression goes slack.{/}"
   },
   "Rise of the Quartron#015": {
    "src": "...uh. Okay, I have no clue why I told you all of that...um, have you got any more of those flowers though? It was actually really good...",
@@ -168,13 +170,14 @@
   },
   "Rise of the Quartron#016": {
    "src": "Use the small rail here, push that button on the post. It'll look like you're just...doing what humans do, instead of drawing suspicion.",
-   "dst": "ここの小さなレールを使って、支柱のそのボタンを押せ。そうすれば、怪しまれずにただ……人間らしいことをしているように見える。",
+   "dst": "ここの{c2}小さなレールを使って、支柱のそのボタンを押せ{/}。そうすれば、怪しまれずにただ……人間らしいことをしているように見える。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 6",
    "speaker": "Popo",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}small rail here, push that button on the post{/}"
   },
   "Rise of the Quartron#017": {
    "src": "Knock 'em down, boys!",
@@ -183,7 +186,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#018": {
@@ -193,7 +196,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#019": {
@@ -203,7 +206,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#020": {
@@ -213,7 +216,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#021": {
@@ -228,63 +231,69 @@
   },
   "Rise of the Quartron#022": {
    "src": "Looks like someone's notebook. You open to a page that looks interesting...",
-   "dst": "誰かの手帳のようだ。あなたは興味を引くページを開く……",
+   "dst": "{c1}誰かの手帳のようだ。あなたは興味を引くページを開く……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Looks like someone's notebook. You open to a page that looks interesting...{/}"
   },
   "Rise of the Quartron#023": {
    "src": "I've finally cracked it- a functional model for my magnum opus, the Harnort Quartron! I even amaze myself, yes yes!",
-   "dst": "ついに解けた- わが畢生の大作、Harnort Quartron の実用模型だ！自分でも驚くほどだ、そうそう！",
+   "dst": "{c1}ついに解けた- わが畢生の大作、Harnort Quartron の実用模型だ！自分でも驚くほどだ、そうそう！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}I've finally cracked it- a functional model for my magnum opus, the Harnort Quartron! I even amaze myself, yes yes!{/}"
   },
   "Rise of the Quartron#024": {
    "src": "The mech is both made of and has functions to break apart quartz. We'll be able to salvage every bit from the rubble of {p}'s committee building...",
-   "dst": "このメカは石英で作られているうえ、石英を解体する機能も備えている。{p} の委員会ビルの瓦礫から、一片残らず回収できるだろう……",
+   "dst": "{c1}このメカは石英で作られているうえ、石英を解体する機能も備えている。{p} の委員会ビルの瓦礫から、一片残らず回収できるだろう……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The mech is both made of and has functions to break apart quartz. We'll be able to salvage every bit from the rubble of {p}'s committee building...{/}"
   },
   "Rise of the Quartron#025": {
    "src": "The fools in the committee will see their error when their rooms get blown apart in front of them! They'll see my brilliance!",
-   "dst": "委員会のあの愚か者たちも、自分の部屋が目の前で吹き飛ばされれば自らの過ちに気づくだろう！わが英知を目の当たりにするのだ！",
+   "dst": "{c1}委員会のあの愚か者たちも、自分の部屋が目の前で吹き飛ばされれば自らの過ちに気づくだろう！わが叡智を目の当たりにするのだ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The fools in the committee will see their error when their rooms get blown apart in front of them! They'll see my brilliance!{/}"
   },
   "Rise of the Quartron#026": {
    "src": "Large-scale mechs that even Corkus's machines pale in comparison to, the possibilities for them are so much more than just warfare...",
-   "dst": "Corkus の機械さえ色あせるほどの大型メカ、その可能性はただの戦争にとどまるものではない……",
+   "dst": "{c1}Corkus の機械さえ色あせるほどの大型メカ、その可能性はただの戦争にとどまるものではない……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Large-scale mechs that even Corkus's machines pale in comparison to, the possibilities for them are so much more than just warfare...{/}"
   },
   "Rise of the Quartron#027": {
    "src": "But my subordinates need to hurry with the quartz shipments. The Karoc manager may catch onto us if we don't...and I regret thieving enough already.",
-   "dst": "だが部下たちは石英の輸送を急いでもらわねばならん。でなければ Karoc の管理者に気づかれるかもしれない……盗みについては、すでに十分に悔いている。",
+   "dst": "{c1}だが部下たちは石英の輸送を急いでもらわねばならん。でなければ Karoc の管理者に気づかれるかもしれない……盗みについては、すでに十分に悔いている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}But my subordinates need to hurry with the quartz shipments. The Karoc manager may catch onto us if we don't...and I regret thieving enough already.{/}"
   },
   "Rise of the Quartron#028": {
    "src": "The quartz is charged! Use this to overcharge the door and destroy it!",
@@ -417,14 +426,14 @@
    "source": "captured"
   },
   "Rise of the Quartron#041": {
-   "src": "Talk to Nasea in the {p}.",
-   "dst": "{p} で Nasea と話す。",
+   "src": "Talk to Nasea in the {p} at [-{~}, {~}, -{~}]",
+   "dst": "{p} にいる Nasea ([-{~}, {~}, -{~}])と話す。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
    "stage": "Stage 1",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Rise of the Quartron#042": {
    "src": "Shipment {~}A and {~}B, fully accounted for... shipments {~}C and {~}A...missing {~} of quartz content?!",
@@ -498,23 +507,24 @@
   },
   "Rise of the Quartron#049": {
    "src": "Every siphoned shipment has gone through Dado. Interrogate him! He hangs out past the big red tent, near the house with red flags.",
-   "dst": "抜かれた出荷は全部 Dado を通ってる。問い詰めて！大きな赤いテントの先、赤い旗の家の近くにいるから。",
+   "dst": "抜かれた出荷は全部 Dado を通ってる。問い詰めて！大きな赤いテントの先、{c2}赤い旗の家の近く{/}にいるから。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 1",
    "speaker": "Nasea",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}near the house with red flags.{/}"
   },
   "Rise of the Quartron#050": {
-   "src": "Talk to Dado and see if he is the culprit.",
-   "dst": "Dado と話し、犯人かどうか確かめる。",
+   "src": "Talk to Dado at [-{~}, {~}, -{~}] and see if he is the culprit",
+   "dst": "[-{~}, {~}, -{~}] にいるDado と話し、犯人かどうか確かめる。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
    "stage": "Stage 2",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Rise of the Quartron#051": {
    "src": "Okay, these go to division P, and...look, I'm busy allocating these deliveries to {p}. Go pester someone else, okay?",
@@ -718,13 +728,14 @@
   },
   "Rise of the Quartron#071": {
    "src": "There is a cave infested with spiders, and covered with webs in the western mountain. It is the only place it grows outside of {p}, unfortunately.",
-   "dst": "西の山に、蜘蛛がはびこり巣に覆われた洞窟があります。残念ながら、{p} の外で咲くのはそこだけです。",
+   "dst": "{c2}西の山{/}に、蜘蛛がはびこり巣に覆われた洞窟があります。残念ながら、{p} の外で咲くのはそこだけです。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 3",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}in the western mountain.{/}"
   },
   "Rise of the Quartron#072": {
    "src": "Nasea, since it didn't help, I've returned the quartz. I thank you for your help...and I shall bid you both adieu.",
@@ -737,18 +748,18 @@
    "source": "wiki"
   },
   "Rise of the Quartron#073": {
-   "src": "Find the Tattytale Flower.",
-   "dst": "Tattytale の花を見つける。",
+   "src": "Find the Tattytale flower at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] にある Tattytale の花を見つける。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Rise of the Quartron#074": {
-   "src": "Make Dado confess by using the Tattytale Flower.",
-   "dst": "Tattytale の花を使い、Dado に白状させる。",
+   "src": "Make Dado confess by using the [Tattytale Flower]",
+   "dst": "[Tattytale の花] を使い、Dado に白状させる。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
@@ -808,13 +819,14 @@
   },
   "Rise of the Quartron#080": {
    "src": "Not sure why you need to- What? Where's Popo? Uh, he said he'd meet me at the cart track overpass, near the teal flags.",
-   "dst": "なんでそんなこと― 何？Popo の居場所？えっと、青緑の旗の近く、トロッコ線路の陸橋で会うって言ってた。",
+   "dst": "なんでそんなこと― 何？Popo の居場所？えっと、{c2}青緑の旗の近く、トロッコ線路の陸橋{/}で会うって言ってた。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
    "speaker": "Dado",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}cart track overpass, near the teal flags.{/}"
   },
   "Rise of the Quartron#081": {
    "src": "This was going to be our first meeting, so I don't know what he looks like, and likewise he's never seen me.",
@@ -827,8 +839,8 @@
    "source": "wiki"
   },
   "Rise of the Quartron#082": {
-   "src": "Go up the minecart hill and find Popo.",
-   "dst": "トロッコの坂を上り、Popo を探す。",
+   "src": "Go up the minecart hill at [-{~}, {~}, -{~}] and find Popo.",
+   "dst": "トロッコの坂を上り、[-{~}, {~}, -{~}] にいる Popo を探す。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
@@ -877,14 +889,14 @@
    "source": "wiki"
   },
   "Rise of the Quartron#087": {
-   "src": "Ride the minecart to the bandit mansion.",
-   "dst": "トロッコに乗って盗賊の屋敷へ向かう。",
+   "src": "Ride the minecart to the bandit mansion at [-{~}, {~}, -{~}]",
+   "dst": "トロッコに乗って [-{~}, {~}, -{~}] にある盗賊の屋敷へ向かう。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
    "stage": "Stage 7",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Rise of the Quartron#088": {
    "src": "Hop on the minecart, it's leaving! But act natural!",
@@ -1108,17 +1120,18 @@
   },
   "Rise of the Quartron#110": {
    "src": "Take the elevator past the yellow flags and go into the private site, you have my permission. I'll meet you up there.",
-   "dst": "黄色い旗の先のエレベーターで私有地に入って、許可するから。上で会おう。",
+   "dst": "{c1}黄色い旗の先のエレベーターで私有地に入って、許可するから。上で会おう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 9",
    "speaker": "Nasea",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Take the elevator past the yellow flags and go into the private site, you have my permission. I'll meet you up there.{/}"
   },
   "Rise of the Quartron#111": {
-   "src": "Join Nasea at the end of the minecart track.",
-   "dst": "トロッコの線路の終点で Nasea と合流する。",
+   "src": "Join Nasea at the end of the minecart track at [-{~}, {~}, -{~}] ",
+   "dst": "トロッコの線路の終点 ([-{~}, {~}, -{~}]) で Nasea と合流する。",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
@@ -1148,13 +1161,14 @@
   },
   "Rise of the Quartron#114": {
    "src": "So, if you can open up this area, you'll get access to the mine and whatever you find in it.",
-   "dst": "だから、この区画を開けてくれたら、鉱山とその中で見つけた物はあんたのもの。",
+   "dst": "だから、{c2}この区画を開けて{/}くれたら、鉱山とその中で見つけた物はあんたのもの。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "Stage 10",
    "speaker": "Nasea",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}open up this area{/}"
   },
   "Rise of the Quartron#115": {
    "src": "I have to be off though, lots of work to get to. Hm. It looks like the core you showed me folded up into a ring. Really high-tech stuff, but I can't use it, so you can take it.",
@@ -1185,6 +1199,247 @@
    "stage": "",
    "speaker": "",
    "source": "captured"
+  },
+  "Rise of the Quartron#118": {
+   "src": "Okay humie, you can buzz off and do something else now, I've got, uh...business to attend to.",
+   "dst": "よし人間、もうどっか行って別のことでもしてな。俺は、その… 片付けなきゃならねえ用があるんでね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 3",
+   "speaker": "Dado",
+   "source": "captured"
+  },
+  "Rise of the Quartron#119": {
+   "src": "You should head back to Dado with the flower.",
+   "dst": "花を持って、 {c2}Dado のところへ戻ろう{/}。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 5",
+   "speaker": "Dado",
+   "source": "captured",
+   "note":"{c2}head back to Dado{/}"
+  },
+  "Rise of the Quartron#120": {
+   "src": "The bandits are defeated! The rest of them ran away...",
+   "dst": "山賊たちを撃退した！残りの連中は逃げ去った……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 5",
+   "speaker": "Dado",
+   "source": "captured",
+   "note":""
+  },
+  "Rise of the Quartron#121": {
+   "src": "N-no! NO! NO, NO! You idiot, you blundering HUMAN! A hundred lives lost in vain to your destructiveness!!",
+   "dst": "い、いや！やめろ！やめろ、やめろ！この馬鹿者、このドジな「人間」め！お前の破壊のせいで百もの命が無駄に失われた！！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "wiki",
+   "note":""
+  },
+  "Rise of the Quartron#122": {
+   "src": "Why did they ever open the doors?! You all deserve to burn apart! You've ruined everything!!",
+   "dst": "なぜ扉なんか開けたんだ？！お前らみんな燃え尽きてしまえ！何もかも台無しにしやがって！！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "wiki",
+   "note":""
+  },
+  "Rise of the Quartron#123": {
+   "src": "The Quartron's energy spike is overloading the lab's quartz! This entire room is going to explode and kill everyone in it! ARE YOU PROUD?!",
+   "dst": "Quartron のエネルギー急上昇で研究所の石英が過負荷になってる！この部屋は丸ごと爆発して中の全員が死ぬぞ！満足か？！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "wiki",
+   "note":""
+  },
+  "Rise of the Quartron#124": {
+   "src": "This was Harnort's notebook. There seem to be a lot more entries than just the one describing the Quartron. You thumb through a few...",
+   "dst": "{c1}これは Harnort のノートだ。Quartron について書かれた記述以外にも、もっとたくさんの書き込みがあるようだ。ページをいくつかめくってみる……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}This was Harnort's notebook. There seem to be a lot more entries than just the one describing the Quartron. You thumb through a few...{/}"
+  },
+  "Rise of the Quartron#125": {
+   "src": "I'm a laughing stock, it seems. I can't stand to even show my face around the city, lest I get crowed at and whispered over, no no.",
+   "dst": "{c1}どうやら私は笑いものになっているようだ。街中で顔を出すことさえ耐えられない。野次を飛ばされたり、陰でひそひそ話されたりするのが怖いからだ。いやいや。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}I'm a laughing stock, it seems. I can't stand to even show my face around the city, lest I get crowed at and whispered over, no no.{/}"
+  },
+  "Rise of the Quartron#126": {
+   "src": "They'll know better soon enough. I don't even have the heart to strike back- the grand \"I told you so\" of my results will do that for me.",
+   "dst": "{c1}彼らもすぐに気づくだろう。反撃する気力さえ湧かない――私の成果が「ほら、言った通りだろ」と雄弁に物語ってくれるはずだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}They'll know better soon enough. I don't even have the heart to strike back- the grand \"I told you so\" of my results will do that for me.{/}"
+  },
+  "Rise of the Quartron#127": {
+   "src": "The entry goes on about Harnort's plans to surgically strike the science commission's building. You turn to another entry...",
+   "dst": "{c1}その記事は、Harnort が科学委員会の建物に対して外科的攻撃を仕掛ける計画についてさらに詳しく述べている。別の記事に目を移す……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}The entry goes on about Harnort's plans to surgically strike the science commission's building. You turn to another entry...{/}"
+  },
+  "Rise of the Quartron#128": {
+   "src": "Wendell had to drop from the project. He swore to secrecy- I understand the decision, I do. Having a child is a big shift in one's life, yes yes?",
+   "dst": "{c1}Wendell はプロジェクトから降りざるを得なかった。彼は秘密を守ることを誓った――その決断は理解できる、本当に。子供が生まれるというのは、人生にとって大きな転機だよね、そうだろう？{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}Wendell had to drop from the project. He swore to secrecy- I understand the decision, I do. Having a child is a big shift in one's life, yes yes?{/}"
+  },
+  "Rise of the Quartron#129": {
+   "src": "I wouldn't dare hold it against him. In fact, it has galvanized me more- his daughter will get to see for herself the future of quartz advancement!",
+   "dst": "{c1}彼を責めるなんて、私には到底できない。むしろ、そのことが私のやる気をさらに掻き立ててくれた――彼の娘さんは、石英技術の未来をこの目で確かめることになるのですから！{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}I wouldn't dare hold it against him. In fact, it has galvanized me more- his daughter will get to see for herself the future of quartz advancement!{/}"
+  },
+  "Rise of the Quartron#130": {
+   "src": "There is a list of people who must have left the project, and reasons next to them. Raising a family, couldn't handle stealing, sickness... You turn to another entry.",
+   "dst": "{c1}プロジェクトを去ったに違いない人々のリストがあり、その横には理由が記されている。家庭の事情、盗みを許せなかった、病気……。別の項目に目を移す。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}There is a list of people who must have left the project, and reasons next to them. Raising a family, couldn't handle stealing, sickness... You turn to another entry.{/}"
+  },
+  "Rise of the Quartron#131": {
+   "src": "They can't claim it will replace jobs- they require dedicated maintenance, and the Minemite systems are delicate. The jobs won't disappear- they'll shift.",
+   "dst": "{c1}これらが雇用を奪うとは言い切れない。専用のメンテナンスが必要だし、Minemite のシステムは繊細だからだ。雇用がなくなるわけではなく、形が変わるだけだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}They can't claim it will replace jobs- they require dedicated maintenance, and the Minemite systems are delicate. The jobs won't disappear- they'll shift.{/}"
+  },
+  "Rise of the Quartron#132": {
+   "src": "But it will save a lot of back-breaking mining work, simplify transportation of materials with the broad containment hatches...and cup holders, too!",
+   "dst": "{c1}しかし、これにより、骨が折れるような採掘作業を大幅に軽減できるだけでなく、広々としたハッチのおかげで資材の運搬も簡素化される……しかも、カップホルダーまで付いている！{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}But it will save a lot of back-breaking mining work, simplify transportation of materials with the broad containment hatches...and cup holders, too!{/}"
+  },
+  "Rise of the Quartron#133": {
+   "src": "The entry describes the various functions of the Quartron, including offensive capabilities designed to repel attacks from the orcs, trolls and goblins. You turn to another entry...",
+   "dst": "{c1}この項目では、オーク、トロール、ゴブリンからの攻撃を撃退するために設計された攻撃能力など、Quartron のさまざまな機能について解説している。別の項目へと目を移す……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}The entry describes the various functions of the Quartron, including offensive capabilities designed to repel attacks from the orcs, trolls and goblins. You turn to another entry...{/}"
+  },
+  "Rise of the Quartron#134": {
+   "src": "Zenam refuses to respond to my letters. Another person who rejects me over this... I hate No, I don't. I can't bring myself to even write it, no no.",
+   "dst": "{c1}Zenam は私からの手紙に返事をくれない。この件で私を拒絶する人がまた一人……大嫌い。いや、そんなことない。そんなこと書く気にもなれない、いやいや。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}Zenam refuses to respond to my letters. Another person who rejects me over this... I hate No, I don't. I can't bring myself to even write it, no no.{/}"
+  },
+  "Rise of the Quartron#135": {
+   "src": "I wonder how much longer it will take. The second prototype was a dud. How much longer will I need to hide? To steal and ruin others' work?",
+   "dst": "{c1}あとどれくらいかかるんだろうか。2台目の試作機は失敗作だった。あとどれくらい隠れていなければならないんだ？　他人の仕事を盗んで台無しにし続けなければならないんだろうか？{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}I wonder how much longer it will take. The second prototype was a dud. How much longer will I need to hide? To steal and ruin others' work?{/}"
+  },
+  "Rise of the Quartron#136": {
+   "src": "The ends have to justify the means. They must. Otherwise it's all for nothing, and I'll have harmed so many good peoples' reputations.",
+   "dst": "{c1}目的は手段を正当化しなければならない。そうあるべきだ。そうでなければ、すべてが無駄になってしまうし、私は多くの善良な人々の評判を傷つけてしまうことになる。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}The ends have to justify the means. They must. Otherwise it's all for nothing, and I'll have harmed so many good peoples' reputations.{/}"
+  },
+  "Rise of the Quartron#137": {
+   "src": "Why is it they cheer for fancy new lamps and do-nothings, but fear true progress? I can't force them to listen, but so many bridges have been burnt for this.",
+   "dst": "{c1}なぜ人々は、派手な新しいランプや無為な者たちを称賛しながら、真の進歩を恐れるのだろうか？彼らに耳を傾けさせることはできないが、この件で多くの橋が焼かれてしまった。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}Why is it they cheer for fancy new lamps and do-nothings, but fear true progress? I can't force them to listen, but so many bridges have been burnt for this.{/}"
+  },
+  "Rise of the Quartron#138": {
+   "src": "Things can never be the same after this. Will it be for the better, or for worse? I pray it is for the better...or else I have a lot of making up to do.",
+   "dst": "{c1}この後、物事はもう以前と同じようにはならないだろう。それは良い方向に向かうのか、それとも悪い方向に向かうのか？ 良い方向に向かうことを祈る……そうでなければ、私はたくさん償わなければならないことになる。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}Things can never be the same after this. Will it be for the better, or for worse? I pray it is for the better...or else I have a lot of making up to do.{/}"
+  },
+  "Rise of the Quartron#139": {
+   "src": "Come on humie, I know you found that flower!! I know you did! Have a heart, I need to try it again! Just once more, okay?! Please??",
+   "dst": "なあ、人間、あの花を見つけたんだろ！！ 絶対見つけたに決まってる！ 頼むよ、もう一度試させてよ！ あと一回だけ、いいだろ？ 頼む！！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "Dado",
+   "source": "capture",
+   "note":""
   }
  }
 }
