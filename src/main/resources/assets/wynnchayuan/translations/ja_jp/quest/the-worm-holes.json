@@ -16,16 +16,6 @@
    "speaker": "Lari",
    "source": "captured"
   },
-  "The Worm Holes#001": {
-   "src": "Soon Gavel will open a museum for my art...",
-   "dst": "Gavel はもうすぐ私の作品のために博物館を開くだろう……",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "The Worm Holes",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
   "The Worm Holes#002": {
    "src": "New Quest Started: Realm of Light I - The Worm Holes",
    "dst": "新しいクエスト開始: 光の領域 I - 虫の穴",
@@ -44,13 +34,14 @@
   },
   "The Worm Holes#003": {
    "src": "{u}, then... Let us head to the site. I need to fix this... Please, help me get to the root of this problem so I may soothe the land's pain.",
-   "dst": "{u}、それでは……現場へ向かいましょう。これを正さなければ……どうか、この問題の根を見つけるのを手伝って。大地の痛みを和らげられるように。",
+   "dst": "{u}、それでは……{c2}現場へ向かいましょう{/}。これを正さなければ……どうか、この問題の根を見つけるのを手伝って。大地の痛みを和らげられるように。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 3",
    "speaker": "Lari",
    "source": "captured",
+   "note":"{c2}Let us head to the site.{/}",
    "similar": {
     "text": "{u}, then... Let us head to the site. {u}. I need to fix this... Please, help me get to the root of this problem so I may soothe the land's pain.",
     "file": "quest/the-worm-holes.json",
@@ -65,8 +56,9 @@
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Lari",
+   "source": "captured",
+   "note":"siochain do d'anamacha i mait 是Gavellian Spell"
   },
   "The Worm Holes#005": {
    "src": "Even if I am alone on that front...though I understand you are taught differently where you come from. I do not envy you, though I still thank you for your aid thus far.",
@@ -75,7 +67,7 @@
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "The Worm Holes#006": {
@@ -115,7 +107,7 @@
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "The Worm Holes#010": {
@@ -125,7 +117,7 @@
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "The Worm Holes#011": {
@@ -135,7 +127,7 @@
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "The Worm Holes#012": {
@@ -276,13 +268,14 @@
   },
   "The Worm Holes#025": {
    "src": "Think y'all could head down 'n see if you can rustle up any leads? There's a path down just to the left of the hole.",
-   "dst": "下りて手がかりを探してきてくれねえか？穴のすぐ左に下りる道がある。",
+   "dst": "下りて手がかりを探してきてくれねえか？{c2}穴のすぐ左に下りる道がある{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 1",
    "speaker": "Malo",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}path down just to the left of the hole.{/}"
   },
   "The Worm Holes#026": {
    "src": "Go down the hole and look for what's causing this and return to Malo at [-{~}, {~}, -{~}] with proof.",
@@ -336,13 +329,14 @@
   },
   "The Worm Holes#031": {
    "src": "She put up a camp just east of here. She'll prob'ly react better to you than me, so I'll go to the authorities and see if they have any leads.",
-   "dst": "ここのすぐ東に野営してる。俺よりあんたの方が話を聞いてもらえるだろう。俺はお役所に行って手がかりがないか聞いてくる。",
+   "dst": "{c2}ここのすぐ東{/}に野営してる。俺よりあんたの方が話を聞いてもらえるだろう。俺はお役所に行って手がかりがないか聞いてくる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 2",
    "speaker": "Malo",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}just east of here.{/}"
   },
   "The Worm Holes#032": {
    "src": "Look for Lari and ask what is going on at [-{~}, {~}, -{~}]",
@@ -355,7 +349,7 @@
    "source": "wiki"
   },
   "The Worm Holes#033": {
-   "src": "...Haven’t we met? I have witnessed your presence in Gavel more than once.",
+   "src": "...Haven't we met? I have witnessed your presence in Gavel more than once.",
    "dst": "…以前お会いしましたね？Gavel であなたの姿を何度か見かけました。",
    "role": "desc",
    "kind": "dialogue",
@@ -386,13 +380,14 @@
   },
   "The Worm Holes#036": {
    "src": "The creature which shed that skin is known as a Grootslang. Though large, they are rather peaceful. Gentle giants, I believe the saying is?",
-   "dst": "その皮を脱いだ生き物は Grootslang といいます。大きいけれど、とても穏やかです。「気は優しくて力持ち」、でしたか？",
+   "dst": "その皮を脱いだ生き物は {c2}Grootslang{/} といいます。大きいけれど、とても穏やかです。「気は優しくて力持ち」、でしたか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 3",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Grootslang{/}"
   },
   "The Worm Holes#037": {
    "src": "This horrid Decay...it affects their habitats underground. They are seeking shelter closer to the surface. I have been trying to scrub the Decay without success...",
@@ -456,13 +451,14 @@
   },
   "The Worm Holes#043": {
    "src": "Have faith- Jump in. I will carry you down slowly.",
-   "dst": "信じて―飛び込んで。ゆっくり下ろしてあげます。",
+   "dst": "{c1}信じて―飛び込んで。ゆっくり下ろしてあげます。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 4",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Have faith- Jump in. I will carry you down slowly.{/}"
   },
   "The Worm Holes#044": {
    "src": "Take the lead. If we can find any further evidence of the Grootslangs around here, it will aid in my understanding.",
@@ -566,13 +562,14 @@
   },
   "The Worm Holes#054": {
    "src": "I'll go to the right, so you ought to continue to the left here. I will meet up with you again soon, hopefully.",
-   "dst": "私は右へ行くから、あなたはここから左へ進んで。すぐにまた合流できるといいけど。",
+   "dst": "私は右へ行くから、あなたはここから{c2}左へ進んで{/}。すぐにまた合流できるといいけど。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Worm Holes",
    "stage": "Stage 4",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}continue to the left{/}"
   },
   "The Worm Holes#055": {
    "src": "Take the lead.",
@@ -895,7 +892,7 @@
    "source": "wiki"
   },
   "The Worm Holes#087": {
-   "src": "There...it didn’t feel like there was...anything left to it... But, if I’d just been quicker, then... Would it...would it even have made a difference?",
+   "src": "There...it didn't feel like there was...anything left to it... But, if I'd just been quicker, then... Would it...would it even have made a difference?",
    "dst": "あそこには…もう…何も残っていない気がした… でも、もっと早ければ… 何か…何か変わっていたのかな？",
    "role": "desc",
    "kind": "dialogue",
