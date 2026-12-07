@@ -24,23 +24,25 @@
   },
   "Taproot#008": {
    "src": "I have to follow the trail! I...I have to know what he's telling me!",
-   "dst": "この手がかりを追わなければ！あの方が何を伝えようとしているのか知らなければ！",
+   "dst": "{c2}この手がかりを追わなければ{/}！あの方が何を伝えようとしているのか知らなければ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Lari",
+   "source": "captured",
+   "note":"{c2}follow the trail{/}"
   },
   "Taproot#009": {
    "src": "{u}...please, can you investigate the doorway? There must be something wrong that I don't understand.",
-   "dst": "{u}……お願い、あの戸口を調べてもらえる？私には分からない何かがおかしいはず。",
+   "dst": "{u}……お願い、{c2}あの戸口を調べてもらえる？{/}私には分からない何かがおかしいはず。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 4",
    "speaker": "Lari",
    "source": "captured",
+   "note":"{c2}investigate the doorway?{/}",
    "similar": {
     "text": "...please, can you investigate the doorway? There must be something wrong that I don't understand.",
     "file": "quest/taproot.json",
@@ -50,13 +52,14 @@
   },
   "Taproot#010": {
    "src": "To end this \"Mayor's\" life... To snuff out one whose heart aches is painful.",
-   "dst": "この「市長」の命を絶つならば…痛む心を消すのは辛きことだ。",
+   "dst": "{c1}この「市長」の命を絶つならば…{c2}痛む心を消すのは辛きことだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "???",
+   "source": "captured",
+   "note":"{c1}To end this \"Mayor's\" life...{c2}To snuff out one whose heart aches is painful.{/}"
   },
   "Taproot#011": {
    "src": "PLEASE! Just let me in!",
@@ -65,7 +68,7 @@
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Taproot#012": {
@@ -122,7 +125,8 @@
    "quest": "Taproot",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}You should follow Lari. There has to be something you can do.{/}"
   },
   "Taproot#017": {
    "src": "Find Lari in the {p} at [-{~}, {~}, -{~}]",
@@ -182,7 +186,8 @@
    "quest": "Taproot",
    "stage": "Stage 1",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"must は太字"
   },
   "Taproot#023": {
    "src": "Follow Lari to the black spot next to her camp.",
@@ -276,13 +281,14 @@
   },
   "Taproot#032": {
    "src": "The road, look! He's contacting me! A-are you finally giving me the answers I've asked for?",
-   "dst": "道よ、見て！あの方が呼びかけてる！つ、ついに求めてきた答えをくださるの？",
+   "dst": "{c1}道よ、見て！あの方が呼びかけてる{c2}！つ、ついに求めてきた答えをくださるの？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 2",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}The road, look! He's contacting{c2} me! A-are you finally giving me the answers I've asked for?{/}"
   },
   "Taproot#033": {
    "src": "Follow the trail of magic leading from the black spot.",
@@ -436,23 +442,25 @@
   },
   "Taproot#049": {
    "src": "My pulse... Human. I must inquire to you. I present you a test. Guide your attention to those you see.",
-   "dst": "我が脈動よ…人間よ。問わねばならぬ。試練を与えよう。目に映る者たちに注意を向けよ。",
+   "dst": "{c1}我が脈動よ…人間よ。問わねばならぬ。試練を与えよう。目に映る者たちに注意を向けよ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}My pulse... Human. I must inquire to you. I present you a test. Guide your attention to those you see.{/}"
   },
   "Taproot#050": {
    "src": "I must see the rhythm your heart beats. Listen well.",
-   "dst": "お前の心臓が刻む律動を見ねばならぬ。よく聞け。",
+   "dst": "{c1}お前の心臓が刻む律動を見ねばならぬ。{c2}よく聞け。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}I must see the rhythm your heart beats.{c2}Listen well.{/} Listen well. は斜体"
   },
   "Taproot#051": {
    "src": "This has gone far enough. I can't do this anymore! I can't give you any more and I refuse to apologize for it!",
@@ -526,33 +534,36 @@
   },
   "Taproot#058": {
    "src": "My pulse, you must decide. Three paths diverge upon your road.",
-   "dst": "我が脈動よ、決めねばならぬ。お前の道は三つに分かれる。",
+   "dst": "{c1}我が脈動よ、決めねばならぬ。{c2}お前の道は三つに分かれる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}My pulse, you must decide.{c2}Three paths diverge upon your road.{/}"
   },
   "Taproot#059": {
    "src": "You may leave. The rays of fate will see to destiny unfolding.",
-   "dst": "去ってもよい。運命の光が、定めの成り行きを見届けよう。",
+   "dst": "{c1}去ってもよい。{c2}運命の光が、定めの成り行きを見届けよう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}You may leave.{c2}The rays of fate will see to destiny unfolding.{/}"
   },
   "Taproot#060": {
    "src": "You may end this \"Mayor's\" life. Blood upon your hands in many ways.",
-   "dst": "この「市長」の命を絶ってもよい。その手は幾重にも血に染まろう。",
+   "dst": "{c1}この「市長」の命を絶ってもよい。{c2}その手は幾重にも血に染まろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}You may end this \"Mayor's\" life.{c2}Blood upon your hands in many ways.{/}"
   },
   "Taproot#061": {
    "src": "The mechanism has been fixed...",
@@ -566,23 +577,25 @@
   },
   "Taproot#062": {
    "src": "You may end the life of Urelix. Heartbeats ceased by a bleeding heart.",
-   "dst": "Urelix の命を絶ってもよい。情けに血を流す心が、鼓動を止めるのだ。",
+   "dst": "{c1}Urelix の命を絶ってもよい。{c2}情けに血を流す心が、鼓動を止めるのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}You may end the life of Urelix.{c2}Heartbeats ceased by a bleeding heart.{/}"
   },
   "Taproot#063": {
    "src": "Which way does your heart beat? How will you cast your light? Can you see?",
-   "dst": "お前の心臓はどちらへ鼓動する？光をどう投げかける？見えるか？",
+   "dst": "{c1}お前の心臓はどちらへ鼓動する？光をどう投げかける？見えるか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 6",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Which way does your heart beat? How will you cast your light? Can you see?{/}"
   },
   "Taproot#064": {
    "src": "Make your choice.",
@@ -606,43 +619,47 @@
   },
   "Taproot#066": {
    "src": "You must realize what is needed. You must see light through my lens.",
-   "dst": "何が必要か悟らねばならぬ。我がレンズを通して光を見よ。",
+   "dst": "{c1}何が必要か悟らねばならぬ。{c2}我がレンズを通して光を見よ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 7",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}You must realize what is needed.{c2}You must see light through my lens.{/}"
   },
   "Taproot#067": {
    "src": "To leave... As destiny unfolds, the sun shall set.",
-   "dst": "去るならば…定めが展開し、日は沈むであろう。",
+   "dst": "{c1}去るならば…{c2}定めが展開し、日は沈むであろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 7",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}To leave...{c2}As destiny unfolds, the sun shall set.{/}"
   },
   "Taproot#068": {
    "src": "To end the life of Urelix... The shadows of war shall engulf all.",
-   "dst": "Urelix の命を絶つならば…戦の影がすべてを呑み込もう。",
+   "dst": "{c1}Urelix の命を絶つならば…{c2}戦の影がすべてを呑み込もう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 7",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}To end the life of Urelix...{c2}The shadows of war shall engulf all.{/}"
   },
   "Taproot#069": {
    "src": "My pulse, there is only one choice. You must do what is required, I beg of you.",
-   "dst": "我が脈動よ、選択は一つのみ。なすべきことをなせ、頼む。",
+   "dst": "{c1}我が脈動よ、{c2}選択は一つのみ。{c1}なすべきことをなせ、頼む。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 7",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}My pulse,{c2}there is only one choice.{c1}You must do what is required, I beg of you.{/}"
   },
   "Taproot#070": {
    "src": "Ah, you recognize necessity. That couldn't have been pleasant...but what's needed isn't pleasant, in the end.",
@@ -746,13 +763,14 @@
   },
   "Taproot#081": {
    "src": "Why do you want this human to enter the Taproot?! What's special about them, what's their connection? What have they done that I haven't?! Tell me, please! Let me be useful!!",
-   "dst": "どうしてこの人間を Taproot に入れたいの？！何が特別なの、何の繋がりが？私にできなかった何をしたの？！教えて、お願い！役に立たせて！！",
+   "dst": "どうしてこの人間を {c2}Taproot に入れたいの？！{/}何が特別なの、何の繋がりが？私にできなかった何をしたの？！教えて、お願い！役に立たせて！！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 8",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}enter the Taproot?!{/}"
   },
   "Taproot#082": {
    "src": "Enter The Taproot",
@@ -776,63 +794,69 @@
   },
   "Taproot#084": {
    "src": "Your heartbeat beats in time with mine. Your mind is unclouded, despite the fury you have been steeped in. My pulse, you are needed.",
-   "dst": "お前の鼓動は我が鼓動と拍を合わせる。怒りに浸されてなお、お前の心は曇らぬ。我が脈動よ、お前が必要だ。",
+   "dst": "{c1}お前の鼓動は我が鼓動と拍を合わせる。怒りに浸されてなお、お前の心は曇らぬ。我が脈動よ、お前が必要だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 10",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Your heartbeat beats in time with mine. Your mind is unclouded, despite the fury you have been steeped in. My pulse, you are needed.{/}"
   },
   "Taproot#085": {
    "src": "Your eyes cannot see the scope of the realms. You must allow me to shed light upon them- You must see the connections.",
-   "dst": "お前の目には諸領域の広がりが見えぬ。私に光を当てさせよ。お前はその繋がりを見ねばならぬ。",
+   "dst": "{c1}お前の目には諸領域の広がりが見えぬ。私に光を当てさせよ。お前はその繋がりを見ねばならぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 10",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Your eyes cannot see the scope of the realms. You must allow me to shed light upon them- You must see the connections.{/}"
   },
   "Taproot#086": {
-   "src": "Light... Dark... We oppose. I am light. It is dark. Our places reflect this land...and it is plain- The sun is setting. Light is fading",
-   "dst": "光…闇…我らは対立する。私は光。あれは闇。我らの在り方はこの地を映す…そして明白だ。日は沈み、光は消えゆく",
+   "src": "Light... Dark... We oppose. I am light. It is dark. Our places reflect this land...and it is plain- The sun is setting. Light is fading.",
+   "dst": "{c1}光…闇…我らは対立する。私は光。あれは闇。我らの在り方はこの地を映す…そして明白だ。日は沈み、光は消えゆく。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 10",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Light... Dark... We oppose. I am light. It is dark. Our places reflect this land...and it is plain- The sun is setting. Light is fading.{/}"
   },
   "Taproot#087": {
    "src": "The land you visit warps with the slow siphoning of my light, my blood. It becomes outlandish and strange- Oppressive and alien.",
-   "dst": "お前が訪れる地は、我が光、我が血がゆっくり吸われるにつれ歪む。異様で奇怪に、重苦しく異質なものとなる。",
+   "dst": "{c1}お前が訪れる地は、我が光、我が血がゆっくり吸われるにつれ歪む。異様で奇怪に、重苦しく異質なものとなる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 10",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}The land you visit warps with the slow siphoning of my light, my blood. It becomes outlandish and strange- Oppressive and alien.{/}"
   },
   "Taproot#088": {
    "src": "Perhaps you should try interacting with this thing?",
-   "dst": "これを調べてみてはどうだろう？",
+   "dst": "{c1}これを調べてみてはどうだろう？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Perhaps you should try interacting with this thing?{/}"
   },
   "Taproot#089": {
    "src": "As dusk approaches- As darkness spreads- My heart slows and stops. My pulse, you are needed. You shall be as one with me, and you shall see.",
-   "dst": "黄昏が迫り、闇が広がり、我が心臓は緩み、止まる。我が脈動よ、お前が必要だ。お前は我と一つとなり、見るであろう。",
+   "dst": "{c1}黄昏が迫り、闇が広がり、我が心臓は緩み、止まる。我が脈動よ、お前が必要だ。お前は我と一つとなり、見るであろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 10",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}As dusk approaches- As darkness spreads- My heart slows and stops. My pulse, you are needed. You shall be as one with me, and you shall see.{/}"
   },
   "Taproot#090": {
    "src": "{p} needs life anew- A new pulse. It need you.",
@@ -856,63 +880,69 @@
   },
   "Taproot#092": {
    "src": "Our light is synchronous! You may see what I must have you see...",
-   "dst": "我らの光は同調した！見せねばならぬものを見られよう…",
+   "dst": "{c1}我らの光は同調した！見せねばならぬものを見られよう…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Our light is synchronous! You may see what I must have you see...{/}"
   },
   "Taproot#093": {
    "src": "Follow the road. You must witness the reason behind my trial.",
-   "dst": "道をたどれ。我が試練の理由を目撃せねばならぬ。",
+   "dst": "{c1}道をたどれ。{c2}我が試練の理由を目撃せねばならぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Follow the road. {c2}You must witness the reason behind my trial.{/}"
   },
   "Taproot#094": {
    "src": "See my memories. The memories of the realm. See...and be enlightened.",
-   "dst": "我が記憶を見よ。この領域の記憶を。見よ…そして悟れ。",
+   "dst": "{c1}我が記憶を見よ。この領域の記憶を。見よ…そして悟れ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}See my memories. The memories of the realm. See...and be enlightened.{/}"
   },
   "Taproot#095": {
    "src": "Witness it... The Equinox. Learn why you are needed, my pulse.",
-   "dst": "見届けよ…The Equinox を。我が脈動よ、お前が必要な訳を知れ。",
+   "dst": "{c1}見届けよ…The Equinox を。我が脈動よ、お前が必要な訳を知れ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Witness it... The Equinox. Learn why you are needed, my pulse.{/} The Equinox は太字"
   },
   "Taproot#096": {
    "src": "Witness it. The vile emergence...",
-   "dst": "見届けよ。邪なる出現を…",
+   "dst": "{c1}見届けよ。邪なる出現を…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Witness it. The vile emergence...{/}"
   },
   "Taproot#097": {
    "src": "Witness the beginning of decay.",
-   "dst": "腐朽の始まりを見届けよ。",
+   "dst": "{c1}腐朽の始まりを見届けよ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Witness the beginning of decay.{/}"
   },
   "Taproot#098": {
    "src": "My light...I won't let you down!",
@@ -1056,43 +1086,47 @@
   },
   "Taproot#112": {
    "src": "Lari... A conflicted heart failed to channel my light. She refused to battle.",
-   "dst": "Lari… 迷える心は我が光を導けなかった。彼女は戦いを拒んだ。",
+   "dst": "{c1}Lari… 迷える心は我が光を導けなかった。彼女は戦いを拒んだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Lari... A conflicted heart failed to channel my light. She refused to battle.{/}"
   },
   "Taproot#113": {
    "src": "The vile intruder was weak... But every opportunity to strike, exchanged for words to the deaf.",
-   "dst": "邪なる侵入者は弱かった…だが討つ好機はすべて、聾者への言葉に費やされた。",
+   "dst": "{c1}邪なる侵入者は弱かった…だが討つ好機はすべて、聾者への言葉に費やされた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}The vile intruder was weak... But every opportunity to strike, exchanged for words to the deaf.{/}"
   },
   "Taproot#114": {
    "src": "My pulse... It pains me. Her light simply fails to shine where it is needed, and so we are here.",
-   "dst": "我が脈動よ…心が痛む。彼女の光は必要な所を照らせぬ。ゆえに我らはここにいる。",
+   "dst": "{c1}我が脈動よ…心が痛む。彼女の光は必要な所を照らせぬ。ゆえに我らはここにいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "Stage 11",
    "speaker": "???",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}My pulse... It pains me. Her light simply fails to shine where it is needed, and so we are here.{/}"
   },
   "Taproot#115": {
    "src": "The Realm of Light needs life anew- A new pulse. It needs you.",
-   "dst": "光の領域には新たな命が要る。新たな脈動が。お前が要るのだ。",
+   "dst": "{c2}光の領域{c1}には新たな命が要る。新たな脈動が。お前が要るのだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taproot",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "???",
+   "source": "captured",
+   "note":"{c1}The {c2}Realm of Light {c1}needs life anew- A new pulse. It needs you.{/}"
   },
   "Taproot#116": {
    "src": "Talk to Lari outside the Taproot gate.",
@@ -1163,6 +1197,16 @@
    "stage": "Stage 8",
    "speaker": "Lari",
    "source": "wiki"
+  },
+  "Taproot#123": {
+   "src": "Maybe Lari knows what this place is.",
+   "dst": "恐らく Lari はこの場所が何なのか知っているのかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Taproot",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }
