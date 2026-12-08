@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#004": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#006": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#008": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#009": {
@@ -103,7 +103,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#010": {
@@ -113,7 +113,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#011": {
@@ -123,7 +123,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#012": {
@@ -133,7 +133,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#013": {
@@ -143,7 +143,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Chief Excavator Dranfor",
    "source": "captured"
   },
   "WynnExcavation Site C#014": {
@@ -163,7 +163,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Traitor Amadel",
    "source": "captured"
   },
   "WynnExcavation Site C#016": {
@@ -173,7 +173,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Traitor Amadel",
    "source": "captured"
   },
   "WynnExcavation Site C#017": {
@@ -183,7 +183,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Traitor Amadel",
    "source": "captured"
   },
   "WynnExcavation Site C#018": {
@@ -193,7 +193,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Traitor Amadel",
    "source": "captured"
   },
   "WynnExcavation Site C#019": {
@@ -219,7 +219,7 @@
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "",
-   "speaker": "",
+   "speaker": "Excavator Placardus",
    "source": "captured"
   },
   "WynnExcavation Site C#021": {
@@ -304,17 +304,18 @@
   },
   "WynnExcavation Site C#029": {
    "src": "I hope this clears everything up between us and we can both move our separate ways, now if you'll excuse me, I have a meeting to attend.",
-   "dst": "これで誤解が解け、互いに別の道を行けるといい。では失礼、会議に出なければならない。",
+   "dst": "これで誤解が解け、互いに別の道を行けるといい。では失礼、{c2}会議に出なければならない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "Stage 1",
    "speaker": "Excavator Placardus",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}I have a meeting to attend.{/}"
   },
   "WynnExcavation Site C#030": {
-   "src": "Infiltrate the Excavation Meeting. The meeting is held in a diamond-pickaxe room, the portal being located to the left of the entrance to a large lava cave.",
-   "dst": "発掘会議に潜入する。会議はダイヤのツルハシの部屋で行われ、ポータルは大きな溶岩洞窟の入口の左にある。",
+   "src": "Infiltrate the Excavation Meeting",
+   "dst": "発掘会議に潜入する",
    "role": "desc",
    "kind": "objective",
    "quest": "WynnExcavation Site C",
@@ -514,13 +515,14 @@
   },
   "WynnExcavation Site C#050": {
    "src": "The crystal is in the cave just inside the volcano past the base. Hurry, they are all off duty at the moment, the cave to the heart of the volcano is clear. Act swiftly, and good luck.",
-   "dst": "水晶は基地の先、火山のすぐ内側の洞窟にある。急げ、今は全員が持ち場を離れていて、火山の中心への洞窟は手薄だ。素早く動け、幸運を。",
+   "dst": "{c1}水晶は基地の先、火山のすぐ内側の洞窟にある。急げ、今は全員が持ち場を離れていて、火山の中心への洞窟は手薄だ。素早く動け、幸運を。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "WynnExcavation Site C",
    "stage": "Stage 6",
    "speaker": "Traitor Amadel",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}The crystal is in the cave just inside the volcano past the base. Hurry, they are all off duty at the moment, the cave to the heart of the volcano is clear. Act swiftly, and good luck.{/}"
   },
   "WynnExcavation Site C#051": {
    "src": "Explore the depths of the volcano",
@@ -621,6 +623,36 @@
    "stage": "Stage 9",
    "speaker": "Excavator Placardus",
    "source": "wiki"
+  },
+  "WynnExcavation Site C#061": {
+   "src": "You sneak in to eavesdrop on the meeting...",
+   "dst": "会議を盗み聞きするために、こっそりと忍び込む……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "WynnExcavation Site C",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site C#062": {
+   "src": "You successfully escaped",
+   "dst": "逃げ出せたようだ",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "WynnExcavation Site C",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "WynnExcavation Site C#063": {
+   "src": "You got past the guards, you must retrieve the crystal.",
+   "dst": "衛兵のところを抜けたから、水晶を回収しなければ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "WynnExcavation Site C",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }
