@@ -7,14 +7,14 @@
  },
  "entries": {
   "All Roads to Peace#000": {
-   "src": "Talk to Captain Goruca at [-{~}, -{~}]",
-   "dst": "[-{~}, -{~}] の Goruca 隊長と話す",
+   "src": "Talk to Captain Goruca front of the {p} gate at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] にある {p} の門前にいる Goruca 隊長と話す",
    "role": "desc",
    "kind": "objective",
    "quest": "All Roads to Peace",
    "stage": "Stage 1",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "All Roads to Peace#001": {
    "src": "Hm. It's been long enough, we should've heard back from the diplomacy squad by now...",
@@ -288,23 +288,25 @@
   },
   "All Roads to Peace#028": {
    "src": "Will give guards peace offer. [Elite Boar Meat]. Go hunt. Look bushes up north.",
-   "dst": "見張りに和平の贈り物やる。[Elite Boar Meat]。狩ってこい。北の茂み探せ。",
+   "dst": "見張りに和平の贈り物やる。{c2}[Elite Boar Meat]{/}。狩ってこい。{c3}北の茂み{/}探せ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 3",
    "speaker": "Zuett",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}[Elite Boar Meat]{/} , {c3}bushes up north.{/}"
   },
   "All Roads to Peace#029": {
    "src": "If want walk away like coward, do now. If human trust me...meet by fort after get meat.",
-   "dst": "臆病者みたいに去るなら、今去れ。Zuett 信じるなら…肉取ったら砦のそばで会う。",
+   "dst": "臆病者みたいに去るなら、今去れ。Zuett 信じるなら…肉取ったら{c2}砦のそば{/}で会う。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 3",
    "speaker": "Zuett",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}meet by fort{/}"
   },
   "All Roads to Peace#030": {
    "src": "Travel to the hunting grounds at [-{~}, {~}, -{~}]",
@@ -528,23 +530,25 @@
   },
   "All Roads to Peace#052": {
    "src": "Make balm to keep healer alive! Even if only keep alive for Kreimu to heal, keep Ressinter alive!",
-   "dst": "治療師生かす軟膏作れ！Kreimu が治すまで持たせるだけでも、Ressinter 生かせ！",
+   "dst": "{c1}治療師生かす軟膏作れ！Kreimu が治すまで持たせるだけでも、Ressinter 生かせ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 5",
    "speaker": "Zuett",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Make balm to keep healer alive! Even if only keep alive for Kreimu to heal, keep Ressinter alive!{/}"
   },
   "All Roads to Peace#053": {
    "src": "Mix herbs. Use medicine book. And stay in tent!",
-   "dst": "薬草混ぜろ。薬の本使え。あとテントから出るな！",
+   "dst": "{c1}薬草混ぜろ。薬の本使え。あとテントから出るな！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 5",
    "speaker": "Zuett",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Mix herbs. Use medicine book. And stay in tent!{/}"
   },
   "All Roads to Peace#054": {
    "src": "Save the injured orc, or keep it alive until rescue arrives",
@@ -558,13 +562,14 @@
   },
   "All Roads to Peace#055": {
    "src": "This is the medicine book Zuett talked about...but almost all of the words are in Orcish! There are pictures of each plant, and readable names, but...",
-   "dst": "これが Zuett の言っていた医薬書か……でもほとんどの文字がオーク語だ！植物ごとに絵があって名前は読めるけれど……",
+   "dst": "{c1}これが Zuett の言っていた医薬書か……でもほとんどの文字がオーク語だ！植物ごとに絵があって名前は読めるけれど……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 6",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}This is the medicine book Zuett talked about...but almost all of the words are in Orcish! There are pictures of each plant, and readable names, but...{/}"
   },
   "All Roads to Peace#056": {
    "src": "Look up Sweetgale.",
@@ -1008,16 +1013,17 @@
   },
   "All Roads to Peace#100": {
    "src": "Can trust human not kill. Human can walk around Centerworld. But human no see Arrai-Veretel!",
-   "dst": "人間殺さない、信じられる。人間 Centerworld 歩いていい。でも Arrai-Veretel に会うな！",
+   "dst": "人間殺さない、信じられる。人間 {c2}Centerworld 歩いていい。{/}でも Arrai-Veretel に会うな！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 6",
    "speaker": "Zuett",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}walk around Centerworld.{/}"
   },
   "All Roads to Peace#101": {
-   "src": "Ask various orcs if they need any help at the Orcish Fortress at [-{~}, {~}, -{~}].",
+   "src": "Ask various orcs if they need any help in the Orcish Fortress at [-{~}, {~}, -{~}]",
    "dst": "[-{~}, {~}, -{~}] のオークの砦で、オークたちに手伝いが必要か聞いて回る。",
    "role": "desc",
    "kind": "objective",
@@ -1038,13 +1044,14 @@
   },
   "All Roads to Peace#103": {
    "src": "Peloros from Holehold. Camp home to messengers and runners. Have thing to deliver to Fruludir in green tower.",
-   "dst": "Peloros、Holehold から来た。伝令と走る者の野営地。緑の塔の Fruludir に届け物ある。",
+   "dst": "Peloros、Holehold から来た。伝令と走る者の野営地。{c2}緑の塔{/}の Fruludir に届け物ある。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "Peloros",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}green tower.{/}"
   },
   "All Roads to Peace#104": {
    "src": "Sure, I can try.",
@@ -1058,13 +1065,14 @@
   },
   "All Roads to Peace#105": {
    "src": "Then human run fast to green tower- deliver in {~} seconds! Or else come back. Not urgent delivery, so delay fine.",
-   "dst": "なら人間、緑の塔まで速く走れ―{~} 秒で届けろ！だめなら戻れ。急ぎじゃない、遅れてもいい。",
+   "dst": "なら人間、緑の塔まで速く走れ―{c2}{~} 秒{/}で届けろ！だめなら戻れ。急ぎじゃない、遅れてもいい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "Peloros",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}{~} seconds!{/}"
   },
   "All Roads to Peace#106": {
    "src": "Will know human delivered in time. How? Human will see if run fast!",
@@ -1358,13 +1366,14 @@
   },
   "All Roads to Peace#135": {
    "src": "Human OFFERING help- Hmh! Very good human! Task simple. Southeast of fort, past ridge, Teiren old camp.",
-   "dst": "人間から手伝う言う―フン！すごくいい人間！簡単。砦の南東、尾根の先、Teiren の昔の野営地。",
+   "dst": "人間から手伝う言う―フン！すごくいい人間！簡単。{c2}砦の南東、尾根の先{/}、Teiren の昔の野営地。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "Teiren",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Southeast of fort, past ridge,{/}"
   },
   "All Roads to Peace#136": {
    "src": "Used to live, but left because Freelancer jump down from mountain. Forgot important thing there!",
@@ -1467,7 +1476,7 @@
    "source": "wiki"
   },
   "All Roads to Peace#146": {
-   "src": "OI! Who's THIS joker now? You lookin' ta empty your wallet for me or something?",
+   "src": "Oi! Who's THIS joker now? You lookin' ta empty your wallet for me or something?",
    "dst": "おい！今度はどこの道化だ？オレに財布を空にしに来たってか？",
    "role": "desc",
    "kind": "dialogue",
@@ -1627,7 +1636,7 @@
    "source": "wiki"
   },
   "All Roads to Peace#162": {
-   "src": "NAME NOT JOE! WHAT KIND NAME JOE?! JOE STUPID NAME!!! AAAAHH!!",
+   "src": "NAME NOT JOE! WHAT KIND NAME JOE?! JOE STUPID NAME!!! AAAAHH!!!",
    "dst": "名前 JOE じゃない！JOE ってどんな名前？！JOE 馬鹿な名前！！！ああああ！！",
    "role": "desc",
    "kind": "dialogue",
@@ -3728,43 +3737,47 @@
   },
   "All Roads to Peace#372": {
    "src": "[!] An Elite Boar has been spotted. The hunt begins!",
-   "dst": "[!] Elite Boar が見つかった。狩りが始まる！",
+   "dst": "{c1}[!]{/} Elite Boar が見つかった。狩りが始まる！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}[!]{/}"
   },
   "All Roads to Peace#373": {
    "src": "[!] The Elite Boar can be identified by the particles above it's head.",
-   "dst": "[!] Elite Boar は頭の上のパーティクルで見分けられる。",
+   "dst": "{c1}[!]{/} Elite Boar は頭の上の{c3}パーティクル{/}で見分けられる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}[!]{/} , {c3}particles{/}"
   },
   "All Roads to Peace#374": {
    "src": "[!] The boars will try to hide in the bushes around the hunting grounds.",
-   "dst": "[!] イノシシは狩場のまわりの茂みに隠れようとする。",
+   "dst": "{c1}[!]{/} イノシシは狩場のまわりの{c3}茂み{/}に隠れようとする。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}[!]{/} , {c3}bushes{/}"
   },
   "All Roads to Peace#375": {
    "src": "[!] Pay attention to what bush the Elite Boar is hiding in and give that bush a rustle with right-click to get the boars out of their hiding spots.",
-   "dst": "[!] Elite Boar がどの茂みに隠れているかよく見て、その茂みを右クリックで揺らし、イノシシを隠れ場所から追い出そう。",
+   "dst": "{c1}[!]{/} Elite Boar がどの茂みに隠れているかよく見て、その茂みを{c3}右クリック{/}で揺らし、イノシシを隠れ場所から追い出そう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}[!]{/} , {c3}right-click{/}"
   },
   "All Roads to Peace#376": {
    "src": "...hm. ... ... ...can respect human strength. Can hunt spineback, mean strong.",
@@ -3804,213 +3817,234 @@
   },
   "All Roads to Peace#379": {
    "src": "The book depicts a tall, vine-like plant with red buds.",
-   "dst": "本には、赤いつぼみをつけた背の高いつる状の植物が描かれている。",
+   "dst": "{c1}本には、赤いつぼみをつけた背の高いつる状の植物が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts a tall, vine-like plant with red buds.{/}"
   },
   "All Roads to Peace#380": {
    "src": "The illustration shows a body with splotchy red patches, and seems to depict pulped buds being applied to them.",
-   "dst": "挿絵には赤いまだら模様の体が描かれ、そこにすりつぶしたつぼみを塗っている様子のようだ。",
+   "dst": "{c1}挿絵には赤いまだら模様の体が描かれ、そこにすりつぶしたつぼみを塗っている様子のようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The illustration shows a body with splotchy red patches, and seems to depict pulped buds being applied to them.{/}"
   },
   "All Roads to Peace#381": {
    "src": "There's a picture of fire on the skin...? Is it trying to say that sweetgale helps heal inflammation?",
-   "dst": "皮膚の上に火の絵がある…？ヤチヤナギが炎症を治すのに効くと言いたいのだろうか？",
+   "dst": "{c1}皮膚の上に火の絵がある…？ヤチヤナギが炎症を治すのに効くと言いたいのだろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There's a picture of fire on the skin...? Is it trying to say that sweetgale helps heal inflammation?{/}"
   },
   "All Roads to Peace#382": {
    "src": "Another diagram shows grubs on the body, and seems to show that applying the pulped buds kills the bugs? That's what the big red X over the grub implies...",
-   "dst": "別の図では体に幼虫がいて、つぶしたつぼみを塗ると虫が死ぬと示しているらしい？幼虫の上の大きな赤い×印はそういう意味だろう……",
+   "dst": "{c1}別の図では体に幼虫がいて、つぶしたつぼみを塗ると虫が死ぬと示しているらしい？幼虫の上の大きな赤い×印はそういう意味だろう……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Another diagram shows grubs on the body, and seems to show that applying the pulped buds kills the bugs? That's what the big red X over the grub implies...{/}"
   },
   "All Roads to Peace#383": {
    "src": "Look up Yarrow.",
-   "dst": "ノコギリソウを調べる。",
+   "dst": "{c1}ノコギリソウを調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Yarrow.{/}"
   },
   "All Roads to Peace#384": {
    "src": "The book depicts large groups of flowers in various colors, but primarily yellow.",
-   "dst": "本には色とりどりの花の群れが描かれているが、主に黄色だ。",
+   "dst": "{c1}本には色とりどりの花の群れが描かれているが、主に黄色だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts large groups of flowers in various colors, but primarily yellow.{/}"
   },
   "All Roads to Peace#385": {
    "src": "Seems like yarrow can do a lot- there's a lot of disparate illustrations. One depicts a sneezing orc with two yarrow plants pointing at it, and the sneezing stopping.",
-   "dst": "ノコギリソウはいろいろ使えるらしい――ばらばらな挿絵がたくさんある。そのうち一枚には、くしゃみをしているオークに二株のノコギリソウが向けられ、くしゃみが止まる様子が描かれている。",
+   "dst": "{c1}ノコギリソウはいろいろ使えるらしい――ばらばらな挿絵がたくさんある。そのうち一枚には、くしゃみをしているオークに二株のノコギリソウが向けられ、くしゃみが止まる様子が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Seems like yarrow can do a lot- there's a lot of disparate illustrations. One depicts a sneezing orc with two yarrow plants pointing at it, and the sneezing stopping.{/}"
   },
   "All Roads to Peace#386": {
    "src": "A similar illustration shows an orc that appears to be having stomach cramps, if its hands being crossed over its stomach is any indication, with two yarrow plants pointed at it.",
-   "dst": "似たような挿絵では、腹の上で手を組んでいるところから察するに腹痛を起こしているらしいオークに、二株のノコギリソウが向けられている。",
+   "dst": "{c1}似たような挿絵では、腹の上で手を組んでいるところから察するに腹痛を起こしているらしいオークに、二株のノコギリソウが向けられている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}A similar illustration shows an orc that appears to be having stomach cramps, if its hands being crossed over its stomach is any indication, with two yarrow plants pointed at it.{/}"
   },
   "All Roads to Peace#387": {
    "src": "The third one shows an orc seemingly cut up, with red droplets coming off it. Again, two yarrow plants are pointed at it, and the next picture shows the cuts and droplets gone.",
-   "dst": "三枚目は切り傷を負ったらしいオークで、赤いしずくが落ちている。ここでも二株のノコギリソウが向けられ、次の絵では傷としずくが消えている。",
+   "dst": "{c1}三枚目は切り傷を負ったらしいオークで、赤いしずくが落ちている。ここでも二株のノコギリソウが向けられ、次の絵では傷としずくが消えている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The third one shows an orc seemingly cut up, with red droplets coming off it. Again, two yarrow plants are pointed at it, and the next picture shows the cuts and droplets gone.{/}"
   },
   "All Roads to Peace#388": {
    "src": "Look up Chamomile.",
-   "dst": "カモミールを調べる。",
+   "dst": "{c1}カモミールを調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Chamomile.{/}"
   },
   "All Roads to Peace#389": {
    "src": "The book depicts small, dainty flowers with white petals.",
-   "dst": "本には白い花びらの小さく可憐な花が描かれている。",
+   "dst": "{c1}本には白い花びらの小さく可憐な花が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts small, dainty flowers with white petals.{/}"
   },
   "All Roads to Peace#390": {
    "src": "There's a detailed picture of the plant, with arrows pointing to multiple different illustrated orcs each showing different things.",
-   "dst": "植物の詳しい絵があり、矢印がいくつもの描かれたオークを指していて、それぞれ違うことを示している。",
+   "dst": "{c1}植物の詳しい絵があり、矢印がいくつもの描かれたオークを指していて、それぞれ違うことを示している。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There's a detailed picture of the plant, with arrows pointing to multiple different illustrated orcs each showing different things.{/}"
   },
   "All Roads to Peace#391": {
    "src": "One orc is shown to be agitated, and then subsequently sleeping. Another is...shown with red patches on the skin, and fire next to it, which is replaced with water droplets in the next drawing. The red patches are gone.",
-   "dst": "あるオークは興奮した様子で、その次には眠っている。別のオークは…皮膚に赤い斑があり、そのそばに火が描かれ、次の絵ではそれが水のしずくに変わっている。赤い斑は消えている。",
+   "dst": "{c1}あるオークは興奮した様子で、その次には眠っている。別のオークは…皮膚に赤い斑があり、そのそばに火が描かれ、次の絵ではそれが水のしずくに変わっている。赤い斑は消えている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}One orc is shown to be agitated, and then subsequently sleeping. Another is...shown with red patches on the skin, and fire next to it, which is replaced with water droplets in the next drawing. The red patches are gone.{/}"
   },
   "All Roads to Peace#392": {
    "src": "The last one shows various cuts and gashes on a third orc that's emitting red droplets, and then smaller cuts without any red drops on the next depiction...",
-   "dst": "最後の一枚は三匹目のオークにさまざまな切り傷と裂け傷があり、赤いしずくを出していて、次の絵では傷が小さくなり赤い点もなくなっている……",
+   "dst": "{c1}最後の一枚は三匹目のオークにさまざまな切り傷と裂け傷があり、赤いしずくを出していて、次の絵では傷が小さくなり赤い点もなくなっている……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The last one shows various cuts and gashes on a third orc that's emitting red droplets, and then smaller cuts without any red drops on the next depiction...{/}"
   },
   "All Roads to Peace#393": {
    "src": "...but the next page is showing an orc with X's over its eyes, and arrows from multiple chamomile plants pointing to it. Does that mean too much chamomile is bad?",
-   "dst": "……だが次のページには目に×印のついたオークが描かれ、複数のカモミールから矢印が向けられている。カモミールを使いすぎるのは悪いという意味だろうか？",
+   "dst": "{c1}……だが次のページには目に×印のついたオークが描かれ、複数のカモミールから矢印が向けられている。カモミールを使いすぎるのは悪いという意味だろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}...but the next page is showing an orc with X's over its eyes, and arrows from multiple chamomile plants pointing to it. Does that mean too much chamomile is bad?{/}"
   },
   "All Roads to Peace#394": {
    "src": "Look up Feverfew.",
-   "dst": "ナツシロギクを調べる。",
+   "dst": "{c1}ナツシロギクを調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Feverfew.{/}"
   },
   "All Roads to Peace#395": {
    "src": "The book depicts a shrub-like plant with white petals and buds.",
-   "dst": "本には白い花びらとつぼみをつけた低木状の植物が描かれている。",
+   "dst": "{c1}本には白い花びらとつぼみをつけた低木状の植物が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts a shrub-like plant with white petals and buds.{/}"
   },
   "All Roads to Peace#396": {
    "src": "It looks like this is good for healing a lot of things. The pictures show a sweating, feverish orc, one clutching its stomach, a female one clutching her stomach, and what can be assumed to be an orc with...a toothache?",
-   "dst": "これはいろいろなものを治すのによさそうだ。絵には汗をかいて熱のあるオーク、腹を押さえているオーク、腹を押さえている雌のオーク、そしておそらく…歯が痛いオークが描かれている？",
+   "dst": "{c1}これはいろいろなものを治すのによさそうだ。絵には汗をかいて熱のあるオーク、腹を押さえているオーク、腹を押さえている雌のオーク、そしておそらく…歯が痛いオークが描かれている？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}It looks like this is good for healing a lot of things. The pictures show a sweating, feverish orc, one clutching its stomach, a female one clutching her stomach, and what can be assumed to be an orc with...a toothache?{/}"
   },
   "All Roads to Peace#397": {
    "src": "Seems to imply that feverfew is good for dealing with all of those kinds of maladies.",
-   "dst": "ナツシロギクはその手の不調すべてに効くと言いたいらしい。",
+   "dst": "{c1}ナツシロギクはその手の不調すべてに効くと言いたいらしい。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Seems to imply that feverfew is good for dealing with all of those kinds of maladies.{/}"
   },
   "All Roads to Peace#398": {
    "src": "Look up Gingko Leaf.",
-   "dst": "イチョウの葉を調べる。",
+   "dst": "{c1}イチョウの葉を調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Gingko Leaf.{/}"
   },
   "All Roads to Peace#399": {
    "src": "The bleeding seems to have slowed down a little bit, but the medicine orc is still badly injured. The balm must not have been effective. You'll have to make another one.",
-   "dst": "出血は少し落ち着いたようだが、あの薬のオークはまだ重傷だ。軟膏は効かなかったのだろう。もう一つ作らなければならない。",
+   "dst": "{c1}出血は少し落ち着いたようだが、あの薬のオークはまだ重傷だ。軟膏は効かなかったのだろう。もう一つ作らなければならない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The bleeding seems to have slowed down a little bit, but the medicine orc is still badly injured. The balm must not have been effective. You'll have to make another one.{/}"
   },
   "All Roads to Peace#400": {
    "src": "Not know much about medicine yet. Medicine give to you, last one- Was made before. Know this though.",
@@ -4019,168 +4053,184 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zuett",
    "source": "captured"
   },
   "All Roads to Peace#401": {
    "src": "Ressinter bleeding bad. Find herb good for bleeding. Won't need more than two herb of type, too.",
-   "dst": "Ressinter の出血ひどい。出血に効く薬草探せ。同じ種類の薬草、二株より多くはいらない。",
+   "dst": "Ressinter の出血ひどい。{c2}出血に効く薬草探せ。{/}同じ種類の薬草、二株より多くはいらない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Zuett",
+   "source": "captured",
+   "note":"{c2}Find herb good for bleeding.{/}"
   },
   "All Roads to Peace#402": {
    "src": "The book depicts broad, yellow-green leaves.",
-   "dst": "本には幅広い黄緑色の葉が描かれている。",
+   "dst": "{c1}本には幅広い黄緑色の葉が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts broad, yellow-green leaves.{/}"
   },
   "All Roads to Peace#403": {
    "src": "There's an image of an orc with red droplets coming off it, and an arrow with a picture of a gingko leaf pointing at it- the arrow is crossed out. That could mean multiple things.",
-   "dst": "赤いしずくを落としているオークの絵があり、イチョウの葉の絵がついた矢印がそれを指している――その矢印は×で消されている。いくつもの意味が考えられる。",
+   "dst": "{c1}赤いしずくを落としているオークの絵があり、イチョウの葉の絵がついた矢印がそれを指している――その矢印は×で消されている。いくつもの意味が考えられる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There's an image of an orc with red droplets coming off it, and an arrow with a picture of a gingko leaf pointing at it- the arrow is crossed out. That could mean multiple things.{/}"
   },
   "All Roads to Peace#404": {
    "src": "The next page shows a gingko leaf pointed at an illustration of a brain, and a similar arrow points from a frowning orc to a smiling one.",
-   "dst": "次のページでは、イチョウの葉が脳の絵を指しており、似たような矢印が眉をひそめたオークから笑っているオークへ向かっている。",
+   "dst": "{c1}次のページでは、イチョウの葉が脳の絵を指しており、似たような矢印が眉をひそめたオークから笑っているオークへ向かっている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The next page shows a gingko leaf pointed at an illustration of a brain, and a similar arrow points from a frowning orc to a smiling one.{/}"
   },
   "All Roads to Peace#405": {
    "src": "So that means it's good for mood and mental health...and that it does something with bleeding, but you can't tell whether it would be good or bad for it.",
-   "dst": "つまり気分と心の健康にはいいということで…そして出血にも何か関わるが、よいのか悪いのかは読み取れない。",
+   "dst": "{c1}つまり気分と心の健康にはいいということで…そして出血にも何か関わるが、よいのか悪いのかは読み取れない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}So that means it's good for mood and mental health...and that it does something with bleeding, but you can't tell whether it would be good or bad for it.{/}"
   },
   "All Roads to Peace#406": {
    "src": "Look up Pyrola.",
-   "dst": "イチヤクソウを調べる。",
+   "dst": "{c1}イチヤクソウを調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Pyrola.{/}"
   },
   "All Roads to Peace#407": {
    "src": "The book depicts red-orange flowering stalks, almost like cattails.",
-   "dst": "本には赤橙色の花穂が描かれていて、まるでガマのようだ。",
+   "dst": "{c1}本には赤橙色の花穂が描かれていて、まるでガマのようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts red-orange flowering stalks, almost like cattails.{/}"
   },
   "All Roads to Peace#408": {
    "src": "There's a large illustration of an orc with big purple blotches all over it, and next to it there's a similar illustration with orange splotches instead.",
-   "dst": "全身に大きな紫の斑点があるオークの大きな挿絵があり、その隣には斑点が橙色になった似た絵がある。",
+   "dst": "{c1}全身に大きな紫の斑点があるオークの大きな挿絵があり、その隣には斑点が橙色になった似た絵がある。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There's a large illustration of an orc with big purple blotches all over it, and next to it there's a similar illustration with orange splotches instead.{/}"
   },
   "All Roads to Peace#409": {
    "src": "That implies that ground-up pyrola goes on there...probably depicting bruises.",
-   "dst": "すりつぶしたイチヤクソウをそこに塗るらしい…描かれているのはおそらく打ち身だ。",
+   "dst": "{c1}すりつぶしたイチヤクソウをそこに塗るらしい…描かれているのはおそらく打ち身だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}That implies that ground-up pyrola goes on there...probably depicting bruises.{/}"
   },
   "All Roads to Peace#410": {
    "src": "Similar orange splotches are shown applied to what is clearly a cut, and the next illustration over shows the same cut having become smaller.",
-   "dst": "似たような橙色の斑点が、明らかに切り傷に塗られていて、その次の絵では同じ傷が小さくなっている。",
+   "dst": "{c1}似たような橙色の斑点が、明らかに切り傷に塗られていて、その次の絵では同じ傷が小さくなっている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Similar orange splotches are shown applied to what is clearly a cut, and the next illustration over shows the same cut having become smaller.{/}"
   },
   "All Roads to Peace#411": {
    "src": "Then there's illustrations of what look like...veins? There's a lot of orcish script next to it, so you can't make heads or tails of what that much could mean.",
-   "dst": "さらに…血管らしきものの絵がある？そのそばにオークの文字がびっしり書かれているので、それが何を意味するのかはまったく見当がつかない。",
+   "dst": "{c1}さらに…血管らしきものの絵がある？そのそばにオークの文字がびっしり書かれているので、それが何を意味するのかはまったく見当がつかない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Then there's illustrations of what look like...veins? There's a lot of orcish script next to it, so you can't make heads or tails of what that much could mean.{/}"
   },
   "All Roads to Peace#412": {
    "src": "Look up Elderberry.",
-   "dst": "ニワトコの実を調べる。",
+   "dst": "{c1}ニワトコの実を調べる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Look up Elderberry.{/}"
   },
   "All Roads to Peace#413": {
    "src": "The book depicts a short shrub covered in vibrant red berries on small stalks.",
-   "dst": "本には細い茎に鮮やかな赤い実をびっしりつけた低い低木が描かれている。",
+   "dst": "{c1}本には細い茎に鮮やかな赤い実をびっしりつけた低い低木が描かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The book depicts a short shrub covered in vibrant red berries on small stalks.{/}"
   },
   "All Roads to Peace#414": {
    "src": "There are multiple illustrations of what look like sick orcs- sneezing and coughing shown in pictures.",
-   "dst": "病気らしいオークの挿絵がいくつもある――くしゃみと咳が絵で示されている。",
+   "dst": "{c1}病気らしいオークの挿絵がいくつもある――くしゃみと咳が絵で示されている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There are multiple illustrations of what look like sick orcs- sneezing and coughing shown in pictures.{/}"
   },
   "All Roads to Peace#415": {
    "src": "One illustration shows what looks to be an orc in great pain, and arrows pointing from the elderberries to those figures.",
-   "dst": "ある挿絵にはひどく痛がっているらしいオークが描かれ、ニワトコの実からそれらの姿へ矢印が向かっている。",
+   "dst": "{c1}ある挿絵にはひどく痛がっているらしいオークが描かれ、ニワトコの実からそれらの姿へ矢印が向かっている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}One illustration shows what looks to be an orc in great pain, and arrows pointing from the elderberries to those figures.{/}"
   },
   "All Roads to Peace#416": {
    "src": "Your best guess is that elderberries are good for healing mild illnesses, and maybe for dulling pain.",
-   "dst": "せいぜい推測できるのは、ニワトコの実が軽い病気を治すのによく、痛みを和らげるのにも使えるかもしれないということだ。",
+   "dst": "{c1}せいぜい推測できるのは、ニワトコの実が軽い病気を治すのによく、痛みを和らげるのにも使えるかもしれないということだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Your best guess is that elderberries are good for healing mild illnesses, and maybe for dulling pain.{/}"
   },
   "All Roads to Peace#417": {
    "src": "Close the book.",
@@ -4194,13 +4244,14 @@
   },
   "All Roads to Peace#418": {
    "src": "The balm doesn't seem to have worked this time either. He's still bleeding badly. Maybe you can just...cover up all the cuts and hope for the best? Or maybe that's not a good idea.",
-   "dst": "今回も軟膏は効かなかったようだ。まだひどく出血している。もう傷を全部ふさいで、うまくいくよう願うだけか？いや、それはいい考えではないかもしれない。",
+   "dst": "{c1}今回も軟膏は効かなかったようだ。まだひどく出血している。もう傷を全部ふさいで、うまくいくよう願うだけか？いや、それはいい考えではないかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The balm doesn't seem to have worked this time either. He's still bleeding badly. Maybe you can just...cover up all the cuts and hope for the best? Or maybe that's not a good idea.{/}"
   },
   "All Roads to Peace#419": {
    "src": "Still no significant effect. The orc's breathing is getting shallower...",
@@ -4224,23 +4275,25 @@
   },
   "All Roads to Peace#421": {
    "src": "If she's worried about you just following orders, then if you go and help out some orcs on your own, Ureietun might change her mind.",
-   "dst": "君が命令に従っているだけだと彼女が気にしているなら、自分から進んでオークを助けに行けば、Ureietun も考えを変えるかもしれない。",
+   "dst": "{c1}君が命令に従っているだけだと彼女が気にしているなら、自分から進んでオークを助けに行けば、Ureietun も考えを変えるかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}If she's worried about you just following orders, then if you go and help out some orcs on your own, Ureietun might change her mind.{/}"
   },
   "All Roads to Peace#422": {
    "src": "There are lots of orcs around. Asking them if they need help should be simple enough.",
-   "dst": "まわりにはオークがたくさんいる。手伝いが必要か聞いてみるくらいは簡単だろう。",
+   "dst": "{c1}まわりにはオークがたくさんいる。{c2}手伝いが必要か聞いてみる{c1}くらいは簡単だろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There are lots of orcs around. {c2}Asking them if they need help{c1} should be simple enough.{/}"
   },
   "All Roads to Peace#423": {
    "src": "Human stupid? I say no see Arrai-Veretel!",
@@ -4249,18 +4302,19 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
   "All Roads to Peace#424": {
    "src": "Suppose that's that, then- Fruludir has his package. Time to go back to Peloros.",
-   "dst": "これで終わりだ――Fruludir は荷物を受け取った。Peloros のところへ戻る時間だ。",
+   "dst": "{c1}これで終わりだ――Fruludir は荷物を受け取った。Peloros のところへ戻る時間だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Suppose that's that, then- Fruludir has his package. Time to go back to Peloros.{/}"
   },
   "All Roads to Peace#425": {
    "src": "Peloros train hard. Peloros work hard. Peloros work everyone hard, do everything hard.",
@@ -4269,7 +4323,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
   "All Roads to Peace#426": {
@@ -4279,7 +4333,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
   "All Roads to Peace#427": {
@@ -4289,7 +4343,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
   "All Roads to Peace#428": {
@@ -4309,7 +4363,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
   "All Roads to Peace#430": {
@@ -4319,7 +4373,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
   "All Roads to Peace#431": {
@@ -4329,7 +4383,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
   "All Roads to Peace#432": {
@@ -4339,7 +4393,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
   "All Roads to Peace#433": {
@@ -4404,17 +4458,18 @@
   },
   "All Roads to Peace#439": {
    "src": "Well, it seems like just trying to lift it won't work. Maybe casting some spells at it will dislodge it? Try casting multiple spells in a row.",
-   "dst": "どうやら、ただ持ち上げようとしてもだめらしい。呪文をいくつか当てればずらせるだろうか？呪文を続けて何発か撃ってみよう。",
+   "dst": "{c1}どうやら、ただ持ち上げようとしてもだめらしい。呪文をいくつか当てればずらせるだろうか？呪文を続けて何発か撃ってみよう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Well, it seems like just trying to lift it won't work. Maybe casting some spells at it will dislodge it? Try casting multiple spells in a row.{/}"
   },
   "All Roads to Peace#440": {
-   "src": "Human! Try move rock, use magic!",
-   "dst": "人間！岩動かしてみろ、魔法使え！",
+   "src": "Human! Try move rock!",
+   "dst": "人間！岩動かしてみろ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
@@ -4760,13 +4815,14 @@
   },
   "All Roads to Peace#474": {
    "src": "Oh, human forget. Teiren tell again! Southeast of fort, past ridge, Teiren old camp.",
-   "dst": "ああ、人間忘れた。Teiren もう一度言う！砦の南東、尾根の向こう、Teiren の古い野営地。",
+   "dst": "ああ、人間忘れた。Teiren もう一度言う！{c2}砦の南東、尾根の向こう{/}、Teiren の古い野営地。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Teiren",
+   "source": "captured",
+   "note":"{c2}Southeast of fort, past ridge,{/}"
   },
   "All Roads to Peace#475": {
    "src": "Forgot important thing there. Need make sure Peloros no run into firepit. So, you go get!",
@@ -4775,7 +4831,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
   "All Roads to Peace#476": {
@@ -4805,7 +4861,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
   "All Roads to Peace#479": {
@@ -4815,7 +4871,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
   "All Roads to Peace#480": {
@@ -4825,37 +4881,37 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
   "All Roads to Peace#481": {
    "src": "Earth say what earth should be. Only need to listen to her.",
-   "dst": "大地が大地のあるべき姿を言う。彼女の声を聞くだけでいい。",
+   "dst": "大地が大地のあるべき姿言う。彼女の声を聞くだけでいい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
   "All Roads to Peace#482": {
    "src": "Earth say rock should stay here, then rock stays here. Simple.",
-   "dst": "大地が岩はここにいるべきと言うなら、岩はここにいる。簡単。",
+   "dst": "大地が岩はここにいるべき言う、岩ここにいる。簡単。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
   "All Roads to Peace#483": {
    "src": "Hurts, seeing earth rot in north. Big-nose grubs should feel her pain too- they make earth sick!",
-   "dst": "北で大地が腐っていくのを見るのは痛い。大鼻の幼虫たちも彼女の痛みを感じるべきだ――大地を病ませているのは奴らだ！",
+   "dst": "北で大地が腐るのを見る痛い。大鼻の幼虫も彼女の痛みを感じるべき――大地、病ませているのは奴ら！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
   "All Roads to Peace#484": {
@@ -4930,13 +4986,14 @@
   },
   "All Roads to Peace#491": {
    "src": "Zuett still think human trying to be good. Still think can help stupid war end. Knock sense into Arrai-Veretel. Arena is down stairs.",
-   "dst": "Zuett、まだ人間いいことしようとしてる思う。馬鹿な戦争終わらせる助けになる思う。Arrai-Veretel 目覚めさせろ。闘技場は下。",
+   "dst": "Zuett、まだ人間いいことしようとしてる思う。馬鹿な戦争終わらせる助けになる思う。Arrai-Veretel 目覚めさせろ。{c2}闘技場は下{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 9",
    "speaker": "Zuett",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}Arena is down stairs.{/}"
   },
   "All Roads to Peace#492": {
    "src": "Before fight... Must perform ritual. This challenge need respect. I do not respect you, human, but will show respect anyway.",
@@ -4980,13 +5037,14 @@
   },
   "All Roads to Peace#496": {
    "src": "That's the cease-fire agreement! You need to hand this to Captain Goruca- He should be waiting in {p} still.",
-   "dst": "それが停戦協定だ！これを Goruca 隊長に渡してくれ――まだ {p} で待っているはずだ。",
+   "dst": "{c1}それが停戦協定だ！これを Goruca 隊長に渡してくれ――まだ {p} で待っているはずだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}That's the cease-fire agreement! You need to hand this to Captain Goruca- He should be waiting in {p} still.{/}"
   },
   "All Roads to Peace#497": {
    "src": "Maybe see human again soon. Hopefully in good spirit and on good faith.",
@@ -4995,7 +5053,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zuett",
    "source": "captured"
   },
   "All Roads to Peace#498": {
@@ -5005,7 +5063,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arrai-Veretel",
    "source": "captured"
   },
   "All Roads to Peace#499": {
@@ -5015,7 +5073,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
   "All Roads to Peace#500": {
@@ -5025,7 +5083,7 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
   "All Roads to Peace#501": {
@@ -5045,18 +5103,192 @@
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Captain Goruca",
    "source": "captured"
   },
   "All Roads to Peace#503": {
    "src": "The cuts are closing underneath the balm, and his breathing is becoming more steady. Did you do it...?",
-   "dst": "軟膏の下で傷がふさがっていき、呼吸も落ち着いてきた。うまくいったのか…？",
+   "dst": "{c1}軟膏の下で傷がふさがっていき、呼吸も落ち着いてきた。うまくいったのか…？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
    "speaker": "",
+   "source": "captured",
+   "note":"{c1}The cuts are closing underneath the balm, and his breathing is becoming more steady. Did you do it...?{/}"
+  },
+  "All Roads to Peace#504": {
+   "src": "Make whatever preparations you need to break through the orcish defenses, and then go to the orcish fortress!",
+   "dst": "オークの防衛線を突破するために必要な準備をすべて整え、それからオークの要塞へ向かってくれ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "",
+   "speaker": "Captain Goruca",
    "source": "captured"
+  },
+  "All Roads to Peace#505": {
+   "src": "Remember, don't come back without a cease-fire...or if peace is out of the question, the chieftain's head!",
+   "dst": "忘れないでくれ、停戦協定を結びつけずに戻ってくるな……もし和平が無理なら、首長の首を持ってこい！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "",
+   "speaker": "Captain Goruca",
+   "source": "captured"
+  },
+  "All Roads to Peace#506": {
+   "src": "Hunt an Elite Boar for its meat at the hunting grounds at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}]にある狩場で、肉を得るために Elite Boar を狩ろう",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#507": {
+   "src": "You need to make an herbal balm to try and heal the orc with.",
+   "dst": "{c1}そのオークを治すために薬草の軟膏を作る必要がある。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured",
+   "note":"{c1}You need to make an herbal balm to try and heal the orc with.{/}"
+  },
+  "All Roads to Peace#508": {
+   "src": "Human do instead. Want to see if human able. Supposed to be soldier- soldier must run to battlefield fast!",
+   "dst": "人間がやる。人間にできるか見たい。兵士なんだろ――兵士は戦場まで速く走らないとだめ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured",
+   "note":""
+  },
+  "All Roads to Peace#509": {
+   "src": "Cliffhearth also have runners, but Cliffhearth more for communication. Make message instead of bring message.",
+   "dst": "Cliffhearth にもランナーいる、Cliffhearth は主にコミュニケーションのため。「メッセージ届ける」じゃない、「メッセージつくる」。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured",
+   "note":""
+  },
+  "All Roads to Peace#510": {
+   "src": "All camp have purpose. Was more camp before, then villagers chase orcs away and make earth rot!",
+   "dst": "どんなキャンプにも目的ある。前もっとキャンプあった、村人たちがオーク追い払った、大地腐った！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured",
+   "note":""
+  },
+  "All Roads to Peace#511": {
+   "src": "Maybe half many camp as before now. Need to be strong so big grubs not chase away again!",
+   "dst": "今は前の半分くらいしかキャンプしてないかも。また大きなイモムシに追い払われないため、強くなる！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured",
+   "note":""
+  },
+  "All Roads to Peace#512": {
+   "src": "She thrusts a piece of thick, leathery paper at you- the black ink reads 'Xoeinbor.' That could be said many different ways...",
+   "dst": "{c1}彼女が厚い革のような紙を差し出してくる――黒いインクで「Xoeinbor」と書かれている。読み方はいくらでもありそうだ……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured",
+   "note":"{c1}She thrusts a piece of thick, leathery paper at you- the black ink reads 'Xoeinbor.' That could be said many different ways...{/}"
+  }, 
+  "All Roads to Peace#513": {
+   "src": "Bah... Kreimu worry too much. Will be fine now.",
+   "dst": "ふん… Kreimu 心配しすぎ。もう大丈夫。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured",
+   "note":""
+  }, 
+  "All Roads to Peace#514": {
+   "src": "...did not expect see good human in lifetime.",
+   "dst": "…生きてるうちにいい人間見る、思わなかった。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured",
+   "note":""
+  },  
+  "All Roads to Peace#515": {
+   "src": "Armour still look gaudy though. Should wear orc leathers if want match style.",
+   "dst": "でも鎧まだ派手。合わせたいならオークの革着るべき。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured",
+   "note":""
+  },   
+  "All Roads to Peace#516": {
+   "src": "That should be enough helping to convince Ureietun to let you through.",
+   "dst": "これで、{c2}Ureietun{/} に通してくれるよう説得するには十分だろう。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured",
+   "note":"{c2}Ureietun{/}"
+  }, 
+  "All Roads to Peace#517": {
+   "src": "Prepare, human. Arrai-Veretel strongest orc. Strong in everything. Mind, body, power, spirit.",
+   "dst": "備えろ、人間。Arrai-Veretel は最強のオーク。何でも強い。頭、体、力、精神。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 8",
+   "speaker": "Zuett",
+   "source": "captured",
+   "note":""
+  },  
+  "All Roads to Peace#518": {
+   "src": "Speak to Arrai-Veretel in the meeting room to discuss the terms of peace",
+   "dst": "会議室にいる Arrai-Veretel に話しかけ、和平の条件について話し合う",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured",
+   "note":""
+  },  
+  "All Roads to Peace#519": {
+   "src": "Return to Captain Goruca at [-{~}, {~}, -{~}] with the cease-fire agreement",
+   "dst": "停戦協定を持って、[-{~}, {~}, -{~}]にいる Goruca 隊長のもとへ戻る",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured",
+   "note":""
   }
  }
 }
