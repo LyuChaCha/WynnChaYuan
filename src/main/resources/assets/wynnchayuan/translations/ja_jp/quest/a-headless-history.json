@@ -18,73 +18,79 @@
   },
   "A Headless History#001": {
    "src": "Oi, what are you still doing here?",
-   "dst": "おい、まだここで何してる？",
+   "dst": "おーい、まだここにいるのか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
-   "speaker": "",
+   "speaker": "Hans",
    "source": "captured"
   },
   "A Headless History#002": {
    "src": "You should check your content book to see what to do next.",
-   "dst": "コンテンツブックを見て、次に何をするか確かめるべきだ。",
+   "dst": "{c1}コンテンツブックを見て、次に何をするか確かめるべきだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}You should check your content book to see what to do next.{/}"
   },
   "A Headless History#003": {
    "src": "I left {p} behind, to aid in her \"battle\" against the darkness. What a fool I was.",
-   "dst": "私は {p} を離れ、闇に抗う彼女の「戦い」に手を貸した。なんと愚かだったことか。",
+   "dst": "{c1}私は {p} を離れ、闇に抗う彼女の「戦い」に手を貸した。なんと愚かだったことか。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}I left {p} behind, to aid in her \"battle\" against the darkness. What a fool I was.{/}"
   },
   "A Headless History#004": {
    "src": "Six hundred years of searching finally brought us to what we so foolishly sought... And we were unprepared.",
-   "dst": "六百年の探索の末、愚かにも求めていたものにたどり着いた…そして我々には備えがなかった。",
+   "dst": "{c1}六百年の探索の末、愚かにも求めていたものにたどり着いた…そして我々には備えがなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Six hundred years of searching finally brought us to what we so foolishly sought... And we were unprepared.{/}"
   },
   "A Headless History#005": {
    "src": "That sparkle of light seems to lead down the side path. It feels somehow desperate...?",
-   "dst": "光のきらめきは脇道へと導いているようだ。どこか必死な感じがする…？",
+   "dst": "{c1}光のきらめきは{c2}脇道{c1}へと導いているようだ。どこか必死な感じがする…？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}That sparkle of light seems to lead down the {c2}side path.{c1} It feels somehow desperate...?{/}"
   },
   "A Headless History#006": {
    "src": "It almost seems like he wants to say something, even though his expression is blank.",
-   "dst": "表情は虚ろなのに、何か言いたげに見える。",
+   "dst": "{c1}表情は虚ろなのに、何か言いたげに見える。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}It almost seems like he wants to say something, even though his expression is blank.{/}"
   },
   "A Headless History#007": {
    "src": "Despite this, he isn't responding to you. He looks almost soulless...",
-   "dst": "それでも、こちらに反応はない。まるで魂が抜けたようだ…",
+   "dst": "{c1}それでも、こちらに反応はない。まるで魂が抜けたようだ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Despite this, he isn't responding to you. He looks almost soulless...{/}"
   },
   "A Headless History#008": {
    "src": "[+{~} Referick's Soul]",
@@ -98,13 +104,14 @@
   },
   "A Headless History#009": {
    "src": "Is that Referick down there..?",
-   "dst": "下にいるのは Referick か…？",
+   "dst": "{c1}下にいるのは Referick か…？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Is that Referick down there..?{/}"
   },
   "A Headless History#010": {
    "src": "[-{~} Referick's Soul]",
@@ -128,13 +135,14 @@
   },
   "A Headless History#012": {
    "src": "At this moment...I believed that I could protect her. I believed that I could aid her.",
-   "dst": "あの時… 私は彼女を守れると信じていた。助けになれると信じていた。",
+   "dst": "{c1}あの時… 私は彼女を守れると信じていた。助けになれると信じていた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}At this moment...I believed that I could protect her. I believed that I could aid her.{/}"
   },
   "A Headless History#013": {
    "src": "You've been trying to find \"another way\" for two centuries. Don't you think it's high-time we took my route, before things get worse?",
@@ -144,37 +152,41 @@
    "quest": "A Headless History",
    "stage": "Stage 9",
    "speaker": "Dullahan",
-   "source": "captured"
+   "source": "captured",
+   "note":"two centuries. は太字"
   },
   "A Headless History#014": {
    "src": "As the darkness slowly seeped into the land, her stubbornness halted any progress we might have made.",
-   "dst": "闇がゆっくりと大地に染み込む中、彼女の頑固さが我々の進展をことごとく阻んだ。",
+   "dst": "{c1}闇がゆっくりと大地に染み込む中、彼女の頑固さが我々の進展をことごとく阻んだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}As the darkness slowly seeped into the land, her stubbornness halted any progress we might have made.{/}"
   },
   "A Headless History#015": {
    "src": "Years of searching to no avail- A strong enough attack would have ended it, but her foolish pacifism doomed us.",
-   "dst": "何年探しても無駄だった―十分な一撃があれば終わっていたのに、彼女の愚かな平和主義が我々を破滅させた。",
+   "dst": "{c1}何年探しても無駄だった―十分な一撃があれば終わっていたのに、彼女の愚かな平和主義が我々を破滅させた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Years of searching to no avail- A strong enough attack would have ended it, but her foolish pacifism doomed us.{/}"
   },
   "A Headless History#016": {
    "src": "The creature was found hibernating underground... It had been storing power, and we found ourselves utterly outmatched.",
-   "dst": "あの怪物は地下で眠っているところを見つかった… 力を蓄えていたのだ。我々はまるで歯が立たなかった。",
+   "dst": "{c1}あの怪物は地下で眠っているところを見つかった… 力を蓄えていたのだ。我々はまるで歯が立たなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The creature was found hibernating underground... It had been storing power, and we found ourselves utterly outmatched.{/}"
   },
   "A Headless History#017": {
    "src": "The sacrifices I made for her can never be measured. Despite that... once I had outlived my usefulness, I was tossed away like old clothing and left to collect dust.",
@@ -183,8 +195,9 @@
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Dullahan",
+   "source": "captured",
+   "note":""
   },
   "A Headless History#018": {
    "src": "Instead, it will free you from your very life. I have had enough of your meddling.",
@@ -193,38 +206,42 @@
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Dullahan",
+   "source": "captured",
+   "note":"全て太字"
   },
   "A Headless History#019": {
    "src": "She had the power and the opportunity to kill it ten times over, but clung to her morals. She could not recognize necessity, and refused to heed my offers and warnings.",
-   "dst": "彼女には十度殺せるだけの力も機会もあったのに、道徳にしがみついた。必要を理解できず、私の提案も警告も聞き入れなかった。",
+   "dst": "{c1}彼女には十度殺せるだけの力も機会もあったのに、道徳にしがみついた。必要を理解できず、私の提案も警告も聞き入れなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}彼女には十度殺せるだけの力も機会もあったのに、道徳にしがみついた。必要を理解できず、私の提案も警告も聞き入れなかった。{/}"
   },
   "A Headless History#020": {
    "src": "And so, my dark agony began. The light began to siphon away from me. I found myself paranoid and addled, fearful that my disfigurement would be seen.",
-   "dst": "こうして私の暗い苦悶が始まった。光が私から吸い取られていった。私は疑心暗鬼に陥り、この醜い姿を見られることを恐れた。",
+   "dst": "{c1}こうして私の暗い苦悶が始まった。光が私から吸い取られていった。私は疑心暗鬼に陥り、この醜い姿を見られることを恐れた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}And so, my dark agony began. The light began to siphon away from me. I found myself paranoid and addled, fearful that my disfigurement would be seen.{/}"
   },
   "A Headless History#021": {
    "src": "Even still I held some misplaced faith in her. With that dark seed in my mind... It grew to an obsession, almost- I had to hide it. I had to hide my curse. But it was found...",
-   "dst": "それでも私は、彼女に見当違いの信頼を寄せていた。心に闇の種を抱えたまま… それは執着にまで育ち―隠さねばならなかった。この呪いを。だが見つかってしまった…",
+   "dst": "{c1}それでも私は、彼女に見当違いの信頼を寄せていた。心に闇の種を抱えたまま… それは執着にまで育ち―隠さねばならなかった。この呪いを。だが見つかってしまった…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Even still I held some misplaced faith in her. With that dark seed in my mind... It grew to an obsession, almost- I had to hide it. I had to hide my curse. But it was found...{/}"
   },
   "A Headless History#022": {
    "src": "All of you, welcome! Today will be the day we save our fair land. Today's the day of light!",
@@ -238,113 +255,124 @@
   },
   "A Headless History#023": {
    "src": "The people of {p} saw my cursed visage... They saw me near the dark scars. They assumed without thought, and turned me into a perfect scapegoat.",
-   "dst": "{p} の民は呪われた私の顔を見た… 闇の傷跡の近くにいる私を見た。奴らは考えもせず決めつけ、私を格好の生贄に仕立てた。",
+   "dst": "{c1}{p} の民は呪われた私の顔を見た… 闇の傷跡の近くにいる私を見た。奴らは考えもせず決めつけ、私を格好の生贄に仕立てた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The people of {p} saw my cursed visage... They saw me near the dark scars. They assumed without thought, and turned me into a perfect scapegoat.{/}"
   },
   "A Headless History#024": {
    "src": "Not even death saw the end of my misfortunes. Not even a final release such as this could save me from Lari's stubbornness and endless mistakes.",
-   "dst": "死でさえ私の不幸を終わらせなかった。そのような最後の解放でさえ、Lari の頑固さと果てしない過ちから私を救えなかった。",
+   "dst": "{c1}死でさえ私の不幸を終わらせなかった。そのような最後の解放でさえ、Lari の頑固さと果てしない過ちから私を救えなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Not even death saw the end of my misfortunes. Not even a final release such as this could save me from Lari's stubbornness and endless mistakes.{/}"
   },
   "A Headless History#025": {
    "src": "She brought me back...but the dark infection had eroded away my mind, my soul, my magic, and it continued to ravage my body. Every part of me, the dark touched.",
-   "dst": "彼女は私を蘇らせた… だが闇の侵食はすでに私の心を、魂を、魔法を蝕み、なおも体を荒らし続けた。私のすべてに、闇が触れていた。",
+   "dst": "{c1}彼女は私を蘇らせた… だが闇の侵食はすでに私の心を、魂を、魔法を蝕み、なおも体を荒らし続けた。私のすべてに、闇が触れていた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}She brought me back...but the dark infection had eroded away my mind, my soul, my magic, and it continued to ravage my body. Every part of me, the dark touched.{/}"
   },
   "A Headless History#026": {
    "src": "Her soft light burned in me, as the darkness quashed it and filled in the emptiness that it had created. I was there...but you could not say I was the same person.",
-   "dst": "彼女の柔らかな光が私の中で燃え、闇がそれを押し潰し、残された空虚を埋めた。私はそこにいた… だが同じ者とはとても言えなかった。",
+   "dst": "{c1}彼女の柔らかな光が私の中で燃え、闇がそれを押し潰し、残された空虚を埋めた。私はそこにいた… だが同じ者とはとても言えなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Her soft light burned in me, as the darkness quashed it and filled in the emptiness that it had created. I was there...but you could not say I was the same person.{/}"
   },
   "A Headless History#027": {
    "src": "I could feel nothing. She still made me feel...but only annoyance. Rage. Sorrow. I could not bear to be with her a moment longer.",
-   "dst": "何も感じなかった。彼女に感じるのは… 苛立ちだけ。怒り。悲しみ。もう一瞬たりとも彼女と共にいられなかった。",
+   "dst": "{c1}何も感じなかった。彼女に感じるのは… 苛立ちだけ。怒り。悲しみ。もう一瞬たりとも彼女と共にいられなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}I could feel nothing. She still made me feel...but only annoyance. Rage. Sorrow. I could not bear to be with her a moment longer.{/}"
   },
   "A Headless History#028": {
    "src": "There is no fixing this. Her actions are doomed to failure, just as I saw. She has not returned since this time... And so she did not realize that her actions have done little.",
-   "dst": "これは直せない。彼女の行いは失敗する運命だ、私が見た通りに。あれ以来、彼女は戻ってこない… だから自分の行いが無意味だったと知らずにいる。",
+   "dst": "{c1}これは直せない。彼女の行いは失敗する運命だ、私が見た通りに。あれ以来、彼女は戻ってこない… だから自分の行いが無意味だったと知らずにいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There is no fixing this. Her actions are doomed to failure, just as I saw. She has not returned since this time... And so she did not realize that her actions have done little.{/}"
   },
   "A Headless History#029": {
    "src": "The very powers she bestowed me with, knowingly or not...allow me to command spirits as I wish. To have those who doomed me to this purgatory feel the same aches as I have.",
-   "dst": "彼女が授けた力は―知ってか知らずか―意のままに霊を操らせる。私をこの煉獄に落とした者どもに、同じ痛みを味わわせる力だ。",
+   "dst": "{c1}彼女が授けた力は―知ってか知らずか―意のままに霊を操らせる。私をこの煉獄に落とした者どもに、同じ痛みを味わわせる力だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The very powers she bestowed me with, knowingly or not...allow me to command spirits as I wish. To have those who doomed me to this purgatory feel the same aches as I have.{/}"
   },
   "A Headless History#030": {
    "src": "To have their minds, bodies, and souls wracked. To have their magic outlawed and wither in disuse.",
-   "dst": "その心と体と魂を苛ませる。その魔法を禁じさせ、使われぬまま枯れさせる。",
+   "dst": "{c1}その心と体と魂を苛ませる。その魔法を禁じさせ、使われぬまま枯れさせる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}To have their minds, bodies, and souls wracked. To have their magic outlawed and wither in disuse.{/}"
   },
   "A Headless History#031": {
    "src": "Each soul I consume fills me with new strength. And none can reach me- Lari herself saw to that. Would she have taken action, had she known?",
-   "dst": "魂を喰らうごとに、新たな力が満ちる。そして誰も私に届かない―Lari 自身がそうしたのだ。知っていたら、彼女は動いたろうか？",
+   "dst": "{c1}魂を喰らうごとに、新たな力が満ちる。そして誰も私に届かない―Lari 自身がそうしたのだ。知っていたら、彼女は動いたろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Each soul I consume fills me with new strength. And none can reach me- Lari herself saw to that. Would she have taken action, had she known?{/}"
   },
   "A Headless History#032": {
    "src": "There is truly, finally, nothing more for you here. The spell can not be broken, as of now. You have seen my life laid bare in front of you. There is nothing more for you to see.",
-   "dst": "ここにはもう、本当に、お前の用はない。この呪文は今は破れぬ。お前は私の人生をつぶさに見た。これ以上見るものはない。",
+   "dst": "{c1}ここにはもう、本当に、お前の用はない。この呪文は今は破れぬ。お前は私の人生をつぶさに見た。これ以上見るものはない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}There is truly, finally, nothing more for you here. The spell can not be broken, as of now. You have seen my life laid bare in front of you. There is nothing more for you to see.{/}"
   },
   "A Headless History#033": {
    "src": "Leave. And do not return.",
-   "dst": "去れ。二度と戻るな。",
+   "dst": "{c1}去れ。二度と戻るな。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}Leave. And do not return.{/}"
   },
   "A Headless History#034": {
    "src": "Talk to Hans in the {p} outskirts at [-{~}, {~}, -{~}]",
@@ -408,13 +436,14 @@
   },
   "A Headless History#040": {
    "src": "He lives in the house next to the pile of rocks. He's got screws loose but I don't want 'im dyin' on me, yeah?",
-   "dst": "岩の山の隣の家に住んでる。頭のネジは緩んでるが、くたばられちゃ困るんだ、な？",
+   "dst": "{c2}岩の山の隣の家{/}に住んでる。頭のネジは緩んでるが、くたばられちゃ困るんだ、な？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 1",
    "speaker": "Hans",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}house next to the pile of rocks.{/}"
   },
   "A Headless History#041": {
    "src": "Talk to Referick in his house at [-{~}, {~}, -{~}]",
@@ -458,13 +487,14 @@
   },
   "A Headless History#045": {
    "src": "Let's look around the house for anythin' he mighta been workin' on. Maybe he finally fiddled with somethin' he shouldn'ta fiddled with?",
-   "dst": "あいつが最近いじってたもんがねえか家ん中を探そうぜ。とうとう触っちゃいけねえもんに手を出したのかもな？",
+   "dst": "あいつが最近いじってたもんがねえか{c2}家ん中を探そうぜ{/}。とうとう触っちゃいけねえもんに手を出したのかもな？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 2",
    "speaker": "Hans",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}look around the house{/}"
   },
   "A Headless History#046": {
    "src": "Investigate his house for clues as to what could have happened.",
@@ -528,13 +558,14 @@
   },
   "A Headless History#052": {
    "src": "The castle door's locked, but you can access the basement. Think you could try lookin' over there? That's all I got.",
-   "dst": "城の扉は鍵がかかってるが、地下室には入れる。そっちを調べてみてくれねえか？俺に言えるのはそれだけだ。",
+   "dst": "城の扉は鍵がかかってるが、{c2}地下室には入れる。{/}そっちを調べてみてくれねえか？俺に言えるのはそれだけだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 3",
    "speaker": "Hans",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}access the basement.{/}"
   },
   "A Headless History#053": {
    "src": "Travel to the castle in the north at [-{~}, {~}, -{~}]",
@@ -768,13 +799,14 @@
   },
   "A Headless History#076": {
    "src": "And, well...a heavily-armed human just rescued ya, Ricky. I think we leave this to 'em. How about it, human? Head up to the castle and look into this for us?",
-   "dst": "それによ… お前を助けたのも重装備の人間だろ、Ricky。ここは任せようぜ。どうだい、人間さんよ？城に行って調べてきてくれねえか？",
+   "dst": "それによ… お前を助けたのも重装備の人間だろ、Ricky。ここは任せようぜ。どうだい、人間さんよ？{c2}城に行って{/}調べてきてくれねえか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 6",
    "speaker": "Hans",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Head up to the castle{/}"
   },
   "A Headless History#077": {
    "src": "Enter Dullahan's castle.",
@@ -1024,7 +1056,8 @@
    "quest": "A Headless History",
    "stage": "Stage 9",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"I'm は太字"
   },
   "A Headless History#102": {
    "src": "I...there...there has to be a way. I...I-I'm terrified that I've...already ruined everything, just by following my heart, like I was told...",
@@ -1108,13 +1141,14 @@
   },
   "A Headless History#110": {
    "src": "Spirit of the Keeper of Keys, rid me of this thing that befouls my place. It incites a rage akin to HER.",
-   "dst": "鍵の番人の霊よ、我が居所を汚すこの者を除け。こいつは「あの女」と同じ怒りをかき立てる。",
+   "dst": "{c1}鍵の番人の霊よ、我が居所を汚すこの者を除け。こいつは「あの女」と同じ怒りをかき立てる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 9",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Spirit of the Keeper of Keys, rid me of this thing that befouls my place. It incites a rage akin to HER.{/}"
   },
   "A Headless History#111": {
    "src": "You...are a fool. More than I was. You knowingly walk to your death.",
@@ -1278,23 +1312,25 @@
   },
   "A Headless History#127": {
    "src": "Warden of Wisdom! I compel you- Rid me of this miscreant! Erase every trace of it from this existence...",
-   "dst": "叡智の番人よ！命ずる―この悪党を除け！こいつの痕跡をこの世から一つ残らず消し去れ…",
+   "dst": "{c1}叡智の番人よ！命ずる―この悪党を除け！こいつの痕跡をこの世から一つ残らず消し去れ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 10",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Warden of Wisdom! I compel you- Rid me of this miscreant! Erase every trace of it from this existence...{/}"
   },
   "A Headless History#128": {
    "src": "...save for a corpse, for me to toss at Lari's feet.",
-   "dst": "…ただ屍だけは残せ。Lari の足元に投げつけてやる。",
+   "dst": "{c1}…ただ屍だけは残せ。Lari の足元に投げつけてやる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Headless History",
    "stage": "Stage 10",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}...save for a corpse, for me to toss at Lari's feet.{/}"
   },
   "A Headless History#129": {
    "src": "GAH! It was never able to do this before...! W-What happened to it?!",
@@ -1344,7 +1380,8 @@
    "quest": "A Headless History",
    "stage": "Stage 10",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"not attacking! は太字"
   },
   "A Headless History#134": {
    "src": "...wait, where did it...did we lose it already?!",
@@ -1574,7 +1611,8 @@
    "quest": "A Headless History",
    "stage": "Stage 11",
    "speaker": "Dullahan",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"need は太字"
   },
   "A Headless History#157": {
    "src": "My magic is fading, I can't see my visions... They're clearer around you... Please, come back...",
@@ -1784,7 +1822,8 @@
    "quest": "A Headless History",
    "stage": "Stage 11",
    "speaker": "Lari",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"this?! は太字"
   },
   "A Headless History#178": {
    "src": "I cannot understand why you continue to defile me with these horrid memories. What do you hope to find?",
@@ -2084,7 +2123,8 @@
    "quest": "A Headless History",
    "stage": "",
    "speaker": "Lari",
-   "source": "captured"
+   "source": "captured",
+   "note":"lion an corp seo leis an saol aris はGavellian Spell"
   },
   "A Headless History#208": {
    "src": "Oi, what are you doing here?",
@@ -2106,6 +2146,17 @@
    "speaker": "",
    "source": "captured",
    "note":"{c1}You need to finish {c2}Taproot{c1} in order to start this quest!{/}"
+  },
+  "A Headless History#210": {
+   "src": "This door is locked... There must be another way out.",
+   "dst": "このドアは鍵がかかっている……別の出口があるはずだ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "A Headless History",
+   "stage": "",
+   "speaker": "",
+   "source": "captured",
+   "note":""
   }
  }
 }
