@@ -7,6 +7,7 @@
  },
  "entries": {
   "Zhight Island (Quest)#000": {
+   "Zhight Island (Quest)#000": {
    "src": "Talk to Zhight of {p} at [-{~}, {~}, -{~}]",
    "dst": "[-{~}, {~}, -{~}] の {p} で Zhight と話す",
    "role": "desc",
@@ -68,23 +69,25 @@
   },
   "Zhight Island (Quest)#006": {
    "src": "B-But, if, perchance, you were to, um...happen to find my supplier, Phief, who hasn't come around in weeks the bas-",
-   "dst": "で、ですが、もし万が一、その…何週間も来ていない仕入れ先の Phief を見つけたら、あの野郎—",
+   "dst": "で、ですが、もし万が一、その…何週間も来ていない仕入れ先の {c2}Phief{/} を見つけたら、あの野郎—",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 1",
    "speaker": "Zhight",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Phief,{/}"
   },
   "Zhight Island (Quest)#007": {
    "src": "I! I mean! Nothing, nothing! Just, ehm, our extra reliable supplier often stops by {p} for supplies...",
-   "dst": "わ、私は！つまり！何でもございません！ただ、えー、超頼れる仕入れ先がよく {p} で仕入れを…",
+   "dst": "わ、私は！つまり！何でもございません！ただ、えー、超頼れる{c2}仕入れ先がよく {p} で仕入れを…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 1",
    "speaker": "Zhight",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}stops by {p} for supplies...{/}"
   },
   "Zhight Island (Quest)#008": {
    "src": "S-So, if you just happen to stop by there after your lovely stay here, and tell him to get off his sorry butt and send me my supplies that'd be just peachy!",
@@ -187,14 +190,14 @@
    "source": "wiki"
   },
   "Zhight Island (Quest)#018": {
-   "src": "Find Phief's ship, and return it to its rightful owner",
-   "dst": "Phief の船を見つけ、本来の持ち主に返す",
+   "src": "Find Phief's ship at [{~}, {~}, -{~}], and return it to its rightful owner",
+   "dst": "[{~}, {~}, -{~}] にある Phief の船を見つけ、本来の持ち主に返す",
    "role": "desc",
    "kind": "objective",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Zhight Island (Quest)#019": {
    "src": "He told you what?! That fumbleknuckle...",
@@ -268,33 +271,35 @@
   },
   "Zhight Island (Quest)#026": {
    "src": "My father took a paddleboat back to {p} to gather supplies. He took the cargo the ship had with him.",
-   "dst": "父さんは物資を集めに手漕ぎ船で {p} へ戻った。船の積み荷も一緒に持っていったよ。",
+   "dst": "父さんは物資を集めに手漕ぎ船で {c2}{p} へ{/}戻った。船の積み荷も一緒に持っていったよ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 3",
    "speaker": "Tirt",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}to {p}{/}"
   },
   "Zhight Island (Quest)#027": {
    "src": "If you need that, you should go talk to him. His name is Czytash.",
-   "dst": "それが要るなら、父さんと話してみて。名前は Czytash だよ。",
+   "dst": "それが要るなら、父さんと話してみて。{c2}名前は Czytash だよ{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 3",
    "speaker": "Tirt",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}His name is Czytash.{/}"
   },
   "Zhight Island (Quest)#028": {
-   "src": "Get Zhight's supplies from Czytash at {p}",
-   "dst": "{p} の Czytash から Zhight の物資を受け取る",
+   "src": "Get Zhight's supplies from Czytash at {p} around [{~}, {~}, -{~}]",
+   "dst": "{p} [{~}, {~}, -{~}] 付近にいる Czytash から Zhight の物資を受け取る",
    "role": "desc",
    "kind": "objective",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Zhight Island (Quest)#029": {
    "src": "Ah, yes, I did find plenty o' supplies on that ship.",
@@ -508,19 +513,71 @@
   },
   "Zhight Island (Quest)#050": {
    "src": "Maybe you can help me with that. The ship should still be stuck, due north of here, it has a red and white sail. I'd love to get my sea legs back.",
-   "dst": "それを手伝ってもらえるかもしれないな。船はまだここの真北で動けなくなっているはずだ、赤と白の帆のやつだ。また船乗りの足を取り戻したいものだよ。",
+   "dst": "それを手伝ってもらえるかもしれないな。船はまだ{c2}ここの真北{/}で動けなくなっているはずだ、{c2}赤と白の帆のやつだ{/}。また船乗りの足を取り戻したいものだよ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Zhight Island (Quest)",
    "stage": "Stage 2",
    "speaker": "Phief",
    "source": "captured",
+   "note":"{c2}due north of here, it has a red and white sail.{/}",
    "similar": {
     "text": "Maybe you can help me with that. The ship should still be stuck, due north of here. I'd love to get my sea legs back.",
     "file": "quest/zhight-island-quest.json",
     "ratio": 0.89,
     "reason": "candidate"
    }
+  },
+  "Zhight Island (Quest)#051": {
+   "src": "Hm? Are you going to look for my ship or not? It should still be stuck, due north of here.",
+   "dst": "え？　私の船を探してくれるの？　まだここから真北の方で動けなくなっているはずだけど。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Zhight Island (Quest)",
+   "stage": "Stage 2",
+   "speaker": "Phief",
+   "source": "captured"
+  },
+  "Zhight Island (Quest)#052": {
+   "src": "I sure hope my dad comes back soon...",
+   "dst": "お父さんが早く帰ってきてくれるといいな……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Zhight Island (Quest)",
+   "stage": "Stage 3",
+   "speaker": "Tirt",
+   "source": "captured"
+  },
+  "Zhight Island (Quest)#053": {
+   "src": "I sure hope my son figures it out soon...",
+   "dst": "息子が早くそのことに気づいてくれるといいんだが……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Zhight Island (Quest)",
+   "stage": "Stage 4",
+   "speaker": "Czytash",
+   "source": "captured"
+  },
+  "Zhight Island (Quest)#054": {
+   "src": "The staff around the island are always willing to help a customer in need. If you ever need any help, just talk to one of them!",
+   "dst": "島中のスタッフは、困っているお客様をいつでも喜んでお手伝いします。何かお困りのことがあれば、遠慮なくスタッフにお声かけください！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Zhight Island (Quest)",
+   "stage": "",
+   "speaker": "Zhight",
+   "source": "captured"
+  },
+  "Zhight Island (Quest)#055": {
+   "src": "Okay fine, I stole it from them, you got me.",
+   "dst": "わかったよ、彼らから盗んだんだ。バレちゃったね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Zhight Island (Quest)",
+   "stage": "",
+   "speaker": "Phief",
+   "source": "captured"
+  }
   }
  }
 }
