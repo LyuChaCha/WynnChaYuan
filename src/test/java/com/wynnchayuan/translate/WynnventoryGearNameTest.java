@@ -50,7 +50,7 @@ public final class WynnventoryGearNameTest {
         store.setNameMode(ItemNames.OFF);
         check("關掉物品名稱：跟素材同名的裝備留英文", "Dark Matter".equals(panelName(store, "Dark Matter")));
         check("關掉物品名稱：一般裝備留英文", "Aphotic".equals(panelName(store, "Aphotic")));
-        check("關掉物品名稱：素材照樣翻（不歸那個開關管）", "鮑伯之淚".equals(panelName(store, "Bob's Tear")));
+        check("關掉物品名稱：素材也留英文", "Bob's Tear".equals(panelName(store, "Bob's Tear")));
         check("關掉物品名稱：收藏通知裡的裝備名也留英文",
                 "Dark Matter，在 Corkus".equals(WynnventoryBridge.toast(store, "Dark Matter in Corkus")));
         check("關掉物品名稱：標題照樣翻",
@@ -60,6 +60,7 @@ public final class WynnventoryGearNameTest {
         check("翻譯物品名稱：跟素材同名的裝備用裝備自己的譯名",
                 "暗物質之盔".equals(panelName(store, "Dark Matter")));
         check("翻譯物品名稱：一般裝備照譯", "無光".equals(panelName(store, "Aphotic")));
+        check("翻譯物品名稱：素材照譯", "鮑伯之淚".equals(panelName(store, "Bob's Tear")));
         check("翻譯物品名稱：沒翻的裝備不借素材的譯名", "Ruby".equals(panelName(store, "Ruby")));
         check("翻譯物品名稱：收藏通知用裝備自己的譯名",
                 "暗物質之盔，在 Corkus".equals(WynnventoryBridge.toast(store, "Dark Matter in Corkus")));
