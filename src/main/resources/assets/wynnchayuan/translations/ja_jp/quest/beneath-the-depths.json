@@ -18,23 +18,25 @@
   },
   "Beneath the Depths#001": {
    "src": "Me old hideout's hidden inside that there skull at the entrance to our mighty fine establishment. Bring me that map, lad!",
-   "dst": "隠れ家は、わしらのご立派な店の入口にある、あのドクロの中に隠してある。地図を持ってこい、坊主！",
+   "dst": "隠れ家は、わしらのご立派な店の{c2}入口にある、あのドクロの中{/}に隠してある。地図を持ってこい、坊主！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Javier",
+   "source": "captured",
+   "note":"{c2}inside that there skull at the entrance{/}"
   },
   "Beneath the Depths#002": {
    "src": "I'm sorry, that's not enough money. Magic doesn't come cheap! Come back when you have [{~} Emerald Blocks] and we will aid you. Make sure to bring the [{~} Faded Map] too.",
-   "dst": "すまないが、その金では足りない。魔法は安くないのだ！[{~} エメラルドブロック] を揃えて戻ってくれば、我らが力を貸そう。[{~} 色あせた地図] も忘れずに持ってくるように。",
+   "dst": "すまないが、その金では足りない。魔法は安くないのだ！{c2}[{~} エメラルドブロック] {/}を揃えて戻ってくれば、我らが力を貸そう。{c2}[{~} 色あせた地図]{/} も忘れずに持ってくるように。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Dalben",
+   "source": "captured",
+   "note":"{c2}[{~} Emerald Blocks]{/} , {c2}[{~} Faded Map]{/}"
   },
   "Beneath the Depths#003": {
    "src": "We only hope that the boots will never fall into the hands of that pirate again, we'd much rather they fall into yours.",
@@ -53,7 +55,7 @@
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
+   "speaker": "Javier",
    "source": "captured"
   },
   "Beneath the Depths#005": {
@@ -168,13 +170,14 @@
   },
   "Beneath the Depths#016": {
    "src": "One full stack of emeralds will satisfy our needs. Go to the front of this tomb if ye have what we want.",
-   "dst": "エメラルドまるまる1スタックで満足してやる。持ってるなら、この墓の正面に来な。",
+   "dst": "{c1}エメラルドまるまる1スタックで満足してやる。持ってるなら、この墓の正面に来な。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "Stage 2",
    "speaker": "Deceased Buccaneer",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}One full stack of emeralds will satisfy our needs. Go to the front of this tomb if ye have what we want.{/}"
   },
   "Beneath the Depths#017": {
    "src": "Good luck on that petty journey of yers. Just find the whole path, and yerself'll be just fine...",
@@ -197,8 +200,8 @@
    "source": "wiki"
   },
   "Beneath the Depths#019": {
-   "src": "Hrmm, well, garr, blast it all",
-   "dst": "むう、ガァ、くそったれめ",
+   "src": "Hrmm, well, garr, blast it all!",
+   "dst": "むう、ガァ、くそったれめ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
@@ -238,13 +241,14 @@
   },
   "Beneath the Depths#023": {
    "src": "Go to the old {p}, there be a man by the name of Dalben who can restore me map to its former glory. Get it done lad, and bring me treasure back!",
-   "dst": "古き {p} へ行け。Dalben という男が地図を元通りにしてくれる。やり遂げて、わしの宝を持ち帰れ、坊主！",
+   "dst": "{c1}古き {p} へ行け。Dalben という男が地図を元通りにしてくれる。やり遂げて、わしの宝を持ち帰れ、坊主！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "Stage 2",
    "speaker": "Javier",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Go to the old {p}, there be a man by the name of Dalben who can restore me map to its former glory. Get it done lad, and bring me treasure back!{/}"
   },
   "Beneath the Depths#024": {
    "src": "Talk to Dalben on {p} about restoring the map",
@@ -348,13 +352,14 @@
   },
   "Beneath the Depths#034": {
    "src": "Give me [{~} Emerald Blocks], that should cover the cost.",
-   "dst": "[{~} エメラルドブロック] をもらおう。それで足りるはずだ。",
+   "dst": "{c2}[{~} エメラルドブロック]{c1} をもらおう。それで足りるはずだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "Stage 3",
    "speaker": "Dalben",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Give me{c2}[{~} Emerald Blocks]{c1}, that should cover the cost.{/}"
   },
   "Beneath the Depths#035": {
    "src": "Bring back [{~} Blocks of Emerald] to Dalben",
@@ -445,6 +450,46 @@
    "stage": "Stage 6",
    "speaker": "Javier",
    "source": "wiki"
+  },
+  "Beneath the Depths#044": {
+   "src": "Garh, lad! Where's my treasure, eh? Have you talked to that old Dalben yet?",
+   "dst": "おい、坊主！　俺の宝はどこだ、なあ？　あの老いぼれの Dalben とはもう話したか？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 1",
+   "speaker": "Javier",
+   "source": "capture"
+  },
+  "Beneath the Depths#045": {
+   "src": "You go on as you can hear laughter spreading through the walls...",
+   "dst": "壁の向こうから笑い声が広がっていくのが聞こえる中、歩き続ける……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Beneath the Depths#046": {
+   "src": "You decide to enter the cave after all..",
+   "dst": "結局、洞窟に入ることにした……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Beneath the Depths#047": {
+   "src": "After exiting the city, you find yourself washed ashore...",
+   "dst": "街を出ると、浜辺に打ち上げられていることに気づく……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }
