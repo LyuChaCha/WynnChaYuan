@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "An Iron Heart Part II",
-  "count": 71,
-  "translated": 71,
+  "count": 74,
+  "translated": 72,
   "note": "一个任务一个文件。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Hart",
    "source": "captured"
   },
   "An Iron Heart Part II#001": {
@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Urelix",
    "source": "captured"
   },
   "An Iron Heart Part II#004": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Dr. Urelix",
    "source": "captured"
   },
   "An Iron Heart Part II#006": {
@@ -137,14 +137,14 @@
    "source": "wiki"
   },
   "An Iron Heart Part II#013": {
-   "src": "The “Great” Daxe is a man with a criminal past. He knows things the police don't, but he won't talk with me, given my status.",
+   "src": "The \"Great\" Daxe is a man with a criminal past. He knows things the police don't, but he won't talk with me, given my status.",
    "dst": "“伟大的”Daxe 是个有犯罪前科的人。他知道一些警方不知道的事，但以我的身份，他不肯跟我说话。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "Stage 1",
    "speaker": "Detective Hart",
-   "source": "wiki"
+   "source": "captured"
   },
   "An Iron Heart Part II#014": {
    "src": "Can you try to get some information from him? You can find his hut west from here. Next to that Elven girl's camp.",
@@ -427,14 +427,14 @@
    "source": "wiki"
   },
   "An Iron Heart Part II#042": {
-   "src": "Find a way into the factory in Urelix's house",
+   "src": "Find the way into the factory in Urelix's house.",
    "dst": "在 Urelix 的房子里找到进入工厂的路",
    "role": "desc",
    "kind": "objective",
    "quest": "An Iron Heart Part II",
    "stage": "Stage 5",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "An Iron Heart Part II#043": {
    "src": "Escape the Golem Factory and find Urelix.",
@@ -715,6 +715,36 @@
    "stage": "",
    "speaker": "Detective Hart",
    "source": "captured.json"
+  },
+  "An Iron Heart Part II#071": {
+   "src": "You should confront Urelix before looking through his things.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "An Iron Heart Part II#072": {
+   "src": "Innovation is the key to great wealth. I'm no criminal, just an innovator.",
+   "dst": "创新是通往巨大财富的钥匙。我不是罪犯，只是个创新者。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "",
+   "speaker": "Dr. Urelix",
+   "source": "captured"
+  },
+  "An Iron Heart Part II#073": {
+   "src": "The chest is empty, you've taken the bribe.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

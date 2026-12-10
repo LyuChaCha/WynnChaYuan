@@ -1,24 +1,24 @@
 {
  "_meta": {
   "quest": "An Iron Heart Part II",
-  "count": 71,
-  "translated": 71,
+  "count": 74,
+  "translated": 74,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
   "An Iron Heart Part II#000": {
    "src": "Have you found any leads since I sent you to my contact, Daxe?",
-   "dst": "私の連絡役の Daxe のところへ行かせてから、何か手がかりは見つかったか？",
+   "dst": "私の知り合いの Daxe のところへ行かせてから、何か手がかりは見つかったか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Hart",
    "source": "captured"
   },
   "An Iron Heart Part II#001": {
    "src": "Duvale mentioned rumors about an illegal factory in the swamp... If Daxe's criminal past had to do with this, maybe the [Mechanical Reactor] will cause him to react. Duvale mentioned he had spares, should they be needed.",
-   "dst": "Duvale が沼の違法な工場の噂を口にしていた……Daxe の犯罪の過去がこれに関わっているなら、[機械式リアクター] を見せれば何か反応するかもしれない。Duvale は予備もあると言っていた、必要ならな。",
+   "dst": "{c1}Duvale が沼の違法な工場の噂を口にしていた……Daxe の犯罪の過去がこれに関わっているなら、{c2}[機械式リアクター]{c1} を見せれば何か反応するかもしれない。必要なら {c3}Duvale は予備もある{c1}と言っていた。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -28,7 +28,7 @@
   },
   "An Iron Heart Part II#002": {
    "src": "The guard golem left...but the reactor has stopped working.",
-   "dst": "守衛のゴーレムは去った……だが炉心は動かなくなってしまった。",
+   "dst": "{c1}守衛のゴーレムは去った……だが炉心は動かなくなってしまった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -38,17 +38,17 @@
   },
   "An Iron Heart Part II#003": {
    "src": "Go on, search my house. Or are you just here to waste my time?",
-   "dst": "さあ、家を調べろ。それとも、私の時間を無駄にしに来ただけか？",
+   "dst": "さあ、{c2}家を調べろ{/}。それとも、私の時間を無駄にしに来ただけか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Urelix",
    "source": "captured"
   },
   "An Iron Heart Part II#004": {
    "src": "A door has been opened...",
-   "dst": "扉が一つ開いた……",
+   "dst": "{c1}扉が一つ開いた……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "",
-   "speaker": "",
+   "speaker": "Dr. Urelix",
    "source": "captured"
   },
   "An Iron Heart Part II#006": {
@@ -137,18 +137,18 @@
    "source": "wiki"
   },
   "An Iron Heart Part II#013": {
-   "src": "The “Great” Daxe is a man with a criminal past. He knows things the police don't, but he won't talk with me, given my status.",
+   "src": "The \"Great\" Daxe is a man with a criminal past. He knows things the police don't, but he won't talk with me, given my status.",
    "dst": "「偉大なる」Daxe は前科者だ。警察の知らないことを知っているが、私の立場では口を割らない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
    "stage": "Stage 1",
    "speaker": "Detective Hart",
-   "source": "wiki"
+   "source": "captured"
   },
   "An Iron Heart Part II#014": {
    "src": "Can you try to get some information from him? You can find his hut west from here. Next to that Elven girl's camp.",
-   "dst": "彼から情報を聞き出してくれないか？小屋はここから西、エルフの娘の野営地の隣だ。",
+   "dst": "{c:#FFFFFF}彼から情報を聞き出してくれないか？{c2}小屋はここから西、エルフの娘の野営地の隣だ{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -348,7 +348,7 @@
   },
   "An Iron Heart Part II#034": {
    "src": "Follow this road west and turn right. Look for Urelix. The factory is hidden in a cabin, it won't look like a factory.",
-   "dst": "この道を西へ行って右に曲がれ。Urelix を探せ。工場は小屋に隠されていて、工場には見えない。",
+   "dst": "{c1}この道を西へ行って右に曲がれ。Urelix を探せ。工場は小屋に隠されていて、工場には見えない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -418,7 +418,7 @@
   },
   "An Iron Heart Part II#041": {
    "src": "Go on, search through my house. See if you can find anything.",
-   "dst": "さあ、家の中を探すといい。何か見つかるかな。",
+   "dst": "さあ、{c2}家の中を探すといい{/}。見つけられるならな。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -427,14 +427,14 @@
    "source": "wiki"
   },
   "An Iron Heart Part II#042": {
-   "src": "Find a way into the factory in Urelix's house",
+   "src": "Find the way into the factory in Urelix's house.",
    "dst": "Urelix の家にある工場への入り口を探す",
    "role": "desc",
    "kind": "objective",
    "quest": "An Iron Heart Part II",
    "stage": "Stage 5",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "An Iron Heart Part II#043": {
    "src": "Escape the Golem Factory and find Urelix.",
@@ -448,7 +448,7 @@
   },
   "An Iron Heart Part II#044": {
    "src": "Initiating Chip Insertion Machine - All personell in machine be advised, avoid the spikes.",
-   "dst": "チップ挿入機を起動―機内の全職員へ通達、スパイクを避けてください。",
+   "dst": "チップ挿入機を起動―機内の全職員へ通達、{c2}スパイクを避けてください{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -458,7 +458,7 @@
   },
   "An Iron Heart Part II#045": {
    "src": "Intruder Detected - Emergency meltdown initiated. Please evacuate immediately via the emergency exit.",
-   "dst": "侵入者を検知―緊急メルトダウンを開始。直ちに非常口から避難してください。",
+   "dst": "侵入者を検知―緊急メルトダウンを開始。{c2}直ちに非常口から避難してください。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -568,7 +568,7 @@
   },
   "An Iron Heart Part II#056": {
    "src": "I'll give you some time to consider my proposition. Take from my chest if you wish to take up my offer, otherwise get out of here and do not return.",
-   "dst": "考える時間をやろう。受けるなら私の箱から取るといい。さもなくば出て行け、二度と戻るな。",
+   "dst": "{c:#FFFFFF}考える時間をやろう。{c2}受けるなら私の箱から取るといい。さもなくば出て行け{c:#FFFFFF}、二度と戻るな。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "An Iron Heart Part II",
@@ -715,6 +715,36 @@
    "stage": "",
    "speaker": "Detective Hart",
    "source": "captured.json"
+  },
+  "An Iron Heart Part II#071": {
+   "src": "You should confront Urelix before looking through his things.",
+   "dst": "{c2}Urelix {c1}の持ち物を調べる前に、彼と{c2}対峙{c1}すべきだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "An Iron Heart Part II#072": {
+   "src": "Innovation is the key to great wealth. I'm no criminal, just an innovator.",
+   "dst": "革新こそ莫大な富への鍵だ。私は犯罪者ではない、ただの革新者だよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "",
+   "speaker": "Dr. Urelix",
+   "source": "captured"
+  },
+  "An Iron Heart Part II#073": {
+   "src": "The chest is empty, you've taken the bribe.",
+   "dst": "{c1}賄賂を受け取ったから、箱は空だ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "An Iron Heart Part II",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

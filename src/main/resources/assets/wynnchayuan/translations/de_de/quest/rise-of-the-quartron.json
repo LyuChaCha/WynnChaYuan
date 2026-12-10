@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Rise of the Quartron",
-  "count": 118,
-  "translated": 118,
+  "count": 147,
+  "translated": 147,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。",
   "review": {
    "translator": "claude",
@@ -147,7 +147,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Nasea",
    "source": "captured"
   },
   "Rise of the Quartron#014": {
@@ -187,7 +187,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#018": {
@@ -197,7 +197,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#019": {
@@ -207,7 +207,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#020": {
@@ -217,7 +217,7 @@
    "kind": "dialogue",
    "quest": "Rise of the Quartron",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guard",
    "source": "captured"
   },
   "Rise of the Quartron#021": {
@@ -421,6 +421,16 @@
    "source": "captured"
   },
   "Rise of the Quartron#041": {
+   "src": "Talk to Nasea in the {p} at [-{~}, {~}, -{~}]",
+   "dst": "Sprich mit Nasea in {p} bei [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#042": {
    "src": "Talk to Nasea in the {p}.",
    "dst": "Sprich mit Nasea in {p}.",
    "role": "desc",
@@ -430,7 +440,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#042": {
+  "Rise of the Quartron#043": {
    "src": "Shipment {~}A and {~}B, fully accounted for... shipments {~}C and {~}A...missing {~} of quartz content?!",
    "dst": "Lieferung {~}A und {~}B, vollständig... Lieferungen {~}C und {~}A... es fehlen {~} an Quarz?!",
    "role": "desc",
@@ -440,7 +450,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#043": {
+  "Rise of the Quartron#044": {
    "src": "Ugh, go AWAY! Quit hovering over my shoulder like that- wait, a Human? Since when did you get here?",
    "dst": "Ugh, VERSCHWINDE! Hör auf, mir so über die Schulter zu glotzen- Moment, ein Mensch? Seit wann bist du hier?",
    "role": "desc",
@@ -450,7 +460,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#044": {
+  "Rise of the Quartron#045": {
    "src": "What, you like listening to the melodious sound of my voice or something? Or do you intend to help out?",
    "dst": "Was, hörst du gern den melodischen Klang meiner Stimme oder so? Oder willst du helfen?",
    "role": "desc",
@@ -460,7 +470,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#045": {
+  "Rise of the Quartron#046": {
    "src": "Well, I'm flattered either way, and I could certainly use the help. Quartz is going missing from my shipments.",
    "dst": "Na, so oder so fühle ich mich geschmeichelt, und Hilfe kann ich gut gebrauchen. Aus meinen Lieferungen verschwindet Quarz.",
    "role": "desc",
@@ -470,7 +480,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#046": {
+  "Rise of the Quartron#047": {
    "src": "Obviously one of the laborers is siphoning it to someplace, and I can't have that happening. So, be a private eye, humie.",
    "dst": "Offensichtlich zweigt einer der Arbeiter ihn irgendwohin ab, und das kann ich nicht zulassen. Also spiel den Privatdetektiv, Menschlein.",
    "role": "desc",
@@ -480,7 +490,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#047": {
+  "Rise of the Quartron#048": {
    "src": "This is actually pretty dire- quartz has some magicality to it, see. It likes to soak up magic power, which means it can be weaponized.",
    "dst": "Das ist echt ernst- Quarz hat etwas Magisches an sich, weißt du. Er saugt gern magische Kraft auf, also kann man ihn als Waffe nutzen.",
    "role": "desc",
@@ -490,7 +500,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#048": {
+  "Rise of the Quartron#049": {
    "src": "We tend not to use it for weapons since it can overcharge, but that's neither here nor there, is it?",
    "dst": "Wir nehmen ihn meist nicht für Waffen, weil er sich überladen kann, aber das tut hier nichts zur Sache, oder?",
    "role": "desc",
@@ -500,7 +510,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#049": {
+  "Rise of the Quartron#050": {
    "src": "Every siphoned shipment has gone through Dado. Interrogate him! He hangs out past the big red tent, near the house with red flags.",
    "dst": "Jede abgezweigte Lieferung ging durch Dados Hände. Verhör ihn! Er treibt sich hinter dem großen roten Zelt rum, beim Haus mit den roten Flaggen.",
    "role": "desc",
@@ -510,7 +520,17 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#050": {
+  "Rise of the Quartron#051": {
+   "src": "Talk to Dado at [-{~}, {~}, -{~}] and see if he is the culprit",
+   "dst": "Sprich mit Dado bei [-{~}, {~}, -{~}] und finde heraus, ob er der Schuldige ist",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#052": {
    "src": "Talk to Dado and see if he is the culprit.",
    "dst": "Sprich mit Dado und finde heraus, ob er der Schuldige ist.",
    "role": "desc",
@@ -520,7 +540,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#051": {
+  "Rise of the Quartron#053": {
    "src": "Okay, these go to division P, and...look, I'm busy allocating these deliveries to {p}. Go pester someone else, okay?",
    "dst": "Okay, die gehen an Abteilung P, und... hör mal, ich verteile gerade diese Lieferungen nach {p}. Nerv wen anders, okay?",
    "role": "desc",
@@ -530,7 +550,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#052": {
+  "Rise of the Quartron#054": {
    "src": "...what. You...think I... Pfff... Pffhahaaaah! Ohhh, that's RICH coming from a human of all things!",
    "dst": "...was. Du... denkst, ich... Pfff... Pffhahaaaah! Ohhh, das ist ja KÖSTLICH, ausgerechnet von einem Menschen!",
    "role": "desc",
@@ -540,7 +560,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#053": {
+  "Rise of the Quartron#055": {
    "src": "\"Oh, me, the hired gun species that kills for money, will accuse you, a storied worker of seven years, of illegal activity!\" Wow, you HYPOCRITE!",
    "dst": "\"Oh, ich, von der Söldnerspezies, die für Geld tötet, beschuldige dich, einen verdienten Arbeiter mit sieben Dienstjahren, illegaler Machenschaften!\" Wow, du HEUCHLER!",
    "role": "desc",
@@ -550,7 +570,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#054": {
+  "Rise of the Quartron#056": {
    "src": "I'm hardly even angry about this! But, yeah, you freak. You got the wrong guy, surprise! Your brain workin' right in there?",
    "dst": "Ich bin nicht mal sauer deswegen! Aber, ja, du Spinner. Du hast den Falschen, Überraschung! Funktioniert dein Hirn da drin noch richtig?",
    "role": "desc",
@@ -560,7 +580,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#055": {
+  "Rise of the Quartron#057": {
    "src": "I bet you got some wires crossed in there, huh? Go scuttle on back to town and kill someone's Wybel for pocket change or something.",
    "dst": "Wette, da drin sind ein paar Drähte vertauscht, was? Kriech zurück in die Stadt und erleg für Kleingeld jemandes Wybel oder so.",
    "role": "desc",
@@ -570,7 +590,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#056": {
+  "Rise of the Quartron#058": {
    "src": "Go back to Nasea and tell her about Dado’s response.",
    "dst": "Geh zurück zu Nasea und erzähl ihr von Dados Reaktion.",
    "role": "desc",
@@ -580,7 +600,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#057": {
+  "Rise of the Quartron#059": {
    "src": "I'm just going to take a wild guess and say that asking him nicely whether he committed theft didn't bring up any answers.",
    "dst": "Ich rate einfach mal ins Blaue: Ihn nett zu fragen, ob er gestohlen hat, hat keine Antworten gebracht.",
    "role": "desc",
@@ -590,7 +610,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#058": {
+  "Rise of the Quartron#060": {
    "src": "What, he brushed you off like THAT? Jeez, I knew he was a jerk, but really? That's just uncalled for.",
    "dst": "Was, er hat dich SO abgewimmelt? Mensch, ich wusste, dass er ein Idiot ist, aber echt jetzt? Das geht zu weit.",
    "role": "desc",
@@ -600,7 +620,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#059": {
+  "Rise of the Quartron#061": {
    "src": "We have to make him talk...if shipments keep going missing, my contractors are going to look elsewhere!",
    "dst": "Wir müssen ihn zum Reden bringen... wenn weiter Lieferungen verschwinden, suchen sich meine Auftraggeber jemand anderen!",
    "role": "desc",
@@ -610,7 +630,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#060": {
+  "Rise of the Quartron#062": {
    "src": "We need to prove that he's guilty...wait, you came to ME for ideas? This is why I asked you for help! Am I really back to square one?",
    "dst": "Wir müssen beweisen, dass er schuldig ist... Moment, du kommst zu MIR für Ideen? Dafür habe ich dich doch um Hilfe gebeten! Bin ich echt wieder bei null?",
    "role": "desc",
@@ -620,7 +640,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#061": {
+  "Rise of the Quartron#063": {
    "src": "Aah, Nasea!",
    "dst": "Aah, Nasea!",
    "role": "desc",
@@ -630,7 +650,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "Rise of the Quartron#062": {
+  "Rise of the Quartron#064": {
    "src": "I...what are you doing here, uh...Larry? Were you missing quartz too??",
    "dst": "Ich... was machst du hier, äh... Larry? Fehlt dir auch Quarz??",
    "role": "desc",
@@ -640,7 +660,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#063": {
+  "Rise of the Quartron#065": {
    "src": "Ah, it's...Lari. No, the quartz shipment found its way fine...",
    "dst": "Ah, ich heiße... Lari. Nein, die Quarzlieferung kam gut an...",
    "role": "desc",
@@ -650,7 +670,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#064": {
+  "Rise of the Quartron#066": {
    "src": "But, there was hardly an effect. Your idea was, unfortunately, a dead end.",
    "dst": "Aber es zeigte kaum Wirkung. Eure Idee war leider eine Sackgasse.",
    "role": "desc",
@@ -660,7 +680,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#065": {
+  "Rise of the Quartron#067": {
    "src": "Well, I did warn you that it was only an idea. I manage the mine, I don't practice purification magic. Don't pin anything on me for that.",
    "dst": "Na, ich hab dich ja gewarnt, dass es nur eine Idee war. Ich leite die Mine, ich praktiziere keine Reinigungsmagie. Häng mir das nicht an.",
    "role": "desc",
@@ -670,7 +690,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#066": {
+  "Rise of the Quartron#068": {
    "src": "I did not intend to imply that. Your help was appreciated, fate simply had opposing plans...",
    "dst": "Das wollte ich damit nicht andeuten. Eure Hilfe wurde geschätzt, das Schicksal hatte schlicht andere Pläne...",
    "role": "desc",
@@ -680,7 +700,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#067": {
+  "Rise of the Quartron#069": {
    "src": "...is this human a part of your operations, miss?",
    "dst": "...gehört dieser Mensch zu Eurem Betrieb, werte Dame?",
    "role": "desc",
@@ -690,7 +710,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#068": {
+  "Rise of the Quartron#070": {
    "src": "Well, in a sense. Someone's siphoning quartz, but our suspect wasn't intimidated by the ten tons of armor, so we're at a loss. Any ideas?",
    "dst": "Na ja, gewissermaßen. Jemand zweigt Quarz ab, aber unseren Verdächtigen haben zehn Tonnen Rüstung nicht beeindruckt, also sind wir ratlos. Ideen?",
    "role": "desc",
@@ -700,7 +720,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#069": {
+  "Rise of the Quartron#071": {
    "src": "...as a matter of fact, I do have a solution. Elven botany describes a flower that grows decently close by, the \"Tattytale\" flower.",
    "dst": "...tatsächlich habe ich eine Lösung. Die elfische Botanik beschreibt eine Blume, die recht nah von hier wächst, die \"Tattytale\"-Blume.",
    "role": "desc",
@@ -710,7 +730,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#070": {
+  "Rise of the Quartron#072": {
    "src": "It weakens the will of those who catch a whiff of its petals, making them pliable to questions. It's...unpleasant, but if it is needed, I suppose.",
    "dst": "Sie schwächt den Willen aller, die den Duft ihrer Blüten riechen, und macht sie für Fragen gefügig. Es ist... unschön, aber wenn es sein muss.",
    "role": "desc",
@@ -720,7 +740,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#071": {
+  "Rise of the Quartron#073": {
    "src": "There is a cave infested with spiders, and covered with webs in the western mountain. It is the only place it grows outside of {p}, unfortunately.",
    "dst": "In den westlichen Bergen gibt es eine von Spinnen befallene, mit Netzen überzogene Höhle. Leider ist das der einzige Ort außerhalb von {p}, an dem sie wächst.",
    "role": "desc",
@@ -730,7 +750,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#072": {
+  "Rise of the Quartron#074": {
    "src": "Nasea, since it didn't help, I've returned the quartz. I thank you for your help...and I shall bid you both adieu.",
    "dst": "Nasea, da es nicht geholfen hat, habe ich den Quarz zurückgebracht. Ich danke Euch für Eure Hilfe... und empfehle mich Euch beiden.",
    "role": "desc",
@@ -740,7 +760,17 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Rise of the Quartron#073": {
+  "Rise of the Quartron#075": {
+   "src": "Find the Tattytale flower at [-{~}, {~}, -{~}]",
+   "dst": "Finde die Tattytale-Blume bei [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#076": {
    "src": "Find the Tattytale Flower.",
    "dst": "Finde die Tattytale-Blume.",
    "role": "desc",
@@ -750,17 +780,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#074": {
-   "src": "Make Dado confess by using the Tattytale Flower.",
+  "Rise of the Quartron#077": {
+   "src": "Make Dado confess by using the [Tattytale Flower]",
    "dst": "Bring Dado mit der Tattytale-Blume zum Geständnis.",
    "role": "desc",
    "kind": "objective",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Rise of the Quartron#075": {
+  "Rise of the Quartron#078": {
    "src": "Hey, everyone's least-favorite attack dog! Here boy! You want the emerald? Go kill all the flies in my house! Come on boy!",
    "dst": "Hey, jedermanns unbeliebtester Kampfhund! Hierher, Junge! Willst du den Smaragd? Geh und töte alle Fliegen in meinem Haus! Na komm, Junge!",
    "role": "desc",
@@ -770,7 +800,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#076": {
+  "Rise of the Quartron#079": {
    "src": "Aw, flowers. How sweet of you! Sorry, but I don't cave to psychopaths or flattery, hehehee!",
    "dst": "Ach, Blumen. Wie süß von dir! Sorry, aber vor Psychopathen und Schmeicheleien knicke ich nicht ein, hehehee!",
    "role": "desc",
@@ -780,7 +810,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#077": {
+  "Rise of the Quartron#080": {
    "src": "I...huff... What was THAT for?! Are you offended that I don't like your flo- What? What am I doing with the quartz?",
    "dst": "Ich... keuch... Was sollte DAS denn?! Bist du beleidigt, weil ich deine Blu- Was? Was ich mit dem Quarz mache?",
    "role": "desc",
@@ -790,7 +820,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#078": {
+  "Rise of the Quartron#081": {
    "src": "Uh, isn't it obvious? I'm working overtime and sending it up to Popo, duh. Where else would I be sending it?",
    "dst": "Äh, ist doch klar? Ich mache Überstunden und schicke ihn hoch zu Popo, logisch. Wohin sonst?",
    "role": "desc",
@@ -800,7 +830,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#079": {
+  "Rise of the Quartron#082": {
    "src": "What- Where's Popo sending it? Um...no clue. Whoever it is, they're super rich though. They pay me more than my house is worth every shipment!",
    "dst": "Was- Wohin Popo ihn schickt? Ähm... keine Ahnung. Wer auch immer es ist, der ist stinkreich. Pro Lieferung zahlt er mir mehr, als mein Haus wert ist!",
    "role": "desc",
@@ -810,7 +840,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#080": {
+  "Rise of the Quartron#083": {
    "src": "Not sure why you need to- What? Where's Popo? Uh, he said he'd meet me at the cart track overpass, near the teal flags.",
    "dst": "Keine Ahnung, wozu du- Was? Wo Popo ist? Äh, er wollte mich an der Überführung der Lorenbahn treffen, bei den türkisen Flaggen.",
    "role": "desc",
@@ -820,7 +850,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#081": {
+  "Rise of the Quartron#084": {
    "src": "This was going to be our first meeting, so I don't know what he looks like, and likewise he's never seen me.",
    "dst": "Das wäre unser erstes Treffen gewesen, also weiß ich nicht, wie er aussieht, und er hat mich auch nie gesehen.",
    "role": "desc",
@@ -830,7 +860,17 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#082": {
+  "Rise of the Quartron#085": {
+   "src": "Go up the minecart hill at [-{~}, {~}, -{~}] and find Popo.",
+   "dst": "Geh den Lorenhügel bei [-{~}, {~}, -{~}] hinauf und finde Popo.",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#086": {
    "src": "Go up the minecart hill and find Popo.",
    "dst": "Geh den Lorenhügel hinauf und finde Popo.",
    "role": "desc",
@@ -840,7 +880,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#083": {
+  "Rise of the Quartron#087": {
    "src": "Ah, you must- Wait, never mind. I was expecting a visit from someone else.",
    "dst": "Ah, du musst- Moment, vergiss es. Ich habe jemand anderen erwartet.",
    "role": "desc",
@@ -850,7 +890,7 @@
    "speaker": "Popo",
    "source": "wiki"
   },
-  "Rise of the Quartron#084": {
+  "Rise of the Quartron#088": {
    "src": "Wait, you're Dado? I guess humans have more brain capacity than orcs after all, hehah!",
    "dst": "Moment, du bist Dado? Menschen haben wohl doch mehr Hirn als Orks, hehah!",
    "role": "desc",
@@ -860,7 +900,7 @@
    "speaker": "Popo",
    "source": "wiki"
   },
-  "Rise of the Quartron#085": {
+  "Rise of the Quartron#089": {
    "src": "Okay, down to business. I'm gonna look busy to cover for you while you get to the base for briefing. You'll get the details there.",
    "dst": "Okay, zur Sache. Ich tu beschäftigt, um dich zu decken, während du zur Einweisung zur Basis gehst. Dort erfährst du die Details.",
    "role": "desc",
@@ -870,7 +910,7 @@
    "speaker": "Popo",
    "source": "wiki"
   },
-  "Rise of the Quartron#086": {
+  "Rise of the Quartron#090": {
    "src": "You stick out like a sore thumb, but thankfully humans like to get into lots of weird spots, so it won't look too out of place.",
    "dst": "Du fällst auf wie ein bunter Hund, aber zum Glück treiben sich Menschen gern an seltsamen Orten rum, also wirkt es nicht allzu fehl am Platz.",
    "role": "desc",
@@ -880,7 +920,17 @@
    "speaker": "Popo",
    "source": "wiki"
   },
-  "Rise of the Quartron#087": {
+  "Rise of the Quartron#091": {
+   "src": "Ride the minecart to the bandit mansion at [-{~}, {~}, -{~}]",
+   "dst": "Fahr mit der Lore zur Banditenvilla bei [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#092": {
    "src": "Ride the minecart to the bandit mansion.",
    "dst": "Fahr mit der Lore zur Banditenvilla.",
    "role": "desc",
@@ -890,7 +940,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#088": {
+  "Rise of the Quartron#093": {
    "src": "Hop on the minecart, it's leaving! But act natural!",
    "dst": "Spring in die Lore, sie fährt los! Aber benimm dich unauffällig!",
    "role": "desc",
@@ -900,7 +950,7 @@
    "speaker": "Popo",
    "source": "wiki"
   },
-  "Rise of the Quartron#089": {
+  "Rise of the Quartron#094": {
    "src": "Interesting, a human's been swept up in our plans. Hadn't expected the work force to diversify so fast.",
    "dst": "Interessant, ein Mensch ist in unsere Pläne geraten. Hätte nicht gedacht, dass die Belegschaft so schnell vielfältiger wird.",
    "role": "desc",
@@ -910,7 +960,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#090": {
+  "Rise of the Quartron#095": {
    "src": "Time for the rundown, oh I love explaining this! I think you'll find what I have to say quite interesting, yes yes!",
    "dst": "Zeit für die Übersicht, oh, wie ich es liebe, das zu erklären! Du wirst das, was ich zu sagen habe, sicher interessant finden, ja, ja!",
    "role": "desc",
@@ -920,7 +970,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#091": {
+  "Rise of the Quartron#096": {
    "src": "You see, quartz is a powerful magical material- moreso than many know! It can absorb and harness magical energy, but what more? I had to find out!",
    "dst": "Weißt du, Quarz ist ein mächtiges magisches Material- mehr, als viele ahnen! Er kann magische Energie aufnehmen und nutzen, aber was noch? Ich musste es herausfinden!",
    "role": "desc",
@@ -930,7 +980,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#092": {
+  "Rise of the Quartron#097": {
    "src": "The rubes in my research department got me kicked out for suggesting we further our research. What kind of scientist is scared to make advancements?!",
    "dst": "Die Tölpel in meiner Forschungsabteilung ließen mich rauswerfen, weil ich vorschlug, weiterzuforschen. Was für ein Wissenschaftler hat Angst vor Fortschritt?!",
    "role": "desc",
@@ -940,7 +990,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#093": {
+  "Rise of the Quartron#098": {
    "src": "But without a board of directors breathing down my neck, my research has led me exactly where I'd hoped, and even more, yes yes!",
    "dst": "Aber ohne einen Vorstand, der mir im Nacken sitzt, hat mich meine Forschung genau dahin geführt, wo ich hinwollte, und noch weiter, ja, ja!",
    "role": "desc",
@@ -950,7 +1000,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#094": {
+  "Rise of the Quartron#099": {
    "src": "Oi. Got a guest taking the secret passage.",
    "dst": "Oi. Da nimmt ein Gast den Geheimgang.",
    "role": "desc",
@@ -960,7 +1010,7 @@
    "speaker": "Guard",
    "source": "wiki"
   },
-  "Rise of the Quartron#095": {
+  "Rise of the Quartron#100": {
    "src": "...",
    "dst": "...",
    "role": "desc",
@@ -970,7 +1020,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#096": {
+  "Rise of the Quartron#101": {
    "src": "Harnort! I'M Dado! This sicko mugged me for info! They're gonna ruin us both!",
    "dst": "Harnort! ICH bin Dado! Der Irre hat mich für Infos ausgequetscht! Der ruiniert uns beide!",
    "role": "desc",
@@ -980,7 +1030,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#097": {
+  "Rise of the Quartron#102": {
    "src": "Guards!! GUARDS!! Capture them! Stop them! Tie them up, do something!! Our research can't go to waste, not at this vital point!!",
    "dst": "Wachen!! WACHEN!! Fangt sie! Haltet sie auf! Fesselt sie, tut etwas!! Unsere Forschung darf nicht umsonst sein, nicht an diesem entscheidenden Punkt!!",
    "role": "desc",
@@ -990,7 +1040,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#098": {
+  "Rise of the Quartron#103": {
    "src": "HA! That's what you get for showing me that amazi- HORRIBLE flower! Outta here!",
    "dst": "HA! Das hast du davon, dass du mir diese tolle- SCHRECKLICHE Blume gezeigt hast! Ich bin weg!",
    "role": "desc",
@@ -1000,7 +1050,7 @@
    "speaker": "Dado",
    "source": "wiki"
   },
-  "Rise of the Quartron#099": {
+  "Rise of the Quartron#104": {
    "src": "Break into the laboratory and stop Harnort.",
    "dst": "Brich ins Labor ein und halte Harnort auf.",
    "role": "desc",
@@ -1010,7 +1060,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#100": {
+  "Rise of the Quartron#105": {
    "src": "You...I won't let their sacrifices be in vain! {p} needs to see what quartz is truly capable of! I MUST show them.",
    "dst": "Du... Ich lasse ihre Opfer nicht umsonst gewesen sein! {p} muss sehen, wozu Quarz wirklich fähig ist! Ich MUSS es ihnen zeigen.",
    "role": "desc",
@@ -1020,7 +1070,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#101": {
+  "Rise of the Quartron#106": {
    "src": "My Quartrons are the future! They need to see it! It will have been worth the scheming, and the thieving, and the burnt bridges!",
    "dst": "Meine Quartrons sind die Zukunft! Sie müssen es sehen! Die Ränke, die Diebstähle und die abgebrochenen Brücken werden sich gelohnt haben!",
    "role": "desc",
@@ -1030,7 +1080,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#102": {
+  "Rise of the Quartron#107": {
    "src": "But you- you couldn't leave well enough alone. You stepped in, and callously threw away a hundred lives to stop the inevitable!",
    "dst": "Aber du- du konntest es nicht dabei belassen. Du hast dich eingemischt und kaltherzig hundert Leben weggeworfen, um das Unvermeidliche aufzuhalten!",
    "role": "desc",
@@ -1040,7 +1090,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#103": {
+  "Rise of the Quartron#108": {
    "src": "Take down the Quartron and return to nasea with the news.",
    "dst": "Zerstöre den Quartron und bring Nasea die Neuigkeit.",
    "role": "desc",
@@ -1050,7 +1100,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#104": {
+  "Rise of the Quartron#109": {
    "src": "The futures of a hundred men or more!! You humans deserve to burn in hell for your careless destruction!",
    "dst": "Die Zukunft von hundert Männern oder mehr!! Ihr Menschen verdient es, für eure rücksichtslose Zerstörung in der Hölle zu schmoren!",
    "role": "desc",
@@ -1060,7 +1110,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#105": {
+  "Rise of the Quartron#110": {
    "src": "The energy output by the detonations is overcharging the quartz in the walls... This entire lab is a deathtrap now! Do us all a favor- SIT STILL AND DIE ALREADY!!",
    "dst": "Die Energie der Detonationen überlädt den Quarz in den Wänden... Das ganze Labor ist jetzt eine Todesfalle! Tu uns allen einen Gefallen- HALT STILL UND STIRB ENDLICH!!",
    "role": "desc",
@@ -1070,7 +1120,7 @@
    "speaker": "Harnort",
    "source": "wiki"
   },
-  "Rise of the Quartron#106": {
+  "Rise of the Quartron#111": {
    "src": "Then, he came back, asking me if I'd found any more of those flowers, and while he was blabbering the ENTIRE MOUNTAIN SHOOK.",
    "dst": "Dann kam er zurück und fragte, ob ich noch mehr von diesen Blumen gefunden hätte, und während er faselte, BEBTE DER GANZE BERG.",
    "role": "desc",
@@ -1080,7 +1130,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#107": {
+  "Rise of the Quartron#112": {
    "src": "So, spill it. I wanted you to figure out where my quartz was going, and you made one of my workers an addict and caused a freaking landslide!!",
    "dst": "Also, raus damit. Du solltest herausfinden, wohin mein Quarz verschwindet, und du machst einen meiner Arbeiter süchtig und löst einen verdammten Erdrutsch aus!!",
    "role": "desc",
@@ -1090,7 +1140,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#108": {
+  "Rise of the Quartron#113": {
    "src": "A militarized quartz mech...yeesh. That guy sounds like a piece of work. Guess that wasn't really your fault after all.",
    "dst": "Ein militarisierter Quarz-Mech... meine Güte. Der Kerl ist ja ein echtes Früchtchen. Dann war es wohl doch nicht wirklich deine Schuld.",
    "role": "desc",
@@ -1100,7 +1150,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#109": {
+  "Rise of the Quartron#114": {
    "src": "I'll round up the police to get all those guards and them. ...what's with that look? Almost looks like you don't think anyone'll be there. Anyways...",
    "dst": "Ich trommle die Polizei zusammen, damit sie die Wachen und den Typen schnappt. ...was soll der Blick? Fast, als glaubst du, da wäre niemand mehr. Wie auch immer...",
    "role": "desc",
@@ -1110,7 +1160,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#110": {
+  "Rise of the Quartron#115": {
    "src": "Take the elevator past the yellow flags and go into the private site, you have my permission. I'll meet you up there.",
    "dst": "Nimm den Aufzug hinter den gelben Flaggen und geh in den Privatbereich, du hast meine Erlaubnis. Wir treffen uns oben.",
    "role": "desc",
@@ -1120,7 +1170,17 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#111": {
+  "Rise of the Quartron#116": {
+   "src": "Join Nasea at the end of the minecart track at [-{~}, {~}, -{~}] ",
+   "dst": "Triff Nasea am Ende der Lorenbahn bei [-{~}, {~}, -{~}] ",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#117": {
    "src": "Join Nasea at the end of the minecart track.",
    "dst": "Triff Nasea am Ende der Lorenbahn.",
    "role": "desc",
@@ -1130,7 +1190,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Rise of the Quartron#112": {
+  "Rise of the Quartron#118": {
    "src": "Coming up behind you.",
    "dst": "Ich komme hinter dir hoch.",
    "role": "desc",
@@ -1140,7 +1200,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#113": {
+  "Rise of the Quartron#119": {
    "src": "This is the newest mining annex, but we've hit a bit of a brick wall. Well...a gravel wall.",
    "dst": "Das ist der neueste Minenanbau, aber wir sind auf eine Wand gestoßen. Na ja... eine Kieswand.",
    "role": "desc",
@@ -1150,7 +1210,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#114": {
+  "Rise of the Quartron#120": {
    "src": "So, if you can open up this area, you'll get access to the mine and whatever you find in it.",
    "dst": "Wenn du diesen Bereich freilegen kannst, bekommst du Zugang zur Mine und allem, was du darin findest.",
    "role": "desc",
@@ -1160,7 +1220,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#115": {
+  "Rise of the Quartron#121": {
    "src": "I have to be off though, lots of work to get to. Hm. It looks like the core you showed me folded up into a ring. Really high-tech stuff, but I can't use it, so you can take it.",
    "dst": "Ich muss aber los, viel Arbeit. Hm. Der Kern, den du mir gezeigt hast, hat sich wohl zu einem Ring gefaltet. Echtes Hightech, aber ich kann's nicht gebrauchen, also nimm du ihn.",
    "role": "desc",
@@ -1170,7 +1230,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#116": {
+  "Rise of the Quartron#122": {
    "src": "Suppose that's all, then! Here's your payment. I'll see you around.",
    "dst": "Das war's dann wohl! Hier ist deine Bezahlung. Man sieht sich.",
    "role": "desc",
@@ -1180,7 +1240,7 @@
    "speaker": "Nasea",
    "source": "wiki"
   },
-  "Rise of the Quartron#117": {
+  "Rise of the Quartron#123": {
    "src": "Talk to Nasea in the Karoc Quarry at [-{~}, {~}, -{~}]",
    "dst": "Sprich mit Nasea im Karoc-Steinbruch bei [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -1188,6 +1248,236 @@
    "quest": "Rise of the Quartron",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#124": {
+   "src": "Okay humie, you can buzz off and do something else now, I've got, uh...business to attend to.",
+   "dst": "Okay, Menschlein, du kannst jetzt abschwirren und was anderes machen, ich hab, äh... Geschäfte zu erledigen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 3",
+   "speaker": "Dado",
+   "source": "captured"
+  },
+  "Rise of the Quartron#125": {
+   "src": "You should head back to Dado with the flower.",
+   "dst": "Du solltest mit der Blume zu Dado zurückgehen.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 5",
+   "speaker": "Dado",
+   "source": "captured"
+  },
+  "Rise of the Quartron#126": {
+   "src": "The bandits are defeated! The rest of them ran away...",
+   "dst": "Die Banditen sind besiegt! Der Rest ist geflohen...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 5",
+   "speaker": "Dado",
+   "source": "captured"
+  },
+  "Rise of the Quartron#127": {
+   "src": "N-no! NO! NO, NO! You idiot, you blundering HUMAN! A hundred lives lost in vain to your destructiveness!!",
+   "dst": "N-nein! NEIN! NEIN, NEIN! Du Idiot, du tollpatschiger MENSCH! Hundert Leben umsonst verloren durch deine Zerstörungswut!!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "captured"
+  },
+  "Rise of the Quartron#128": {
+   "src": "Why did they ever open the doors?! You all deserve to burn apart! You've ruined everything!!",
+   "dst": "Warum haben sie bloß die Türen geöffnet?! Ihr alle verdient es, zu verbrennen! Ihr habt alles ruiniert!!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "captured"
+  },
+  "Rise of the Quartron#129": {
+   "src": "The Quartron's energy spike is overloading the lab's quartz! This entire room is going to explode and kill everyone in it! ARE YOU PROUD?!",
+   "dst": "Die Energiespitze des Quartron überlastet den Quarz des Labors! Dieser ganze Raum wird explodieren und alle darin töten! BIST DU JETZT STOLZ?!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "Stage 9",
+   "speaker": "Harnort",
+   "source": "captured"
+  },
+  "Rise of the Quartron#130": {
+   "src": "This was Harnort's notebook. There seem to be a lot more entries than just the one describing the Quartron. You thumb through a few...",
+   "dst": "Das war Harnorts Notizbuch. Es scheint viel mehr Einträge zu enthalten als nur den über den Quartron. Du blätterst ein paar durch...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#131": {
+   "src": "I'm a laughing stock, it seems. I can't stand to even show my face around the city, lest I get crowed at and whispered over, no no.",
+   "dst": "Ich bin offenbar zum Gespött geworden. Ich ertrage es nicht einmal, mich in der Stadt blicken zu lassen, ohne ausgebuht und hinter meinem Rücken beflüstert zu werden, nein, nein.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#132": {
+   "src": "They'll know better soon enough. I don't even have the heart to strike back- the grand \"I told you so\" of my results will do that for me.",
+   "dst": "Sie werden es bald besser wissen. Ich habe nicht einmal das Herz, zurückzuschlagen- das große \"Ich hab's euch ja gesagt\" meiner Ergebnisse wird das für mich tun.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#133": {
+   "src": "The entry goes on about Harnort's plans to surgically strike the science commission's building. You turn to another entry...",
+   "dst": "Der Eintrag beschreibt weiter Harnorts Pläne für einen gezielten Schlag gegen das Gebäude der Wissenschaftskommission. Du blätterst zu einem anderen Eintrag...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#134": {
+   "src": "Wendell had to drop from the project. He swore to secrecy- I understand the decision, I do. Having a child is a big shift in one's life, yes yes?",
+   "dst": "Wendell musste aus dem Projekt aussteigen. Er hat Verschwiegenheit geschworen- ich verstehe die Entscheidung, wirklich. Ein Kind zu bekommen verändert das Leben gewaltig, ja, ja?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#135": {
+   "src": "I wouldn't dare hold it against him. In fact, it has galvanized me more- his daughter will get to see for herself the future of quartz advancement!",
+   "dst": "Ich würde es ihm nie übelnehmen. Im Gegenteil, es hat mich noch mehr angespornt- seine Tochter wird mit eigenen Augen die Zukunft des Quarzfortschritts sehen!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#136": {
+   "src": "There is a list of people who must have left the project, and reasons next to them. Raising a family, couldn't handle stealing, sickness... You turn to another entry.",
+   "dst": "Da ist eine Liste von Leuten, die das Projekt wohl verlassen haben, mit Gründen daneben. Familie gründen, konnte das Stehlen nicht ertragen, Krankheit... Du blätterst zu einem anderen Eintrag.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#137": {
+   "src": "They can't claim it will replace jobs- they require dedicated maintenance, and the Minemite systems are delicate. The jobs won't disappear- they'll shift.",
+   "dst": "Sie können nicht behaupten, dass es Arbeitsplätze ersetzt- die Maschinen brauchen eigene Wartung, und die Minemite-Systeme sind empfindlich. Die Arbeitsplätze verschwinden nicht- sie verlagern sich.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#138": {
+   "src": "But it will save a lot of back-breaking mining work, simplify transportation of materials with the broad containment hatches...and cup holders, too!",
+   "dst": "Aber es wird viel kräftezehrende Bergarbeit ersparen, den Materialtransport mit den breiten Ladeluken vereinfachen... und Becherhalter gibt's auch!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#139": {
+   "src": "The entry describes the various functions of the Quartron, including offensive capabilities designed to repel attacks from the orcs, trolls and goblins. You turn to another entry...",
+   "dst": "Der Eintrag beschreibt die verschiedenen Funktionen des Quartron, darunter Angriffsfähigkeiten, um Angriffe von Orks, Trollen und Goblins abzuwehren. Du blätterst zu einem anderen Eintrag...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#140": {
+   "src": "Zenam refuses to respond to my letters. Another person who rejects me over this... I hate No, I don't. I can't bring myself to even write it, no no.",
+   "dst": "Zenam antwortet nicht auf meine Briefe. Noch jemand, der mich deswegen zurückweist... Ich hasse- Nein, tue ich nicht. Ich bringe es nicht einmal über mich, es aufzuschreiben, nein, nein.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#141": {
+   "src": "I wonder how much longer it will take. The second prototype was a dud. How much longer will I need to hide? To steal and ruin others' work?",
+   "dst": "Ich frage mich, wie lange es noch dauert. Der zweite Prototyp war ein Reinfall. Wie lange muss ich mich noch verstecken? Die Arbeit anderer stehlen und ruinieren?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#142": {
+   "src": "The ends have to justify the means. They must. Otherwise it's all for nothing, and I'll have harmed so many good peoples' reputations.",
+   "dst": "Der Zweck muss die Mittel heiligen. Er muss. Sonst war alles umsonst, und ich habe den Ruf so vieler guter Leute beschädigt.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#143": {
+   "src": "Why is it they cheer for fancy new lamps and do-nothings, but fear true progress? I can't force them to listen, but so many bridges have been burnt for this.",
+   "dst": "Warum jubeln sie über schicke neue Lampen und Taugenichtse, fürchten aber echten Fortschritt? Ich kann sie nicht zum Zuhören zwingen, aber dafür habe ich so viele Brücken abgebrochen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#144": {
+   "src": "Things can never be the same after this. Will it be for the better, or for worse? I pray it is for the better...or else I have a lot of making up to do.",
+   "dst": "Danach wird nichts mehr so sein wie vorher. Wird es zum Besseren sein oder zum Schlechteren? Ich bete, dass es zum Besseren ist... sonst habe ich viel wiedergutzumachen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Rise of the Quartron#145": {
+   "src": "Come on humie, I know you found that flower!! I know you did! Have a heart, I need to try it again! Just once more, okay?! Please??",
+   "dst": "Komm schon, Menschlein, ich weiß, dass du die Blume gefunden hast!! Ich weiß es! Hab ein Herz, ich muss es nochmal probieren! Nur noch einmal, okay?! Bitte??",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "Dado",
+   "source": "captured"
+  },
+  "Rise of the Quartron#146": {
+   "src": "I wonder if that huge detonation is going to interfere with any more of our projects...it's annoying, but nothing for it.",
+   "dst": "Ich frage mich, ob diese riesige Detonation noch mehr unserer Projekte stört... nervig, aber nicht zu ändern.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Rise of the Quartron",
+   "stage": "",
+   "speaker": "Manager Nasea",
    "source": "captured"
   }
  }

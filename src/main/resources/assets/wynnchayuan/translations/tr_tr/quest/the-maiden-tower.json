@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "The Maiden Tower",
-  "count": 50,
-  "translated": 50,
+  "count": 52,
+  "translated": 52,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。",
   "review": {
    "translator": "claude",
@@ -17,7 +17,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Sherk",
    "source": "captured"
   },
   "The Maiden Tower#001": {
@@ -27,7 +27,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#002": {
@@ -37,7 +37,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#003": {
@@ -47,7 +47,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#004": {
@@ -57,7 +57,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#005": {
@@ -67,7 +67,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#006": {
@@ -77,7 +77,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "Diary",
+   "speaker": "",
    "source": "captured"
   },
   "The Maiden Tower#007": {
@@ -167,7 +167,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Sherk",
    "source": "captured"
   },
   "The Maiden Tower#016": {
@@ -187,7 +187,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maiden",
    "source": "captured"
   },
   "The Maiden Tower#018": {
@@ -207,7 +207,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Sherk",
    "source": "captured"
   },
   "The Maiden Tower#020": {
@@ -237,7 +237,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maiden",
    "source": "captured"
   },
   "The Maiden Tower#023": {
@@ -247,7 +247,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maiden",
    "source": "captured"
   },
   "The Maiden Tower#024": {
@@ -267,7 +267,7 @@
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maiden",
    "source": "captured"
   },
   "The Maiden Tower#026": {
@@ -281,14 +281,14 @@
    "source": "wiki"
   },
   "The Maiden Tower#027": {
-   "src": "Ah! What are you doing in my swamp?! Don't you know that Ogres live alone for a reason?",
+   "src": "Ah! What are you doing in my swamp?! Don't you know that ogres live alone for a reason?",
    "dst": "Ah! Benim bataklığımda ne işin var?! Ogrelerin boşuna yalnız yaşamadığını bilmiyor musun?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Maiden Tower",
    "stage": "Stage 1",
    "speaker": "Sherk",
-   "source": "wiki"
+   "source": "captured"
   },
   "The Maiden Tower#028": {
    "src": "Eh? You're from across the sea, a land called Win? You certainly don't look like a winner to me, ya small fry.",
@@ -451,14 +451,14 @@
    "source": "wiki"
   },
   "The Maiden Tower#044": {
-   "src": "Enter the tower and make Sherk confess his love to the maiden.",
+   "src": "Enter the tower and make Sherk confess his love for the maiden.",
    "dst": "Kuleye gir ve Sherk'in genç kıza aşkını itiraf etmesini sağla.",
    "role": "desc",
    "kind": "objective",
    "quest": "The Maiden Tower",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "The Maiden Tower#045": {
    "src": "Not exactly, milady! I'm the one seeking your affections- Coming up the ladder. I know I may not be a fairytale husband, but-",
@@ -509,6 +509,26 @@
    "stage": "Stage 4",
    "speaker": "Sherk",
    "source": "wiki"
+  },
+  "The Maiden Tower#050": {
+   "src": "The urn should be at the end of the crypt...",
+   "dst": "Vazo, yeraltı mezarlığının sonunda olmalı...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "The Maiden Tower",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Maiden Tower#051": {
+   "src": "Retrieve the urn and return to the tower at [-{~}, {~}, -{~}]",
+   "dst": "Vazoyu al ve kuleye dön: [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Maiden Tower",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }
