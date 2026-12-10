@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Beneath the Depths",
-  "count": 44,
-  "translated": 44,
+  "count": 48,
+  "translated": 48,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
+   "speaker": "Javier",
    "source": "captured"
   },
   "Beneath the Depths#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
+   "speaker": "Dalben",
    "source": "captured"
   },
   "Beneath the Depths#003": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "",
-   "speaker": "",
+   "speaker": "Javier",
    "source": "captured"
   },
   "Beneath the Depths#005": {
@@ -197,14 +197,14 @@
    "source": "wiki"
   },
   "Beneath the Depths#019": {
-   "src": "Hrmm, well, garr, blast it all",
+   "src": "Hrmm, well, garr, blast it all!",
    "dst": "흐음, 이런, 크으, 젠장",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Beneath the Depths",
    "stage": "Stage 2",
    "speaker": "Javier",
-   "source": "wiki"
+   "source": "captured"
   },
   "Beneath the Depths#020": {
    "src": "I canne read me own darn map, lad! What'dya do with it? Scratch off the ink with yer pennies?",
@@ -445,6 +445,46 @@
    "stage": "Stage 6",
    "speaker": "Javier",
    "source": "wiki"
+  },
+  "Beneath the Depths#044": {
+   "src": "Garh, lad! Where's my treasure, eh? Have you talked to that old Dalben yet?",
+   "dst": "에잇, 젊은이! 내 보물은 어디 있나, 응? 그 늙은 Dalben이랑은 얘기해 봤어?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 1",
+   "speaker": "Javier",
+   "source": "captured"
+  },
+  "Beneath the Depths#045": {
+   "src": "You go on as you can hear laughter spreading through the walls...",
+   "dst": "벽 너머로 웃음소리가 번져 오는 것을 들으며 계속 나아간다...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Beneath the Depths#046": {
+   "src": "You decide to enter the cave after all..",
+   "dst": "결국 동굴에 들어가기로 한다...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Beneath the Depths#047": {
+   "src": "After exiting the city, you find yourself washed ashore...",
+   "dst": "도시를 빠져나오자, 어느새 해변으로 떠밀려 와 있다...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Beneath the Depths",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Corrupted Betrayal",
-  "count": 72,
-  "translated": 72,
+  "count": 84,
+  "translated": 84,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lanu",
    "source": "captured"
   },
   "Corrupted Betrayal#001": {
@@ -297,14 +297,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#029": {
-   "src": "Near a corrupted bridge, a ruin past its prime..",
+   "src": "Near a corrupted bridge, a ruin past its prime...",
    "dst": "腐敗大橋旁，破敗遺跡邊……",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 1",
    "speaker": "Lanu",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#030": {
    "src": "Lives a cursed sheep, with the color of lime...",
@@ -437,14 +437,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#043": {
-   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there.",
+   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there at",
    "dst": "前往 [-{~}, {~}, -{~}] Slykaar 的住所，調查那裡隱藏著什麼。",
    "role": "desc",
    "kind": "objective",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#044": {
    "src": "By order of the city of {p}, I am here to keep other citizens from entering this house.",
@@ -567,14 +567,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#056": {
-   "src": "You all strive to be that hero of heroes, “Bob”, but here's the truth. He's lost. You're lost.",
+   "src": "You all strive to be that hero of heroes, \"Bob\", but here's the truth. He's lost. You're lost.",
    "dst": "你們所有人都渴望成為那個「英雄中的英雄」——Bob。但讓我告訴你真相吧。他迷失了。你也一樣。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 5",
    "speaker": "Slykaar",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#057": {
    "src": "No one in the Wynn province is willing to make the sacrifices I am to gain power.",
@@ -725,6 +725,126 @@
    "stage": "Stage 6",
    "speaker": "Lanu",
    "source": "wiki"
+  },
+  "Corrupted Betrayal#072": {
+   "src": "Experiment Notes: Project \"Slingra\"",
+   "dst": "實驗筆記: 「Slingra」計畫",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#073": {
+   "src": "Entry {~}: Began collecting jungle animals of all types. Placed them in cages to ensure they won't escape. Will begin extracting DNA soon.",
+   "dst": "記錄 {~}: 開始收集各種叢林動物，關進籠子以防逃脫。很快就會開始萃取 DNA。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#074": {
+   "src": "Entry {~}: All animal DNA has been extracted. Starting mutation of DNA; will collect results when finished.",
+   "dst": "記錄 {~}: 所有動物的 DNA 都已萃取完畢。開始進行 DNA 突變；完成後再收集結果。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#075": {
+   "src": "Entry {~}: All animal DNA failed to mutate. Turned into a slimy mass upon completion of mutation process. Will continue testing to get better results.",
+   "dst": "記錄 {~}: 所有動物的 DNA 都突變失敗。突變過程結束後變成了一團黏糊糊的東西。會繼續試驗以求更好的結果。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#076": {
+   "src": "Entry {~}: Still not getting substantial results. I have found however that the undead produce slime masses closer to a successful mutation.",
+   "dst": "記錄 {~}: 仍然沒有實質成果。不過我發現，不死生物產生的黏液團更接近成功的突變。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#077": {
+   "src": "Entry {~}: Had the first successful mutation today. Achieved by combining two undead animals together. Very powerful; could be a good candidate for a soldier.",
+   "dst": "記錄 {~}: 今天第一次突變成功。方法是把兩隻不死動物結合在一起。非常強大；可能是當士兵的好人選。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#078": {
+   "src": "Entry {~}: I have discovered something darker. Stronger. If I can harness this power, I can be come the GOD of this world.",
+   "dst": "記錄 {~}: 我發現了某種更黑暗、更強大的東西。只要能駕馭這股力量，我就能成為這個世界的「神」。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#079": {
+   "src": "You find a chest filled with dusty vials of...something. You begin to read the labels...",
+   "dst": "你找到一個箱子，裡頭塞滿了積灰的小瓶，裝著……某種東西。你開始讀上面的標籤……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#080": {
+   "src": "Jungle Ocelot DNA. Dire Wolf DNA. Even Jungle Fetish DNA? You begin to feel uncomfortable, but you keep looking.",
+   "dst": "叢林豹貓 DNA。恐狼 DNA。連叢林物神 DNA 都有？你開始覺得不太舒服，但還是繼續看下去。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#081": {
+   "src": "You find a vial at the very bottom. It seems to have burned a hole of darkness right through the bottom of the chest...",
+   "dst": "你在最底下找到一個小瓶。它似乎在箱底燒穿了一個漆黑的洞……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#082": {
+   "src": "You try to read the label, but it strains your eyes just looking at it. All you can make out is \"Vial of Dernic Essence\"...",
+   "dst": "你試著讀那張標籤，光是看著就讓眼睛發酸。你唯一辨認得出來的只有「Vial of Dernic Essence」……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#083": {
+   "src": "...it's probably best to stop looking now.",
+   "dst": "……現在最好別再看下去了。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }
