@@ -13,18 +13,19 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#001": {
    "src": "Remember, it is imperative you find the {~} digit code to the basement.",
-   "dst": "いいですか、地下室の {~} 桁の暗号を必ず見つけてください。",
+   "dst": "いいですか、{c2}地下室の {~} 桁の暗号{/}を必ず見つけてください。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Ferndor",
+   "source": "captured",
+   "note":"{c2}the {~} digit code to the basement.{/}"
   },
   "Lost Soles#002": {
    "src": "They hid the boots in the mansion, along with the case. The writer of this diary wrote down some hints as to how to get to them, maybe you can find out what they mean. Here, try this one:",
@@ -58,13 +59,14 @@
   },
   "Lost Soles#005": {
    "src": "Plus, I lost my notebook, so I can't even write down my notes. I just put it on the pillow in the master bedroom for two seconds, and then it disappeared!",
-   "dst": "しかもノートをなくしちゃって、メモも取れないの。枕の上に二秒置いただけなのに、消えちゃったんだよ！",
+   "dst": "しかもノートをなくしちゃって、メモも取れないの。{c2}主寝室の枕の上に二秒置いた{/}だけなのに、消えちゃったんだよ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 10",
    "speaker": "Leacen",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}put it on the pillow in the master bedroom{/}"
   },
   "Lost Soles#006": {
    "src": "So you have the container and the boots! I wish I would have gone with you...",
@@ -73,7 +75,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#007": {
@@ -83,7 +85,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#008": {
@@ -207,7 +209,7 @@
    "source": "wiki"
   },
   "Lost Soles#020": {
-   "src": "Ferndor sent you here, correct? That must mean you’re here to help find the hidden {~} digit code in the manor.",
+   "src": "Ferndor sent you here, correct? That must mean you're here to help find the hidden {~} digit code in the manor.",
    "dst": "Ferndor に言われて来たんですよね？ということは、屋敷に隠された {~} 桁の暗号探しを手伝いに来てくれたんですね。",
    "role": "desc",
    "kind": "dialogue",
@@ -238,13 +240,14 @@
   },
   "Lost Soles#023": {
    "src": "Here...our family bought them from \"a dark and mysterious humanoid creature\" a long time ago.",
-   "dst": "ここです… 私たちの家は大昔、「暗く謎めいた人型の生き物」からそれを買ったと。",
+   "dst": "ここです… 私たちの家は大昔、{c2}「暗く謎めいた人型の生き物」{/}からそれを買ったと。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 3",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}\"a dark and mysterious humanoid creature\"{/}"
   },
   "Lost Soles#024": {
    "src": "The boots were apparently so valuable that the creature as part of the deal, said they put some kind of spell on them, but that was a lie.",
@@ -278,13 +281,14 @@
   },
   "Lost Soles#027": {
    "src": "\"The face above the hall owns the nose that needs to be heavier to open the way\".",
-   "dst": "「広間の上の顔は、道を開くために重くすべき鼻を持つ」。",
+   "dst": "{c1}「広間の上の顔は、道を開くために重くすべき鼻を持つ」。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 3",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}\"The face above the hall owns the nose that needs to be heavier to open the way\".{/}"
   },
   "Lost Soles#028": {
    "src": "Hmm, all the hints appear in a chapter about this room, the dining hall. Any idea what this meant? It feels like it should be obvious, but I can't for the life of me figure this out.",
@@ -368,13 +372,14 @@
   },
   "Lost Soles#036": {
    "src": "\"The carpet of different colour will show you the stone to reveal the tables secret\".",
-   "dst": "「色の違う絨毯が、食卓の秘密を明かす石を示す」。",
+   "dst": "{c1}「色の違う絨毯が、食卓の秘密を明かす石を示す」。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 5",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}\"The carpet of different colour will show you the stone to reveal the tables secret\".{/}"
   },
   "Lost Soles#037": {
    "src": "\"The carpet of different colour will show you the stone to reveal the tables secret\"",
@@ -438,13 +443,14 @@
   },
   "Lost Soles#043": {
    "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement! Come back to me at once when you've done that, I have more to tell you!",
-   "dst": "「壁の地図の後ろに何かを投げると暗号の一部が現れる」？待って、たぶん地下室の暗号のことだ！終わったらすぐ戻ってきてください、まだ話があります！",
+   "dst": "{c1}「壁の地図の後ろに何かを投げると暗号の一部が現れる」？待って、たぶん地下室の暗号のことだ！終わったらすぐ戻ってきてください、まだ話があります！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 7",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement! Come back to me at once when you've done that, I have more to tell you!{/}"
   },
   "Lost Soles#044": {
    "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"",
@@ -637,7 +643,7 @@
    "source": "wiki"
   },
   "Lost Soles#063": {
-   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren’t evil! Feel free to visit us at any time!",
+   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren't evil! Feel free to visit us at any time!",
    "dst": "さあ、エメラルドと、このブーツをどうぞ。かつてこの屋敷を所有していた Sodeta ギルドから家に贈られた家宝です。呪われてはいませんよ！いつでも遊びに来てください！",
    "role": "desc",
    "kind": "dialogue",
@@ -648,23 +654,25 @@
   },
   "Lost Soles#064": {
    "src": "I wonder where those boots have gone... It's been such a long time. Do you know about the [Abysso Galoshes]?",
-   "dst": "あの長靴はどこへ行ってしまったのか……もうずいぶん経ちます。[Abysso Galoshes] をご存じですか？",
+   "dst": "あの長靴はどこへ行ってしまったのか……もうずいぶん経ちます。{c2}[Abysso Galoshes]{/} をご存じですか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 1",
    "speaker": "Ferndor",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}[Abysso Galoshes]{/}"
   },
   "Lost Soles#065": {
    "src": "A pirate stole them from us years ago! I could reward you if you could bring me the [Abysso Galoshes] and help us!",
-   "dst": "何年も前に海賊に盗まれたんです！[Abysso Galoshes] を持ってきて助けてくだされば、お礼をします！",
+   "dst": "何年も前に海賊に盗まれたんです！{c3}[Abysso Galoshes] {c2}を持ってきて助けてくだされば{/}、お礼をします！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 1",
    "speaker": "Ferndor",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}bring me the {c3}[Abysso Galoshes]{c2} and help us!"
   },
   "Lost Soles#066": {
    "src": "Bring back [{~} Boot Container] and [Abysso Galoshes] to Ferndor at [-{~}, {~}, -{~}]",
@@ -695,6 +703,49 @@
    "stage": "",
    "speaker": "Grandon",
    "source": "captured"
+  },
+  "Lost Soles#069": {
+   "src": "It would be nice if you hurried and brought me the [Abysso Galoshes] and the [Boot Container] as fast as possible",
+   "dst": "{c2}[Abysso Galoshes]{/} と {c2}[Boot Container]{/} を、できるだけ早く持ってきてくれると助かるんですが。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "",
+   "speaker": "Ferndor",
+   "source": "captured",
+   "note":"{c2}[Abysso Galoshes]{/} , {c2}[Boot Container]{/}"
+  },
+  "Lost Soles#070": {
+   "src": "You should tell Grandon about your discoveries.",
+   "dst": "自分が見つけた事を Grandon に話すべきだ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lost Soles",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured",
+   "note":""
+  },
+  "Lost Soles#071": {
+   "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement!",
+   "dst": "{c1}「壁の地図の後ろに何かを投げると暗号の一部が現れる」？待って、たぶん地下室の暗号のことだ！{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 7",
+   "speaker": "Grandon",
+   "source": "wiki",
+   "note":"{c1}\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement! Come back to me at once when you've done that, I have more to tell you!{/}"
+  },
+  "Lost Soles#072": {
+   "src": "It doesn't say where they are, just that they're well hidden and that there are additional clues around the house.",
+   "dst": "場所は書いてなくて、うまく隠してあることと、家のあちこちに追加の手がかりがあることだけ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 8",
+   "speaker": "Grandon",
+   "source": "wiki"
   }
  }
 }
