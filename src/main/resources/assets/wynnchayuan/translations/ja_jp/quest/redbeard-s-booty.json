@@ -18,13 +18,14 @@
   },
   "Redbeard's Booty#001": {
    "src": "Aye! Let's find the booty and bring back some doubloons! Here be that map I snagged. Swim or whatever ye landlubbers do to get to Pirate Cove. It'll be the first house to the right when ye arrive.",
-   "dst": "よし！お宝を見つけて金貨を持ち帰ろうぜ！これが手に入れた地図だ。泳ぐなり何なり、陸モンのやり方で Pirate Cove まで来い。着いたら右手の一軒目の家だ。",
+   "dst": "よし！お宝を見つけて金貨を持ち帰ろうぜ！これが手に入れた地図だ。泳ぐなり何なり、陸モンのやり方で {c2}Pirate Cove まで来い。着いたら右手の一軒目の家だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Redbeard's Booty",
    "stage": "Stage 1",
    "speaker": "Marston",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c2}get to Pirate Cove. It'll be the first house to the right when ye arrive.{/}"
   },
   "Redbeard's Booty#002": {
    "src": "Do ye remember where to go?",
@@ -48,13 +49,14 @@
   },
   "Redbeard's Booty#004": {
    "src": "You are not able to move but you still hear the ongoing conversation.",
-   "dst": "あなたは動くことができないが、続いている会話はまだ聞こえている。",
+   "dst": "{c1}あなたは動くことができないが、続いている会話はまだ聞こえている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Redbeard's Booty",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}You are not able to move but you still hear the ongoing conversation.{/}"
   },
   "Redbeard's Booty#005": {
    "src": "What? Another clue! This be just a wild grook hunt, where be the real booty?! No one ever got rich off a heap o' keys!! Maybe this 'ere jewel attached will sell...",
@@ -67,14 +69,14 @@
    "source": "captured"
   },
   "Redbeard's Booty#006": {
-   "src": "Talk with Marston in the ocean at [-{~} {~} -{~}]",
+   "src": "Talk with Marston in the ocean at [-{~}, {~}, -{~}].",
    "dst": "[-{~} {~} -{~}] の海上で Marston と話す",
    "role": "desc",
    "kind": "objective",
    "quest": "Redbeard's Booty",
    "stage": "Stage 1",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Redbeard's Booty#007": {
    "src": "Ah, ahoy matey! Are ye here to get a glimpse of ol' Redbeard's sunken galleon as well?",
@@ -455,6 +457,61 @@
    "stage": "Stage 6",
    "speaker": "Marston",
    "source": "wiki"
+  },
+  "Redbeard's Booty#045": {
+   "src": "I ventured 'round, spied some fine jacks at the island, and I collected a crew to join me on a grand, fantastic voyage!",
+   "dst": "あちこち巡って島でいい野郎どもを見つけてな、壮大で素晴らしい航海に連れ出す船員を集めたのさ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Redbeard's Booty",
+   "stage": "Stage 1",
+   "speaker": "Marston",
+   "source": "capture",
+   "note":""
+  }, 
+  "Redbeard's Booty#046": {
+   "src": "All {~} map pieces seem to fit together...",
+   "dst": "{~}つのマップのピースが、ぴったりと組み合わさっているようだ……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Redbeard's Booty",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture",
+   "note":""
+  },  
+  "Redbeard's Booty#047": {
+   "src": "It looks like the island with the crystals. Maybe there is a way to the tallest part of the island on the side?",
+   "dst": "どうやら、あの結晶のある島のようだ。もしかしたら、島の側面から一番高い場所へ行く方法があるのかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Redbeard's Booty",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture",
+   "note":""
+  }, 
+  "Redbeard's Booty#048": {
+   "src": "It seems your crew's long gone. You'd better figure out a way off the island, and follow them to the Galleon's Graveyard.",
+   "dst": "仲間たちはとっくに去ってしまったようだ。この島から脱出する方法を考え出し、彼らを追ってガレオン船の墓場へ向かうのがいいだろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Redbeard's Booty",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture",
+   "note":""
+  }, 
+  "Redbeard's Booty#049": {
+   "src": "Maybe you can fix this boat and get off the island?",
+   "dst": "このボートを修理して、島から脱出できるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Redbeard's Booty",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "capture",
+   "note":""
   }
  }
 }
