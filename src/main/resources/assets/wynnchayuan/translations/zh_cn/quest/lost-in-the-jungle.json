@@ -1,7 +1,7 @@
 {
  "_meta": {
   "quest": "Lost in the Jungle",
-  "count": 33,
+  "count": 34,
   "translated": 33,
   "note": "一个任务一个文件。改完跑 tools/quest-bundle.py。"
  },
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#002": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#005": {
@@ -127,14 +127,14 @@
    "source": "wiki"
   },
   "Lost in the Jungle#012": {
-   "src": "You Wynn warriors, however... great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
+   "src": "You Wynn warriors, however... Great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
    "dst": "不过你们 Wynn 的战士……你们的事迹被传得很神。你一定能闯进丛林，对吧？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "Stage 1",
    "speaker": "Gracen",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost in the Jungle#013": {
    "src": "I beg of you, please, find my son. I do not know quite where he is, but undoubtedly he has been taken quite a ways in...",
@@ -335,6 +335,16 @@
    "stage": "Stage 5",
    "speaker": "Gracen",
    "source": "wiki"
+  },
+  "Lost in the Jungle#033": {
+   "src": "Welcome back to the village, friend. May good fortune always find you.",
+   "dst": "",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost in the Jungle",
+   "stage": "",
+   "speaker": "Gracen",
+   "source": "captured"
   }
  }
 }

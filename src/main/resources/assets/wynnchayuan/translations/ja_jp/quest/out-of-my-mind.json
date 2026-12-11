@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Out of my Mind",
-  "count": 62,
-  "translated": 62,
+  "count": 74,
+  "translated": 74,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Out of my Mind#001": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#003": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#006": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#009": {
@@ -168,7 +168,7 @@
   },
   "Out of my Mind#016": {
    "src": "You tell the group of kids your experiences of strange creatures, even stranger men as well as a hazy memory about... a coconut?",
-   "dst": "子供たちに、奇妙な生き物やもっと奇妙な男たちの話、そしてぼんやりした記憶を語る…ココナッツの？",
+   "dst": "{c1}子供たちに、奇妙な生き物やもっと奇妙な男たちの話、そしてぼんやりした記憶を語る…ココナッツの？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
@@ -277,6 +277,16 @@
    "source": "wiki"
   },
   "Out of my Mind#027": {
+   "src": "Find a way inside the house at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] の家に入る方法を探す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Out of my Mind",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#028": {
    "src": "Find a way inside the house at [-{~},-{~}]",
    "dst": "[-{~},-{~}] の家に入る方法を探す",
    "role": "desc",
@@ -286,7 +296,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#028": {
+  "Out of my Mind#029": {
    "src": "Explore the hidden lab in search of information",
    "dst": "隠された実験室を探索し、情報を探す",
    "role": "desc",
@@ -296,7 +306,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#029": {
+  "Out of my Mind#030": {
    "src": "Hello stranger! Welcome to my humble wooden abode. Comfy, isn't it? I bet you'd like a cup of this coff-",
    "dst": "やあ、見知らぬ人！私のささやかな木の家へようこそ。快適だろう？このコーヒーを一杯いかが—",
    "role": "desc",
@@ -306,7 +316,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#030": {
+  "Out of my Mind#031": {
    "src": "Oh yes, I am the affable Ariodo, friendly neighbourhood neighbour. What do you need me for?",
    "dst": "おお、そうとも、私は愛想のいい Ariodo、ご近所の親切なご近所さんだ。何のご用かな？",
    "role": "desc",
@@ -316,7 +326,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#031": {
+  "Out of my Mind#032": {
    "src": "Kidnappings? Poaching? Not brushing my teeth?! Who is this lowly person you're talking about... they don't seem like a nice fellow such as myself.",
    "dst": "誘拐？密猟？歯みがきをしない！？君の言うその卑しい人物は誰だい…私のような善人ではなさそうだね。",
    "role": "desc",
@@ -326,7 +336,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#032": {
+  "Out of my Mind#033": {
    "src": "This is the room you came from. I call it the \"Vivarium\", creative name I came up with, right? It keeps my pets that aren't quite ready.",
    "dst": "ここが君が来た部屋だ。「Vivarium」と呼んでいる、独創的な名前だろう？まだ準備の整っていないペットたちを置いているんだ。",
    "role": "desc",
@@ -336,7 +346,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#033": {
+  "Out of my Mind#034": {
    "src": "Ready for what? Well that would ruin the surprise, wouldn't it? Can't have anyone finding out before the big event!",
    "dst": "何の準備かって？それを言ったらサプライズが台無しだろう？大イベントの前に誰かに知られては困るからね！",
    "role": "desc",
@@ -346,17 +356,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#034": {
-   "src": "Let us go now, time is precious.",
-   "dst": "さあ行こう、時間は貴重だ。",
+  "Out of my Mind#035": {
+   "src": "Let us go now, time is precious!",
+   "dst": "さあ行こう、時間は貴重だ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 4",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#035": {
+  "Out of my Mind#036": {
    "src": "I'm just a normal guy, so why can't anyone appreciate me for once? I'm sure you do, right?",
    "dst": "私はただの普通の男なのに、なぜ誰も一度くらい認めてくれないんだ？君は認めてくれるよね？",
    "role": "desc",
@@ -366,7 +376,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#036": {
+  "Out of my Mind#037": {
    "src": "This is 'The Long-Winded and Painful Death of Sweeney S. Greenville' and I must say it is a hidden gem among books! One day it just suddenly appeared in here so I couldn't resist reading it. So it starts off with Sweeney S. Greenville...",
    "dst": "これは『Sweeney S. Greenville の冗長で苦痛に満ちた死』、本の中の隠れた名作だと断言しよう！ある日突然ここに現れて、読まずにはいられなかった。物語は Sweeney S. Greenville が…",
    "role": "desc",
@@ -376,7 +386,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#037": {
+  "Out of my Mind#038": {
    "src": "We're here now! Take the exit right in front of you, don't mind the corridor to the right, it's only decoration!",
    "dst": "着いたよ！目の前の出口から出てくれ。右の廊下は気にしないで、ただの飾りだから！",
    "role": "desc",
@@ -386,7 +396,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#038": {
+  "Out of my Mind#039": {
    "src": "Maybe you can come back some day for a tea or coffee and a long talk about books, since I noticed you were very interested in my long-winded review! Have fun out there and don't forget, I'm always here for you!",
    "dst": "いつかまたお茶かコーヒーでも飲みに来て、本の話をじっくりしよう。私の長い書評にとても興味津々だったようだからね！外でも楽しんで、忘れないで、私はいつでもここにいるよ！",
    "role": "desc",
@@ -396,7 +406,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#039": {
+  "Out of my Mind#040": {
    "src": "Build a machine to hit your head and get back to normal",
    "dst": "頭を打つ機械を作って、元に戻る",
    "role": "desc",
@@ -406,7 +416,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#040": {
+  "Out of my Mind#041": {
    "src": "Help me keep this door shut, or else my surprise will be ruined!",
    "dst": "この扉を押さえるのを手伝ってくれ、でないとサプライズが台無しだ！",
    "role": "desc",
@@ -416,7 +426,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#041": {
+  "Out of my Mind#042": {
    "src": "Just keep to the sides, it's safer that way.",
    "dst": "端に寄っていてくれ、そのほうが安全だ。",
    "role": "desc",
@@ -426,17 +436,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#042": {
-   "src": "Just stay here for one more momen...",
-   "dst": "もう少しだけここにいてく…",
+  "Out of my Mind#043": {
+   "src": "Just stay here for one more momen-",
+   "dst": "もう少しだけここにいてく-",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#043": {
+  "Out of my Mind#044": {
    "src": "Oh my, a ghost? Wait, is this just you, my trusty friend, playing a prank on me? No? Well that certainly is a problem!",
    "dst": "なんと、幽霊？待てよ、頼れる友である君が私をからかっているのか？違う？それは確かに問題だ！",
    "role": "desc",
@@ -446,7 +456,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#044": {
+  "Out of my Mind#045": {
    "src": "I think I heard something about fighting fire with fire, so I think I have a way to get you back! You are a bit too heavy for me, so we need to think of a workaround.",
    "dst": "「毒を以て毒を制す」とか聞いたことがあるから、君を元に戻す方法がある気がする！君は私には少し重すぎるから、何か工夫しないとね。",
    "role": "desc",
@@ -456,19 +466,9 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#045": {
-   "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
-   "dst": "[Cart] はココナッツを台の端から端へ数マス運べて、[Fan] はココナッツをさらに遠くへ押し出せる。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Out of my Mind",
-   "stage": "Stage 5",
-   "speaker": "Ariodo",
-   "source": "wiki"
-  },
   "Out of my Mind#046": {
-   "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
-   "dst": "[Hammer] はココナッツを1マスの隙間越しに打ち飛ばせて、[Cannon] は向いている方向の斜め上1マスにココナッツを撃ち出せる。",
+   "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
+   "dst": "{c2}[Cart]{/} はココナッツを台の端から端へ数マス運べて、{c2}[Fan]{/} はココナッツをさらに遠くへ押し出せる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
@@ -477,6 +477,16 @@
    "source": "wiki"
   },
   "Out of my Mind#047": {
+   "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
+   "dst": "{c2}[Hammer]{/} はココナッツを1マスの隙間越しに打ち飛ばせて、{c2}[Cannon]{/} は向いている方向の斜め上1マスにココナッツを撃ち出せる。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 5",
+   "speaker": "Ariodo",
+   "source": "wiki"
+  },
+  "Out of my Mind#048": {
    "src": "I think I hit my head too, so I'll need your help deciding where to place each part. You want to get the coconut across to the green tile, remember?",
    "dst": "私も頭を打ったようだから、各部品の配置は君に決めてもらいたい。ココナッツを緑のマスまで運ぶんだよ、覚えてるね？",
    "role": "desc",
@@ -486,7 +496,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#048": {
+  "Out of my Mind#049": {
    "src": "You're back! To be quite honest, I didn't think that would work, but I'm glad it did!",
    "dst": "戻ったね！正直うまくいくとは思わなかったが、成功してよかった！",
    "role": "desc",
@@ -496,7 +506,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#049": {
+  "Out of my Mind#050": {
    "src": "Find a way to destroy the plant monster, then return to the group in {p} at [-{~}, {~}, -{~}] to report your findings",
    "dst": "植物の怪物を倒す方法を見つけ、[-{~}, {~}, -{~}] の {p} にいる子供たちのもとへ戻って報告する",
    "role": "desc",
@@ -506,7 +516,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#050": {
+  "Out of my Mind#051": {
    "src": "Oh no no, this is not good! If I had known that my little pet has grown so much I would have rushed you out sooner. Now it is wilted...",
    "dst": "ああ、いやいや、これはまずい！私の小さなペットがこんなに育っていると知っていたら、もっと早く君を外に出したのに。今やしおれてしまった…",
    "role": "desc",
@@ -516,7 +526,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#051": {
+  "Out of my Mind#052": {
    "src": "You did what you had to, though. I am sorry to say this friend, but I think I'll stay inside a little longer. Sorry, my only friend.",
    "dst": "だが君はやるべきことをやった。友よ、残念だが、私はもう少し中にこもっているよ。すまない、唯一の友よ。",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#052": {
+  "Out of my Mind#053": {
    "src": "We'll surely meet again in the future, so don't be sad. I'll still be the one and only friendly neighbourhood neighbour when that moment comes, I promise. Goodbye now!",
    "dst": "きっとまた会えるから、悲しまないで。その時が来ても、私は変わらず唯一無二のご近所の親切なご近所さんだ、約束するよ。ではさようなら！",
    "role": "desc",
@@ -536,7 +546,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#053": {
+  "Out of my Mind#054": {
    "src": "You're back! You were gone for ages too, and what happened to your head? Who did the mystery man turn out to be?",
    "dst": "おかえり！ずいぶん長かったね、その頭どうしたの？謎の男の正体は誰だった？",
    "role": "desc",
@@ -546,7 +556,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#054": {
+  "Out of my Mind#055": {
    "src": "That sounds ridiculous! Who could ever belie-",
    "dst": "そんなのばかげてる！誰が信じ—",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#055": {
+  "Out of my Mind#056": {
    "src": "Wow that sounded just like in the stories, but it came from you, so it must be true!",
    "dst": "すげえ、まるでお話みたいだ。でもおまえが言うんだから、本当に決まってる！",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#056": {
+  "Out of my Mind#057": {
    "src": "Why do I even try... You two would believe anything.",
    "dst": "なんで頑張っちゃうんだろ…あんたたち二人、何でも信じるんだから。",
    "role": "desc",
@@ -576,17 +586,17 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#057": {
-   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One... two... two huge bumps!",
-   "dst": "ヤシガニにやられたとか言ってたのは確かだぜ、頭を見てみろよ。一つ…二つ…でっかいこぶが二つ！",
+  "Out of my Mind#058": {
+   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One.. two.. two huge bumps!",
+   "dst": "ヤシガニにやられたとか言ってたのは確かだぜ、頭を見てみろよ。一つ…二つ…でっかいこぶが{c2}二つ{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 6",
    "speaker": "Prentiss",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#058": {
+  "Out of my Mind#059": {
    "src": "Oh fine... whatever you say, Prentiss. I'm sure they'll bring you on some wacky adventures next time around!",
    "dst": "はいはい…好きにすれば、Prentiss。次はきっと変な冒険に連れてってもらえるよ！",
    "role": "desc",
@@ -596,7 +606,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#059": {
+  "Out of my Mind#060": {
    "src": "Thanks to you, we solved the case of the mystery man as well as the mystery house! For this I'd like to...",
    "dst": "君のおかげで、謎の男と謎の家の事件を両方解決できた！そこで僕から…",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#060": {
+  "Out of my Mind#061": {
    "src": "Also since all the adults do it, we'll give you some emeralds that you rightly deserve for such an achievement. We all pitched in!",
    "dst": "それと、大人はみんなそうするから、この手柄にふさわしいエメラルドもやるよ。みんなで出し合ったんだ！",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#061": {
+  "Out of my Mind#062": {
    "src": "Speak with the {p} children at [-{~}, {~}, -{~}] inside the treehouse",
    "dst": "[-{~}, {~}, -{~}] のツリーハウスの中で {p} の子供たちと話す",
    "role": "desc",
@@ -624,6 +634,116 @@
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#063": {
+   "src": "How's it looking, found anything yet? We're waiting here eagerly for you! Be sure to check out that house near the spooky ruins outside of town.",
+   "dst": "どう？　もう何か見つかった？　こっちでは、君を心待ちにしているよ！　町の外にある不気味な廃墟のそばにある家も、忘れずにチェックしてね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#064": {
+   "src": "In case you lost the key, we have some spares back inside our base.",
+   "dst": "もし鍵をなくしちゃっても、基地の中に予備がいくつかあるよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#065": {
+   "src": "So this must be the house that the kids were talking about.. perhaps there is a way inside?",
+   "dst": "これが子供たちが話していた家なんだろう……もしかすると、中に入る方法があるかも？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#066": {
+   "src": "As Ariodo continues to tell every excrutiating detail of the book, you start to notice some of the library's residents.",
+   "dst": "Ariodo がこの本の痛ましいほどの細部を次々と語り続けるにつれ、図書館に住む住人たちの姿が徐々に目につくようになる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#067": {
+   "src": "Perhaps it is best to stay quiet until the exit.",
+   "dst": "おそらく、出口に着くまでは黙っているのが一番だろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#068": {
+   "src": "As you are about to leave the lab, an issue arises.",
+   "dst": "研究室を出ようとしたその時、問題が発生した。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#069": {
+   "src": "The entrance has been cleared. What could lay behind it?",
+   "dst": "入り口は片付いた。その先には何があるのだろうか？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#070": {
+   "src": "After whatever that was, nothing could possibly surprise you. Time to get back to the {p} Kids before things go awry again.",
+   "dst": "あれが何であれ、もう驚かせるものなど何もないだろう。また事態が悪化する前に、{p} にいる子供達のところに戻る時だ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#071": {
+   "src": "Hello again, our honorary group member! Find anything else weird about town?",
+   "dst": "また会ったね、僕たちの名誉メンバー！ 町で他に何か変なことは見つかった？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Todd",
+   "source": "captured"
+  },
+  "Out of my Mind#072": {
+   "src": "I thought we decided to pretend we forgot about that, Todd!",
+   "dst": "Todd、あの件は忘れたふりをするって決めたはずじゃなかったの！？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Viola",
+   "source": "captured"
+  },
+  "Out of my Mind#073": {
+   "src": "Oh my gosh Viola, you can't just say that! They're right in front of you!",
+   "dst": "えーっ、Viola、そんなこと言っちゃダメだよ！ 目の前にいるんだから！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Prentiss",
    "source": "captured"
   }
  }

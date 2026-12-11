@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "es_es",
-  "count": 25260,
-  "translated": 25258,
+  "count": 25315,
+  "translated": 25313,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -108210,7 +108210,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#001": {
@@ -108220,7 +108220,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#002": {
@@ -108250,7 +108250,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#005": {
@@ -108324,14 +108324,14 @@
    "source": "wiki"
   },
   "Lost in the Jungle#012": {
-   "src": "You Wynn warriors, however... great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
+   "src": "You Wynn warriors, however... Great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
    "dst": "Pero de vosotros, los guerreros de Wynn... se cuentan grandes hazañas. Seguro que tú sí puedes con la jungla, ¿verdad?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "Stage 1",
    "speaker": "Gracen",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost in the Jungle#013": {
    "src": "I beg of you, please, find my son. I do not know quite where he is, but undoubtedly he has been taken quite a ways in...",
@@ -108533,6 +108533,16 @@
    "speaker": "Gracen",
    "source": "wiki"
   },
+  "Lost in the Jungle#033": {
+   "src": "Welcome back to the village, friend. May good fortune always find you.",
+   "dst": "Te doy la bienvenida de nuevo a la aldea, amigo. Que la buena fortuna te acompañe siempre.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost in the Jungle",
+   "stage": "",
+   "speaker": "Gracen",
+   "source": "captured"
+  },
   "Lost Royalty#000": {
    "src": "Have you gotten the king's son freed yet? The jungle mercenaries most likely have him held near that run-down old farm.",
    "dst": "¿Ya ha liberado al hijo del rey? Lo más probable es que los mercenarios de la jungla lo tengan retenido cerca de esa vieja granja destartalada.",
@@ -108540,7 +108550,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yavlis",
    "source": "captured"
   },
   "Lost Royalty#001": {
@@ -108550,7 +108560,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#002": {
@@ -108560,7 +108570,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#003": {
@@ -108570,7 +108580,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#004": {
@@ -108580,7 +108590,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#005": {
@@ -108590,7 +108600,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#006": {
@@ -108654,6 +108664,16 @@
    "source": "wiki"
   },
   "Lost Royalty#012": {
+   "src": "Talk to the mercenary leader in their hideout outside {p} at [-{~}, {~}, -{~}]",
+   "dst": "Habla con el Líder Mercenario en su escondite a las afueras de {p}, en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lost Royalty",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lost Royalty#013": {
    "src": "Talk to the Mercenary Leader in their hideout outside {p}",
    "dst": "Habla con el Líder Mercenario en su escondite a las afueras de {p}",
    "role": "desc",
@@ -108663,7 +108683,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#013": {
+  "Lost Royalty#014": {
    "src": "Excuse me?! What are you doing here, how did you find our secret hideout?",
    "dst": "¿¡Perdona!? ¿Qué haces aquí, cómo encontraste nuestro escondite secreto?",
    "role": "desc",
@@ -108673,7 +108693,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#014": {
+  "Lost Royalty#015": {
    "src": "Oh, you're here for the boy? A mighty fine steal, that one! The boy won't be leaving this establishment for free. I'll need some nice loot for him.",
    "dst": "Ah, ¿vienes por el chaval? ¡Vaya golpe, ese! No saldrá de aquí gratis. Voy a necesitar un buen botín a cambio.",
    "role": "desc",
@@ -108683,7 +108703,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#015": {
+  "Lost Royalty#016": {
    "src": "Ah, but what to have you fetch...oh, haha! This would be a perfect opportunity to obtain that... Alright, ears open!",
    "dst": "Ah, pero qué te mando a buscar... ¡oh, jaja! Sería la ocasión perfecta para conseguir aquello... ¡Venga, oídos abiertos!",
    "role": "desc",
@@ -108693,7 +108713,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#016": {
+  "Lost Royalty#017": {
    "src": "There's a certain talisman that we aren't able to get to in the temple not far from here. It has special abilities that allow my men to be strengthened, see.",
    "dst": "Hay cierto talismán en el templo de aquí cerca al que no logramos llegar. Tiene poderes especiales que refuerzan a mis hombres, ¿ves?",
    "role": "desc",
@@ -108703,7 +108723,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#017": {
+  "Lost Royalty#018": {
    "src": "The guardians there pack quite the punch, and there's some nasty mechanism in the way that we just can't crack.",
    "dst": "Los guardianes de allí pegan fuerte, y hay un mecanismo endiablado de por medio que no logramos resolver.",
    "role": "desc",
@@ -108713,7 +108733,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#018": {
+  "Lost Royalty#019": {
    "src": "The temple is found just across the waterway, in a crevice in the mountain. It used to be blocked until those WynnExcavation fellows tried digging there.",
    "dst": "El templo está justo al otro lado del canal, en una grieta de la montaña. Estaba tapiado hasta que los de WynnExcavation se pusieron a excavar allí.",
    "role": "desc",
@@ -108723,7 +108743,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#019": {
+  "Lost Royalty#020": {
    "src": "You get that talisman in my hands, and the king's boy is yours. Now off you pip! I'm a very busy man.",
    "dst": "Pon ese talismán en mis manos y el hijo del rey es tuyo. ¡Venga, largo! Soy un hombre muy ocupado.",
    "role": "desc",
@@ -108733,7 +108753,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#020": {
+  "Lost Royalty#021": {
    "src": "Go to the jungle temple and retrieve the talisman at [-{~}, {~}, -{~}]",
    "dst": "Ve al templo de la jungla y recupera el talismán en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -108743,7 +108763,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#021": {
+  "Lost Royalty#022": {
    "src": "Bring the talisman back to the Mercenary Leader.",
    "dst": "Lleva el talismán de vuelta al Líder Mercenario.",
    "role": "desc",
@@ -108753,7 +108773,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#022": {
+  "Lost Royalty#023": {
    "src": "You've gotten the talisman! I can't believe you actually got through that puzzle!",
    "dst": "¡Has conseguido el talismán! ¡No me creo que superaras ese rompecabezas!",
    "role": "desc",
@@ -108763,7 +108783,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#023": {
+  "Lost Royalty#024": {
    "src": "At this point I would usually keep the kid and throw you out of here, but since you've done what I've asked in such a timely fashion, he's all yours.",
    "dst": "Normalmente me quedaría con el crío y te echaría de aquí, pero como has hecho lo que te pedí tan rápido, es todo tuyo.",
    "role": "desc",
@@ -108773,7 +108793,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#024": {
+  "Lost Royalty#025": {
    "src": "When you get back to whoever asked you to do this, tell him to leave my men and I alone! We guildsmen lay down our lives every day, we don't need any more hostile onlookers!",
    "dst": "Cuando vuelvas con quien te mandó, ¡dile que nos deje en paz a mis hombres y a mí! Los del gremio nos jugamos la vida a diario, ¡no necesitamos más miradas hostiles!",
    "role": "desc",
@@ -108783,7 +108803,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#025": {
+  "Lost Royalty#026": {
    "src": "Talk to the Prince of {p} in the jail cell",
    "dst": "Habla con el Príncipe de {p} en la celda",
    "role": "desc",
@@ -108793,7 +108813,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#026": {
+  "Lost Royalty#027": {
    "src": "Report back to Yavlis with the news",
    "dst": "Informa a Yavlis de las novedades",
    "role": "desc",
@@ -108803,7 +108823,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#027": {
+  "Lost Royalty#028": {
    "src": "Ah, finally! You're back. Did they let you bring him back? Those mercenaries have an awful habit of failing to honour their deals.",
    "dst": "¡Ah, por fin! Ha vuelto. ¿Le dejaron traerlo? Esos mercenarios tienen la pésima costumbre de no cumplir sus tratos.",
    "role": "desc",
@@ -108813,7 +108833,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#028": {
+  "Lost Royalty#029": {
    "src": "Wait, the prince said what? He truly wants to be a mercenary? Oh my... then he must have escaped on his own.",
    "dst": "Espere, ¿el príncipe dijo qué? ¿De verdad quiere ser mercenario? Cielos... entonces escapó por su cuenta.",
    "role": "desc",
@@ -108823,7 +108843,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#029": {
+  "Lost Royalty#030": {
    "src": "Alright then, if that's the path the king's son chooses to walk, then there's nothing we can do.",
    "dst": "Está bien; si ese es el camino que elige el hijo del rey, nada podemos hacer.",
    "role": "desc",
@@ -108833,7 +108853,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#030": {
+  "Lost Royalty#031": {
    "src": "I can only hope that he chose to join them out of a will to protect the people, rather than simply brutishness or money.",
    "dst": "Solo cabe esperar que se uniera a ellos por voluntad de proteger al pueblo, y no por mera brutalidad o dinero.",
    "role": "desc",
@@ -108843,7 +108863,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#031": {
+  "Lost Royalty#032": {
    "src": "Such a shame that old guild has stooped to such a level. Well, we must thank you for your help. You can have the emerald ransom we had intended to pay.",
    "dst": "Qué lástima que ese viejo gremio haya caído tan bajo. En fin, gracias por su ayuda. Quédese con las esmeraldas del rescate que íbamos a pagar.",
    "role": "desc",
@@ -108852,6 +108872,16 @@
    "stage": "Stage 6",
    "speaker": "Yavlis",
    "source": "wiki"
+  },
+  "Lost Royalty#033": {
+   "src": "Hm...one problem, straight into another. The king's son is fine, but now the king himself is indisposed and unavailable...",
+   "dst": "Hm... de un problema a otro. El hijo del rey está bien, pero ahora el propio rey está indispuesto y no puede recibir a nadie...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Royalty",
+   "stage": "",
+   "speaker": "Yavlis",
+   "source": "captured"
   },
   "Lost Soles#000": {
    "src": "You can keep them for now but i will need them back if your mission is successful!",
@@ -111938,7 +111968,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured",
    "similar": {
     "text": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
@@ -111954,7 +111984,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured"
   },
   "Memory Paranoia#010": {
@@ -111980,7 +112010,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured"
   },
   "Memory Paranoia#012": {
@@ -112010,7 +112040,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Timmy",
    "source": "captured"
   },
   "Memory Paranoia#015": {
@@ -112020,7 +112050,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured",
    "similar": {
     "text": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
@@ -112086,7 +112116,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Child",
    "source": "captured"
   },
   "Memory Paranoia#022": {
@@ -112156,7 +112186,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Mr. Caritat",
    "source": "captured"
   },
   "Memory Paranoia#029": {
@@ -112246,7 +112276,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Atisun",
    "source": "captured"
   },
   "Memory Paranoia#038": {
@@ -112270,14 +112300,14 @@
    "source": "wiki"
   },
   "Memory Paranoia#040": {
-   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone’s wealth as far as they were concerned.",
+   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone's wealth as far as they were concerned.",
    "dst": "Los Caritat no eran como los demás. Generosos y serviciales, algo insólito en su clase. Para ellos, su riqueza era la riqueza de todos.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "Stage 1",
    "speaker": "Atisun",
-   "source": "wiki"
+   "source": "captured"
   },
   "Memory Paranoia#041": {
    "src": "I am the last remaining descendant, Atisun Caritat. I was the only survivor of the... incident. I was only an infant when I was found by a passerby.",
@@ -112310,6 +112340,16 @@
    "source": "wiki"
   },
   "Memory Paranoia#044": {
+   "src": "Enter {p}",
+   "dst": "Entra en {p}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#045": {
    "src": "Enter the {p}.",
    "dst": "Entra en {p}.",
    "role": "desc",
@@ -112319,7 +112359,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#045": {
+  "Memory Paranoia#046": {
    "src": "Learn the story of the Caritat Family.",
    "dst": "Descubre la historia de la familia Caritat.",
    "role": "desc",
@@ -112329,7 +112369,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#046": {
+  "Memory Paranoia#047": {
    "src": "This check is made out to a charity for a lot of emeralds.",
    "dst": "Este cheque es para una obra benéfica, por muchas esmeraldas.",
    "role": "desc",
@@ -112339,7 +112379,7 @@
    "speaker": "Check",
    "source": "wiki"
   },
-  "Memory Paranoia#047": {
+  "Memory Paranoia#048": {
    "src": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
    "dst": "Qué bonito que los Caritat donen todos estos suministros a la gente que lo pasa mal en el bosque.",
    "role": "desc",
@@ -112349,7 +112389,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#048": {
+  "Memory Paranoia#049": {
    "src": "He seems to be very engrossed in his writing.",
    "dst": "Parece muy absorto en lo que escribe.",
    "role": "desc",
@@ -112359,7 +112399,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#049": {
+  "Memory Paranoia#050": {
    "src": "I've heard about weird things happening around the house. People are saying the mansion might be haunted!",
    "dst": "He oído que pasan cosas raras por la casa. ¡Dicen que la mansión podría estar encantada!",
    "role": "desc",
@@ -112369,7 +112409,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#050": {
+  "Memory Paranoia#051": {
    "src": "Ghosts? Preposterous! This mansion isn't haunted, don't believe those silly rumors!",
    "dst": "¿Fantasmas? ¡Qué disparate! Esta mansión no está encantada, ¡no te creas esos rumores tontos!",
    "role": "desc",
@@ -112379,7 +112419,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#051": {
+  "Memory Paranoia#052": {
    "src": "Mister Caritat is always writing in that book, always so intensely. I wonder what he is writing.",
    "dst": "El señor Caritat siempre está escribiendo en ese libro, y con qué intensidad. ¿Qué escribirá?",
    "role": "desc",
@@ -112389,7 +112429,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#052": {
+  "Memory Paranoia#053": {
    "src": "He won't even tell me what he's writing.",
    "dst": "Ni a mí me dice qué escribe.",
    "role": "desc",
@@ -112399,7 +112439,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#053": {
+  "Memory Paranoia#054": {
    "src": "I accidentally dropped my Library Key down the drain, do you think my dad will be angry?",
    "dst": "Se me cayó sin querer la Library Key por el desagüe, ¿crees que mi padre se enfadará?",
    "role": "desc",
@@ -112409,7 +112449,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#054": {
+  "Memory Paranoia#055": {
    "src": "No, Mister Caritat is very forgiving. I doubt he'd be upset, especially if it was an accident.",
    "dst": "No, el señor Caritat es muy indulgente. Dudo que se enfade, y menos si fue un accidente.",
    "role": "desc",
@@ -112419,7 +112459,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#055": {
+  "Memory Paranoia#056": {
    "src": "I still want to find the key though, do you know where I should look?",
    "dst": "Aun así quiero recuperar la llave, ¿dónde busco?",
    "role": "desc",
@@ -112429,7 +112469,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#056": {
+  "Memory Paranoia#057": {
    "src": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
    "dst": "Bueno, a estas alturas las cañerías habrán llevado la llave al sótano del rincón sureste de la mansión; lo más probable es que esté ahí.",
    "role": "desc",
@@ -112439,7 +112479,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#057": {
+  "Memory Paranoia#058": {
    "src": "Enter the basement and recover the Library Key.",
    "dst": "Entra en el sótano y recupera la Library Key.",
    "role": "desc",
@@ -112449,7 +112489,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#058": {
+  "Memory Paranoia#059": {
    "src": "Enter the library of {p}.",
    "dst": "Entra en la biblioteca de {p}.",
    "role": "desc",
@@ -112459,7 +112499,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#059": {
+  "Memory Paranoia#060": {
+   "src": "Enter the hole in the wall at [-{~}, {~}, -{~}]",
+   "dst": "Entra por el agujero de la pared en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#061": {
    "src": "Enter the hole in the wall.",
    "dst": "Entra por el agujero de la pared.",
    "role": "desc",
@@ -112469,7 +112519,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#060": {
+  "Memory Paranoia#062": {
    "src": "Timmy, is something bothering you? You have been acting so weird lately.",
    "dst": "Timmy, ¿te preocupa algo? Últimamente estás rarísimo.",
    "role": "desc",
@@ -112479,7 +112529,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#061": {
+  "Memory Paranoia#063": {
    "src": "You cannot command me, mortal! You and all of your inferior species will bow to the darkness!",
    "dst": "¡No puedes darme órdenes, mortal! ¡Tú y toda tu especie inferior os postraréis ante la oscuridad!",
    "role": "desc",
@@ -112489,7 +112539,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#062": {
+  "Memory Paranoia#064": {
    "src": "I don't know what game you are playing, Timmy. But I will not stand for it any longer, snap out of it!",
    "dst": "No sé a qué juegas, Timmy. Pero no pienso tolerarlo más, ¡vuelve en ti de una vez!",
    "role": "desc",
@@ -112499,7 +112549,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#063": {
+  "Memory Paranoia#065": {
    "src": "You shall pay for your insolence, mortal!",
    "dst": "¡Pagarás tu insolencia, mortal!",
    "role": "desc",
@@ -112509,7 +112559,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#064": {
+  "Memory Paranoia#066": {
    "src": "Dark magic? What foul books have you been reading? And what's that in your hand?",
    "dst": "¿Magia oscura? ¿Qué libros inmundos has estado leyendo? ¿Y qué llevas en la mano?",
    "role": "desc",
@@ -112519,7 +112569,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#065": {
+  "Memory Paranoia#067": {
    "src": "Casting spells with a black spoon? I'm going to get rid of this foul thing!",
    "dst": "¿Hechizos con una cuchara negra? ¡Me deshago de esa inmundicia!",
    "role": "desc",
@@ -112529,7 +112579,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#066": {
+  "Memory Paranoia#068": {
    "src": "That is an item beyond you, mortal. Give it back to me this instant!",
    "dst": "Ese objeto te supera, mortal. ¡Devuélvemelo ahora mismo!",
    "role": "desc",
@@ -112539,7 +112589,17 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#067": {
+  "Memory Paranoia#069": {
+   "src": "Return the spoon from the fireplace to the Kitchen",
+   "dst": "Devuelve la cuchara de la chimenea a la cocina",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#070": {
    "src": "Return the spoon to the Kitchen.",
    "dst": "Devuelve la cuchara a la cocina.",
    "role": "desc",
@@ -112549,7 +112609,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#068": {
+  "Memory Paranoia#071": {
    "src": "Listen to Mr. Caritat's announcement.",
    "dst": "Escucha el anuncio del señor Caritat.",
    "role": "desc",
@@ -112559,7 +112619,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#069": {
+  "Memory Paranoia#072": {
    "src": "Attention, attention everyone! I have an announcement I'd like to make!",
    "dst": "¡Atención, atención todos! ¡Quiero hacer un anuncio!",
    "role": "desc",
@@ -112569,7 +112629,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#070": {
+  "Memory Paranoia#073": {
    "src": "My son, Timothy, has just turned eighteen today.",
    "dst": "Mi hijo Timothy cumple hoy dieciocho años.",
    "role": "desc",
@@ -112579,7 +112639,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#071": {
+  "Memory Paranoia#074": {
    "src": "Now, there have been a few slight hiccups over the years, but we've made it through mostly in one piece.",
    "dst": "Ha habido algún que otro tropiezo con los años, pero hemos salido casi ilesos.",
    "role": "desc",
@@ -112589,7 +112649,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#072": {
+  "Memory Paranoia#075": {
    "src": "And I'd like to say, I'm very proud of him. To Timothy, a new man!",
    "dst": "Y quiero decirlo: estoy muy orgulloso. ¡Por Timothy, todo un hombre!",
    "role": "desc",
@@ -112599,7 +112659,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#073": {
+  "Memory Paranoia#076": {
    "src": "Please, everyone stay calm. I'm sure it's just the cooks spilling something...",
    "dst": "Calma todos, por favor. Seguro que los cocineros han tirado algo...",
    "role": "desc",
@@ -112609,7 +112669,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#074": {
+  "Memory Paranoia#077": {
    "src": "Enter the Kitchen.",
    "dst": "Entra en la cocina.",
    "role": "desc",
@@ -112619,7 +112679,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#075": {
+  "Memory Paranoia#078": {
    "src": "Oh my god... what is that thing?!",
    "dst": "Dios mío... ¿¡qué es eso!?",
    "role": "desc",
@@ -112629,7 +112689,7 @@
    "speaker": "Baker",
    "source": "wiki"
   },
-  "Memory Paranoia#076": {
+  "Memory Paranoia#079": {
    "src": "Everyone out, now! We can't fight these things!",
    "dst": "¡Todos fuera, ya! ¡No podemos con esas cosas!",
    "role": "desc",
@@ -112639,7 +112699,7 @@
    "speaker": "Chef",
    "source": "wiki"
   },
-  "Memory Paranoia#077": {
+  "Memory Paranoia#080": {
    "src": "Exit the Kitchen.",
    "dst": "Sal de la cocina.",
    "role": "desc",
@@ -112649,7 +112709,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#078": {
+  "Memory Paranoia#081": {
    "src": "Speak to people who haven't fled from the disaster.",
    "dst": "Habla con quienes no han huido del desastre.",
    "role": "desc",
@@ -112659,7 +112719,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#079": {
+  "Memory Paranoia#082": {
    "src": "How was any of that even possible? What are we going to tell their families?",
    "dst": "¿Cómo ha podido pasar algo así? ¿Qué les decimos a sus familias?",
    "role": "desc",
@@ -112669,7 +112729,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#080": {
+  "Memory Paranoia#083": {
    "src": "No, of course not! I overcame that years ago, you know that, I can't believe you still suspect me of-",
    "dst": "¡No, claro que no! Superé eso hace años, lo sabes, no me creo que aún sospeches de-",
    "role": "desc",
@@ -112679,7 +112739,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#081": {
+  "Memory Paranoia#084": {
    "src": "Ah, sir, we did find something rather unusual in the kitchen that might interest you? Maybe?",
    "dst": "Ah, señor, sí que hallamos algo bastante insólito en la cocina, ¿quizá le interese? ¿Tal vez?",
    "role": "desc",
@@ -112689,7 +112749,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#082": {
+  "Memory Paranoia#085": {
    "src": "What- Out with it! What did you find?! Please, please tell me I'm wrong!!",
    "dst": "¿Qué...? ¡Suéltalo! ¿¡Qué habéis encontrado!? ¡¡Decidme que me equivoco!!",
    "role": "desc",
@@ -112699,7 +112759,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#083": {
+  "Memory Paranoia#086": {
    "src": "We found this charred-looking black spoon. I've worked here for years, and I've never seen any spoons of this style in the mansion.",
    "dst": "Hallamos esta cuchara negra, como chamuscada. Llevo años trabajando aquí y nunca he visto cucharas así en la mansión.",
    "role": "desc",
@@ -112709,7 +112769,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#084": {
+  "Memory Paranoia#087": {
    "src": "Wait, that spoon? I remember sneaking into your study that one time to get it, but how did it survive the fire?",
    "dst": "Espera, ¿esa cuchara? Recuerdo haberme colado en tu despacho para cogerla, pero ¿cómo sobrevivió al fuego?",
    "role": "desc",
@@ -112719,7 +112779,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#085": {
+  "Memory Paranoia#088": {
    "src": "Unlock the Study.",
    "dst": "Abre el despacho.",
    "role": "desc",
@@ -112729,7 +112789,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#086": {
+  "Memory Paranoia#089": {
    "src": "Enter the Study",
    "dst": "Entra en el despacho",
    "role": "desc",
@@ -112739,7 +112799,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#087": {
+  "Memory Paranoia#090": {
    "src": "Leave the Study.",
    "dst": "Sal del despacho.",
    "role": "desc",
@@ -112749,7 +112809,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#088": {
+  "Memory Paranoia#091": {
    "src": "Speak with the Possessed Mr. Caritat.",
    "dst": "Habla con el señor Caritat poseído.",
    "role": "desc",
@@ -112759,7 +112819,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#089": {
+  "Memory Paranoia#092": {
    "src": "Bring the key to Timmy's bedroom.",
    "dst": "Lleva la llave al dormitorio de Timmy.",
    "role": "desc",
@@ -112769,7 +112829,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#090": {
+  "Memory Paranoia#093": {
    "src": "Enter Timmy’s bedroom.",
    "dst": "Entra en el dormitorio de Timmy.",
    "role": "desc",
@@ -112779,7 +112839,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#091": {
+  "Memory Paranoia#094": {
    "src": "Search Timmy's bedroom.",
    "dst": "Registra el dormitorio de Timmy.",
    "role": "desc",
@@ -112789,7 +112849,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#092": {
+  "Memory Paranoia#095": {
    "src": "Bring the key to the Master Bedroom.",
    "dst": "Lleva la llave al dormitorio principal.",
    "role": "desc",
@@ -112799,7 +112859,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#093": {
+  "Memory Paranoia#096": {
    "src": "Enter the Master Bedroom.",
    "dst": "Entra en el dormitorio principal.",
    "role": "desc",
@@ -112809,7 +112869,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#094": {
+  "Memory Paranoia#097": {
    "src": "Harold, please...",
    "dst": "Harold, por favor...",
    "role": "desc",
@@ -112819,7 +112879,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#095": {
+  "Memory Paranoia#098": {
    "src": "Stop this madness...",
    "dst": "Basta de esta locura...",
    "role": "desc",
@@ -112829,7 +112889,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#096": {
+  "Memory Paranoia#099": {
    "src": "Harold...?",
    "dst": "¿Harold...?",
    "role": "desc",
@@ -112839,7 +112899,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#097": {
+  "Memory Paranoia#100": {
    "src": "BREAK THROUGH THE REALMS TO THE LAND OF TRADE.",
    "dst": "IRRUMPE POR LOS REINOS HASTA LA TIERRA DEL COMERCIO.",
    "role": "desc",
@@ -112849,7 +112909,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#098": {
+  "Memory Paranoia#101": {
    "src": "CORRUPT THE WORLD WITH SEEDS OF PAIN",
    "dst": "CORROMPE EL MUNDO CON SEMILLAS DE DOLOR",
    "role": "desc",
@@ -112859,7 +112919,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#099": {
+  "Memory Paranoia#102": {
    "src": "SO THAT HE...",
    "dst": "PARA QUE ÉL...",
    "role": "desc",
@@ -112869,7 +112929,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#100": {
+  "Memory Paranoia#103": {
    "src": "...MAY RISE AGAIN!",
    "dst": "...¡PUEDA ALZARSE DE NUEVO!",
    "role": "desc",
@@ -112879,7 +112939,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#101": {
+  "Memory Paranoia#104": {
    "src": "Escape the flaming mansion through the back door.",
    "dst": "Escapa de la mansión en llamas por la puerta trasera.",
    "role": "desc",
@@ -112889,7 +112949,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#102": {
+  "Memory Paranoia#105": {
    "src": "Navigate the Caritat's basement.",
    "dst": "Recorre el sótano de los Caritat.",
    "role": "desc",
@@ -112899,7 +112959,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#103": {
+  "Memory Paranoia#106": {
    "src": "Escape through the mysterious rift.",
    "dst": "Escapa por la misteriosa grieta.",
    "role": "desc",
@@ -112909,7 +112969,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#104": {
+  "Memory Paranoia#107": {
    "src": "No, no! I said three feet left, you absolute...",
    "dst": "¡No, no! ¡Dije un metro a la izquierda, pedazo de...!",
    "role": "desc",
@@ -112919,7 +112979,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#105": {
+  "Memory Paranoia#108": {
    "src": "Mr. Caritat! What are you doing?!",
    "dst": "¡Señor Caritat! ¿¡Qué hace!?",
    "role": "desc",
@@ -112929,7 +112989,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#106": {
+  "Memory Paranoia#109": {
    "src": "What are you doing here, Elf? You need proper equipment to be on this site-",
    "dst": "¿Qué hace aquí, elfa? Hace falta equipo adecuado para estar en esta obra-",
    "role": "desc",
@@ -112939,7 +112999,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#107": {
+  "Memory Paranoia#110": {
    "src": "Mr Caritat, you can't build a house here!",
    "dst": "¡Señor Caritat, no construya aquí!",
    "role": "desc",
@@ -112949,7 +113009,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#108": {
+  "Memory Paranoia#111": {
    "src": "I can do whatever I like here, I bought the land.",
    "dst": "Aquí hago lo que me da la gana, la tierra la compré yo.",
    "role": "desc",
@@ -112959,7 +113019,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#109": {
+  "Memory Paranoia#112": {
    "src": "You don't understand! This is where it came... this is where the darkness invaded!",
    "dst": "¡No lo entiende! Por aquí vino... ¡por aquí invadió la oscuridad!",
    "role": "desc",
@@ -112969,7 +113029,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#110": {
+  "Memory Paranoia#113": {
    "src": "Don't be preposterous. I'm building here to show the people that there's simply nothing to worry about!",
    "dst": "No diga disparates. ¡Construyo aquí para demostrar a la gente que no hay nada de qué preocuparse!",
    "role": "desc",
@@ -112979,7 +113039,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#111": {
+  "Memory Paranoia#114": {
    "src": "Besides, even if there was something, now that Dullahan's gone, it'll go too.",
    "dst": "Además, aunque hubiera algo, ahora que Dullahan no está, también se irá.",
    "role": "desc",
@@ -112989,7 +113049,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#112": {
+  "Memory Paranoia#115": {
    "src": "What?! He wasn't the one causing all this, it was-",
    "dst": "¿¡Qué!? ¡Él no causaba nada de esto, fue-",
    "role": "desc",
@@ -112999,7 +113059,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#113": {
+  "Memory Paranoia#116": {
    "src": "Well of course you would think that. You and him had some... history, didn't you?",
    "dst": "Claro que pensaría eso. Usted y él tuvieron cierta... historia, ¿verdad?",
    "role": "desc",
@@ -113009,7 +113069,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#114": {
+  "Memory Paranoia#117": {
    "src": "I... Please, Mr Caritat. You don't understand what you're doing...",
    "dst": "Yo... Por favor, señor Caritat. No entiende lo que hace...",
    "role": "desc",
@@ -113019,7 +113079,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#115": {
+  "Memory Paranoia#118": {
    "src": "I am securing some prime real-estate right here. Oh... Perhaps that is why you're here?",
    "dst": "Estoy asegurándome un terreno de primera aquí mismo. Ah... ¿Quizá sea por eso que ha venido?",
    "role": "desc",
@@ -113029,7 +113089,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#116": {
+  "Memory Paranoia#119": {
    "src": "What? No, I-",
    "dst": "¿Qué? No, yo-",
    "role": "desc",
@@ -113039,7 +113099,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#117": {
+  "Memory Paranoia#120": {
    "src": "Trying to expand elven territories, are you?! Well, I'll be having none of that! Leave, before I have my men escort you!",
    "dst": "¿¡Quiere expandir los territorios élficos!? ¡Pues conmigo no! ¡Váyase, antes de que mis hombres la echen!",
    "role": "desc",
@@ -113049,7 +113109,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#118": {
+  "Memory Paranoia#121": {
    "src": "Hey! Human! Are you alright?! Please, calm down, quit flailing around, you're safe!",
    "dst": "¡Eh! ¡Humano! ¿¡Estás bien!? ¡Cálmate, por favor, deja de agitarte, estás a salvo!",
    "role": "desc",
@@ -113059,7 +113119,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#119": {
+  "Memory Paranoia#122": {
    "src": "Oh thank goodness, you're back to us. I was so worried... er, you might not recall. Let me explain...",
    "dst": "Ay, gracias al cielo, has vuelto. Estaba muy preocupado... eh, quizá no lo recuerdes. Deja que te explique...",
    "role": "desc",
@@ -113069,7 +113129,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#120": {
+  "Memory Paranoia#123": {
    "src": "It... it seemed like you were possessed. You stood in the hall for... I don't know how long. I couldn't snap you out of it, no matter what I tried.",
    "dst": "Parecía... parecía que algo te había poseído. Te quedaste en el vestíbulo... no sé cuánto tiempo. No lograba sacarte de ahí, hiciera lo que hiciera.",
    "role": "desc",
@@ -113079,7 +113139,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#121": {
+  "Memory Paranoia#124": {
    "src": "Voices that weren't yours, you spoke out their moments and thoughts. The maids, my father... everyone. I... you said what I needed to hear.",
    "dst": "Con voces que no eran tuyas, recitabas sus momentos y sus pensamientos. Las criadas, mi padre... todos. Yo... dijiste lo que necesitaba oír.",
    "role": "desc",
@@ -113089,7 +113149,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#122": {
+  "Memory Paranoia#125": {
    "src": "My great grandfather, wanting to prove to everyone that the forest was still good, built his mansion atop the very spot that was acclaimed to be the cause of the Decay.",
    "dst": "Mi bisabuelo, queriendo demostrar a todos que el bosque seguía siendo bueno, construyó su mansión justo encima del lugar señalado como origen de la Decadencia.",
    "role": "desc",
@@ -113099,7 +113159,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#123": {
+  "Memory Paranoia#126": {
    "src": "My father tried to continue the traditions... but all of it was burned to ashes. I must consider myself lucky that I did not fall with them.",
    "dst": "Mi padre intentó continuar las tradiciones... pero todo ardió hasta las cenizas. Debo considerarme afortunado por no haber caído con ellos.",
    "role": "desc",
@@ -113109,7 +113169,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#124": {
+  "Memory Paranoia#127": {
    "src": "And what emerged from that spot? Who knows... but, whatever it was... the darkness must have lingered, and drove them all to madness.",
    "dst": "¿Y qué salió de aquel lugar? Quién sabe... pero, fuera lo que fuese... la oscuridad debió de quedarse, y los llevó a todos a la locura.",
    "role": "desc",
@@ -113119,7 +113179,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#125": {
+  "Memory Paranoia#128": {
    "src": "I'm sorry you went through that ordeal... I would suggest seeing a healer as soon as possible.",
    "dst": "Siento que hayas pasado por ese calvario... Te sugiero ver a un sanador cuanto antes.",
    "role": "desc",
@@ -113129,7 +113189,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#126": {
+  "Memory Paranoia#129": {
    "src": "I will make sure no one enters this house again. It is cursed. Thank you for helping me.",
    "dst": "Me aseguraré de que nadie vuelva a entrar en esta casa. Está maldita. Gracias por ayudarme.",
    "role": "desc",
@@ -113139,13 +113199,273 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#127": {
+  "Memory Paranoia#130": {
    "src": "Look around the chandelier at the stairs.",
    "dst": "Examina los alrededores de la lámpara junto a la escalera.",
    "role": "desc",
    "kind": "objective",
    "quest": "Memory Paranoia",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#131": {
+   "src": "The past echoes in the walls of the crumbling mansion...",
+   "dst": "El pasado resuena entre los muros de la mansión en ruinas...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#132": {
+   "src": "What happened? Maybe you should take a look around...",
+   "dst": "¿Qué ha pasado? Quizá deberías echar un vistazo...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#133": {
+   "src": "The pull of the present brings you back to your time...",
+   "dst": "La atracción del presente te devuelve a tu época...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#134": {
+   "src": "Explore the library of {p}",
+   "dst": "Explora la biblioteca de {p}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#135": {
+   "src": "Page {~}: Today was my first day as the butler for the Caritat family. They gave me quite a warm welcome. I think I'm going to like it here.",
+   "dst": "Página {~}: Hoy ha sido mi primer día como mayordomo de la familia Caritat. Me han dado una bienvenida muy cálida. Creo que aquí me va a gustar.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#136": {
+   "src": "You feel pulled to the past as a vision begins of how this charred hole came to be...",
+   "dst": "Sientes que el pasado te arrastra mientras empieza una visión de cómo se formó este agujero chamuscado...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#137": {
+   "src": "What's this spoon doing in the fireplace? Maybe you should bring it back to the Kitchen to find out where it came from.",
+   "dst": "¿Qué hace esta cuchara en la chimenea? Quizá deberías llevarla a la cocina para averiguar de dónde ha salido.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#138": {
+   "src": "You feel the past pulling you back...",
+   "dst": "Sientes que el pasado tira de ti...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#139": {
+   "src": "Looks like there's a dinner party, and several residents of {p} have been invited! It appears Mr. Caritat is about to make an announcement.",
+   "dst": "Parece que hay una cena de gala, ¡y han invitado a varios vecinos de {p}! Al parecer, el señor Caritat va a hacer un anuncio.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#140": {
+   "src": "You should speak to Mr.Caritat first!",
+   "dst": "¡Deberías hablar primero con el señor Caritat!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#141": {
+   "src": "There seems to be something happening in the kitchen...",
+   "dst": "Parece que está pasando algo en la cocina...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#142": {
+   "src": "Looks like you have no choice but to leave!",
+   "dst": "¡Parece que no te queda más remedio que irte!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#143": {
+   "src": "It appears everyone but the Caritats have fled. They're probably talking about what just happened...you should listen in.",
+   "dst": "Parece que todos han huido salvo los Caritat. Seguramente estén hablando de lo que acaba de pasar... deberías escuchar.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#144": {
+   "src": "Speak to the people who haven't fled from the disaster",
+   "dst": "Habla con quienes no han huido del desastre",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#145": {
+   "src": "This house was supposed to be a icon of hope to the forest, now it is a symbol of its decay.",
+   "dst": "Esta casa debía ser un símbolo de esperanza para el bosque; ahora es el símbolo de su decadencia.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Servant",
+   "source": "captured"
+  },
+  "Memory Paranoia#146": {
+   "src": "Wait, you got it from my STUDY?! You... You idiot! Do you have any idea what you have done?! You must NEVER go in my study!!",
+   "dst": "Espera, ¿¡lo sacaste de mi ESTUDIO!? Tú... ¡Serás idiota! ¿¡Tienes idea de lo que has hecho!? ¡¡NUNCA debes entrar en mi estudio!!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Mr. Caritat",
+   "source": "captured"
+  },
+  "Memory Paranoia#147": {
+   "src": "There doesn't seem to be anything of interest in this room, although Mr. Caritat has some odd obsessions...",
+   "dst": "No parece haber nada interesante en esta sala, aunque el señor Caritat tiene unas obsesiones algo raras...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 13",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#148": {
+   "src": "You feel pulled back to your time...",
+   "dst": "Sientes que algo te arrastra de vuelta a tu época...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#149": {
+   "src": "Look around the study at [-{~}, {~}, -{~}]",
+   "dst": "Examina el despacho en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#150": {
+   "src": "Looks like this key belonged to Timmy. How long has this been here? You should probably bring it back to his bedroom.",
+   "dst": "Parece que esta llave era de Timmy. ¿Cuánto tiempo llevará aquí? Deberías devolverla a su dormitorio.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#151": {
+   "src": "The past beckons to you within the decrepit mansion...",
+   "dst": "El pasado te llama desde el interior de la decrépita mansión...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#152": {
+   "src": "Was that Timothy as a child? Must have been at an earlier time. It seems there's a hole where he scratched the wall, there might be something inside...",
+   "dst": "¿Ese era Timothy de niño? Debía de ser una época anterior. Parece que hay un agujero donde arañó la pared; puede que haya algo dentro...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#153": {
+   "src": "How did the Master Bedroom key even get in here? No matter, you ought to get this over to the Master Bedroom.",
+   "dst": "¿Cómo ha llegado aquí la llave del dormitorio principal? Da igual, deberías llevarla al dormitorio principal.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#154": {
+   "src": "The story of the forgotten pulls you to the past...",
+   "dst": "La historia de los olvidados te arrastra al pasado...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#155": {
+   "src": "The entire mansion is on fire! The only exit is through the large door at the back!",
+   "dst": "¡Toda la mansión está en llamas! ¡La única salida es la puerta grande del fondo!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 21",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#156": {
+   "src": "Looks like you've fallen into the basement. There must be a way out from here...",
+   "dst": "Parece que has caído al sótano. Tiene que haber una salida...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 23",
    "speaker": "",
    "source": "captured"
   },
@@ -128604,7 +128924,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Out of my Mind#001": {
@@ -128624,7 +128944,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#003": {
@@ -128644,7 +128964,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#005": {
@@ -128654,7 +128974,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#006": {
@@ -128684,7 +129004,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#009": {
@@ -128868,6 +129188,16 @@
    "source": "wiki"
   },
   "Out of my Mind#027": {
+   "src": "Find a way inside the house at [-{~}, {~}, -{~}]",
+   "dst": "Encuentra la forma de entrar en la casa de [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Out of my Mind",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#028": {
    "src": "Find a way inside the house at [-{~},-{~}]",
    "dst": "Encuentra la forma de entrar en la casa de [-{~},-{~}]",
    "role": "desc",
@@ -128877,7 +129207,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#028": {
+  "Out of my Mind#029": {
    "src": "Explore the hidden lab in search of information",
    "dst": "Explora el laboratorio oculto en busca de información",
    "role": "desc",
@@ -128887,7 +129217,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#029": {
+  "Out of my Mind#030": {
    "src": "Hello stranger! Welcome to my humble wooden abode. Comfy, isn't it? I bet you'd like a cup of this coff-",
    "dst": "¡Hola, forastero! Te doy la bienvenida a mi humilde morada de madera. Acogedora, ¿eh? Seguro que quieres una taza de este caf-",
    "role": "desc",
@@ -128897,7 +129227,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#030": {
+  "Out of my Mind#031": {
    "src": "Oh yes, I am the affable Ariodo, friendly neighbourhood neighbour. What do you need me for?",
    "dst": "Ah, sí: soy el afable Ariodo, el vecino más simpático del barrio. ¿Para qué me necesitas?",
    "role": "desc",
@@ -128907,7 +129237,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#031": {
+  "Out of my Mind#032": {
    "src": "Kidnappings? Poaching? Not brushing my teeth?! Who is this lowly person you're talking about... they don't seem like a nice fellow such as myself.",
    "dst": "¿Secuestros? ¿Caza furtiva? ¡¿No lavarse los dientes?! ¿Quién es ese ser tan vil del que hablas...? No parece tan buena gente como yo.",
    "role": "desc",
@@ -128917,7 +129247,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#032": {
+  "Out of my Mind#033": {
    "src": "This is the room you came from. I call it the \"Vivarium\", creative name I came up with, right? It keeps my pets that aren't quite ready.",
    "dst": "Esta es la sala por la que entraste. La llamo el \"Vivarium\", qué nombre tan creativo, ¿eh? Aquí guardo a mis mascotas que aún no están listas.",
    "role": "desc",
@@ -128927,7 +129257,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#033": {
+  "Out of my Mind#034": {
    "src": "Ready for what? Well that would ruin the surprise, wouldn't it? Can't have anyone finding out before the big event!",
    "dst": "¿Listas para qué? Eso estropearía la sorpresa, ¿no? ¡Nadie debe enterarse antes del gran día!",
    "role": "desc",
@@ -128937,17 +129267,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#034": {
-   "src": "Let us go now, time is precious.",
+  "Out of my Mind#035": {
+   "src": "Let us go now, time is precious!",
    "dst": "Vamos ya, el tiempo es oro.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 4",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#035": {
+  "Out of my Mind#036": {
    "src": "I'm just a normal guy, so why can't anyone appreciate me for once? I'm sure you do, right?",
    "dst": "Soy un tipo normal, ¿por qué nadie me aprecia ni una vez? Tú sí, ¿verdad?",
    "role": "desc",
@@ -128957,7 +129287,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#036": {
+  "Out of my Mind#037": {
    "src": "This is 'The Long-Winded and Painful Death of Sweeney S. Greenville' and I must say it is a hidden gem among books! One day it just suddenly appeared in here so I couldn't resist reading it. So it starts off with Sweeney S. Greenville...",
    "dst": "Este es \"La larga y dolorosa muerte de Sweeney S. Greenville\" y debo decir que es una joya escondida entre los libros. ¡Un día apareció aquí sin más y no pude resistirme a leerlo! Empieza con Sweeney S. Greenville...",
    "role": "desc",
@@ -128967,7 +129297,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#037": {
+  "Out of my Mind#038": {
    "src": "We're here now! Take the exit right in front of you, don't mind the corridor to the right, it's only decoration!",
    "dst": "¡Ya hemos llegado! Sal por ahí delante; no hagas caso al pasillo de la derecha, ¡es decorativo!",
    "role": "desc",
@@ -128977,7 +129307,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#038": {
+  "Out of my Mind#039": {
    "src": "Maybe you can come back some day for a tea or coffee and a long talk about books, since I noticed you were very interested in my long-winded review! Have fun out there and don't forget, I'm always here for you!",
    "dst": "¡Vuelve algún día a tomar un té o un café y a charlar largo y tendido de libros, que vi que mi reseña interminable te interesaba mucho! Pásatelo bien ahí fuera y no olvides que siempre estaré aquí para ti.",
    "role": "desc",
@@ -128987,7 +129317,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#039": {
+  "Out of my Mind#040": {
    "src": "Build a machine to hit your head and get back to normal",
    "dst": "Construye una máquina que te golpee la cabeza y te devuelva a la normalidad",
    "role": "desc",
@@ -128997,7 +129327,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#040": {
+  "Out of my Mind#041": {
    "src": "Help me keep this door shut, or else my surprise will be ruined!",
    "dst": "¡Ayúdame a aguantar la puerta o se estropeará mi sorpresa!",
    "role": "desc",
@@ -129007,7 +129337,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#041": {
+  "Out of my Mind#042": {
    "src": "Just keep to the sides, it's safer that way.",
    "dst": "Quédate en los lados, es más seguro.",
    "role": "desc",
@@ -129017,17 +129347,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#042": {
-   "src": "Just stay here for one more momen...",
+  "Out of my Mind#043": {
+   "src": "Just stay here for one more momen-",
    "dst": "Quédate aquí un momentito má...",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#043": {
+  "Out of my Mind#044": {
    "src": "Oh my, a ghost? Wait, is this just you, my trusty friend, playing a prank on me? No? Well that certainly is a problem!",
    "dst": "Vaya, ¿un fantasma? ¿O eres tú, fiel amigo, gastándome una broma? ¿No? ¡Pues sí que es un problema!",
    "role": "desc",
@@ -129037,7 +129367,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#044": {
+  "Out of my Mind#045": {
    "src": "I think I heard something about fighting fire with fire, so I think I have a way to get you back! You are a bit too heavy for me, so we need to think of a workaround.",
    "dst": "Creo que oí aquello de combatir el fuego con fuego, ¡así que creo que puedo devolverte! Pesas un poco demasiado para mí, así que hay que buscar una alternativa.",
    "role": "desc",
@@ -129047,7 +129377,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#045": {
+  "Out of my Mind#046": {
    "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
    "dst": "El [Cart] puede llevar el coco de un extremo de la plataforma a otro unas casillas, y el [Fan] puede empujarlo aún más lejos.",
    "role": "desc",
@@ -129057,7 +129387,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#046": {
+  "Out of my Mind#047": {
    "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
    "dst": "El [Hammer] puede lanzar el coco por encima de un hueco de una casilla, y el [Cannon] lo dispara en diagonal una casilla hacia arriba en la dirección a la que mira.",
    "role": "desc",
@@ -129067,7 +129397,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#047": {
+  "Out of my Mind#048": {
    "src": "I think I hit my head too, so I'll need your help deciding where to place each part. You want to get the coconut across to the green tile, remember?",
    "dst": "Creo que yo también me di en la cabeza, así que decide tú dónde va cada pieza. Hay que llevar el coco hasta la casilla verde, ¿recuerdas?",
    "role": "desc",
@@ -129077,7 +129407,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#048": {
+  "Out of my Mind#049": {
    "src": "You're back! To be quite honest, I didn't think that would work, but I'm glad it did!",
    "dst": "¡Has vuelto! Sinceramente, no creía que funcionara, ¡pero me alegro!",
    "role": "desc",
@@ -129087,7 +129417,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#049": {
+  "Out of my Mind#050": {
    "src": "Find a way to destroy the plant monster, then return to the group in {p} at [-{~}, {~}, -{~}] to report your findings",
    "dst": "Encuentra la forma de destruir al monstruo vegetal y vuelve con el grupo en {p} en [-{~}, {~}, -{~}] para contar lo que has descubierto",
    "role": "desc",
@@ -129097,7 +129427,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#050": {
+  "Out of my Mind#051": {
    "src": "Oh no no, this is not good! If I had known that my little pet has grown so much I would have rushed you out sooner. Now it is wilted...",
    "dst": "¡Ay, no, no, esto no es bueno! Si hubiera sabido que mi mascotita había crecido tanto, te habría sacado antes. Ahora está marchita...",
    "role": "desc",
@@ -129107,7 +129437,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#051": {
+  "Out of my Mind#052": {
    "src": "You did what you had to, though. I am sorry to say this friend, but I think I'll stay inside a little longer. Sorry, my only friend.",
    "dst": "Aun así, hiciste lo que debías. Siento decirlo, amigo, pero creo que me quedaré dentro un poco más. Lo siento, mi único amigo.",
    "role": "desc",
@@ -129117,7 +129447,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#052": {
+  "Out of my Mind#053": {
    "src": "We'll surely meet again in the future, so don't be sad. I'll still be the one and only friendly neighbourhood neighbour when that moment comes, I promise. Goodbye now!",
    "dst": "Seguro que volveremos a vernos, así que no te pongas triste. Cuando llegue ese día seguiré siendo el único vecino simpático del barrio, te lo prometo. ¡Adiós!",
    "role": "desc",
@@ -129127,7 +129457,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#053": {
+  "Out of my Mind#054": {
    "src": "You're back! You were gone for ages too, and what happened to your head? Who did the mystery man turn out to be?",
    "dst": "¡Has vuelto! Y has tardado siglos. ¿Qué te ha pasado en la cabeza? ¿Quién era el hombre misterioso?",
    "role": "desc",
@@ -129137,7 +129467,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#054": {
+  "Out of my Mind#055": {
    "src": "That sounds ridiculous! Who could ever belie-",
    "dst": "¡Eso es ridículo! ¿Quién se lo iba a cre-",
    "role": "desc",
@@ -129147,7 +129477,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#055": {
+  "Out of my Mind#056": {
    "src": "Wow that sounded just like in the stories, but it came from you, so it must be true!",
    "dst": "¡Hala, suena igual que en los cuentos, pero lo dices tú, así que tiene que ser verdad!",
    "role": "desc",
@@ -129157,7 +129487,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#056": {
+  "Out of my Mind#057": {
    "src": "Why do I even try... You two would believe anything.",
    "dst": "¿Para qué me molesto?... Vosotros dos os creéis cualquier cosa.",
    "role": "desc",
@@ -129167,17 +129497,17 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#057": {
-   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One... two... two huge bumps!",
+  "Out of my Mind#058": {
+   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One.. two.. two huge bumps!",
    "dst": "Estoy seguro de que dijo algo de que le dieron unos cangrejos cocoteros, ¡y mírale la cabeza! Uno... dos... ¡dos chichones enormes!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 6",
    "speaker": "Prentiss",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#058": {
+  "Out of my Mind#059": {
    "src": "Oh fine... whatever you say, Prentiss. I'm sure they'll bring you on some wacky adventures next time around!",
    "dst": "Vale... lo que tú digas, Prentiss. ¡Seguro que la próxima vez te lleva a alguna aventura descabellada!",
    "role": "desc",
@@ -129187,7 +129517,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#059": {
+  "Out of my Mind#060": {
    "src": "Thanks to you, we solved the case of the mystery man as well as the mystery house! For this I'd like to...",
    "dst": "¡Gracias a ti hemos resuelto el caso del hombre misterioso y el de la casa misteriosa! Por eso quiero...",
    "role": "desc",
@@ -129197,7 +129527,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#060": {
+  "Out of my Mind#061": {
    "src": "Also since all the adults do it, we'll give you some emeralds that you rightly deserve for such an achievement. We all pitched in!",
    "dst": "Y, como lo hacen todos los adultos, te daremos unas esmeraldas que te mereces de sobra por semejante hazaña. ¡Hemos puesto todos!",
    "role": "desc",
@@ -129207,7 +129537,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#061": {
+  "Out of my Mind#062": {
    "src": "Speak with the {p} children at [-{~}, {~}, -{~}] inside the treehouse",
    "dst": "Habla con los niños de {p} en [-{~}, {~}, -{~}], dentro de la casa del árbol",
    "role": "desc",
@@ -129215,6 +129545,116 @@
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#063": {
+   "src": "How's it looking, found anything yet? We're waiting here eagerly for you! Be sure to check out that house near the spooky ruins outside of town.",
+   "dst": "¿Qué tal va? ¿Has encontrado algo ya? ¡Aquí te esperamos con impaciencia! No olvides mirar esa casa junto a las ruinas siniestras de las afueras.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#064": {
+   "src": "In case you lost the key, we have some spares back inside our base.",
+   "dst": "Por si has perdido la llave, tenemos copias en nuestra base.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#065": {
+   "src": "So this must be the house that the kids were talking about.. perhaps there is a way inside?",
+   "dst": "Así que esta debe de ser la casa de la que hablaban los niños... ¿Quizá haya alguna forma de entrar?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#066": {
+   "src": "As Ariodo continues to tell every excrutiating detail of the book, you start to notice some of the library's residents.",
+   "dst": "Mientras Ariodo sigue contando hasta el último y tortuoso detalle del libro, empiezas a fijarte en algunos de los habitantes de la biblioteca.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#067": {
+   "src": "Perhaps it is best to stay quiet until the exit.",
+   "dst": "Quizá sea mejor no decir nada hasta la salida.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#068": {
+   "src": "As you are about to leave the lab, an issue arises.",
+   "dst": "Cuando estás a punto de salir del laboratorio, surge un problema.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#069": {
+   "src": "The entrance has been cleared. What could lay behind it?",
+   "dst": "La entrada ya está despejada. ¿Qué habrá detrás?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#070": {
+   "src": "After whatever that was, nothing could possibly surprise you. Time to get back to the {p} Kids before things go awry again.",
+   "dst": "Después de lo que fuera eso, ya nada podría sorprenderte. Es hora de volver con los niños de {p} antes de que algo vuelva a torcerse.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#071": {
+   "src": "Hello again, our honorary group member! Find anything else weird about town?",
+   "dst": "¡Hola de nuevo, nuestro miembro de honor! ¿Has encontrado algo más raro por el pueblo?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Todd",
+   "source": "captured"
+  },
+  "Out of my Mind#072": {
+   "src": "I thought we decided to pretend we forgot about that, Todd!",
+   "dst": "¡Creía que habíamos quedado en fingir que lo habíamos olvidado, Todd!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Viola",
+   "source": "captured"
+  },
+  "Out of my Mind#073": {
+   "src": "Oh my gosh Viola, you can't just say that! They're right in front of you!",
+   "dst": "¡Madre mía, Viola, no puedes decir eso! ¡Está justo delante de ti!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Overture to Despair#000": {
@@ -213782,7 +214222,7 @@
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ildan",
    "source": "captured"
   },
   "The Passage (Quest)#026": {
@@ -213819,6 +214259,16 @@
    "quest": "The Passage (Quest)",
    "stage": "",
    "speaker": "Troms Citizen",
+   "source": "captured"
+  },
+  "The Passage (Quest)#029": {
+   "src": "Talk to Wirt in {p} at [-{~}, {~}, -{~}]",
+   "dst": "Habla con Wirt en {p}, en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Passage (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "The Price of Ingenuity#000": {
@@ -239746,7 +240196,7 @@
    "kind": "dialogue",
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Floormaster",
    "source": "captured"
   },
   "Tower of Ascension (Quest)#019": {
@@ -239757,6 +240207,96 @@
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
    "speaker": "Ankou",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#020": {
+   "src": "Collect {~} tokens and hand them to the Floor Master [Floor {~}, Level {~}]",
+   "dst": "Reúne {~} fichas y entrégaselas al señor de la planta [Planta {~}, nivel {~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#021": {
+   "src": "Collect the boss token and hand it to the Floor Master [Floor {~}, Level {~}]",
+   "dst": "Consigue la ficha del jefe y entrégasela al señor de la planta [Planta {~}, nivel {~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#022": {
+   "src": "Begin the Second Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la segunda planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#023": {
+   "src": "Begin the Third Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la tercera planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#024": {
+   "src": "Begin the Fourth Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la cuarta planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#025": {
+   "src": "Begin the Fifth Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la quinta planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#026": {
+   "src": "Begin the Sixth Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la sexta planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#027": {
+   "src": "Begin the Seventh Floor (Recommended Level: {~}-{~})",
+   "dst": "Empieza la séptima planta (Nivel recomendado: {~}-{~})",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#028": {
+   "src": "Talk to Ankou",
+   "dst": "Habla con Ankou",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "Tribal Aggression#000": {
@@ -252489,6 +253029,16 @@
    "quest": "WynnExcavation Site D",
    "stage": "",
    "speaker": "Retired Clockmaker",
+   "source": "captured"
+  },
+  "WynnExcavation Site D#143": {
+   "src": "Help, the king is... wait. No you're not strong enough yet, come back when you reached Level {~}.",
+   "dst": "Ayuda, el rey está... espera. No, aún no eres lo bastante fuerte, vuelve cuando hayas alcanzado el nivel {~}.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "WynnExcavation Site D",
+   "stage": "",
+   "speaker": "Royal Advisor Carlos",
    "source": "captured"
   },
   "Zhight Island (Quest)#000": {

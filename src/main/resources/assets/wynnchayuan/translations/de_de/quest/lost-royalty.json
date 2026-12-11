@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lost Royalty",
-  "count": 32,
-  "translated": 32,
+  "count": 34,
+  "translated": 34,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yavlis",
    "source": "captured"
   },
   "Lost Royalty#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#003": {
@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#004": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#006": {
@@ -127,6 +127,16 @@
    "source": "wiki"
   },
   "Lost Royalty#012": {
+   "src": "Talk to the mercenary leader in their hideout outside {p} at [-{~}, {~}, -{~}]",
+   "dst": "Sprich mit dem Söldneranführer in ihrem Versteck außerhalb von {p} bei [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lost Royalty",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lost Royalty#013": {
    "src": "Talk to the Mercenary Leader in their hideout outside {p}",
    "dst": "Sprich mit dem Söldneranführer in ihrem Versteck außerhalb von {p}",
    "role": "desc",
@@ -136,7 +146,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#013": {
+  "Lost Royalty#014": {
    "src": "Excuse me?! What are you doing here, how did you find our secret hideout?",
    "dst": "Wie bitte?! Was machst du hier, wie hast du unser geheimes Versteck gefunden?",
    "role": "desc",
@@ -146,7 +156,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#014": {
+  "Lost Royalty#015": {
    "src": "Oh, you're here for the boy? A mighty fine steal, that one! The boy won't be leaving this establishment for free. I'll need some nice loot for him.",
    "dst": "Oh, du bist wegen des Jungen hier? Ein verdammt feiner Fang, der Kleine! Umsonst verlässt der Junge dieses Etablissement nicht. Ich will ordentlich Beute für ihn.",
    "role": "desc",
@@ -156,7 +166,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#015": {
+  "Lost Royalty#016": {
    "src": "Ah, but what to have you fetch...oh, haha! This would be a perfect opportunity to obtain that... Alright, ears open!",
    "dst": "Ah, aber was soll ich dich holen lassen... oh, haha! Das wäre die perfekte Gelegenheit, an das... Also gut, Ohren auf!",
    "role": "desc",
@@ -166,7 +176,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#016": {
+  "Lost Royalty#017": {
    "src": "There's a certain talisman that we aren't able to get to in the temple not far from here. It has special abilities that allow my men to be strengthened, see.",
    "dst": "Es gibt da einen gewissen Talisman im Tempel nicht weit von hier, an den wir nicht rankommen. Er hat besondere Kräfte, die meine Männer stärken, verstehst du.",
    "role": "desc",
@@ -176,7 +186,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#017": {
+  "Lost Royalty#018": {
    "src": "The guardians there pack quite the punch, and there's some nasty mechanism in the way that we just can't crack.",
    "dst": "Die Wächter dort schlagen ordentlich zu, und im Weg ist ein fieser Mechanismus, den wir einfach nicht knacken.",
    "role": "desc",
@@ -186,7 +196,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#018": {
+  "Lost Royalty#019": {
    "src": "The temple is found just across the waterway, in a crevice in the mountain. It used to be blocked until those WynnExcavation fellows tried digging there.",
    "dst": "Der Tempel liegt gleich jenseits des Wasserlaufs, in einer Felsspalte im Berg. Er war verschüttet, bis diese Kerle von WynnExcavation dort gegraben haben.",
    "role": "desc",
@@ -196,7 +206,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#019": {
+  "Lost Royalty#020": {
    "src": "You get that talisman in my hands, and the king's boy is yours. Now off you pip! I'm a very busy man.",
    "dst": "Bring mir den Talisman, und der Junge des Königs gehört dir. Jetzt ab mit dir! Ich bin ein vielbeschäftigter Mann.",
    "role": "desc",
@@ -206,7 +216,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#020": {
+  "Lost Royalty#021": {
    "src": "Go to the jungle temple and retrieve the talisman at [-{~}, {~}, -{~}]",
    "dst": "Geh zum Dschungeltempel und hol den Talisman bei [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -216,7 +226,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#021": {
+  "Lost Royalty#022": {
    "src": "Bring the talisman back to the Mercenary Leader.",
    "dst": "Bring den Talisman zurück zum Söldneranführer.",
    "role": "desc",
@@ -226,7 +236,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#022": {
+  "Lost Royalty#023": {
    "src": "You've gotten the talisman! I can't believe you actually got through that puzzle!",
    "dst": "Du hast den Talisman! Ich fasse nicht, dass du das Rätsel tatsächlich gelöst hast!",
    "role": "desc",
@@ -236,7 +246,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#023": {
+  "Lost Royalty#024": {
    "src": "At this point I would usually keep the kid and throw you out of here, but since you've done what I've asked in such a timely fashion, he's all yours.",
    "dst": "An dieser Stelle würde ich normalerweise den Jungen behalten und dich rauswerfen, aber weil du so prompt erledigt hast, worum ich bat, gehört er dir.",
    "role": "desc",
@@ -246,7 +256,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#024": {
+  "Lost Royalty#025": {
    "src": "When you get back to whoever asked you to do this, tell him to leave my men and I alone! We guildsmen lay down our lives every day, we don't need any more hostile onlookers!",
    "dst": "Wenn du zu dem zurückkehrst, der dich geschickt hat, sag ihm, er soll meine Männer und mich in Ruhe lassen! Wir Gildenleute riskieren täglich unser Leben, wir wollen keine feindseligen Gaffer mehr!",
    "role": "desc",
@@ -256,7 +266,7 @@
    "speaker": "Mercenary Leader",
    "source": "wiki"
   },
-  "Lost Royalty#025": {
+  "Lost Royalty#026": {
    "src": "Talk to the Prince of {p} in the jail cell",
    "dst": "Sprich mit dem Prinzen von {p} in der Gefängniszelle",
    "role": "desc",
@@ -266,7 +276,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#026": {
+  "Lost Royalty#027": {
    "src": "Report back to Yavlis with the news",
    "dst": "Berichte Yavlis die Neuigkeiten",
    "role": "desc",
@@ -276,7 +286,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Lost Royalty#027": {
+  "Lost Royalty#028": {
    "src": "Ah, finally! You're back. Did they let you bring him back? Those mercenaries have an awful habit of failing to honour their deals.",
    "dst": "Ah, endlich! Du bist zurück. Durftest du ihn mitbringen? Diese Söldner haben die üble Angewohnheit, ihre Abmachungen nicht einzuhalten.",
    "role": "desc",
@@ -286,7 +296,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#028": {
+  "Lost Royalty#029": {
    "src": "Wait, the prince said what? He truly wants to be a mercenary? Oh my... then he must have escaped on his own.",
    "dst": "Moment, der Prinz hat was gesagt? Er will wirklich Söldner werden? Oh je... dann muss er allein geflohen sein.",
    "role": "desc",
@@ -296,7 +306,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#029": {
+  "Lost Royalty#030": {
    "src": "Alright then, if that's the path the king's son chooses to walk, then there's nothing we can do.",
    "dst": "Nun gut, wenn der Sohn des Königs diesen Weg wählt, können wir nichts tun.",
    "role": "desc",
@@ -306,7 +316,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#030": {
+  "Lost Royalty#031": {
    "src": "I can only hope that he chose to join them out of a will to protect the people, rather than simply brutishness or money.",
    "dst": "Ich kann nur hoffen, dass er sich ihnen aus dem Willen anschloss, das Volk zu schützen, und nicht bloß aus Rohheit oder für Geld.",
    "role": "desc",
@@ -316,7 +326,7 @@
    "speaker": "Yavlis",
    "source": "wiki"
   },
-  "Lost Royalty#031": {
+  "Lost Royalty#032": {
    "src": "Such a shame that old guild has stooped to such a level. Well, we must thank you for your help. You can have the emerald ransom we had intended to pay.",
    "dst": "Wie schade, dass diese alte Gilde so tief gesunken ist. Nun, wir danken dir für deine Hilfe. Du kannst das Smaragd-Lösegeld behalten, das wir zahlen wollten.",
    "role": "desc",
@@ -325,6 +335,16 @@
    "stage": "Stage 6",
    "speaker": "Yavlis",
    "source": "wiki"
+  },
+  "Lost Royalty#033": {
+   "src": "Hm...one problem, straight into another. The king's son is fine, but now the king himself is indisposed and unavailable...",
+   "dst": "Hm... Kaum ist ein Problem gelöst, kommt das nächste. Dem Sohn des Königs geht es gut, aber nun ist der König selbst unpässlich und nicht zu sprechen...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Royalty",
+   "stage": "",
+   "speaker": "Yavlis",
+   "source": "captured"
   }
  }
 }
