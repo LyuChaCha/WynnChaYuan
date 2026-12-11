@@ -2,10 +2,10 @@
  "_meta": {
   "domain": "cave",
   "lang": "tr_tr",
-  "count": 203,
+  "count": 206,
   "source": "https://cdn.wynntils.com/static/Reference/caves.json",
   "note": "洞窟卡的<b>整段</b>敘述。鍵是模組把畫面上那幾行攤平成一句的樣子（見 LineTranslator#rejoin，行與行之間接一個半形空白），所以這裡<b>只能</b>放整段，不可以放逐行的碎片——碎片的斷點取決於畫面寬度，跟實機對不上就永遠查不到，而且會在別處夾出半中半英。座標一律寫成 [-{~}, {~}, -{~}]（負號留在模板裡），地名一律用 {p}。資料來源：https://cdn.wynntils.com/static/Reference/caves.json",
-  "translated": 203,
+  "translated": 206,
   "review": {
    "translator": "claude",
    "proofread": false
@@ -213,5 +213,8 @@
  "At [-{~}, {~}, -{~}], a tall Redwood standing boldly at the boundary of the {p} has become a dwelling place for eagles.": "[-{~}, {~}, -{~}] konumunda, {p} sınırında dimdik duran uzun bir Sekoya kartalların yuvası oldu.",
  "Old ruins carved into the side of the tableland Aelumia Citadel rests upon at [-{~}, {~}, -{~}] have become the spawning ground for various unsavory creatures and foliage.": "[-{~}, {~}, -{~}] konumunda, Aelumia Citadel'in üzerinde durduğu yaylanın yamacına oyulmuş eski kalıntılar türlü nahoş yaratık ve bitkinin üreme alanı oldu.",
  "Giant worms thrive on the rotting roots of an old redwood stump at [-{~}, {~}, -{~}].": "[-{~}, {~}, -{~}] konumunda dev solucanlar yaşlı bir sekoya kütüğünün çürüyen kökleriyle besleniyor.",
- "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "Kanyonların bitki örtüsü sanıldığından çok daha çeşitli; [{~}, {~}, -{~}] konumundaki gibi her türden sığınak her yere yayılmış."
+ "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "Kanyonların bitki örtüsü sanıldığından çok daha çeşitli; [{~}, {~}, -{~}] konumundaki gibi her türden sığınak her yere yayılmış.",
+ "Should it have remained hidden? Something has uncovered this archaic mining excavation at [{~}, {~}, -{~}]": "Gizli mi kalmalıydı? Bir şey, [{~}, {~}, -{~}] konumundaki bu kadim maden kazısını gün yüzüne çıkardı",
+ "Strange noises can be heard underneath. Avoid getting your organs stolen in this long abandoned prison at [{~}, {~}, -{~}]": "Aşağıdan tuhaf sesler duyuluyor. [{~}, {~}, -{~}] konumundaki uzun zamandır terk edilmiş bu hapishanede organlarını çaldırma",
+ "A desperate call from the void. They're distant. They're lonely. They want to be heard at [{~}, {~}, -{~}]": "Boşluktan umutsuz bir çağrı. Uzaktalar. Yalnızlar. [{~}, {~}, -{~}] konumunda duyulmak istiyorlar"
 }
