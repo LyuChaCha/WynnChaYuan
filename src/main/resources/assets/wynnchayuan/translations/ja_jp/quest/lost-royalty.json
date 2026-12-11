@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yavlis",
    "source": "captured"
   },
   "Lost Royalty#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#003": {
@@ -43,7 +43,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#004": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#006": {
@@ -127,14 +127,14 @@
    "source": "wiki"
   },
   "Lost Royalty#012": {
-   "src": "Talk to the Mercenary Leader in their hideout outside {p}",
-   "dst": "{p} の外の隠れ家で傭兵の頭と話す",
+   "src": "Talk to the mercenary leader in their hideout outside {p} at [-{~}, {~}, -{~}]",
+   "dst": "{p} の [-{~}, {~}, -{~}] にある外の隠れ家で傭兵の頭と話す",
    "role": "desc",
    "kind": "objective",
    "quest": "Lost Royalty",
    "stage": "Stage 2",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Lost Royalty#013": {
    "src": "Excuse me?! What are you doing here, how did you find our secret hideout?",
@@ -325,6 +325,16 @@
    "stage": "Stage 6",
    "speaker": "Yavlis",
    "source": "wiki"
+  },
+  "Lost Royalty#032": {
+   "src": "Hm...one problem, straight into another. The king's son is fine, but now the king himself is indisposed and unavailable...",
+   "dst": "うーん……一つの問題が解決したかと思えば、すぐにまた別の問題が……王子のほうは大丈夫だが、今度は王様ご自身が体調を崩して、お会いできないようだ……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Royalty",
+   "stage": "",
+   "speaker": "Yavlis",
+   "source": "capture"
   }
  }
 }
