@@ -2,10 +2,10 @@
  "_meta": {
   "domain": "cave",
   "lang": "zh_tw",
-  "count": 203,
+  "count": 206,
   "source": "https://cdn.wynntils.com/static/Reference/caves.json",
   "note": "洞窟卡的<b>整段</b>敘述。鍵是模組把畫面上那幾行攤平成一句的樣子（見 LineTranslator#rejoin，行與行之間接一個半形空白），所以這裡<b>只能</b>放整段，不可以放逐行的碎片——碎片的斷點取決於畫面寬度，跟實機對不上就永遠查不到，而且會在別處夾出半中半英。座標一律寫成 [-{~}, {~}, -{~}]（負號留在模板裡），地名一律用 {p}。資料來源：https://cdn.wynntils.com/static/Reference/caves.json",
-  "translated": 203
+  "translated": 206
  },
  "The forgotten factory at [-{~}, {~}, -{~}] may not be so empty after all.": "L'usine oubliée en [-{~}, {~}, -{~}] n'est peut-être pas si vide que ça.",
  "In a cave dark as the depths of the ocean, shining stalks grow and attract glowing moths at [{~}, {~}, -{~}], and...?": "Dans une grotte aussi sombre que les profondeurs de l'océan, des tiges lumineuses poussent et attirent des papillons de nuit luisants en [{~}, {~}, -{~}], et...?",
@@ -209,5 +209,8 @@
  "At [-{~}, {~}, -{~}], a tall Redwood standing boldly at the boundary of the {p} has become a dwelling place for eagles.": "En [-{~}, {~}, -{~}], un grand séquoia qui se dresse fièrement à la lisière de {p} est devenu la demeure des aigles.",
  "Old ruins carved into the side of the tableland Aelumia Citadel rests upon at [-{~}, {~}, -{~}] have become the spawning ground for various unsavory creatures and foliage.": "Les vieilles ruines taillées dans le flanc du plateau sur lequel repose l'Aelumia Citadel, en [-{~}, {~}, -{~}], sont devenues le terrain de prolifération de toutes sortes de créatures et de végétaux peu recommandables.",
  "Giant worms thrive on the rotting roots of an old redwood stump at [-{~}, {~}, -{~}].": "Des vers géants prospèrent sur les racines pourries d'une vieille souche de séquoia en [-{~}, {~}, -{~}].",
- "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "La flore des Canyons est plus variée qu'on ne le croit, avec des sanctuaires de toutes sortes répartis un peu partout, comme en [{~}, {~}, -{~}]."
+ "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "La flore des Canyons est plus variée qu'on ne le croit, avec des sanctuaires de toutes sortes répartis un peu partout, comme en [{~}, {~}, -{~}].",
+ "Should it have remained hidden? Something has uncovered this archaic mining excavation at [{~}, {~}, -{~}]": "Aurait-elle dû rester cachée? Quelque chose a mis au jour cette fouille minière archaïque en [{~}, {~}, -{~}]",
+ "Strange noises can be heard underneath. Avoid getting your organs stolen in this long abandoned prison at [{~}, {~}, -{~}]": "D'étranges bruits résonnent sous terre. Évitez de vous faire voler vos organes dans cette prison abandonnée depuis longtemps en [{~}, {~}, -{~}]",
+ "A desperate call from the void. They're distant. They're lonely. They want to be heard at [{~}, {~}, -{~}]": "Un appel désespéré venu du Vide. Ils sont lointains. Ils sont seuls. Ils veulent être entendus en [{~}, {~}, -{~}]"
 }
