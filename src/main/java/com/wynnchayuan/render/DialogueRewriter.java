@@ -57,7 +57,10 @@ public final class DialogueRewriter {
         boolean doBody = WynnChaYuan.config().dialogueMode() == mode;
         boolean doChoice = WynnChaYuan.config().choiceMode() == mode;
         int room = rowWidth(frame.texts, body);
-        Style lead = body.isEmpty() ? null : frame.rowStyle(body.get(0));
+        frame.tone = DialogueAccents.tone(frame.texts, styles, body, frame.ends);
+        frame.look = DialogueAccents.base(frame.texts, styles, body, frame.ends, frame.tone);
+        Style lead = body.isEmpty() ? null
+                : DialogueLook.onto(frame.rowStyle(body.get(0)), frame.look);
         String hit = body.isEmpty() || !doBody ? null
                 : DialogueTyping.line(joinedBody(frame), store, body.size(), lead, room);
         DialogueLayout.Layout laid = hit == null ? null
@@ -93,6 +96,8 @@ public final class DialogueRewriter {
         boolean[] swapped;
         boolean changed;
         boolean bold;
+        TextColor tone;
+        Style look;
 
         Style rowStyle(int at) {
             return styles.get(at).withBold(bold);
@@ -244,7 +249,9 @@ public final class DialogueRewriter {
             TextColor colour = DialogueAccents.tone(texts, styles, List.of(i), List.of(end));
             List<LineParts.Piece> tint =
                     DialogueAccents.accents(texts, styles, List.of(i), List.of(end), colour);
-            painted.put(i, DialogueAccents.cut(DialogueAccents.paint(full, styles.get(i).withColor(colour),
+            Style base = DialogueLook.onto(styles.get(i),
+                    DialogueAccents.base(texts, styles, List.of(i), List.of(end), colour));
+            painted.put(i, DialogueAccents.cut(DialogueAccents.paint(full, base,
                     tint, new boolean[tint.size()]), cut[0], cut[1]));
             texts.set(i, pick);
             for (int k = i + 1; k <= end; k++) {
@@ -265,7 +272,7 @@ public final class DialogueRewriter {
         List<Integer> ends = frame.ends;
         boolean[] swapped = frame.swapped;
         Map<Integer, List<LineParts.Piece>> painted = frame.painted;
-        TextColor colour = DialogueAccents.tone(texts, styles, body, ends);
+        TextColor colour = frame.tone;
         List<LineParts.Piece> tint = DialogueAccents.accents(texts, styles, body, ends, colour);
         // 伺服器打字打到哪才送到哪的顏色，常只有半個名字
         for (LineParts.Piece each : DialogueTint.of(hit)) {
@@ -275,7 +282,7 @@ public final class DialogueRewriter {
         }
         int[] starts = new int[body.size()];
         List<LineParts.Piece> inked = DialogueAccents.paint(DialogueAccents.flatten(rows, starts),
-                Style.EMPTY.withColor(colour), tint, new boolean[tint.size()]);
+                frame.look, tint, new boolean[tint.size()]);
         List<LineParts.Piece> learned = new ArrayList<>();
         for (int n = 0; n < inked.size() - 1; n++) {
             LineParts.Piece piece = inked.get(n);
@@ -297,15 +304,16 @@ public final class DialogueRewriter {
                 was += DialogueLayout.width(texts.get(i), styles.get(i));
             }
             String shown = laid.shown(n);
-            int shrink = was - DialogueLayout.width(shown, frame.rowStyle(at));
-            String back = DialogueLayout.offset(after + shrink);
+            List<LineParts.Piece> pieces = new ArrayList<>();
+            int now = 0;
+            for (LineParts.Piece part : DialogueLayout.cutRow(laid, inked, starts, n)) {
+                Style worn = DialogueLook.onto(frame.rowStyle(at), part.style());
+                pieces.add(new LineParts.Piece(part.text(), worn));
+                now += DialogueLayout.width(part.text(), worn);
+            }
+            String back = DialogueLayout.offset(after + was - now);
             if (back == null) {
                 continue;
-            }
-            List<LineParts.Piece> pieces = new ArrayList<>();
-            for (LineParts.Piece part : DialogueLayout.cutRow(laid, inked, starts, n)) {
-                pieces.add(new LineParts.Piece(part.text(),
-                        frame.rowStyle(at).withColor(part.style().getColor())));
             }
             painted.put(at, pieces);
             texts.set(at, shown);
@@ -343,11 +351,15 @@ public final class DialogueRewriter {
                             out.append(Component.literal(piece.text()).withStyle(piece.style()));
                             continue;
                         }
-                        Style worn = DialogueLayout.fitted(piece.text(), piece.style(), styles.get(i));
-                        if (tofu == null) {
-                            tofu = DialogueFonts.unpaintable(piece.text(), worn);
+                        Style original = DialogueLook.isScript(piece.style())
+                                || DialogueLook.isScript(styles.get(i)) ? piece.style() : styles.get(i);
+                        for (String run : DialogueLook.scriptRuns(piece.text(), piece.style())) {
+                            Style worn = DialogueLayout.fitted(run, piece.style(), original);
+                            if (tofu == null) {
+                                tofu = DialogueFonts.unpaintable(run, worn);
+                            }
+                            inkSettled(out, run, worn, original);
                         }
-                        inkSettled(out, piece.text(), worn, styles.get(i));
                     }
                 }
                 continue;

@@ -2,6 +2,7 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.translate.StyleSpec;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.ChatFormatting;
@@ -51,21 +52,25 @@ public final class DialogueIcons {
         Map<Integer, Style> found = new HashMap<>();
         List<TextColor> colours = new ArrayList<>();
         List<TextColor> words = new ArrayList<>();
+        List<List<Style>> colourSegs = new ArrayList<>();
+        List<List<Style>> wordSegs = new ArrayList<>();
+        DialogueScripts.Reader scripts = new DialogueScripts.Reader();
         boolean[] body = {false};
         message.visit((style, text) -> {
             if (!bodyFont(style)) {
                 return Optional.empty();
             }
             body[0] = true;
+            scripts.add(text, style);
             if (hasIcon(text)) {
                 text.codePoints().filter(DialogueIcons::isIcon)
                     .forEach(cp -> found.putIfAbsent(cp, style));
             }
-            if (hasContent(text) && !holds(colours, style.getColor())) {
-                colours.add(style.getColor());
+            if (hasContent(text)) {
+                slot(colours, colourSegs, style);
             }
-            if (GlyphSplitter.hasLetter(text) && !holds(words, style.getColor())) {
-                words.add(style.getColor());
+            if (GlyphSplitter.hasLetter(text)) {
+                slot(words, wordSegs, style);
             }
             return Optional.empty();
         }, Style.EMPTY);
@@ -74,9 +79,18 @@ public final class DialogueIcons {
             seen = Map.copyOf(found);
             changed = true;
         }
-        if (body[0] && (!alike(colours, palette) || !alike(words, wordPalette))) {
+        List<Style> looks = lookOf(colours, colourSegs);
+        List<Style> wordLooks = lookOf(words, wordSegs);
+        if (body[0] && (!alike(colours, palette) || !alike(words, wordPalette)
+                || !DialogueLook.sameAll(looks, paletteLooks)
+                || !DialogueLook.sameAll(wordLooks, wordPaletteLooks))) {
             palette = Collections.unmodifiableList(colours);
             wordPalette = Collections.unmodifiableList(words);
+            paletteLooks = List.copyOf(looks);
+            wordPaletteLooks = List.copyOf(wordLooks);
+            changed = true;
+        }
+        if (body[0] && DialogueScripts.note(scripts)) {
             changed = true;
         }
         if (changed) {
@@ -84,13 +98,23 @@ public final class DialogueIcons {
         }
     }
 
-    private static boolean holds(List<TextColor> seen, TextColor colour) {
-        for (TextColor each : seen) {
-            if (ShaderColours.same(each, colour)) {
-                return true;
+    private static void slot(List<TextColor> colours, List<List<Style>> segs, Style style) {
+        for (int i = 0; i < colours.size(); i++) {
+            if (ShaderColours.same(colours.get(i), style.getColor())) {
+                segs.get(i).add(style);
+                return;
             }
         }
-        return false;
+        colours.add(style.getColor());
+        segs.add(new ArrayList<>(List.of(style)));
+    }
+
+    private static List<Style> lookOf(List<TextColor> colours, List<List<Style>> segs) {
+        List<Style> out = new ArrayList<>(colours.size());
+        for (int i = 0; i < colours.size(); i++) {
+            out.add(DialogueLook.shared(segs.get(i), colours.get(i)));
+        }
+        return out;
     }
 
     private static boolean alike(List<TextColor> now, List<TextColor> before) {
@@ -113,6 +137,10 @@ public final class DialogueIcons {
     private static volatile List<TextColor> palette = List.of();
 
     private static volatile List<TextColor> wordPalette = List.of();
+
+    private static volatile List<Style> paletteLooks = List.of();
+
+    private static volatile List<Style> wordPaletteLooks = List.of();
 
     private static volatile int generation = 0;
 
@@ -147,6 +175,23 @@ public final class DialogueIcons {
             return new int[] {end + 1 - at, 1};
         }
         return null;
+    }
+
+    static Style look(String token) {
+        if (token == null || token.length() < 4) {
+            return null;
+        }
+        String body = token.substring(2, token.length() - 1);
+        if (body.length() == 1 && Character.isDigit(body.charAt(0))) {
+            List<Style> from = token.charAt(1) == 'w' ? wordPaletteLooks : paletteLooks;
+            int slot = body.charAt(0) - '1';
+            if (slot >= 0 && slot < from.size()) {
+                return from.get(slot);
+            }
+            TextColor colour = resolve(token);
+            return colour == null ? null : Style.EMPTY.withColor(colour);
+        }
+        return body.startsWith(":") ? StyleSpec.parse(body.substring(1).strip(), Style.EMPTY) : null;
     }
 
     public static TextColor resolve(String token) {
@@ -193,9 +238,9 @@ public final class DialogueIcons {
                 continue;
             }
             String whole = out.substring(i, i + token[0]);
-            TextColor colour = resolve(whole);
-            done.append(colour == null ? whole
-                    : String.format("{c:#%06X}", colour.getValue() & 0xFFFFFF));
+            Style look = look(whole);
+            done.append(look == null || look.getColor() == null ? whole
+                    : "{c:" + StyleSpec.of(look) + "}");
             i += token[0];
         }
         return done.toString();
@@ -243,6 +288,9 @@ public final class DialogueIcons {
         seen = Map.of();
         palette = List.of();
         wordPalette = List.of();
+        paletteLooks = List.of();
+        wordPaletteLooks = List.of();
+        DialogueScripts.forget();
         generation++;
     }
 

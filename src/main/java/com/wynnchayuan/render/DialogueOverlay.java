@@ -283,8 +283,8 @@ public final class DialogueOverlay {
                 || !(DialogueIcons.iconic(parts) || DialogueIcons.hasColourMarks(dst))) {
             return null;
         }
-        return DialogueIcons.forPanel(LineTranslator.translateKnown(
-                line, DialogueIcons.prepare(dst, parts.glyphs()), store));
+        return DialogueScripts.forPanel(DialogueIcons.forPanel(LineTranslator.translateKnown(
+                line, DialogueIcons.prepare(dst, parts.glyphs()), store)));
     }
 
     static LineResult translateLine(StyledText line, String template, TranslationStore store) {
@@ -328,7 +328,7 @@ public final class DialogueOverlay {
                         line, DialogueIcons.prepare(dst, parts.glyphs()), store);
             }
         }
-        translated = DialogueIcons.forPanel(translated);
+        translated = DialogueScripts.forPanel(DialogueIcons.forPanel(translated));
         return translated == null ? null : new LineResult(source, translated);
     }
 
