@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Out of my Mind",
-  "count": 62,
-  "translated": 62,
+  "count": 74,
+  "translated": 74,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Out of my Mind#001": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#003": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#006": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#009": {
@@ -277,6 +277,16 @@
    "source": "wiki"
   },
   "Out of my Mind#027": {
+   "src": "Find a way inside the house at [-{~}, {~}, -{~}]",
+   "dst": "Tìm cách vào căn nhà tại [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Out of my Mind",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#028": {
    "src": "Find a way inside the house at [-{~},-{~}]",
    "dst": "Tìm cách vào căn nhà tại [-{~},-{~}]",
    "role": "desc",
@@ -286,7 +296,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#028": {
+  "Out of my Mind#029": {
    "src": "Explore the hidden lab in search of information",
    "dst": "Khám phá phòng thí nghiệm bí mật để tìm thông tin",
    "role": "desc",
@@ -296,7 +306,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#029": {
+  "Out of my Mind#030": {
    "src": "Hello stranger! Welcome to my humble wooden abode. Comfy, isn't it? I bet you'd like a cup of this coff-",
    "dst": "Chào người lạ! Chào mừng đến căn nhà gỗ khiêm tốn của tôi. Ấm cúng nhỉ? Chắc bạn muốn một tách cà ph-",
    "role": "desc",
@@ -306,7 +316,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#030": {
+  "Out of my Mind#031": {
    "src": "Oh yes, I am the affable Ariodo, friendly neighbourhood neighbour. What do you need me for?",
    "dst": "À phải, tôi là Ariodo dễ mến, người hàng xóm thân thiện của khu phố. Bạn cần tôi giúp gì?",
    "role": "desc",
@@ -316,7 +326,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#031": {
+  "Out of my Mind#032": {
    "src": "Kidnappings? Poaching? Not brushing my teeth?! Who is this lowly person you're talking about... they don't seem like a nice fellow such as myself.",
    "dst": "Bắt cóc? Săn trộm? Không đánh răng?! Kẻ hèn hạ bạn nói là ai vậy... nghe chẳng giống người tử tế như tôi.",
    "role": "desc",
@@ -326,7 +336,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#032": {
+  "Out of my Mind#033": {
    "src": "This is the room you came from. I call it the \"Vivarium\", creative name I came up with, right? It keeps my pets that aren't quite ready.",
    "dst": "Đây là phòng bạn vừa đi qua. Tôi gọi nó là \"Vivarium\", tên tôi tự nghĩ, sáng tạo không? Nó nhốt mấy con thú cưng chưa sẵn sàng.",
    "role": "desc",
@@ -336,7 +346,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#033": {
+  "Out of my Mind#034": {
    "src": "Ready for what? Well that would ruin the surprise, wouldn't it? Can't have anyone finding out before the big event!",
    "dst": "Sẵn sàng cho gì à? Nói ra thì hỏng bất ngờ còn gì? Không thể để ai biết trước sự kiện lớn!",
    "role": "desc",
@@ -346,17 +356,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#034": {
-   "src": "Let us go now, time is precious.",
+  "Out of my Mind#035": {
+   "src": "Let us go now, time is precious!",
    "dst": "Đi thôi, thời gian là vàng bạc.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 4",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#035": {
+  "Out of my Mind#036": {
    "src": "I'm just a normal guy, so why can't anyone appreciate me for once? I'm sure you do, right?",
    "dst": "Tôi chỉ là người bình thường, sao chẳng ai trân trọng tôi lấy một lần? Bạn thì có, nhỉ?",
    "role": "desc",
@@ -366,7 +376,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#036": {
+  "Out of my Mind#037": {
    "src": "This is 'The Long-Winded and Painful Death of Sweeney S. Greenville' and I must say it is a hidden gem among books! One day it just suddenly appeared in here so I couldn't resist reading it. So it starts off with Sweeney S. Greenville...",
    "dst": "Đây là 'Cái chết dài dòng và đau đớn của Sweeney S. Greenville' và phải nói đây là viên ngọc ẩn giữa các cuốn sách! Một hôm nó bỗng xuất hiện ở đây nên tôi không cưỡng được. Truyện bắt đầu với Sweeney S. Greenville...",
    "role": "desc",
@@ -376,7 +386,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#037": {
+  "Out of my Mind#038": {
    "src": "We're here now! Take the exit right in front of you, don't mind the corridor to the right, it's only decoration!",
    "dst": "Đến nơi rồi! Ra lối ngay trước mặt, đừng để ý hành lang bên phải, chỉ để trang trí thôi!",
    "role": "desc",
@@ -386,7 +396,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#038": {
+  "Out of my Mind#039": {
    "src": "Maybe you can come back some day for a tea or coffee and a long talk about books, since I noticed you were very interested in my long-winded review! Have fun out there and don't forget, I'm always here for you!",
    "dst": "Hôm nào bạn quay lại uống trà hay cà phê và nói chuyện thật lâu về sách nhé, vì tôi thấy bạn rất hứng thú với bài bình luận dài dòng của tôi! Đi vui và đừng quên, tôi luôn ở đây vì bạn!",
    "role": "desc",
@@ -396,7 +406,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#039": {
+  "Out of my Mind#040": {
    "src": "Build a machine to hit your head and get back to normal",
    "dst": "Chế tạo cỗ máy đập vào đầu để bạn trở lại bình thường",
    "role": "desc",
@@ -406,7 +416,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#040": {
+  "Out of my Mind#041": {
    "src": "Help me keep this door shut, or else my surprise will be ruined!",
    "dst": "Giúp tôi giữ cửa này, không thì bất ngờ của tôi hỏng mất!",
    "role": "desc",
@@ -416,7 +426,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#041": {
+  "Out of my Mind#042": {
    "src": "Just keep to the sides, it's safer that way.",
    "dst": "Cứ đi sát hai bên, như vậy an toàn hơn.",
    "role": "desc",
@@ -426,17 +436,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#042": {
-   "src": "Just stay here for one more momen...",
+  "Out of my Mind#043": {
+   "src": "Just stay here for one more momen-",
    "dst": "Ở yên đây thêm một chút nữ...",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#043": {
+  "Out of my Mind#044": {
    "src": "Oh my, a ghost? Wait, is this just you, my trusty friend, playing a prank on me? No? Well that certainly is a problem!",
    "dst": "Trời, ma à? Khoan, hay là bạn, người bạn trung thành, đang chơi khăm tôi? Không à? Thế thì đúng là có vấn đề!",
    "role": "desc",
@@ -446,7 +456,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#044": {
+  "Out of my Mind#045": {
    "src": "I think I heard something about fighting fire with fire, so I think I have a way to get you back! You are a bit too heavy for me, so we need to think of a workaround.",
    "dst": "Hình như tôi từng nghe gì đó về lấy độc trị độc, nên tôi nghĩ có cách đưa bạn về! Bạn hơi nặng với tôi, nên phải nghĩ cách khác.",
    "role": "desc",
@@ -456,7 +466,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#045": {
+  "Out of my Mind#046": {
    "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
    "dst": "[Cart] chở được quả dừa từ đầu này sang đầu kia bệ vài ô, còn [Fan] đẩy quả dừa đi xa hơn nữa.",
    "role": "desc",
@@ -466,7 +476,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#046": {
+  "Out of my Mind#047": {
    "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
    "dst": "[Hammer] đánh được quả dừa qua khoảng trống một ô, còn [Cannon] bắn quả dừa chéo lên một ô theo hướng nó quay.",
    "role": "desc",
@@ -476,7 +486,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#047": {
+  "Out of my Mind#048": {
    "src": "I think I hit my head too, so I'll need your help deciding where to place each part. You want to get the coconut across to the green tile, remember?",
    "dst": "Hình như tôi cũng bị đập đầu, nên bạn giúp tôi chọn chỗ đặt từng bộ phận nhé. Cần đưa quả dừa sang ô xanh lá, nhớ chứ?",
    "role": "desc",
@@ -486,7 +496,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#048": {
+  "Out of my Mind#049": {
    "src": "You're back! To be quite honest, I didn't think that would work, but I'm glad it did!",
    "dst": "Bạn về rồi! Thật lòng mà nói, tôi không nghĩ sẽ hiệu quả, nhưng mừng là được!",
    "role": "desc",
@@ -496,7 +506,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#049": {
+  "Out of my Mind#050": {
    "src": "Find a way to destroy the plant monster, then return to the group in {p} at [-{~}, {~}, -{~}] to report your findings",
    "dst": "Tìm cách tiêu diệt quái thực vật, rồi quay lại nhóm ở {p} tại [-{~}, {~}, -{~}] để báo cáo",
    "role": "desc",
@@ -506,7 +516,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#050": {
+  "Out of my Mind#051": {
    "src": "Oh no no, this is not good! If I had known that my little pet has grown so much I would have rushed you out sooner. Now it is wilted...",
    "dst": "Ôi không không, thế này không ổn! Nếu biết thú cưng nhỏ của tôi lớn đến thế, tôi đã đưa bạn ra sớm hơn. Giờ nó héo rồi...",
    "role": "desc",
@@ -516,7 +526,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#051": {
+  "Out of my Mind#052": {
    "src": "You did what you had to, though. I am sorry to say this friend, but I think I'll stay inside a little longer. Sorry, my only friend.",
    "dst": "Nhưng bạn đã làm điều phải làm. Tiếc phải nói vậy, nhưng chắc tôi sẽ ở trong nhà thêm một thời gian. Xin lỗi, người bạn duy nhất của tôi.",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#052": {
+  "Out of my Mind#053": {
    "src": "We'll surely meet again in the future, so don't be sad. I'll still be the one and only friendly neighbourhood neighbour when that moment comes, I promise. Goodbye now!",
    "dst": "Chắc chắn ta sẽ gặp lại, nên đừng buồn. Đến lúc đó, tôi vẫn là người hàng xóm thân thiện có một không hai của khu phố, tôi hứa. Tạm biệt nhé!",
    "role": "desc",
@@ -536,7 +546,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#053": {
+  "Out of my Mind#054": {
    "src": "You're back! You were gone for ages too, and what happened to your head? Who did the mystery man turn out to be?",
    "dst": "Bạn về rồi! Đi lâu quá trời, mà đầu bạn bị sao vậy? Người đàn ông bí ẩn hóa ra là ai?",
    "role": "desc",
@@ -546,7 +556,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#054": {
+  "Out of my Mind#055": {
    "src": "That sounds ridiculous! Who could ever belie-",
    "dst": "Nghe vô lý quá! Ai mà tin nổ-",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#055": {
+  "Out of my Mind#056": {
    "src": "Wow that sounded just like in the stories, but it came from you, so it must be true!",
    "dst": "Oa, nghe y như trong truyện, nhưng bạn kể thì chắc là thật!",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#056": {
+  "Out of my Mind#057": {
    "src": "Why do I even try... You two would believe anything.",
    "dst": "Sao tớ cứ phải cố chứ... Hai cậu cái gì cũng tin.",
    "role": "desc",
@@ -576,17 +586,17 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#057": {
-   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One... two... two huge bumps!",
+  "Out of my Mind#058": {
+   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One.. two.. two huge bumps!",
    "dst": "Tớ chắc họ có nói gì đó về bị cua dừa đập, nhìn đầu họ xem. Một... hai... hai cục u to tướng!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 6",
    "speaker": "Prentiss",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#058": {
+  "Out of my Mind#059": {
    "src": "Oh fine... whatever you say, Prentiss. I'm sure they'll bring you on some wacky adventures next time around!",
    "dst": "Thôi được... cậu nói gì cũng đúng, Prentiss. Chắc lần tới họ sẽ dẫn cậu đi phiêu lưu điên rồ nào đó!",
    "role": "desc",
@@ -596,7 +606,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#059": {
+  "Out of my Mind#060": {
    "src": "Thanks to you, we solved the case of the mystery man as well as the mystery house! For this I'd like to...",
    "dst": "Nhờ bạn, bọn tôi đã phá vụ người đàn ông bí ẩn lẫn ngôi nhà bí ẩn! Vì thế tôi muốn...",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#060": {
+  "Out of my Mind#061": {
    "src": "Also since all the adults do it, we'll give you some emeralds that you rightly deserve for such an achievement. We all pitched in!",
    "dst": "Với lại người lớn ai cũng làm thế, nên bọn tôi tặng bạn ít ngọc lục bảo, đúng công cho thành tích ấy. Cả bọn cùng góp đấy!",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#061": {
+  "Out of my Mind#062": {
    "src": "Speak with the {p} children at [-{~}, {~}, -{~}] inside the treehouse",
    "dst": "Nói chuyện với bọn trẻ {p} tại [-{~}, {~}, -{~}] trong nhà trên cây",
    "role": "desc",
@@ -624,6 +634,116 @@
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#063": {
+   "src": "How's it looking, found anything yet? We're waiting here eagerly for you! Be sure to check out that house near the spooky ruins outside of town.",
+   "dst": "Sao rồi, tìm thấy gì chưa? Bọn tớ đang háo hức chờ bạn đây! Nhớ xem căn nhà gần đống tàn tích ma quái ngoài thị trấn nhé.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#064": {
+   "src": "In case you lost the key, we have some spares back inside our base.",
+   "dst": "Lỡ bạn làm mất chìa khóa thì trong căn cứ bọn tớ còn mấy cái dự phòng.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#065": {
+   "src": "So this must be the house that the kids were talking about.. perhaps there is a way inside?",
+   "dst": "Vậy đây hẳn là căn nhà bọn trẻ nói tới... không biết có lối vào không nhỉ?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#066": {
+   "src": "As Ariodo continues to tell every excrutiating detail of the book, you start to notice some of the library's residents.",
+   "dst": "Trong lúc Ariodo tiếp tục kể từng chi tiết dài dòng đến khổ sở của cuốn sách, bạn bắt đầu để ý vài cư dân của thư viện.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#067": {
+   "src": "Perhaps it is best to stay quiet until the exit.",
+   "dst": "Có lẽ tốt nhất là im lặng cho tới lối ra.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#068": {
+   "src": "As you are about to leave the lab, an issue arises.",
+   "dst": "Khi bạn sắp rời phòng thí nghiệm thì có chuyện xảy ra.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#069": {
+   "src": "The entrance has been cleared. What could lay behind it?",
+   "dst": "Lối vào đã được dọn sạch. Phía sau có gì nhỉ?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#070": {
+   "src": "After whatever that was, nothing could possibly surprise you. Time to get back to the {p} Kids before things go awry again.",
+   "dst": "Sau cái thứ vừa rồi, chẳng gì có thể làm bạn bất ngờ nữa. Đến lúc quay về với bọn trẻ {p} trước khi mọi chuyện lại rối tung.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#071": {
+   "src": "Hello again, our honorary group member! Find anything else weird about town?",
+   "dst": "Chào lại nhé, thành viên danh dự của bọn tôi! Có tìm thấy gì lạ quanh thị trấn nữa không?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Todd",
+   "source": "captured"
+  },
+  "Out of my Mind#072": {
+   "src": "I thought we decided to pretend we forgot about that, Todd!",
+   "dst": "Tớ tưởng bọn mình đã thống nhất giả vờ quên chuyện đó rồi mà, Todd!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Viola",
+   "source": "captured"
+  },
+  "Out of my Mind#073": {
+   "src": "Oh my gosh Viola, you can't just say that! They're right in front of you!",
+   "dst": "Trời đất Viola, cậu không được nói thế chứ! Họ đang đứng ngay trước mặt cậu kìa!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Prentiss",
    "source": "captured"
   }
  }

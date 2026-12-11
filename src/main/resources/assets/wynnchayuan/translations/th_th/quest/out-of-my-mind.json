@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Out of my Mind",
-  "count": 62,
-  "translated": 62,
+  "count": 74,
+  "translated": 74,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Out of my Mind#001": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#003": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#005": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#006": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#009": {
@@ -277,6 +277,16 @@
    "source": "wiki"
   },
   "Out of my Mind#027": {
+   "src": "Find a way inside the house at [-{~}, {~}, -{~}]",
+   "dst": "หาทางเข้าบ้านที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Out of my Mind",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#028": {
    "src": "Find a way inside the house at [-{~},-{~}]",
    "dst": "หาทางเข้าบ้านที่ [-{~},-{~}]",
    "role": "desc",
@@ -286,7 +296,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#028": {
+  "Out of my Mind#029": {
    "src": "Explore the hidden lab in search of information",
    "dst": "สำรวจห้องแล็บลับเพื่อหาข้อมูล",
    "role": "desc",
@@ -296,7 +306,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#029": {
+  "Out of my Mind#030": {
    "src": "Hello stranger! Welcome to my humble wooden abode. Comfy, isn't it? I bet you'd like a cup of this coff-",
    "dst": "สวัสดี คนแปลกหน้า! ยินดีต้อนรับสู่บ้านไม้อันต่ำต้อยของผม สบายดีใช่ไหมล่ะ? คุณคงอยากได้กาแฟสักถ้วย-",
    "role": "desc",
@@ -306,7 +316,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#030": {
+  "Out of my Mind#031": {
    "src": "Oh yes, I am the affable Ariodo, friendly neighbourhood neighbour. What do you need me for?",
    "dst": "อ้อ ใช่ ผมคือ Ariodo ผู้อัธยาศัยดี เพื่อนบ้านแสนดีประจำย่าน ต้องการอะไรจากผมเหรอ?",
    "role": "desc",
@@ -316,7 +326,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#031": {
+  "Out of my Mind#032": {
    "src": "Kidnappings? Poaching? Not brushing my teeth?! Who is this lowly person you're talking about... they don't seem like a nice fellow such as myself.",
    "dst": "ลักพาตัว? ล่าสัตว์ผิดกฎหมาย? ไม่แปรงฟัน?! ใครกันที่ต่ำช้าขนาดนั้น... ไม่เหมือนคนดีๆ อย่างผมเลย",
    "role": "desc",
@@ -326,7 +336,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#032": {
+  "Out of my Mind#033": {
    "src": "This is the room you came from. I call it the \"Vivarium\", creative name I came up with, right? It keeps my pets that aren't quite ready.",
    "dst": "นี่คือห้องที่คุณเข้ามา ผมเรียกมันว่า \"Vivarium\" ชื่อสร้างสรรค์ที่ผมคิดเองเลยนะ ไว้เก็บสัตว์เลี้ยงที่ยังไม่พร้อม",
    "role": "desc",
@@ -336,7 +346,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#033": {
+  "Out of my Mind#034": {
    "src": "Ready for what? Well that would ruin the surprise, wouldn't it? Can't have anyone finding out before the big event!",
    "dst": "พร้อมสำหรับอะไร? บอกไปก็เสียเซอร์ไพรส์สิ จะให้ใครรู้ก่อนงานใหญ่ไม่ได้!",
    "role": "desc",
@@ -346,17 +356,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#034": {
-   "src": "Let us go now, time is precious.",
+  "Out of my Mind#035": {
+   "src": "Let us go now, time is precious!",
    "dst": "ไปกันเถอะ เวลามีค่า",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 4",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#035": {
+  "Out of my Mind#036": {
    "src": "I'm just a normal guy, so why can't anyone appreciate me for once? I'm sure you do, right?",
    "dst": "ผมก็แค่คนธรรมดา ทำไมไม่มีใครเห็นค่าผมบ้างนะ? คุณเห็นใช่ไหม?",
    "role": "desc",
@@ -366,7 +376,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#036": {
+  "Out of my Mind#037": {
    "src": "This is 'The Long-Winded and Painful Death of Sweeney S. Greenville' and I must say it is a hidden gem among books! One day it just suddenly appeared in here so I couldn't resist reading it. So it starts off with Sweeney S. Greenville...",
    "dst": "นี่คือ 'ความตายอันยืดยาวและเจ็บปวดของ Sweeney S. Greenville' บอกเลยว่าเป็นเพชรในตมแห่งโลกหนังสือ! วันหนึ่งมันโผล่มาในนี้เฉยเลย ผมเลยอดอ่านไม่ได้ เรื่องเริ่มจาก Sweeney S. Greenville...",
    "role": "desc",
@@ -376,7 +386,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#037": {
+  "Out of my Mind#038": {
    "src": "We're here now! Take the exit right in front of you, don't mind the corridor to the right, it's only decoration!",
    "dst": "ถึงแล้ว! ออกทางข้างหน้าคุณเลย ไม่ต้องสนทางเดินด้านขวา แค่ของตกแต่ง!",
    "role": "desc",
@@ -386,7 +396,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#038": {
+  "Out of my Mind#039": {
    "src": "Maybe you can come back some day for a tea or coffee and a long talk about books, since I noticed you were very interested in my long-winded review! Have fun out there and don't forget, I'm always here for you!",
    "dst": "วันหลังแวะมาดื่มชาหรือกาแฟ แล้วคุยเรื่องหนังสือกันยาวๆ นะ เห็นคุณสนใจรีวิวยืดยาวของผมมาก! ขอให้สนุกข้างนอก แล้วอย่าลืมว่าผมอยู่ตรงนี้เพื่อคุณเสมอ!",
    "role": "desc",
@@ -396,7 +406,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#039": {
+  "Out of my Mind#040": {
    "src": "Build a machine to hit your head and get back to normal",
    "dst": "สร้างเครื่องจักรตีหัวตัวเองให้กลับเป็นปกติ",
    "role": "desc",
@@ -406,7 +416,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#040": {
+  "Out of my Mind#041": {
    "src": "Help me keep this door shut, or else my surprise will be ruined!",
    "dst": "ช่วยผมกันประตูไว้ ไม่งั้นเซอร์ไพรส์ผมพังหมด!",
    "role": "desc",
@@ -416,7 +426,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#041": {
+  "Out of my Mind#042": {
    "src": "Just keep to the sides, it's safer that way.",
    "dst": "อยู่ชิดด้านข้างไว้ ปลอดภัยกว่า",
    "role": "desc",
@@ -426,17 +436,17 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#042": {
-   "src": "Just stay here for one more momen...",
+  "Out of my Mind#043": {
+   "src": "Just stay here for one more momen-",
    "dst": "อยู่ตรงนี้อีกแป๊บเดียวน...",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#043": {
+  "Out of my Mind#044": {
    "src": "Oh my, a ghost? Wait, is this just you, my trusty friend, playing a prank on me? No? Well that certainly is a problem!",
    "dst": "ตายแล้ว ผีเหรอ? เดี๋ยว นี่คุณ เพื่อนรัก แกล้งผมอยู่รึเปล่า? ไม่ใช่? งั้นก็มีปัญหาแล้วสิ!",
    "role": "desc",
@@ -446,7 +456,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#044": {
+  "Out of my Mind#045": {
    "src": "I think I heard something about fighting fire with fire, so I think I have a way to get you back! You are a bit too heavy for me, so we need to think of a workaround.",
    "dst": "ผมเคยได้ยินคำว่าหนามยอกเอาหนามบ่ง เลยคิดว่ามีวิธีพาคุณกลับมาได้! คุณตัวหนักไปหน่อยสำหรับผม เราต้องหาทางอ้อม",
    "role": "desc",
@@ -456,7 +466,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#045": {
+  "Out of my Mind#046": {
    "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
    "dst": "[Cart] ขนมะพร้าวจากปลายแท่นหนึ่งไปอีกปลายได้ไม่กี่ช่อง ส่วน [Fan] ดันมะพร้าวไปได้ไกลกว่านั้น",
    "role": "desc",
@@ -466,7 +476,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#046": {
+  "Out of my Mind#047": {
    "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
    "dst": "[Hammer] ตีมะพร้าวข้ามช่องว่างหนึ่งช่องได้ ส่วน [Cannon] ยิงมะพร้าวขึ้นเฉียงหนึ่งช่องไปทางที่มันหันอยู่",
    "role": "desc",
@@ -476,7 +486,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#047": {
+  "Out of my Mind#048": {
    "src": "I think I hit my head too, so I'll need your help deciding where to place each part. You want to get the coconut across to the green tile, remember?",
    "dst": "ผมว่าผมก็หัวกระแทกเหมือนกัน เลยต้องให้คุณช่วยตัดสินใจว่าจะวางแต่ละชิ้นตรงไหน เราต้องพามะพร้าวไปถึงช่องสีเขียว จำได้ไหม?",
    "role": "desc",
@@ -486,7 +496,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#048": {
+  "Out of my Mind#049": {
    "src": "You're back! To be quite honest, I didn't think that would work, but I'm glad it did!",
    "dst": "คุณกลับมาแล้ว! บอกตรงๆ ผมไม่คิดว่ามันจะได้ผล แต่ดีใจที่ได้ผลนะ!",
    "role": "desc",
@@ -496,7 +506,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#049": {
+  "Out of my Mind#050": {
    "src": "Find a way to destroy the plant monster, then return to the group in {p} at [-{~}, {~}, -{~}] to report your findings",
    "dst": "หาทางทำลายมอนสเตอร์พืช แล้วกลับไปหากลุ่มเด็กที่ {p} ที่ [-{~}, {~}, -{~}] เพื่อรายงานสิ่งที่พบ",
    "role": "desc",
@@ -506,7 +516,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Out of my Mind#050": {
+  "Out of my Mind#051": {
    "src": "Oh no no, this is not good! If I had known that my little pet has grown so much I would have rushed you out sooner. Now it is wilted...",
    "dst": "ไม่นะๆ แย่แล้ว! ถ้ารู้ว่าสัตว์เลี้ยงตัวน้อยของผมโตขนาดนี้ ผมคงรีบพาคุณออกไปเร็วกว่านี้ ตอนนี้มันเหี่ยวไปแล้ว...",
    "role": "desc",
@@ -516,7 +526,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#051": {
+  "Out of my Mind#052": {
    "src": "You did what you had to, though. I am sorry to say this friend, but I think I'll stay inside a little longer. Sorry, my only friend.",
    "dst": "แต่คุณก็ทำในสิ่งที่ต้องทำ เสียใจที่ต้องบอกนะเพื่อน แต่ผมว่าผมจะอยู่ในบ้านต่ออีกสักพัก ขอโทษนะ เพื่อนคนเดียวของผม",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#052": {
+  "Out of my Mind#053": {
    "src": "We'll surely meet again in the future, so don't be sad. I'll still be the one and only friendly neighbourhood neighbour when that moment comes, I promise. Goodbye now!",
    "dst": "เราต้องได้เจอกันอีกแน่ อย่าเศร้าไปเลย ถึงตอนนั้นผมก็ยังเป็นเพื่อนบ้านแสนดีประจำย่านหนึ่งเดียวคนนี้ สัญญา ลาก่อนนะ!",
    "role": "desc",
@@ -536,7 +546,7 @@
    "speaker": "Ariodo",
    "source": "wiki"
   },
-  "Out of my Mind#053": {
+  "Out of my Mind#054": {
    "src": "You're back! You were gone for ages too, and what happened to your head? Who did the mystery man turn out to be?",
    "dst": "กลับมาแล้ว! หายไปตั้งนาน แล้วหัวไปโดนอะไรมา? ชายลึกลับนั่นเป็นใครกันแน่?",
    "role": "desc",
@@ -546,7 +556,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#054": {
+  "Out of my Mind#055": {
    "src": "That sounds ridiculous! Who could ever belie-",
    "dst": "ฟังดูไร้สาระชะมัด! ใครจะไปเชื่อ-",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#055": {
+  "Out of my Mind#056": {
    "src": "Wow that sounded just like in the stories, but it came from you, so it must be true!",
    "dst": "ว้าว เหมือนในนิทานเลย แต่คุณเป็นคนเล่า มันต้องจริงแน่ๆ!",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#056": {
+  "Out of my Mind#057": {
    "src": "Why do I even try... You two would believe anything.",
    "dst": "จะพยายามไปทำไม... พวกนายสองคนเชื่อทุกอย่างแหละ",
    "role": "desc",
@@ -576,17 +586,17 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#057": {
-   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One... two... two huge bumps!",
+  "Out of my Mind#058": {
+   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One.. two.. two huge bumps!",
    "dst": "ฉันมั่นใจว่าเขาพูดถึงการโดนปูมะพร้าวตี แล้วดูหัวเขาสิ หนึ่ง... สอง... ปูดใหญ่สองลูก!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 6",
    "speaker": "Prentiss",
-   "source": "wiki"
+   "source": "captured"
   },
-  "Out of my Mind#058": {
+  "Out of my Mind#059": {
    "src": "Oh fine... whatever you say, Prentiss. I'm sure they'll bring you on some wacky adventures next time around!",
    "dst": "ก็ได้... แล้วแต่นายเลย Prentiss คราวหน้าเขาคงพานายไปผจญภัยบ้าบอสักเรื่องแน่!",
    "role": "desc",
@@ -596,7 +606,7 @@
    "speaker": "Viola",
    "source": "wiki"
   },
-  "Out of my Mind#059": {
+  "Out of my Mind#060": {
    "src": "Thanks to you, we solved the case of the mystery man as well as the mystery house! For this I'd like to...",
    "dst": "ขอบคุณคุณ เราไขคดีชายลึกลับกับบ้านลึกลับได้แล้ว! สำหรับเรื่องนี้ ฉันอยาก...",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Todd",
    "source": "wiki"
   },
-  "Out of my Mind#060": {
+  "Out of my Mind#061": {
    "src": "Also since all the adults do it, we'll give you some emeralds that you rightly deserve for such an achievement. We all pitched in!",
    "dst": "แล้วเพราะผู้ใหญ่ทุกคนก็ทำกัน เราจะให้มรกตคุณ สมกับผลงานขนาดนี้ เราลงขันกันทุกคนเลย!",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "Prentiss",
    "source": "wiki"
   },
-  "Out of my Mind#061": {
+  "Out of my Mind#062": {
    "src": "Speak with the {p} children at [-{~}, {~}, -{~}] inside the treehouse",
    "dst": "คุยกับเด็กๆ แห่ง {p} ที่ [-{~}, {~}, -{~}] ในบ้านต้นไม้",
    "role": "desc",
@@ -624,6 +634,116 @@
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#063": {
+   "src": "How's it looking, found anything yet? We're waiting here eagerly for you! Be sure to check out that house near the spooky ruins outside of town.",
+   "dst": "เป็นไงบ้าง เจออะไรหรือยัง? เรารอคุณอยู่ตรงนี้อย่างใจจดใจจ่อเลย! อย่าลืมไปดูบ้านหลังนั้นใกล้ซากปรักหักพังน่ากลัวนอกเมืองนะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#064": {
+   "src": "In case you lost the key, we have some spares back inside our base.",
+   "dst": "ถ้าทำกุญแจหาย เรามีสำรองอยู่ในฐานของเรานะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#065": {
+   "src": "So this must be the house that the kids were talking about.. perhaps there is a way inside?",
+   "dst": "นี่คงเป็นบ้านที่เด็กๆ พูดถึง... บางทีอาจมีทางเข้าไปข้างในก็ได้?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#066": {
+   "src": "As Ariodo continues to tell every excrutiating detail of the book, you start to notice some of the library's residents.",
+   "dst": "ขณะที่ Ariodo เล่ารายละเอียดอันแสนทรมานของหนังสือไปไม่หยุด คุณเริ่มสังเกตเห็นผู้อาศัยบางตัวในห้องสมุด",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#067": {
+   "src": "Perhaps it is best to stay quiet until the exit.",
+   "dst": "บางทีเงียบไว้จนถึงทางออกน่าจะดีที่สุด",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#068": {
+   "src": "As you are about to leave the lab, an issue arises.",
+   "dst": "ขณะที่คุณกำลังจะออกจากห้องแล็บ ปัญหาก็เกิดขึ้น",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#069": {
+   "src": "The entrance has been cleared. What could lay behind it?",
+   "dst": "ทางเข้าโล่งแล้ว ข้างหลังนั้นจะมีอะไรอยู่นะ?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#070": {
+   "src": "After whatever that was, nothing could possibly surprise you. Time to get back to the {p} Kids before things go awry again.",
+   "dst": "หลังจากเจอสิ่งนั้น ไม่ว่ามันจะเป็นอะไร คงไม่มีอะไรทำให้คุณแปลกใจได้อีกแล้ว ได้เวลากลับไปหาเด็กๆ แห่ง {p} ก่อนที่เรื่องจะวุ่นอีก",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#071": {
+   "src": "Hello again, our honorary group member! Find anything else weird about town?",
+   "dst": "สวัสดีอีกครั้ง สมาชิกกิตติมศักดิ์ของเรา! เจออะไรแปลกๆ ในเมืองอีกไหม?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Todd",
+   "source": "captured"
+  },
+  "Out of my Mind#072": {
+   "src": "I thought we decided to pretend we forgot about that, Todd!",
+   "dst": "นึกว่าเราตกลงกันแล้วว่าจะทำเป็นลืมเรื่องนั้นไง Todd!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Viola",
+   "source": "captured"
+  },
+  "Out of my Mind#073": {
+   "src": "Oh my gosh Viola, you can't just say that! They're right in front of you!",
+   "dst": "ตายจริง Viola พูดแบบนั้นไม่ได้นะ! เขายืนอยู่ตรงหน้าเธอเลย!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Prentiss",
    "source": "captured"
   }
  }

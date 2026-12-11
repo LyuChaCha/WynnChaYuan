@@ -1,14 +1,14 @@
 {
  "_meta": {
   "quest": "Memory Paranoia",
-  "count": 128,
-  "translated": 128,
+  "count": 157,
+  "translated": 157,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
   "Memory Paranoia#000": {
    "src": "You can't quite make out the messy scribbles in the journal, but it looks very intense.",
-   "dst": "日記の乱雑な走り書きはよく読めないが、ひどく思い詰めた様子だ。",
+   "dst": "{c1}日記の乱雑な走り書きはよく読めないが、ひどく思い詰めた様子だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -18,7 +18,7 @@
   },
   "Memory Paranoia#001": {
    "src": "The check is made out to a charity for a rather large amount of emeralds.",
-   "dst": "慈善団体宛ての小切手で、かなりの額のエメラルドが書かれている。",
+   "dst": "{c1}慈善団体宛ての小切手で、かなりの額のエメラルドが書かれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -34,7 +34,7 @@
   },
   "Memory Paranoia#002": {
    "src": "Nothing happened.",
-   "dst": "何も起きなかった。",
+   "dst": "{c1}何も起きなかった。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -99,7 +99,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured",
    "similar": {
     "text": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
@@ -115,12 +115,12 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured"
   },
   "Memory Paranoia#010": {
    "src": "I'll bet he's writing insults about us or something. He can't be as nice as he appears, no one is!",
-   "dst": "きっと僕らの悪口か何かを書いてるんだ。見た目どおりにいい人なわけがない、誰だってそうだ！",
+   "dst": "きっと私たちの悪口か何かを書いてるわ。見た目どおりにいい人なわけがない、誰だってそうよ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -141,7 +141,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured"
   },
   "Memory Paranoia#012": {
@@ -156,7 +156,7 @@
   },
   "Memory Paranoia#013": {
    "src": "Mr. Caritat looks very engrossed in his writing... you best not disturb him.",
-   "dst": "Caritat さまは書き物にすっかり没頭しているようだ……邪魔しないほうがいい。",
+   "dst": "{c1}Caritat 氏は書き物にすっかり没頭しているようだ……邪魔しないほうがいい。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -166,12 +166,12 @@
   },
   "Memory Paranoia#014": {
    "src": "I've forgotten, where should I look for my Library Key?",
-   "dst": "忘れてしまった。Library Key はどこを探せばいいんだ？",
+   "dst": "書庫の鍵はどこを探せばいいんだっけ？忘れちゃった。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Timmy",
    "source": "captured"
   },
   "Memory Paranoia#015": {
@@ -181,7 +181,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured",
    "similar": {
     "text": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
@@ -192,7 +192,7 @@
   },
   "Memory Paranoia#016": {
    "src": "Page {~}: The Caritats are as nice as people say. They're some of the kindest people I've ever met, let alone work for.",
-   "dst": "{~}ページ：Caritat 家は噂どおりに善良だ。働かせてもらっている身を差し引いても、出会った中で最も心やさしい人たちだ。",
+   "dst": "{c1}{~}ページ: Caritat 家は噂どおりに善良だ。働かせてもらっている身を差し引いても、出会った中で最も心やさしい人たちだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -202,7 +202,7 @@
   },
   "Memory Paranoia#017": {
    "src": "Page {~}: That Timmy boy has been acting rather unusual lately... Uncharacteristically hostile. I wonder what's come over him.",
-   "dst": "{~}ページ：あの Timmy という子は、最近かなり様子がおかしい……らしくもなく敵意をむき出しにしている。何があったのだろう。",
+   "dst": "{c1}{~}ページ: あの Timmy という子は、最近かなり様子がおかしい……らしくもなく敵意をむき出しにしている。何があったのだろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -212,7 +212,7 @@
   },
   "Memory Paranoia#018": {
    "src": "Page {~}: I've been hearing strange noises at night. Scratching, and sometimes yelling... I do hope nothing bad is going on.",
-   "dst": "{~}ページ：夜になると奇妙な音が聞こえる。引っかくような音、ときには叫び声も……悪いことが起きていなければいいのだが。",
+   "dst": "{c1}{~}ページ: 夜になると奇妙な音が聞こえる。引っかくような音、ときには叫び声も……悪いことが起きていなければいいのだが。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -222,7 +222,7 @@
   },
   "Memory Paranoia#019": {
    "src": "Page {~}: I don't even know how this happened, but Timmy performed dark magic. He shot a fireball! The north wall of the library was wrecked!",
-   "dst": "{~}ページ：どうしてこうなったのかすら分からないが、Timmy が闇の魔法を使った。火の玉を放ったのだ！図書室の北の壁が壊されてしまった！",
+   "dst": "{c1}{~}ページ: どうしてこうなったのかすら分からないが、Timmy が闇の魔法を使った。火の玉を放ったのだ！書庫の北の壁が壊されてしまった！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -232,7 +232,7 @@
   },
   "Memory Paranoia#020": {
    "src": "It appears that all of the pages have been torn out...",
-   "dst": "ページがすべて引きちぎられているようだ……",
+   "dst": "{c1}ページがすべて引きちぎられているようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -247,12 +247,12 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Child",
    "source": "captured"
   },
   "Memory Paranoia#022": {
    "src": "They appear to be chatting about local politics.",
-   "dst": "どうやら地元の政治について話しているようだ。",
+   "dst": "{c1}どうやら地元の政治について話しているようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -262,7 +262,7 @@
   },
   "Memory Paranoia#023": {
    "src": "You hold up the spoon...",
-   "dst": "あなたはスプーンを掲げる……",
+   "dst": "{c1}あなたはスプーンを掲げる……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -272,7 +272,7 @@
   },
   "Memory Paranoia#024": {
    "src": "It's been depleted of its magic. How disappointing.",
-   "dst": "魔力はすっかり抜けてしまっている。がっかりだ。",
+   "dst": "{c1}魔力はすっかり抜けてしまっている。がっかりだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -317,12 +317,12 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Mr. Caritat",
    "source": "captured"
   },
   "Memory Paranoia#029": {
    "src": "Page {~}: DEATH DEATH DEATH DEATH DEATH DEATH DEATH DEATH DEATH DEATH DEATH.",
-   "dst": "{~}ページ：死 死 死 死 死 死 死 死 死 死 死。",
+   "dst": "{c1}{~}ページ: 死 死 死 死 死 死 死 死 死 死 死。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -332,7 +332,7 @@
   },
   "Memory Paranoia#030": {
    "src": "Page {~}: There is a dark power beyond our control within this mansion. There is no use trying to fight it.",
-   "dst": "{~}ページ：この屋敷の中には、我々の手に負えない闇の力がある。抗おうとしても無駄だ。",
+   "dst": "{c1}{~}ページ: この屋敷の中には、我々の手に負えない闇の力がある。抗おうとしても無駄だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -342,7 +342,7 @@
   },
   "Memory Paranoia#031": {
    "src": "Page {~}: I felt like all of the skulls were watching me. I have had to turn them all towards the fireplace.",
-   "dst": "{~}ページ：頭骨すべてに見られているような気がした。仕方なく、全部を暖炉のほうへ向けておいた。",
+   "dst": "{c1}{~}ページ: 頭骨すべてに見られているような気がした。仕方なく、全部を暖炉のほうへ向けておいた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -352,7 +352,7 @@
   },
   "Memory Paranoia#032": {
    "src": "THAT WHICH STARTED THIS WAR SHALL RISE ONCE MORE. FROM THE REALM OF SHADOWS, DECEIT AND PAIN.",
-   "dst": "戦を起こせしものは再び蘇らん。影と欺きと苦痛の領域より。",
+   "dst": "{c2}戦{/}を起こせしものは再び蘇らん。{c2}影{/}と欺きと苦痛の{c2}領域{/}より。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -362,7 +362,7 @@
   },
   "Memory Paranoia#033": {
    "src": "FOREVER TRAPPED, FROM WHENCE IT CAME. THROUGH THE WEAK POINT BETWEEN REALMS IT. SHALL. RISE. AGAIN!",
-   "dst": "来たりし場所に永遠に囚われ。領域の狭間の綻びを抜け、それは。再び。蘇る！",
+   "dst": "来たりし場所に永遠に{c2}囚われ{/}。{c2}領域{/}の狭間の綻びを抜け、それは。再び。{c2}蘇る{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -372,7 +372,7 @@
   },
   "Memory Paranoia#034": {
    "src": "Dear Anton, the chandelier fell in the main hall. Please fix it as soon as possible.",
-   "dst": "Anton へ、大広間のシャンデリアが落ちた。できるだけ早く直してほしい。",
+   "dst": "{c1}Anton へ、大広間のシャンデリアが落ちた。できるだけ早く直してほしい。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -382,7 +382,7 @@
   },
   "Memory Paranoia#035": {
    "src": "FROM SOILS OF DOOM THE SERVANT LAID",
-   "dst": "しもべが埋めし破滅の土より",
+   "dst": "{c2}しもべ{/}が埋めし破滅の土より",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -407,7 +407,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Atisun",
    "source": "captured"
   },
   "Memory Paranoia#038": {
@@ -431,14 +431,14 @@
    "source": "wiki"
   },
   "Memory Paranoia#040": {
-   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone’s wealth as far as they were concerned.",
+   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone's wealth as far as they were concerned.",
    "dst": "Caritat 家はほかとは違いました。珍しいほど無私で、人助けを惜しまない。自分たちの富は皆の富だと考えていたのです。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "Stage 1",
    "speaker": "Atisun",
-   "source": "wiki"
+   "source": "captured"
   },
   "Memory Paranoia#041": {
    "src": "I am the last remaining descendant, Atisun Caritat. I was the only survivor of the... incident. I was only an infant when I was found by a passerby.",
@@ -471,6 +471,16 @@
    "source": "wiki"
   },
   "Memory Paranoia#044": {
+   "src": "Enter {p}",
+   "dst": "{p} に入る",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#045": {
    "src": "Enter the {p}.",
    "dst": "{p} に入る。",
    "role": "desc",
@@ -480,7 +490,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#045": {
+  "Memory Paranoia#046": {
    "src": "Learn the story of the Caritat Family.",
    "dst": "Caritat 家の物語を知る。",
    "role": "desc",
@@ -490,7 +500,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#046": {
+  "Memory Paranoia#047": {
    "src": "This check is made out to a charity for a lot of emeralds.",
    "dst": "慈善団体宛ての小切手だ。額面は大量のエメラルドである。",
    "role": "desc",
@@ -500,7 +510,7 @@
    "speaker": "Check",
    "source": "wiki"
   },
-  "Memory Paranoia#047": {
+  "Memory Paranoia#048": {
    "src": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
    "dst": "Caritat 家が森で苦しむ人たちにこの物資を全部寄付なさるなんて、本当に素敵ですね。",
    "role": "desc",
@@ -510,7 +520,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#048": {
+  "Memory Paranoia#049": {
    "src": "He seems to be very engrossed in his writing.",
    "dst": "書き物にすっかり没頭しているようだ。",
    "role": "desc",
@@ -520,7 +530,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#049": {
+  "Memory Paranoia#050": {
    "src": "I've heard about weird things happening around the house. People are saying the mansion might be haunted!",
    "dst": "お屋敷のまわりで変なことが起きてるって聞きました。幽霊屋敷かもって噂なんです！",
    "role": "desc",
@@ -530,7 +540,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#050": {
+  "Memory Paranoia#051": {
    "src": "Ghosts? Preposterous! This mansion isn't haunted, don't believe those silly rumors!",
    "dst": "幽霊？ばかばかしい！この屋敷に幽霊などいません、くだらない噂を信じてはいけません！",
    "role": "desc",
@@ -540,7 +550,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#051": {
+  "Memory Paranoia#052": {
    "src": "Mister Caritat is always writing in that book, always so intensely. I wonder what he is writing.",
    "dst": "旦那様はいつもあの本に書き物をしておられる、しかも熱心に。何を書いておられるのやら。",
    "role": "desc",
@@ -550,7 +560,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#052": {
+  "Memory Paranoia#053": {
    "src": "He won't even tell me what he's writing.",
    "dst": "僕にも何を書いてるか教えてくれないんだ。",
    "role": "desc",
@@ -560,9 +570,9 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#053": {
+  "Memory Paranoia#054": {
    "src": "I accidentally dropped my Library Key down the drain, do you think my dad will be angry?",
-   "dst": "Library Key をうっかり排水口に落としちゃった。お父さん、怒るかな？",
+   "dst": "書庫の鍵をうっかり排水口に落としちゃった。お父さん、怒るかな？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -570,7 +580,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#054": {
+  "Memory Paranoia#055": {
    "src": "No, Mister Caritat is very forgiving. I doubt he'd be upset, especially if it was an accident.",
    "dst": "いいえ、旦那様はとても寛大な方です。事故なら、なおさら怒らないと思いますよ。",
    "role": "desc",
@@ -580,7 +590,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#055": {
+  "Memory Paranoia#056": {
    "src": "I still want to find the key though, do you know where I should look?",
    "dst": "でもやっぱり鍵を見つけたいんだ。どこを探せばいいかな？",
    "role": "desc",
@@ -590,7 +600,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#056": {
+  "Memory Paranoia#057": {
    "src": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
    "dst": "そうですね、排水管が今ごろ鍵を屋敷の南東の角にある地下室まで運んでいるでしょう。まずそこでしょうね。",
    "role": "desc",
@@ -600,9 +610,9 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#057": {
+  "Memory Paranoia#058": {
    "src": "Enter the basement and recover the Library Key.",
-   "dst": "地下室に入って Library Key を取り戻す。",
+   "dst": "地下室に入って書庫の鍵を取り戻す。",
    "role": "desc",
    "kind": "objective",
    "quest": "Memory Paranoia",
@@ -610,7 +620,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#058": {
+  "Memory Paranoia#059": {
    "src": "Enter the library of {p}.",
    "dst": "{p} の書庫に入る。",
    "role": "desc",
@@ -620,7 +630,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#059": {
+  "Memory Paranoia#060": {
+   "src": "Enter the hole in the wall at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] にある壁の穴に入る。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#061": {
    "src": "Enter the hole in the wall.",
    "dst": "壁の穴に入る。",
    "role": "desc",
@@ -630,7 +650,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#060": {
+  "Memory Paranoia#062": {
    "src": "Timmy, is something bothering you? You have been acting so weird lately.",
    "dst": "Timmy、何か悩みでもあるのか？最近様子がおかしいぞ。",
    "role": "desc",
@@ -640,7 +660,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#061": {
+  "Memory Paranoia#063": {
    "src": "You cannot command me, mortal! You and all of your inferior species will bow to the darkness!",
    "dst": "我に命令するな、定命の者よ！貴様も劣った種族もみな、闇にひれ伏すのだ！",
    "role": "desc",
@@ -650,7 +670,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#062": {
+  "Memory Paranoia#064": {
    "src": "I don't know what game you are playing, Timmy. But I will not stand for it any longer, snap out of it!",
    "dst": "何の遊びか知らんが、Timmy。もう我慢ならん、しっかりしなさい！",
    "role": "desc",
@@ -660,7 +680,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#063": {
+  "Memory Paranoia#065": {
    "src": "You shall pay for your insolence, mortal!",
    "dst": "無礼の報いを受けよ、定命の者！",
    "role": "desc",
@@ -670,7 +690,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#064": {
+  "Memory Paranoia#066": {
    "src": "Dark magic? What foul books have you been reading? And what's that in your hand?",
    "dst": "黒魔術？どんな邪な本を読んだんだ？それに手に持っているのは何だ？",
    "role": "desc",
@@ -680,7 +700,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#065": {
+  "Memory Paranoia#067": {
    "src": "Casting spells with a black spoon? I'm going to get rid of this foul thing!",
    "dst": "黒いスプーンで呪文を？こんな汚らわしい物は処分する！",
    "role": "desc",
@@ -690,7 +710,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#066": {
+  "Memory Paranoia#068": {
    "src": "That is an item beyond you, mortal. Give it back to me this instant!",
    "dst": "それは貴様の手に余る物だ、定命の者。今すぐ返せ！",
    "role": "desc",
@@ -700,7 +720,17 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#067": {
+  "Memory Paranoia#069": {
+   "src": "Return the spoon from the fireplace to the Kitchen",
+   "dst": "暖炉からスプーンを取り出し、厨房に戻す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#070": {
    "src": "Return the spoon to the Kitchen.",
    "dst": "スプーンを厨房に戻す。",
    "role": "desc",
@@ -710,7 +740,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#068": {
+  "Memory Paranoia#071": {
    "src": "Listen to Mr. Caritat's announcement.",
    "dst": "Caritat 氏の発表を聞く。",
    "role": "desc",
@@ -720,7 +750,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#069": {
+  "Memory Paranoia#072": {
    "src": "Attention, attention everyone! I have an announcement I'd like to make!",
    "dst": "皆、注目してくれ！発表したいことがある！",
    "role": "desc",
@@ -730,7 +760,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#070": {
+  "Memory Paranoia#073": {
    "src": "My son, Timothy, has just turned eighteen today.",
    "dst": "息子の Timothy が、今日で十八歳になった。",
    "role": "desc",
@@ -740,7 +770,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#071": {
+  "Memory Paranoia#074": {
    "src": "Now, there have been a few slight hiccups over the years, but we've made it through mostly in one piece.",
    "dst": "この何年か、ちょっとしたつまずきもあったが、おおむね無事にやってこられた。",
    "role": "desc",
@@ -750,7 +780,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#072": {
+  "Memory Paranoia#075": {
    "src": "And I'd like to say, I'm very proud of him. To Timothy, a new man!",
    "dst": "息子を心から誇りに思う。Timothy に、新たな大人に乾杯！",
    "role": "desc",
@@ -760,7 +790,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#073": {
+  "Memory Paranoia#076": {
    "src": "Please, everyone stay calm. I'm sure it's just the cooks spilling something...",
    "dst": "皆、落ち着いてくれ。きっと料理人が何かこぼしただけだ…",
    "role": "desc",
@@ -770,7 +800,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#074": {
+  "Memory Paranoia#077": {
    "src": "Enter the Kitchen.",
    "dst": "厨房に入る。",
    "role": "desc",
@@ -780,7 +810,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#075": {
+  "Memory Paranoia#078": {
    "src": "Oh my god... what is that thing?!",
    "dst": "なんてこと…あれは何？！",
    "role": "desc",
@@ -790,7 +820,7 @@
    "speaker": "Baker",
    "source": "wiki"
   },
-  "Memory Paranoia#076": {
+  "Memory Paranoia#079": {
    "src": "Everyone out, now! We can't fight these things!",
    "dst": "全員、今すぐ出ろ！こいつらとは戦えない！",
    "role": "desc",
@@ -800,7 +830,7 @@
    "speaker": "Chef",
    "source": "wiki"
   },
-  "Memory Paranoia#077": {
+  "Memory Paranoia#080": {
    "src": "Exit the Kitchen.",
    "dst": "厨房から出る。",
    "role": "desc",
@@ -810,7 +840,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#078": {
+  "Memory Paranoia#081": {
    "src": "Speak to people who haven't fled from the disaster.",
    "dst": "惨事から逃げなかった人たちと話す。",
    "role": "desc",
@@ -820,7 +850,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#079": {
+  "Memory Paranoia#082": {
    "src": "How was any of that even possible? What are we going to tell their families?",
    "dst": "あんなこと、どうして起こり得たんだ？皆の家族に何て伝えればいい？",
    "role": "desc",
@@ -830,7 +860,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#080": {
+  "Memory Paranoia#083": {
    "src": "No, of course not! I overcame that years ago, you know that, I can't believe you still suspect me of-",
    "dst": "違う、そんなわけない！何年も前に克服したって知ってるだろ、まだ僕を疑うなんて―",
    "role": "desc",
@@ -840,7 +870,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#081": {
+  "Memory Paranoia#084": {
    "src": "Ah, sir, we did find something rather unusual in the kitchen that might interest you? Maybe?",
    "dst": "あの、旦那様、厨房でかなり妙な物を見つけまして、ご興味がおありかと？たぶん？",
    "role": "desc",
@@ -850,7 +880,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#082": {
+  "Memory Paranoia#085": {
    "src": "What- Out with it! What did you find?! Please, please tell me I'm wrong!!",
    "dst": "何―早く言え！何を見つけた？！頼む、私の思い違いだと言ってくれ！！",
    "role": "desc",
@@ -860,7 +890,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#083": {
+  "Memory Paranoia#086": {
    "src": "We found this charred-looking black spoon. I've worked here for years, and I've never seen any spoons of this style in the mansion.",
    "dst": "焦げたような黒いスプーンです。長年ここで働いていますが、屋敷でこんな形のスプーンは見たことがありません。",
    "role": "desc",
@@ -870,7 +900,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#084": {
+  "Memory Paranoia#087": {
    "src": "Wait, that spoon? I remember sneaking into your study that one time to get it, but how did it survive the fire?",
    "dst": "待って、あのスプーン？一度こっそり書斎に入って取ってきたやつだ。でも、なんで火事で無事だったんだ？",
    "role": "desc",
@@ -880,7 +910,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#085": {
+  "Memory Paranoia#088": {
    "src": "Unlock the Study.",
    "dst": "書斎の鍵を開ける。",
    "role": "desc",
@@ -890,7 +920,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#086": {
+  "Memory Paranoia#089": {
    "src": "Enter the Study",
    "dst": "書斎に入る",
    "role": "desc",
@@ -900,7 +930,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#087": {
+  "Memory Paranoia#090": {
    "src": "Leave the Study.",
    "dst": "書斎を出る。",
    "role": "desc",
@@ -910,7 +940,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#088": {
+  "Memory Paranoia#091": {
    "src": "Speak with the Possessed Mr. Caritat.",
    "dst": "取り憑かれた Caritat 氏と話す。",
    "role": "desc",
@@ -920,7 +950,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#089": {
+  "Memory Paranoia#092": {
    "src": "Bring the key to Timmy's bedroom.",
    "dst": "鍵を Timmy の寝室に持っていく。",
    "role": "desc",
@@ -930,7 +960,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#090": {
+  "Memory Paranoia#093": {
    "src": "Enter Timmy’s bedroom.",
    "dst": "Timmy の寝室に入る。",
    "role": "desc",
@@ -940,7 +970,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#091": {
+  "Memory Paranoia#094": {
    "src": "Search Timmy's bedroom.",
    "dst": "Timmy の寝室を調べる。",
    "role": "desc",
@@ -950,7 +980,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#092": {
+  "Memory Paranoia#095": {
    "src": "Bring the key to the Master Bedroom.",
    "dst": "鍵を主寝室に持っていく。",
    "role": "desc",
@@ -960,7 +990,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#093": {
+  "Memory Paranoia#096": {
    "src": "Enter the Master Bedroom.",
    "dst": "主寝室に入る。",
    "role": "desc",
@@ -970,7 +1000,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#094": {
+  "Memory Paranoia#097": {
    "src": "Harold, please...",
    "dst": "Harold、お願い…",
    "role": "desc",
@@ -980,7 +1010,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#095": {
+  "Memory Paranoia#098": {
    "src": "Stop this madness...",
    "dst": "こんな狂ったことはやめて…",
    "role": "desc",
@@ -990,7 +1020,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#096": {
+  "Memory Paranoia#099": {
    "src": "Harold...?",
    "dst": "Harold…？",
    "role": "desc",
@@ -1000,9 +1030,9 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#097": {
+  "Memory Paranoia#100": {
    "src": "BREAK THROUGH THE REALMS TO THE LAND OF TRADE.",
-   "dst": "領域を破りて交易の地へ。",
+   "dst": "領域を破りて{c2}交易の地{/}へ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -1010,9 +1040,9 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#098": {
+  "Memory Paranoia#101": {
    "src": "CORRUPT THE WORLD WITH SEEDS OF PAIN",
-   "dst": "苦痛の種で世界を腐敗させよ",
+   "dst": "苦痛の{c2}種{/}で世界を腐敗させよ",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -1020,7 +1050,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#099": {
+  "Memory Paranoia#102": {
    "src": "SO THAT HE...",
    "dst": "彼が…",
    "role": "desc",
@@ -1030,9 +1060,9 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#100": {
+  "Memory Paranoia#103": {
    "src": "...MAY RISE AGAIN!",
-   "dst": "…再び蘇るために！",
+   "dst": "…再び{c2}蘇る{/}ために！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
@@ -1040,7 +1070,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#101": {
+  "Memory Paranoia#104": {
    "src": "Escape the flaming mansion through the back door.",
    "dst": "燃える屋敷から裏口で脱出する。",
    "role": "desc",
@@ -1050,7 +1080,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#102": {
+  "Memory Paranoia#105": {
    "src": "Navigate the Caritat's basement.",
    "dst": "Caritat 家の地下室を進む。",
    "role": "desc",
@@ -1060,7 +1090,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#103": {
+  "Memory Paranoia#106": {
    "src": "Escape through the mysterious rift.",
    "dst": "謎の裂け目から脱出する。",
    "role": "desc",
@@ -1070,7 +1100,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#104": {
+  "Memory Paranoia#107": {
    "src": "No, no! I said three feet left, you absolute...",
    "dst": "違う、違う！左に三フィートと言っただろう、この大…",
    "role": "desc",
@@ -1080,7 +1110,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#105": {
+  "Memory Paranoia#108": {
    "src": "Mr. Caritat! What are you doing?!",
    "dst": "Caritat さん！何をしているの？！",
    "role": "desc",
@@ -1090,7 +1120,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#106": {
+  "Memory Paranoia#109": {
    "src": "What are you doing here, Elf? You need proper equipment to be on this site-",
    "dst": "エルフがここで何の用だ？この現場に入るにはちゃんとした装備が―",
    "role": "desc",
@@ -1100,7 +1130,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#107": {
+  "Memory Paranoia#110": {
    "src": "Mr Caritat, you can't build a house here!",
    "dst": "Caritat さん、ここに家を建ててはだめ！",
    "role": "desc",
@@ -1110,7 +1140,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#108": {
+  "Memory Paranoia#111": {
    "src": "I can do whatever I like here, I bought the land.",
    "dst": "ここで何をしようと私の勝手だ、土地は買ったのだからな。",
    "role": "desc",
@@ -1120,7 +1150,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#109": {
+  "Memory Paranoia#112": {
    "src": "You don't understand! This is where it came... this is where the darkness invaded!",
    "dst": "分かってない！ここから来たの…闇はここから侵入してきたのよ！",
    "role": "desc",
@@ -1130,7 +1160,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#110": {
+  "Memory Paranoia#113": {
    "src": "Don't be preposterous. I'm building here to show the people that there's simply nothing to worry about!",
    "dst": "ばかばかしい。心配など何もないと皆に示すために、ここに建てるのだ！",
    "role": "desc",
@@ -1140,7 +1170,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#111": {
+  "Memory Paranoia#114": {
    "src": "Besides, even if there was something, now that Dullahan's gone, it'll go too.",
    "dst": "それに、仮に何かあったとしても、Dullahan が消えた今、それも消えるさ。",
    "role": "desc",
@@ -1150,7 +1180,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#112": {
+  "Memory Paranoia#115": {
    "src": "What?! He wasn't the one causing all this, it was-",
    "dst": "何ですって？！全部あの人のせいなんかじゃない、原因は―",
    "role": "desc",
@@ -1160,7 +1190,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#113": {
+  "Memory Paranoia#116": {
    "src": "Well of course you would think that. You and him had some... history, didn't you?",
    "dst": "君ならそう思うだろうな。君と彼には何か…因縁があるんだろう？",
    "role": "desc",
@@ -1170,7 +1200,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#114": {
+  "Memory Paranoia#117": {
    "src": "I... Please, Mr Caritat. You don't understand what you're doing...",
    "dst": "私…お願い、Caritat さん。自分が何をしているか分かってないのよ…",
    "role": "desc",
@@ -1180,7 +1210,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#115": {
+  "Memory Paranoia#118": {
    "src": "I am securing some prime real-estate right here. Oh... Perhaps that is why you're here?",
    "dst": "私はここで一等地を確保しているのだ。おや…もしやそれが目的で来たのかね？",
    "role": "desc",
@@ -1190,7 +1220,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#116": {
+  "Memory Paranoia#119": {
    "src": "What? No, I-",
    "dst": "え？違う、私は―",
    "role": "desc",
@@ -1200,7 +1230,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#117": {
+  "Memory Paranoia#120": {
    "src": "Trying to expand elven territories, are you?! Well, I'll be having none of that! Leave, before I have my men escort you!",
    "dst": "エルフの領土を広げようという魂胆か？！そうはさせんぞ！部下につまみ出される前に帰りたまえ！",
    "role": "desc",
@@ -1210,7 +1240,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#118": {
+  "Memory Paranoia#121": {
    "src": "Hey! Human! Are you alright?! Please, calm down, quit flailing around, you're safe!",
    "dst": "ねえ！人間の方！大丈夫ですか？！落ち着いて、暴れないで、もう安全です！",
    "role": "desc",
@@ -1220,7 +1250,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#119": {
+  "Memory Paranoia#122": {
    "src": "Oh thank goodness, you're back to us. I was so worried... er, you might not recall. Let me explain...",
    "dst": "ああよかった、戻ってこられた。とても心配しました…ええ、覚えていないかもしれません。説明しますね…",
    "role": "desc",
@@ -1230,7 +1260,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#120": {
+  "Memory Paranoia#123": {
    "src": "It... it seemed like you were possessed. You stood in the hall for... I don't know how long. I couldn't snap you out of it, no matter what I tried.",
    "dst": "あなたは…取り憑かれたようでした。広間に立ち尽くして…どれくらいかも分かりません。何をしても正気に戻せなかった。",
    "role": "desc",
@@ -1240,7 +1270,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#121": {
+  "Memory Paranoia#124": {
    "src": "Voices that weren't yours, you spoke out their moments and thoughts. The maids, my father... everyone. I... you said what I needed to hear.",
    "dst": "あなたのものではない声で、皆のその時の出来事や想いを語っていました。メイドも、父も…皆。私は…聞くべき言葉を聞けました。",
    "role": "desc",
@@ -1250,7 +1280,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#122": {
+  "Memory Paranoia#125": {
    "src": "My great grandfather, wanting to prove to everyone that the forest was still good, built his mansion atop the very spot that was acclaimed to be the cause of the Decay.",
    "dst": "曾祖父は森がまだ善いものだと皆に証明したくて、腐朽の原因とされたまさにその場所の上に屋敷を建てたのです。",
    "role": "desc",
@@ -1260,7 +1290,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#123": {
+  "Memory Paranoia#126": {
    "src": "My father tried to continue the traditions... but all of it was burned to ashes. I must consider myself lucky that I did not fall with them.",
    "dst": "父は伝統を受け継ごうとしました…ですが全て灰になりました。私が一緒に倒れなかったのは幸運と思うべきでしょう。",
    "role": "desc",
@@ -1270,7 +1300,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#124": {
+  "Memory Paranoia#127": {
    "src": "And what emerged from that spot? Who knows... but, whatever it was... the darkness must have lingered, and drove them all to madness.",
    "dst": "では、その場所から何が現れたのか？誰にも分かりません…ですが何であれ…闇が残り、皆を狂気に追いやったのでしょう。",
    "role": "desc",
@@ -1280,7 +1310,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#125": {
+  "Memory Paranoia#128": {
    "src": "I'm sorry you went through that ordeal... I would suggest seeing a healer as soon as possible.",
    "dst": "つらい目に遭わせてしまってすみません…なるべく早く治療師に診てもらってください。",
    "role": "desc",
@@ -1290,7 +1320,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#126": {
+  "Memory Paranoia#129": {
    "src": "I will make sure no one enters this house again. It is cursed. Thank you for helping me.",
    "dst": "もう誰もこの屋敷に入らないようにします。ここは呪われている。助けてくれてありがとう。",
    "role": "desc",
@@ -1300,13 +1330,273 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#127": {
+  "Memory Paranoia#130": {
    "src": "Look around the chandelier at the stairs.",
    "dst": "階段のシャンデリアのあたりを調べる。",
    "role": "desc",
    "kind": "objective",
    "quest": "Memory Paranoia",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#131": {
+   "src": "The past echoes in the walls of the crumbling mansion...",
+   "dst": "崩れかけた大邸宅の壁には、過去の面影が響き渡っている……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#132": {
+   "src": "What happened? Maybe you should take a look around...",
+   "dst": "何が起こったんだろう？　ちょっと周りを見てみよう……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#133": {
+   "src": "The pull of the present brings you back to your time...",
+   "dst": "「今」という瞬間の引力が、自分の時代へと連れ戻す……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#134": {
+   "src": "Explore the library of {p}",
+   "dst": "{p} の図書室を探索する",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#135": {
+   "src": "Page {~}: Today was my first day as the butler for the Caritat family. They gave me quite a warm welcome. I think I'm going to like it here.",
+   "dst": "{c1}{~}ページ: 今日は Caritat 家の執事としての初日だった。とても温かく迎えてもらえた。ここは気に入りそうだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#136": {
+   "src": "You feel pulled to the past as a vision begins of how this charred hole came to be...",
+   "dst": "この焼け焦げた穴がどのようにしてできたのかという光景が目に浮かび始めると、過去へと引き寄せられるような感覚に襲われる……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#137": {
+   "src": "What's this spoon doing in the fireplace? Maybe you should bring it back to the Kitchen to find out where it came from.",
+   "dst": "このスプーンが暖炉の中にどうしてあるんだろう？　どこから来たのか確かめるために、キッチンに持ち帰ったほうがいいかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#138": {
+   "src": "You feel the past pulling you back...",
+   "dst": "過去が自分を引き戻そうとしているのを感じる……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#139": {
+   "src": "Looks like there's a dinner party, and several residents of {p} have been invited! It appears Mr. Caritat is about to make an announcement.",
+   "dst": "ディナーパーティーが開かれるようで、{p}の住民数名が招待されたようだ！Caritat 氏が今にも何かを発表しようとしているようだ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#140": {
+   "src": "You should speak to Mr.Caritat first!",
+   "dst": "{c1}まずは Caritat 氏に話しかけたほうがいい！{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#141": {
+   "src": "There seems to be something happening in the kitchen...",
+   "dst": "{c2}厨房{/}で何か起きているみたいだ……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#142": {
+   "src": "Looks like you have no choice but to leave!",
+   "dst": "どうやら、ここを去るしかないようだ！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#143": {
+   "src": "It appears everyone but the Caritats have fled. They're probably talking about what just happened...you should listen in.",
+   "dst": "Caritat 一家以外の全員が逃げ出したようだ。彼らはおそらく、さっき起きたことについて話しているだろう……こっそり聞き耳を立ててみるといい。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#144": {
+   "src": "Speak to the people who haven't fled from the disaster",
+   "dst": "災難から逃げ出していない人たちに話を聞いてみる",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#145": {
+   "src": "This house was supposed to be a icon of hope to the forest, now it is a symbol of its decay.",
+   "dst": "この家は、かつては森にとっての希望の象徴となるはずだった。しかし今では、その衰退の象徴となっている。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Servant",
+   "source": "captured"
+  },
+  "Memory Paranoia#146": {
+   "src": "Wait, you got it from my STUDY?! You... You idiot! Do you have any idea what you have done?! You must NEVER go in my study!!",
+   "dst": "待て、わしの書斎から持ってきただと？！お前…この大馬鹿者！自分が何をしたかわかっておるのか？！{c2}書斎{/}には絶対に入るなと言っただろう！！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Mr. Caritat",
+   "source": "captured"
+  },
+  "Memory Paranoia#147": {
+   "src": "There doesn't seem to be anything of interest in this room, although Mr. Caritat has some odd obsessions...",
+   "dst": "この部屋には特に興味を引くものはなさそうだが、Caritat 氏にはちょっと変わったこだわりがあるようだ……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 13",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#148": {
+   "src": "You feel pulled back to your time...",
+   "dst": "自分の時代へと引き戻されるような感覚を覚える……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#149": {
+   "src": "Look around the study at [-{~}, {~}, -{~}]",
+   "dst": "書斎([-{~}, {~}, -{~}])を見回す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#150": {
+   "src": "Looks like this key belonged to Timmy. How long has this been here? You should probably bring it back to his bedroom.",
+   "dst": "この鍵は Timmy の物のようだ。ここにどれくらい置いてあったんだろう？ Timmy の寝室に戻したほうがいい。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#151": {
+   "src": "The past beckons to you within the decrepit mansion...",
+   "dst": "朽ち果てた大邸宅の中で、過去が誘っている……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#152": {
+   "src": "Was that Timothy as a child? Must have been at an earlier time. It seems there's a hole where he scratched the wall, there might be something inside...",
+   "dst": "あれは子供の頃の Timothy だったのか？　もっと昔のことだったに違いない。彼が壁を引っかいたところに穴が開いているようだけど、中に何かあるかもしれない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#153": {
+   "src": "How did the Master Bedroom key even get in here? No matter, you ought to get this over to the Master Bedroom.",
+   "dst": "主寝室の鍵が、一体どうやってここに入っていたんだろう？　まあいい、これを主寝室に持っていこう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#154": {
+   "src": "The story of the forgotten pulls you to the past...",
+   "dst": "忘れ去られた者たちの物語が、過去へと誘う……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#155": {
+   "src": "The entire mansion is on fire! The only exit is through the large door at the back!",
+   "dst": "屋敷全体が炎に包まれている！ 唯一の脱出経路は、裏にある大きな扉を通ることだ！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 21",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#156": {
+   "src": "Looks like you've fallen into the basement. There must be a way out from here...",
+   "dst": "どうやら地下室に落ちてしまったようだ。ここから出る方法があるはず……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 23",
    "speaker": "",
    "source": "captured"
   }

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "The Passage (Quest)",
-  "count": 29,
-  "translated": 29,
+  "count": 30,
+  "translated": 30,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -28,7 +28,7 @@
   },
   "The Passage (Quest)#002": {
    "src": "If you want access, talk to him, he's the recruiter of the town! His name is Ildan. He's just southwest of here.",
-   "dst": "通りたいなら父ちゃんと話して、町の勧誘係だから！名前は Ildan、ここの南西にいるよ。",
+   "dst": "通りたいなら父ちゃんと話して、町の勧誘係だから！名前は Ildan、{c2}ここの南西にいるよ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
@@ -98,7 +98,7 @@
   },
   "The Passage (Quest)#009": {
    "src": "You can access the tomb from a sacrificial shrine, I've heard, but I'm not sure how. There are probably hints nearby the shrine.",
-   "dst": "生贄の祠から墓に入れると聞いたが、方法はわからん。祠の近くに手がかりがあるはずだ。",
+   "dst": "{c2}生贄の祠から{/}墓に入れると聞いたが、方法はわからん。{c2}祠の近くに手がかり{/}があるはずだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
@@ -108,7 +108,7 @@
   },
   "The Passage (Quest)#010": {
    "src": "Bring me back [{~} Antic Bead] as a proof of its death, and I will let you become a citizen.",
-   "dst": "死んだ証に [{~} 奇妙なビーズ] を持ち帰ってくれれば、町民にしてやろう。",
+   "dst": "死んだ証に {c2}[{~} 奇妙なビーズ]{/} を持ち帰ってくれれば、町民にしてやろう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
@@ -118,7 +118,7 @@
   },
   "The Passage (Quest)#011": {
    "src": "I've marked the direction to the shrine in your book. Remember, there should be hints right nearby the shrine. Good luck.",
-   "dst": "祠への方角を君の本に記しておいた。いいか、手がかりは祠のすぐ近くにあるはずだ。幸運を。",
+   "dst": "祠への方角を君の本に記しておいた。いいか、{c2}手がかりは祠のすぐ近くにあるはずだ。{/}幸運を。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
@@ -263,7 +263,7 @@
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ildan",
    "source": "captured"
   },
   "The Passage (Quest)#026": {
@@ -300,6 +300,16 @@
    "quest": "The Passage (Quest)",
    "stage": "",
    "speaker": "Troms Citizen",
+   "source": "captured"
+  },
+  "The Passage (Quest)#029": {
+   "src": "Talk to Wirt in {p} at [-{~}, {~}, -{~}]",
+   "dst": "{p} の [-{~}, {~}, -{~}] にいる Wirt に話しかける",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Passage (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }

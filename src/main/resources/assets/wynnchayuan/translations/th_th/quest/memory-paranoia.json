@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Memory Paranoia",
-  "count": 128,
-  "translated": 128,
+  "count": 157,
+  "translated": 157,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。",
   "review": {
    "translator": "claude",
@@ -103,7 +103,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured",
    "similar": {
     "text": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
@@ -119,7 +119,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured"
   },
   "Memory Paranoia#010": {
@@ -145,7 +145,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Maid",
    "source": "captured"
   },
   "Memory Paranoia#012": {
@@ -175,7 +175,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Timmy",
    "source": "captured"
   },
   "Memory Paranoia#015": {
@@ -185,7 +185,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Servant",
    "source": "captured",
    "similar": {
     "text": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
@@ -251,7 +251,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Child",
    "source": "captured"
   },
   "Memory Paranoia#022": {
@@ -321,7 +321,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Mr. Caritat",
    "source": "captured"
   },
   "Memory Paranoia#029": {
@@ -411,7 +411,7 @@
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "",
-   "speaker": "",
+   "speaker": "Atisun",
    "source": "captured"
   },
   "Memory Paranoia#038": {
@@ -435,14 +435,14 @@
    "source": "wiki"
   },
   "Memory Paranoia#040": {
-   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone’s wealth as far as they were concerned.",
+   "src": "The Caritats were unlike any other. Uncharacteristically selfless and helpful. Their wealth was everyone's wealth as far as they were concerned.",
    "dst": "ตระกูล Caritat ไม่เหมือนใคร เสียสละและชอบช่วยเหลืออย่างที่หาได้ยาก สำหรับพวกเขา ความมั่งคั่งของพวกเขาคือความมั่งคั่งของทุกคน",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Memory Paranoia",
    "stage": "Stage 1",
    "speaker": "Atisun",
-   "source": "wiki"
+   "source": "captured"
   },
   "Memory Paranoia#041": {
    "src": "I am the last remaining descendant, Atisun Caritat. I was the only survivor of the... incident. I was only an infant when I was found by a passerby.",
@@ -475,6 +475,16 @@
    "source": "wiki"
   },
   "Memory Paranoia#044": {
+   "src": "Enter {p}",
+   "dst": "เข้าไปใน {p}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#045": {
    "src": "Enter the {p}.",
    "dst": "เข้าไปใน {p}",
    "role": "desc",
@@ -484,7 +494,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#045": {
+  "Memory Paranoia#046": {
    "src": "Learn the story of the Caritat Family.",
    "dst": "เรียนรู้เรื่องราวของตระกูล Caritat",
    "role": "desc",
@@ -494,7 +504,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#046": {
+  "Memory Paranoia#047": {
    "src": "This check is made out to a charity for a lot of emeralds.",
    "dst": "เช็คใบนี้สั่งจ่ายมรกตจำนวนมากให้องค์กรการกุศล",
    "role": "desc",
@@ -504,7 +514,7 @@
    "speaker": "Check",
    "source": "wiki"
   },
-  "Memory Paranoia#047": {
+  "Memory Paranoia#048": {
    "src": "It's so nice that the Caritats are donating all of these supplies to the struggling people in the forest.",
    "dst": "ดีจังที่ครอบครัว Caritat บริจาคเสบียงทั้งหมดนี้ให้ผู้คนที่ลำบากในป่า",
    "role": "desc",
@@ -514,7 +524,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#048": {
+  "Memory Paranoia#049": {
    "src": "He seems to be very engrossed in his writing.",
    "dst": "เขาดูจดจ่อกับการเขียนมาก",
    "role": "desc",
@@ -524,7 +534,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#049": {
+  "Memory Paranoia#050": {
    "src": "I've heard about weird things happening around the house. People are saying the mansion might be haunted!",
    "dst": "ฉันได้ยินว่ามีเรื่องแปลกๆ เกิดขึ้นในบ้าน คนพูดกันว่าคฤหาสน์นี้อาจมีผีสิง!",
    "role": "desc",
@@ -534,7 +544,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#050": {
+  "Memory Paranoia#051": {
    "src": "Ghosts? Preposterous! This mansion isn't haunted, don't believe those silly rumors!",
    "dst": "ผีเหรอ? ไร้สาระ! คฤหาสน์นี้ไม่มีผีสิงหรอก อย่าไปเชื่อข่าวลือโง่ๆ พวกนั้น!",
    "role": "desc",
@@ -544,7 +554,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#051": {
+  "Memory Paranoia#052": {
    "src": "Mister Caritat is always writing in that book, always so intensely. I wonder what he is writing.",
    "dst": "คุณ Caritat เขียนหนังสือเล่มนั้นตลอด จดจ่อทุกครั้งเลย ไม่รู้ว่าเขียนอะไร",
    "role": "desc",
@@ -554,7 +564,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#052": {
+  "Memory Paranoia#053": {
    "src": "He won't even tell me what he's writing.",
    "dst": "เขาไม่ยอมบอกผมด้วยซ้ำว่าเขียนอะไร",
    "role": "desc",
@@ -564,7 +574,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#053": {
+  "Memory Paranoia#054": {
    "src": "I accidentally dropped my Library Key down the drain, do you think my dad will be angry?",
    "dst": "ผมทำ Library Key ตกท่อระบายน้ำ คิดว่าพ่อจะโกรธไหม?",
    "role": "desc",
@@ -574,7 +584,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#054": {
+  "Memory Paranoia#055": {
    "src": "No, Mister Caritat is very forgiving. I doubt he'd be upset, especially if it was an accident.",
    "dst": "ไม่หรอก คุณ Caritat ใจกว้างมาก เขาคงไม่โกรธ ยิ่งเป็นอุบัติเหตุด้วยแล้ว",
    "role": "desc",
@@ -584,7 +594,7 @@
    "speaker": "Maid",
    "source": "wiki"
   },
-  "Memory Paranoia#055": {
+  "Memory Paranoia#056": {
    "src": "I still want to find the key though, do you know where I should look?",
    "dst": "แต่ผมก็ยังอยากหากุญแจให้เจอ รู้ไหมว่าควรไปหาที่ไหน?",
    "role": "desc",
@@ -594,7 +604,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#056": {
+  "Memory Paranoia#057": {
    "src": "Well, the drainage pipes have probably taken the key to the basement in the southeast corner of the mansion by now, that's most likely where it is.",
    "dst": "ป่านนี้ท่อระบายน้ำคงพากุญแจไปที่ห้องใต้ดินมุมตะวันออกเฉียงใต้ของคฤหาสน์แล้ว น่าจะอยู่ที่นั่นแหละ",
    "role": "desc",
@@ -604,7 +614,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#057": {
+  "Memory Paranoia#058": {
    "src": "Enter the basement and recover the Library Key.",
    "dst": "เข้าไปในห้องใต้ดินแล้วเอา Library Key คืนมา",
    "role": "desc",
@@ -614,7 +624,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#058": {
+  "Memory Paranoia#059": {
    "src": "Enter the library of {p}.",
    "dst": "เข้าไปในห้องสมุดของ {p}",
    "role": "desc",
@@ -624,7 +634,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#059": {
+  "Memory Paranoia#060": {
+   "src": "Enter the hole in the wall at [-{~}, {~}, -{~}]",
+   "dst": "เข้าไปในรูบนผนังที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#061": {
    "src": "Enter the hole in the wall.",
    "dst": "เข้าไปในรูบนผนัง",
    "role": "desc",
@@ -634,7 +654,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#060": {
+  "Memory Paranoia#062": {
    "src": "Timmy, is something bothering you? You have been acting so weird lately.",
    "dst": "Timmy มีอะไรกวนใจหรือเปล่า? ช่วงนี้เธอทำตัวแปลกมาก",
    "role": "desc",
@@ -644,7 +664,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#061": {
+  "Memory Paranoia#063": {
    "src": "You cannot command me, mortal! You and all of your inferior species will bow to the darkness!",
    "dst": "เจ้าสั่งข้าไม่ได้ มนุษย์! เจ้าและเผ่าพันธุ์อันต่ำต้อยของเจ้าจะต้องก้มหัวให้ความมืด!",
    "role": "desc",
@@ -654,7 +674,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#062": {
+  "Memory Paranoia#064": {
    "src": "I don't know what game you are playing, Timmy. But I will not stand for it any longer, snap out of it!",
    "dst": "ไม่รู้ว่าเธอเล่นอะไรอยู่ Timmy แต่ฉันจะไม่ทนอีกแล้ว ได้สติซะที!",
    "role": "desc",
@@ -664,7 +684,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#063": {
+  "Memory Paranoia#065": {
    "src": "You shall pay for your insolence, mortal!",
    "dst": "เจ้าต้องชดใช้ความอวดดีของเจ้า มนุษย์!",
    "role": "desc",
@@ -674,7 +694,7 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#064": {
+  "Memory Paranoia#066": {
    "src": "Dark magic? What foul books have you been reading? And what's that in your hand?",
    "dst": "เวทมนตร์มืดเหรอ? เธอไปอ่านหนังสือชั่วร้ายอะไรมา? แล้วในมือนั่นอะไร?",
    "role": "desc",
@@ -684,7 +704,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#065": {
+  "Memory Paranoia#067": {
    "src": "Casting spells with a black spoon? I'm going to get rid of this foul thing!",
    "dst": "ร่ายเวทด้วยช้อนสีดำเหรอ? ฉันจะทิ้งของชั่วร้ายนี่ซะ!",
    "role": "desc",
@@ -694,7 +714,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#066": {
+  "Memory Paranoia#068": {
    "src": "That is an item beyond you, mortal. Give it back to me this instant!",
    "dst": "นั่นเป็นของที่เกินกว่าเจ้าจะเข้าใจ มนุษย์ คืนมาให้ข้าเดี๋ยวนี้!",
    "role": "desc",
@@ -704,7 +724,17 @@
    "speaker": "Timmy",
    "source": "wiki"
   },
-  "Memory Paranoia#067": {
+  "Memory Paranoia#069": {
+   "src": "Return the spoon from the fireplace to the Kitchen",
+   "dst": "นำช้อนจากเตาผิงไปคืนที่ห้องครัว",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#070": {
    "src": "Return the spoon to the Kitchen.",
    "dst": "นำช้อนไปคืนที่ห้องครัว",
    "role": "desc",
@@ -714,7 +744,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#068": {
+  "Memory Paranoia#071": {
    "src": "Listen to Mr. Caritat's announcement.",
    "dst": "ฟังประกาศของคุณ Caritat",
    "role": "desc",
@@ -724,7 +754,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#069": {
+  "Memory Paranoia#072": {
    "src": "Attention, attention everyone! I have an announcement I'd like to make!",
    "dst": "ทุกคนโปรดฟังทางนี้! ผมมีเรื่องจะประกาศ!",
    "role": "desc",
@@ -734,7 +764,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#070": {
+  "Memory Paranoia#073": {
    "src": "My son, Timothy, has just turned eighteen today.",
    "dst": "ลูกชายผม Timothy อายุครบสิบแปดปีในวันนี้",
    "role": "desc",
@@ -744,7 +774,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#071": {
+  "Memory Paranoia#074": {
    "src": "Now, there have been a few slight hiccups over the years, but we've made it through mostly in one piece.",
    "dst": "หลายปีมานี้มีเรื่องติดขัดเล็กๆ น้อยๆ บ้าง แต่เราก็ผ่านมาได้แทบไม่บุบสลาย",
    "role": "desc",
@@ -754,7 +784,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#072": {
+  "Memory Paranoia#075": {
    "src": "And I'd like to say, I'm very proud of him. To Timothy, a new man!",
    "dst": "และผมขอพูดว่า ผมภูมิใจในตัวเขามาก แด่ Timothy ชายหนุ่มคนใหม่!",
    "role": "desc",
@@ -764,7 +794,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#073": {
+  "Memory Paranoia#076": {
    "src": "Please, everyone stay calm. I'm sure it's just the cooks spilling something...",
    "dst": "ทุกคนโปรดใจเย็น ผมแน่ใจว่าแค่พ่อครัวทำอะไรหกเท่านั้น...",
    "role": "desc",
@@ -774,7 +804,7 @@
    "speaker": "Mister Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#074": {
+  "Memory Paranoia#077": {
    "src": "Enter the Kitchen.",
    "dst": "เข้าไปในห้องครัว",
    "role": "desc",
@@ -784,7 +814,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#075": {
+  "Memory Paranoia#078": {
    "src": "Oh my god... what is that thing?!",
    "dst": "พระเจ้า... นั่นมันตัวอะไร?!",
    "role": "desc",
@@ -794,7 +824,7 @@
    "speaker": "Baker",
    "source": "wiki"
   },
-  "Memory Paranoia#076": {
+  "Memory Paranoia#079": {
    "src": "Everyone out, now! We can't fight these things!",
    "dst": "ทุกคนออกไป เดี๋ยวนี้! เราสู้พวกมันไม่ไหว!",
    "role": "desc",
@@ -804,7 +834,7 @@
    "speaker": "Chef",
    "source": "wiki"
   },
-  "Memory Paranoia#077": {
+  "Memory Paranoia#080": {
    "src": "Exit the Kitchen.",
    "dst": "ออกจากห้องครัว",
    "role": "desc",
@@ -814,7 +844,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#078": {
+  "Memory Paranoia#081": {
    "src": "Speak to people who haven't fled from the disaster.",
    "dst": "คุยกับคนที่ยังไม่ได้หนีจากภัยพิบัติ",
    "role": "desc",
@@ -824,7 +854,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#079": {
+  "Memory Paranoia#082": {
    "src": "How was any of that even possible? What are we going to tell their families?",
    "dst": "เรื่องแบบนั้นเป็นไปได้ยังไง? เราจะบอกครอบครัวพวกเขาว่ายังไง?",
    "role": "desc",
@@ -834,7 +864,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#080": {
+  "Memory Paranoia#083": {
    "src": "No, of course not! I overcame that years ago, you know that, I can't believe you still suspect me of-",
    "dst": "ไม่ ไม่ใช่อยู่แล้ว! ผมเลิกไปตั้งหลายปีแล้ว พ่อก็รู้ ไม่อยากเชื่อว่าพ่อยังสงสัยว่าผม-",
    "role": "desc",
@@ -844,7 +874,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#081": {
+  "Memory Paranoia#084": {
    "src": "Ah, sir, we did find something rather unusual in the kitchen that might interest you? Maybe?",
    "dst": "อ่า นายท่าน เราเจอของแปลกๆ ในครัวที่นายท่านอาจสนใจครับ? หรือเปล่า?",
    "role": "desc",
@@ -854,7 +884,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#082": {
+  "Memory Paranoia#085": {
    "src": "What- Out with it! What did you find?! Please, please tell me I'm wrong!!",
    "dst": "อะไร- พูดมาสิ! เจออะไร?! ได้โปรด บอกทีว่าผมคิดผิด!!",
    "role": "desc",
@@ -864,7 +894,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#083": {
+  "Memory Paranoia#086": {
    "src": "We found this charred-looking black spoon. I've worked here for years, and I've never seen any spoons of this style in the mansion.",
    "dst": "เราเจอช้อนสีดำที่ดูเหมือนไหม้เกรียมนี่ ผมทำงานที่นี่มาหลายปี ไม่เคยเห็นช้อนแบบนี้ในคฤหาสน์เลยครับ",
    "role": "desc",
@@ -874,7 +904,7 @@
    "speaker": "Servant",
    "source": "wiki"
   },
-  "Memory Paranoia#084": {
+  "Memory Paranoia#087": {
    "src": "Wait, that spoon? I remember sneaking into your study that one time to get it, but how did it survive the fire?",
    "dst": "เดี๋ยวนะ ช้อนนั่นเหรอ? ผมจำได้ว่าเคยแอบเข้าห้องทำงานพ่อไปเอามันครั้งหนึ่ง แต่มันรอดจากไฟมาได้ยังไง?",
    "role": "desc",
@@ -884,7 +914,7 @@
    "speaker": "Timothy",
    "source": "wiki"
   },
-  "Memory Paranoia#085": {
+  "Memory Paranoia#088": {
    "src": "Unlock the Study.",
    "dst": "ปลดล็อกห้องทำงาน",
    "role": "desc",
@@ -894,7 +924,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#086": {
+  "Memory Paranoia#089": {
    "src": "Enter the Study",
    "dst": "เข้าไปในห้องทำงาน",
    "role": "desc",
@@ -904,7 +934,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#087": {
+  "Memory Paranoia#090": {
    "src": "Leave the Study.",
    "dst": "ออกจากห้องทำงาน",
    "role": "desc",
@@ -914,7 +944,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#088": {
+  "Memory Paranoia#091": {
    "src": "Speak with the Possessed Mr. Caritat.",
    "dst": "คุยกับคุณ Caritat ที่ถูกสิง",
    "role": "desc",
@@ -924,7 +954,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#089": {
+  "Memory Paranoia#092": {
    "src": "Bring the key to Timmy's bedroom.",
    "dst": "นำกุญแจไปที่ห้องนอนของ Timmy",
    "role": "desc",
@@ -934,7 +964,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#090": {
+  "Memory Paranoia#093": {
    "src": "Enter Timmy’s bedroom.",
    "dst": "เข้าไปในห้องนอนของ Timmy",
    "role": "desc",
@@ -944,7 +974,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#091": {
+  "Memory Paranoia#094": {
    "src": "Search Timmy's bedroom.",
    "dst": "ค้นห้องนอนของ Timmy",
    "role": "desc",
@@ -954,7 +984,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#092": {
+  "Memory Paranoia#095": {
    "src": "Bring the key to the Master Bedroom.",
    "dst": "นำกุญแจไปที่ห้องนอนใหญ่",
    "role": "desc",
@@ -964,7 +994,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#093": {
+  "Memory Paranoia#096": {
    "src": "Enter the Master Bedroom.",
    "dst": "เข้าไปในห้องนอนใหญ่",
    "role": "desc",
@@ -974,7 +1004,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#094": {
+  "Memory Paranoia#097": {
    "src": "Harold, please...",
    "dst": "Harold ได้โปรด...",
    "role": "desc",
@@ -984,7 +1014,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#095": {
+  "Memory Paranoia#098": {
    "src": "Stop this madness...",
    "dst": "หยุดบ้าได้แล้ว...",
    "role": "desc",
@@ -994,7 +1024,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#096": {
+  "Memory Paranoia#099": {
    "src": "Harold...?",
    "dst": "Harold...?",
    "role": "desc",
@@ -1004,7 +1034,7 @@
    "speaker": "Mrs. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#097": {
+  "Memory Paranoia#100": {
    "src": "BREAK THROUGH THE REALMS TO THE LAND OF TRADE.",
    "dst": "ทะลวงผ่านอาณาจักรสู่ดินแดนแห่งการค้า",
    "role": "desc",
@@ -1014,7 +1044,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#098": {
+  "Memory Paranoia#101": {
    "src": "CORRUPT THE WORLD WITH SEEDS OF PAIN",
    "dst": "หว่านความเจ็บปวดให้โลกแปดเปื้อน",
    "role": "desc",
@@ -1024,7 +1054,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#099": {
+  "Memory Paranoia#102": {
    "src": "SO THAT HE...",
    "dst": "เพื่อให้เขา...",
    "role": "desc",
@@ -1034,7 +1064,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#100": {
+  "Memory Paranoia#103": {
    "src": "...MAY RISE AGAIN!",
    "dst": "...ผงาดขึ้นอีกครั้ง!",
    "role": "desc",
@@ -1044,7 +1074,7 @@
    "speaker": "Mr. Caritat",
    "source": "wiki"
   },
-  "Memory Paranoia#101": {
+  "Memory Paranoia#104": {
    "src": "Escape the flaming mansion through the back door.",
    "dst": "หนีออกจากคฤหาสน์ที่ลุกเป็นไฟทางประตูหลัง",
    "role": "desc",
@@ -1054,7 +1084,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#102": {
+  "Memory Paranoia#105": {
    "src": "Navigate the Caritat's basement.",
    "dst": "เดินผ่านห้องใต้ดินของตระกูล Caritat",
    "role": "desc",
@@ -1064,7 +1094,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#103": {
+  "Memory Paranoia#106": {
    "src": "Escape through the mysterious rift.",
    "dst": "หนีผ่านรอยแยกลึกลับ",
    "role": "desc",
@@ -1074,7 +1104,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Memory Paranoia#104": {
+  "Memory Paranoia#107": {
    "src": "No, no! I said three feet left, you absolute...",
    "dst": "ไม่ ไม่! ผมบอกว่าซ้ายสามฟุต ไอ้เจ้า...",
    "role": "desc",
@@ -1084,7 +1114,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#105": {
+  "Memory Paranoia#108": {
    "src": "Mr. Caritat! What are you doing?!",
    "dst": "คุณ Caritat! คุณทำอะไรน่ะ?!",
    "role": "desc",
@@ -1094,7 +1124,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#106": {
+  "Memory Paranoia#109": {
    "src": "What are you doing here, Elf? You need proper equipment to be on this site-",
    "dst": "มาทำอะไรที่นี่ เอลฟ์? เข้าไซต์ก่อสร้างต้องมีอุปกรณ์ที่เหมาะสม-",
    "role": "desc",
@@ -1104,7 +1134,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#107": {
+  "Memory Paranoia#110": {
    "src": "Mr Caritat, you can't build a house here!",
    "dst": "คุณ Caritat สร้างบ้านที่นี่ไม่ได้นะคะ!",
    "role": "desc",
@@ -1114,7 +1144,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#108": {
+  "Memory Paranoia#111": {
    "src": "I can do whatever I like here, I bought the land.",
    "dst": "ผมจะทำอะไรที่นี่ก็ได้ ผมซื้อที่ดินมาแล้ว",
    "role": "desc",
@@ -1124,7 +1154,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#109": {
+  "Memory Paranoia#112": {
    "src": "You don't understand! This is where it came... this is where the darkness invaded!",
    "dst": "คุณไม่เข้าใจ! ที่นี่คือที่ที่มัน... ที่ที่ความมืดบุกเข้ามา!",
    "role": "desc",
@@ -1134,7 +1164,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#110": {
+  "Memory Paranoia#113": {
    "src": "Don't be preposterous. I'm building here to show the people that there's simply nothing to worry about!",
    "dst": "อย่าพูดเหลวไหล ผมสร้างที่นี่เพื่อแสดงให้ผู้คนเห็นว่าไม่มีอะไรต้องกังวลเลย!",
    "role": "desc",
@@ -1144,7 +1174,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#111": {
+  "Memory Paranoia#114": {
    "src": "Besides, even if there was something, now that Dullahan's gone, it'll go too.",
    "dst": "อีกอย่าง ต่อให้มีอะไรจริง ตอนนี้ Dullahan ไปแล้ว มันก็จะไปเหมือนกัน",
    "role": "desc",
@@ -1154,7 +1184,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#112": {
+  "Memory Paranoia#115": {
    "src": "What?! He wasn't the one causing all this, it was-",
    "dst": "อะไรนะ?! เขาไม่ใช่ต้นเหตุของเรื่องทั้งหมดนี้ มันคือ-",
    "role": "desc",
@@ -1164,7 +1194,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#113": {
+  "Memory Paranoia#116": {
    "src": "Well of course you would think that. You and him had some... history, didn't you?",
    "dst": "ก็แน่ล่ะ คุณต้องคิดแบบนั้น คุณกับเขาเคยมี... อดีตกันนี่ ใช่ไหม?",
    "role": "desc",
@@ -1174,7 +1204,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#114": {
+  "Memory Paranoia#117": {
    "src": "I... Please, Mr Caritat. You don't understand what you're doing...",
    "dst": "ฉัน... ได้โปรดเถอะค่ะ คุณ Caritat คุณไม่เข้าใจว่ากำลังทำอะไรอยู่...",
    "role": "desc",
@@ -1184,7 +1214,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#115": {
+  "Memory Paranoia#118": {
    "src": "I am securing some prime real-estate right here. Oh... Perhaps that is why you're here?",
    "dst": "ผมกำลังจับจองที่ดินทำเลทองตรงนี้ไง อ้อ... หรือนั่นคือเหตุผลที่คุณมาที่นี่?",
    "role": "desc",
@@ -1194,7 +1224,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#116": {
+  "Memory Paranoia#119": {
    "src": "What? No, I-",
    "dst": "หา? เปล่า ฉัน-",
    "role": "desc",
@@ -1204,7 +1234,7 @@
    "speaker": "Lari",
    "source": "wiki"
   },
-  "Memory Paranoia#117": {
+  "Memory Paranoia#120": {
    "src": "Trying to expand elven territories, are you?! Well, I'll be having none of that! Leave, before I have my men escort you!",
    "dst": "คิดจะขยายดินแดนเอลฟ์ใช่ไหม?! ผมไม่ยอมหรอก! ไปซะ ก่อนที่ผมจะให้คนของผมพาคุณออกไป!",
    "role": "desc",
@@ -1214,7 +1244,7 @@
    "speaker": "Caritat Senior",
    "source": "wiki"
   },
-  "Memory Paranoia#118": {
+  "Memory Paranoia#121": {
    "src": "Hey! Human! Are you alright?! Please, calm down, quit flailing around, you're safe!",
    "dst": "เฮ้! มนุษย์! เป็นอะไรไหม?! ได้โปรดใจเย็นๆ เลิกดิ้นได้แล้ว คุณปลอดภัยแล้ว!",
    "role": "desc",
@@ -1224,7 +1254,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#119": {
+  "Memory Paranoia#122": {
    "src": "Oh thank goodness, you're back to us. I was so worried... er, you might not recall. Let me explain...",
    "dst": "ขอบคุณสวรรค์ คุณกลับมาแล้ว ผมเป็นห่วงแทบแย่... เอ่อ คุณอาจจำไม่ได้ ให้ผมอธิบายนะ...",
    "role": "desc",
@@ -1234,7 +1264,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#120": {
+  "Memory Paranoia#123": {
    "src": "It... it seemed like you were possessed. You stood in the hall for... I don't know how long. I couldn't snap you out of it, no matter what I tried.",
    "dst": "ดู... ดูเหมือนคุณถูกสิง คุณยืนอยู่ในโถงนาน... ไม่รู้ว่านานแค่ไหน ผมทำยังไงก็ปลุกคุณไม่ได้",
    "role": "desc",
@@ -1244,7 +1274,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#121": {
+  "Memory Paranoia#124": {
    "src": "Voices that weren't yours, you spoke out their moments and thoughts. The maids, my father... everyone. I... you said what I needed to hear.",
    "dst": "คุณพูดด้วยเสียงที่ไม่ใช่ของคุณ เล่าช่วงเวลาและความคิดของพวกเขา สาวใช้ พ่อของผม... ทุกคน ผม... คุณพูดสิ่งที่ผมจำเป็นต้องได้ยิน",
    "role": "desc",
@@ -1254,7 +1284,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#122": {
+  "Memory Paranoia#125": {
    "src": "My great grandfather, wanting to prove to everyone that the forest was still good, built his mansion atop the very spot that was acclaimed to be the cause of the Decay.",
    "dst": "ทวดของผมอยากพิสูจน์ให้ทุกคนเห็นว่าป่ายังดีอยู่ เลยสร้างคฤหาสน์ทับจุดที่ถูกกล่าวขานว่าเป็นต้นเหตุของความเสื่อมสลาย",
    "role": "desc",
@@ -1264,7 +1294,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#123": {
+  "Memory Paranoia#126": {
    "src": "My father tried to continue the traditions... but all of it was burned to ashes. I must consider myself lucky that I did not fall with them.",
    "dst": "พ่อของผมพยายามสืบทอดธรรมเนียม... แต่ทุกอย่างถูกเผาจนเป็นเถ้าถ่าน ผมต้องถือว่าตัวเองโชคดีที่ไม่ได้ตายไปกับพวกเขา",
    "role": "desc",
@@ -1274,7 +1304,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#124": {
+  "Memory Paranoia#127": {
    "src": "And what emerged from that spot? Who knows... but, whatever it was... the darkness must have lingered, and drove them all to madness.",
    "dst": "แล้วอะไรโผล่ออกมาจากจุดนั้น? ใครจะรู้... แต่ไม่ว่ามันคืออะไร... ความมืดคงยังวนเวียนอยู่ และทำให้พวกเขาทุกคนเสียสติ",
    "role": "desc",
@@ -1284,7 +1314,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#125": {
+  "Memory Paranoia#128": {
    "src": "I'm sorry you went through that ordeal... I would suggest seeing a healer as soon as possible.",
    "dst": "เสียใจที่คุณต้องเจอเรื่องเลวร้ายแบบนั้น... ผมแนะนำให้ไปหาหมอรักษาโดยเร็วที่สุด",
    "role": "desc",
@@ -1294,7 +1324,7 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#126": {
+  "Memory Paranoia#129": {
    "src": "I will make sure no one enters this house again. It is cursed. Thank you for helping me.",
    "dst": "ผมจะไม่ให้ใครเข้าบ้านหลังนี้อีก มันถูกสาป ขอบคุณที่ช่วยผมนะ",
    "role": "desc",
@@ -1304,13 +1334,273 @@
    "speaker": "Atisun",
    "source": "wiki"
   },
-  "Memory Paranoia#127": {
+  "Memory Paranoia#130": {
    "src": "Look around the chandelier at the stairs.",
    "dst": "สำรวจรอบโคมระย้าตรงบันได",
    "role": "desc",
    "kind": "objective",
    "quest": "Memory Paranoia",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#131": {
+   "src": "The past echoes in the walls of the crumbling mansion...",
+   "dst": "อดีตก้องสะท้อนอยู่ในผนังของคฤหาสน์ที่ผุพัง...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#132": {
+   "src": "What happened? Maybe you should take a look around...",
+   "dst": "เกิดอะไรขึ้นกันนะ? บางทีคุณควรลองสำรวจดูรอบๆ...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#133": {
+   "src": "The pull of the present brings you back to your time...",
+   "dst": "แรงดึงของปัจจุบันพาคุณกลับสู่ยุคของคุณ...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#134": {
+   "src": "Explore the library of {p}",
+   "dst": "สำรวจห้องสมุดของ {p}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#135": {
+   "src": "Page {~}: Today was my first day as the butler for the Caritat family. They gave me quite a warm welcome. I think I'm going to like it here.",
+   "dst": "หน้า {~}: วันนี้เป็นวันแรกที่ผมเป็นพ่อบ้านของครอบครัว Caritat พวกเขาต้อนรับผมอย่างอบอุ่นมาก ผมว่าผมคงชอบที่นี่",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#136": {
+   "src": "You feel pulled to the past as a vision begins of how this charred hole came to be...",
+   "dst": "คุณรู้สึกถูกดึงไปสู่อดีต ขณะที่ภาพนิมิตเริ่มฉายให้เห็นว่ารูไหม้เกรียมนี้เกิดขึ้นได้อย่างไร...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#137": {
+   "src": "What's this spoon doing in the fireplace? Maybe you should bring it back to the Kitchen to find out where it came from.",
+   "dst": "ช้อนนี้มาทำอะไรในเตาผิง? บางทีคุณควรเอามันไปคืนที่ห้องครัวเพื่อหาว่ามันมาจากไหน",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#138": {
+   "src": "You feel the past pulling you back...",
+   "dst": "คุณรู้สึกว่าอดีตกำลังดึงคุณกลับไป...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#139": {
+   "src": "Looks like there's a dinner party, and several residents of {p} have been invited! It appears Mr. Caritat is about to make an announcement.",
+   "dst": "ดูเหมือนจะมีงานเลี้ยงมื้อค่ำ และชาว {p} หลายคนได้รับเชิญ! ดูเหมือนคุณ Caritat กำลังจะประกาศอะไรบางอย่าง",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#140": {
+   "src": "You should speak to Mr.Caritat first!",
+   "dst": "คุณควรไปคุยกับคุณ Caritat ก่อน!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#141": {
+   "src": "There seems to be something happening in the kitchen...",
+   "dst": "ดูเหมือนมีอะไรบางอย่างเกิดขึ้นในห้องครัว...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#142": {
+   "src": "Looks like you have no choice but to leave!",
+   "dst": "ดูเหมือนคุณไม่มีทางเลือกนอกจากต้องออกไป!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#143": {
+   "src": "It appears everyone but the Caritats have fled. They're probably talking about what just happened...you should listen in.",
+   "dst": "ดูเหมือนทุกคนหนีไปหมดแล้ว ยกเว้นครอบครัว Caritat พวกเขาคงกำลังคุยเรื่องที่เพิ่งเกิดขึ้น...คุณควรแอบฟัง",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#144": {
+   "src": "Speak to the people who haven't fled from the disaster",
+   "dst": "คุยกับผู้คนที่ยังไม่ได้หนีจากภัยพิบัติ",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#145": {
+   "src": "This house was supposed to be a icon of hope to the forest, now it is a symbol of its decay.",
+   "dst": "บ้านหลังนี้ควรจะเป็นสัญลักษณ์แห่งความหวังของป่า แต่ตอนนี้กลับเป็นสัญลักษณ์แห่งความเสื่อมโทรมของมัน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Servant",
+   "source": "captured"
+  },
+  "Memory Paranoia#146": {
+   "src": "Wait, you got it from my STUDY?! You... You idiot! Do you have any idea what you have done?! You must NEVER go in my study!!",
+   "dst": "เดี๋ยวนะ เอามาจากห้องทำงานของฉันเหรอ?! คุณ... เจ้าโง่! รู้ไหมว่าทำอะไรลงไป?! ห้ามเข้าห้องทำงานของฉันเด็ดขาด!!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 11",
+   "speaker": "Mr. Caritat",
+   "source": "captured"
+  },
+  "Memory Paranoia#147": {
+   "src": "There doesn't seem to be anything of interest in this room, although Mr. Caritat has some odd obsessions...",
+   "dst": "ห้องนี้ดูไม่มีอะไรน่าสนใจ แต่คุณ Caritat ก็มีความหมกมุ่นแปลกๆ อยู่บ้าง...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 13",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#148": {
+   "src": "You feel pulled back to your time...",
+   "dst": "คุณรู้สึกถูกดึงกลับสู่ยุคของคุณ...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#149": {
+   "src": "Look around the study at [-{~}, {~}, -{~}]",
+   "dst": "สำรวจรอบห้องทำงานที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 15",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#150": {
+   "src": "Looks like this key belonged to Timmy. How long has this been here? You should probably bring it back to his bedroom.",
+   "dst": "ดูเหมือนกุญแจนี้เป็นของ Timmy มันอยู่ตรงนี้มานานแค่ไหนแล้วนะ? คุณน่าจะเอามันไปคืนที่ห้องนอนของเขา",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#151": {
+   "src": "The past beckons to you within the decrepit mansion...",
+   "dst": "อดีตกำลังกวักมือเรียกคุณอยู่ภายในคฤหาสน์ทรุดโทรม...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 17",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#152": {
+   "src": "Was that Timothy as a child? Must have been at an earlier time. It seems there's a hole where he scratched the wall, there might be something inside...",
+   "dst": "นั่นคือ Timothy ตอนเด็กเหรอ? คงเป็นช่วงเวลาก่อนหน้านั้น ดูเหมือนจะมีรูตรงที่เขาข่วนผนัง ข้างในอาจมีอะไรอยู่...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#153": {
+   "src": "How did the Master Bedroom key even get in here? No matter, you ought to get this over to the Master Bedroom.",
+   "dst": "กุญแจห้องนอนใหญ่มาอยู่ในนี้ได้ยังไง? ช่างเถอะ คุณควรเอามันไปที่ห้องนอนใหญ่",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#154": {
+   "src": "The story of the forgotten pulls you to the past...",
+   "dst": "เรื่องราวของผู้ถูกลืมดึงคุณสู่อดีต...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 18",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#155": {
+   "src": "The entire mansion is on fire! The only exit is through the large door at the back!",
+   "dst": "ทั้งคฤหาสน์ลุกเป็นไฟ! ทางออกเดียวคือประตูบานใหญ่ด้านหลัง!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 21",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Memory Paranoia#156": {
+   "src": "Looks like you've fallen into the basement. There must be a way out from here...",
+   "dst": "ดูเหมือนคุณตกลงมาในห้องใต้ดิน ต้องมีทางออกจากที่นี่สิ...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Memory Paranoia",
+   "stage": "Stage 23",
    "speaker": "",
    "source": "captured"
   }
