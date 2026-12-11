@@ -2,10 +2,10 @@
  "_meta": {
   "domain": "cave",
   "lang": "zh_tw",
-  "count": 203,
+  "count": 206,
   "source": "https://cdn.wynntils.com/static/Reference/caves.json",
   "note": "洞窟卡的<b>整段</b>敘述。鍵是模組把畫面上那幾行攤平成一句的樣子（見 LineTranslator#rejoin，行與行之間接一個半形空白），所以這裡<b>只能</b>放整段，不可以放逐行的碎片——碎片的斷點取決於畫面寬度，跟實機對不上就永遠查不到，而且會在別處夾出半中半英。座標一律寫成 [-{~}, {~}, -{~}]（負號留在模板裡），地名一律用 {p}。資料來源：https://cdn.wynntils.com/static/Reference/caves.json",
-  "translated": 203
+  "translated": 206
  },
  "The forgotten factory at [-{~}, {~}, -{~}] may not be so empty after all.": "Die vergessene Fabrik bei [-{~}, {~}, -{~}] ist vielleicht doch nicht so leer.",
  "In a cave dark as the depths of the ocean, shining stalks grow and attract glowing moths at [{~}, {~}, -{~}], and...?": "In einer Höhle, dunkel wie die Tiefen des Ozeans, wachsen leuchtende Stängel und locken bei [{~}, {~}, -{~}] glühende Motten an, und...?",
@@ -209,5 +209,8 @@
  "At [-{~}, {~}, -{~}], a tall Redwood standing boldly at the boundary of the {p} has become a dwelling place for eagles.": "Bei [-{~}, {~}, -{~}] ist ein hoher Mammutbaum, der kühn an der Grenze von {p} steht, zur Behausung für Adler geworden.",
  "Old ruins carved into the side of the tableland Aelumia Citadel rests upon at [-{~}, {~}, -{~}] have become the spawning ground for various unsavory creatures and foliage.": "Alte Ruinen, in die Flanke des Tafelbergs gehauen, auf dem die Aelumia Citadel ruht, sind bei [-{~}, {~}, -{~}] zur Brutstätte allerlei unangenehmer Kreaturen und Pflanzen geworden.",
  "Giant worms thrive on the rotting roots of an old redwood stump at [-{~}, {~}, -{~}].": "Riesenwürmer gedeihen bei [-{~}, {~}, -{~}] an den faulenden Wurzeln eines alten Mammutbaumstumpfs.",
- "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "Die Flora der Canyons ist vielfältiger, als die meisten ahnen, mit Heiligtümern aller Art überall verstreut, etwa bei [{~}, {~}, -{~}]."
+ "The Canyons flora is more diverse than most realize, with sanctuaries of all sorts spread all throughout, such as at [{~}, {~}, -{~}].": "Die Flora der Canyons ist vielfältiger, als die meisten ahnen, mit Heiligtümern aller Art überall verstreut, etwa bei [{~}, {~}, -{~}].",
+ "Should it have remained hidden? Something has uncovered this archaic mining excavation at [{~}, {~}, -{~}]": "Hätte es verborgen bleiben sollen? Etwas hat diese uralte Bergbau-Ausgrabung bei [{~}, {~}, -{~}] freigelegt",
+ "Strange noises can be heard underneath. Avoid getting your organs stolen in this long abandoned prison at [{~}, {~}, -{~}]": "Von unten sind seltsame Geräusche zu hören. Lass dir in diesem längst verlassenen Gefängnis bei [{~}, {~}, -{~}] nicht die Organe stehlen",
+ "A desperate call from the void. They're distant. They're lonely. They want to be heard at [{~}, {~}, -{~}]": "Ein verzweifelter Ruf aus der Leere. Sie sind fern. Sie sind einsam. Sie wollen gehört werden, bei [{~}, {~}, -{~}]"
 }
