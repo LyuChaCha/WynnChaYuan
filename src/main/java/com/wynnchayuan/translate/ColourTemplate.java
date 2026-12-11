@@ -2,10 +2,8 @@ package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
-import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
-import net.minecraft.network.chat.TextColor;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -222,16 +220,7 @@ final class ColourTemplate {
                     ? DisplayStyles.forDisplay(palette.get(token.index() - 1)) : null;
         }
         String spec = token.text().substring(3, token.text().length() - 1).strip();
-        if (spec.startsWith("#")) {
-            try {
-                return base.withColor(TextColor.fromRgb(
-                        Integer.parseInt(spec.substring(1), 16)));
-            } catch (NumberFormatException e) {
-                return null;
-            }
-        }
-        ChatFormatting named = ChatFormatting.getByName(spec);
-        return named == null ? null : base.applyFormat(named);
+        return StyleSpec.parse(spec, base);
     }
 
     private static final int NUMBERED_LENGTH = 4;

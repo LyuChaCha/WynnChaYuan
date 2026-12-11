@@ -12,6 +12,7 @@ import net.minecraft.network.chat.TextColor;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.function.LongSupplier;
 import java.util.regex.Pattern;
 
@@ -34,17 +35,17 @@ final class DialogueTyping {
 
     static String fill(String translated, LineParts parts) {
         StringBuilder out = new StringBuilder();
-        List<TextColor> colours = new ArrayList<>();
+        List<Style> colours = new ArrayList<>();
         int place = 0;
         int user = 0;
         int number = 0;
         int glyph = 0;
-        TextColor current = null;
+        Style current = null;
         for (int i = 0; i < translated.length(); ) {
             int[] token = DialogueIcons.colourToken(translated, i);
             if (token != null) {
                 current = token[1] == 0 ? null
-                        : DialogueIcons.resolve(translated.substring(i, i + token[0]));
+                        : DialogueIcons.look(translated.substring(i, i + token[0]));
                 i += token[0];
             } else if (translated.startsWith("{#}", i)
                     || GlyphSplitter.numberedGlyphAt(translated, i) > 0) {
@@ -56,7 +57,8 @@ final class DialogueTyping {
                 if (piece != null && DialogueIcons.hasIcon(piece.text())
                         && DialogueIcons.styleOf(piece.text().codePointAt(0)) != null) {
                     String icon = DialogueAccents.iconsOf(piece.text());
-                    TextColor own = DialogueIcons.colourOf(icon.codePointAt(0));
+                    TextColor tint = DialogueIcons.colourOf(icon.codePointAt(0));
+                    Style own = tint == null ? null : Style.EMPTY.withColor(tint);
                     append(out, colours, icon, own);
                     if (DialogueIcons.closes(translated, i) > 0) {
                         current = own;
@@ -95,17 +97,14 @@ final class DialogueTyping {
             }
         }
         String filled = oneLine(out.toString(), colours);
-        boolean any = false;
-        for (TextColor colour : colours) {
-            any |= colour != null;
-        }
+        boolean any = colours.stream().anyMatch(Objects::nonNull);
         explicitText = any ? filled : null;
-        explicit = any ? colours.toArray(new TextColor[0]) : null;
+        explicit = any ? colours.toArray(new Style[0]) : null;
         return filled;
     }
 
-    private static void append(StringBuilder out, List<TextColor> colours, String text,
-                               TextColor colour) {
+    private static void append(StringBuilder out, List<Style> colours, String text,
+                               Style colour) {
         out.append(text);
         for (int k = 0; k < text.length(); k++) {
             colours.add(colour);
@@ -114,14 +113,14 @@ final class DialogueTyping {
 
     static String explicitText;
 
-    static TextColor[] explicit;
+    static Style[] explicit;
 
-    static String oneLine(String text, List<TextColor> colours) {
+    static String oneLine(String text, List<Style> colours) {
         if (text.indexOf('\n') < 0) {
             return text;
         }
         StringBuilder out = new StringBuilder();
-        List<TextColor> moved = new ArrayList<>();
+        List<Style> moved = new ArrayList<>();
         boolean broke = false;
         for (int k = 0; k < text.length(); k++) {
             char c = text.charAt(k);

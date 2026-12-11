@@ -58,7 +58,7 @@ final class DialogueFonts {
     }
 
     static boolean drawable(String text, String font) {
-        if (font != null && font.contains(CONTROL)) {
+        if (font != null && (font.contains(CONTROL) || DialogueLook.isScriptFont(font))) {
             return text.codePoints().allMatch(DialogueFonts::plain);
         }
         return drawable(text);

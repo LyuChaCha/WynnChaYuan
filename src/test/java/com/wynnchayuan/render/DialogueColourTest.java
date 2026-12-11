@@ -24,7 +24,7 @@ public final class DialogueColourTest {
         dominant();
         leadingAccent();
         acrossRows();
-        onlyColour();
+        carriesBold();
         symbols();
         splitName();
         growing();
@@ -142,18 +142,19 @@ public final class DialogueColourTest {
         check("打到哪就上色到哪", null, gap);
     }
 
-    private static void onlyColour() {
+    private static void carriesBold() {
         Style base = Style.EMPTY.withColor(BODY);
         Row row = new Row()
                 .add("Talk to ", BODY)
                 .add("Ferndor", Style.EMPTY.withColor(ITEM).withBold(true));
 
         for (LineParts.Piece piece : row.paint("去找 Ferndor 談談", base)) {
-            if (piece.style().isBold()) {
-                fail("粗體被一起貼回去了：" + piece.text());
+            boolean name = piece.text().equals("Ferndor");
+            if (piece.style().isBold() != name) {
+                fail("粗體貼錯地方：" + piece.text());
             }
-            if (!piece.style().equals(base.withColor(piece.style().getColor()))) {
-                fail("除了顏色以外還改了別的：" + piece.text());
+            if (!name && !piece.style().equals(base)) {
+                fail("名字以外的字被改了樣子：" + piece.text());
             }
         }
         check("強調詞仍然上了色", ITEM,
