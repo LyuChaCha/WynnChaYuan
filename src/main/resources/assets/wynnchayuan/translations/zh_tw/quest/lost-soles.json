@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lost Soles",
-  "count": 69,
-  "translated": 69,
+  "count": 73,
+  "translated": 73,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#002": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#008": {
@@ -207,14 +207,14 @@
    "source": "wiki"
   },
   "Lost Soles#020": {
-   "src": "Ferndor sent you here, correct? That must mean you’re here to help find the hidden {~} digit code in the manor.",
+   "src": "Ferndor sent you here, correct? That must mean you're here to help find the hidden {~} digit code in the manor.",
    "dst": "Ferndor 叫你來的，對吧？那就代表你是來幫忙找出莊園裡那組隱藏的 {~} 位數密碼的。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 3",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#021": {
    "src": "The book is actually a diary written by our ancestors decades ago. It is actually very interesting, how they remodeled almost the whole house.",
@@ -637,14 +637,14 @@
    "source": "wiki"
   },
   "Lost Soles#063": {
-   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren’t evil! Feel free to visit us at any time!",
+   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren't evil! Feel free to visit us at any time!",
    "dst": "來，這些綠寶石你收下，還有這雙靴子。那是曾經擁有這座宅邸的 Sodeta 公會送給我們家族的傳家寶。我保證它們不邪門！歡迎隨時再來找我們！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 10",
    "speaker": "Ferndor",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#064": {
    "src": "I wonder where those boots have gone... It's been such a long time. Do you know about the [Abysso Galoshes]?",
@@ -693,6 +693,46 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#069": {
+   "src": "It would be nice if you hurried and brought me the [Abysso Galoshes] and the [Boot Container] as fast as possible",
+   "dst": "希望你能盡快把 [Abysso Galoshes] 和 [Boot Container] 帶來給我。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "",
+   "speaker": "Ferndor",
+   "source": "captured"
+  },
+  "Lost Soles#070": {
+   "src": "You should tell Grandon about your discoveries.",
+   "dst": "你應該把你的發現告訴 Grandon。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lost Soles",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lost Soles#071": {
+   "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement!",
+   "dst": "「往牆上那張地圖後面丟點東西，就能揭開密碼的一部分」？等等，那大概是指地下室的密碼！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 7",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#072": {
+   "src": "It doesn't say where they are, just that they're well hidden and that there are additional clues around the house.",
+   "dst": "上面沒寫它們在哪，只說藏得很好，而且屋子裡還有別的線索。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 8",
    "speaker": "Grandon",
    "source": "captured"
   }

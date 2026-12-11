@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "All Roads to Peace",
-  "count": 504,
-  "translated": 504,
+  "count": 522,
+  "translated": 522,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。",
   "review": {
    "translator": "claude",
@@ -11,6 +11,16 @@
  },
  "entries": {
   "All Roads to Peace#000": {
+   "src": "Talk to Captain Goruca front of the {p} gate at [-{~}, {~}, -{~}]",
+   "dst": "Parlez au capitaine Goruca devant la porte de {p} en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#001": {
    "src": "Talk to Captain Goruca at [-{~}, -{~}]",
    "dst": "Parlez au capitaine Goruca en [-{~}, -{~}]",
    "role": "desc",
@@ -20,7 +30,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#001": {
+  "All Roads to Peace#002": {
    "src": "Hm. It's been long enough, we should've heard back from the diplomacy squad by now...",
    "dst": "Hm. Ça fait assez longtemps, on aurait déjà dû avoir des nouvelles de l'escouade diplomatique...",
    "role": "desc",
@@ -30,7 +40,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#002": {
+  "All Roads to Peace#003": {
    "src": "Ah, hello there, Wynn soldier. You should stick around! We were just launching a counterattack against the orc citadel.",
    "dst": "Ah, bonjour, soldat de Wynn. Restez donc! Nous lancions justement une contre-attaque contre la citadelle orque.",
    "role": "desc",
@@ -40,7 +50,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#003": {
+  "All Roads to Peace#004": {
    "src": "Since you've helped with curbing the orcs elsewhere, you can join in the festivities- Oh, that's them coming over the hills!",
    "dst": "Puisque vous avez aidé à contenir les orques ailleurs, joignez-vous à la fête- Oh, les voilà qui passent les collines!",
    "role": "desc",
@@ -50,7 +60,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#004": {
+  "All Roads to Peace#005": {
    "src": "I don't know, but they just decimated our golems with it. How are we supposed to deal with that chieftain without our protection?",
    "dst": "Je ne sais pas, mais ils viennent de pulvériser nos golems avec. Comment affronter ce chef sans notre protection?",
    "role": "desc",
@@ -60,7 +70,7 @@
    "speaker": "Soldier",
    "source": "wiki"
   },
-  "All Roads to Peace#005": {
+  "All Roads to Peace#006": {
    "src": "Let's just get to the medical tent and go from there. The captain will need to hear about this.",
    "dst": "Allons à la tente médicale, on verra après. Le capitaine doit être mis au courant.",
    "role": "desc",
@@ -70,7 +80,7 @@
    "speaker": "Soldier",
    "source": "wiki"
   },
-  "All Roads to Peace#006": {
+  "All Roads to Peace#007": {
    "src": "...why do you always have to embarrass me in front of the humans, you idiots...",
    "dst": "...pourquoi me ridiculisez-vous toujours devant les humains, bande d'idiots...",
    "role": "desc",
@@ -80,7 +90,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#007": {
+  "All Roads to Peace#008": {
    "src": "Follow the captain to the medical tent at [-{~}, {~}, -{~}]",
    "dst": "Suivez le capitaine jusqu'à la tente médicale en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -90,7 +100,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#008": {
+  "All Roads to Peace#009": {
    "src": "You lot are useless, you are! We had you sent off with thirty golems! THIRTY! And you come back with nothing to show? Do you have any idea how much that cost us?!",
    "dst": "Vous êtes des incapables, voilà ce que vous êtes! On vous a envoyés avec trente golems! TRENTE! Et vous revenez les mains vides? Vous savez combien ça nous a coûté?!",
    "role": "desc",
@@ -100,7 +110,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#009": {
+  "All Roads to Peace#010": {
    "src": "...fine. I suppose you have a point. And that means it's a good thing we have a human here to pick up all your slack.",
    "dst": "...soit. Tu marques un point. Et heureusement qu'on a un humain ici pour rattraper vos lacunes.",
    "role": "desc",
@@ -110,7 +120,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#010": {
+  "All Roads to Peace#011": {
    "src": "There have been many attacks here at town, and we've been struggling to fend them off. Thanks to the incompetence of our troops, we haven't been able to-",
    "dst": "Le village subit de nombreuses attaques, et nous avons du mal à les repousser. Grâce à l'incompétence de nos troupes, nous n'avons pas pu-",
    "role": "desc",
@@ -120,7 +130,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#011": {
+  "All Roads to Peace#012": {
    "src": "ORC CATAPULT!! ORC CATAPULT!! Listen to the words I am telling you! ORC! CATAPULT!",
    "dst": "CATAPULTE ORQUE!! CATAPULTE ORQUE!! Écoutez ce que je vous dis! CATAPULTE! ORQUE!",
    "role": "desc",
@@ -130,7 +140,7 @@
    "speaker": "Soldier",
    "source": "wiki"
   },
-  "All Roads to Peace#012": {
+  "All Roads to Peace#013": {
    "src": "...we haven't been able to get the orc chieftain to listen to reason and sign a new ceasefire yet. If this keeps up, we'll be overwhelmed. The brutes only seem to listen to force...",
    "dst": "...nous n'avons pas encore réussi à faire entendre raison au chef orque pour qu'il signe un nouveau cessez-le-feu. Si ça continue, nous serons submergés. Ces brutes n'écoutent que la force...",
    "role": "desc",
@@ -140,7 +150,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#013": {
+  "All Roads to Peace#014": {
    "src": "The fortress is off to the northeast, it's visible from town. Don't come back without a ceasefire- Or the chieftain's head, if peace is out of the question!",
    "dst": "La forteresse est au nord-est, on la voit depuis le village. Ne revenez pas sans un cessez-le-feu- Ou la tête du chef, si la paix est impossible!",
    "role": "desc",
@@ -150,7 +160,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#014": {
+  "All Roads to Peace#015": {
    "src": "Enter the Orcish Fortress at [-{~}, {~}, -{~}]",
    "dst": "Entrez dans la forteresse orque en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -160,7 +170,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#015": {
+  "All Roads to Peace#016": {
    "src": "Hmh! Human! Just like say, Serepe. Villager fail, then send human to kill.",
    "dst": "Hmh! Humain! Comme dire Serepe. Villageois échouer, puis envoyer humain tuer.",
    "role": "desc",
@@ -170,7 +180,7 @@
    "speaker": "Guard Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#016": {
+  "All Roads to Peace#017": {
    "src": "Idiot big-noses! Human strong, but only one. Need more to break Centerworld!",
    "dst": "Gros-nez idiots! Humain fort, mais seul. Falloir plus pour briser Centerworld!",
    "role": "desc",
@@ -180,7 +190,7 @@
    "speaker": "Guard Serepe",
    "source": "wiki"
   },
-  "All Roads to Peace#017": {
+  "All Roads to Peace#018": {
    "src": "KNOCK HUMAN DOWN!!",
    "dst": "ABATTRE HUMAIN!!",
    "role": "desc",
@@ -190,7 +200,7 @@
    "speaker": "Orc Guards",
    "source": "wiki"
   },
-  "All Roads to Peace#018": {
+  "All Roads to Peace#019": {
    "src": "Idiot. Idiot human. Will die in open. Come.",
    "dst": "Idiot. Humain idiot. Mourir à découvert. Venir.",
    "role": "desc",
@@ -200,7 +210,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "All Roads to Peace#019": {
+  "All Roads to Peace#020": {
    "src": "RRRGHH! Armor heavy! How human carry much weight, but so weak without?!",
    "dst": "RRRGHH! Armure lourde! Comment humain porter tant de poids, mais si faible sans?!",
    "role": "desc",
@@ -210,7 +220,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "All Roads to Peace#020": {
+  "All Roads to Peace#021": {
    "src": "Need medicine for...urgh. Blood... Where yarrow root...",
    "dst": "Besoin remède pour... urgh. Sang... Où racine d'achillée...",
    "role": "desc",
@@ -220,7 +230,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "All Roads to Peace#021": {
+  "All Roads to Peace#022": {
    "src": "Name Zuett. Your name, Idiot. But only because taught wrong. So will help idiot. Take medicine.",
    "dst": "Nom Zuett. Ton nom, Idiot. Mais seulement car mal appris. Donc aider idiot. Prendre remède.",
    "role": "desc",
@@ -230,7 +240,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "All Roads to Peace#022": {
+  "All Roads to Peace#023": {
    "src": "Hmh! Better than silly magic potion. Earth heals best...",
    "dst": "Hmh! Mieux que bête potion magique. Terre soigner mieux...",
    "role": "desc",
@@ -240,7 +250,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#023": {
+  "All Roads to Peace#024": {
    "src": "Hmh. Mhm, mhm. Yes, idiot villagers come by, lots of metal villager too. Say want peace- just want kill. Evil war machines.",
    "dst": "Hmh. Mhm, mhm. Oui, villageois idiots venir, plein villageois de métal aussi. Dire vouloir paix- juste vouloir tuer. Machines de mort.",
    "role": "desc",
@@ -250,7 +260,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#024": {
+  "All Roads to Peace#025": {
    "src": "Human really want peace? Then listen to Zuett. Killing not the way. Orcs strong, but not killers. Villager say, but villager wrong.",
    "dst": "Humain vraiment vouloir paix? Alors écouter Zuett. Tuer pas solution. Orques forts, mais pas tueurs. Villageois dire, mais villageois avoir tort.",
    "role": "desc",
@@ -260,7 +270,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#025": {
+  "All Roads to Peace#026": {
    "src": "We... Orcs... Not listen to just force. Orcs see strength, not idiot-killing. Human been idiot-killing. Time to stop.",
    "dst": "Nous... Orques... Pas écouter seulement force. Orques voir force, pas tuerie idiote. Humain faire tuerie idiote. Temps d'arrêter.",
    "role": "desc",
@@ -270,7 +280,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#026": {
+  "All Roads to Peace#027": {
    "src": "Whole war stupid. War killing us. Not all Orcs meant to fight. Human need learn first.",
    "dst": "Toute guerre stupide. Guerre nous tuer. Pas tous Orques nés guerriers. Humain apprendre d'abord.",
    "role": "desc",
@@ -280,7 +290,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#027": {
+  "All Roads to Peace#028": {
    "src": "Need talk with Arrai-Veretel. But first, need trust. To start trust, listen to Zuett.",
    "dst": "Besoin parler Arrai-Veretel. Mais d'abord, confiance. Pour commencer confiance, écouter Zuett.",
    "role": "desc",
@@ -290,7 +300,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#028": {
+  "All Roads to Peace#029": {
    "src": "Will give guards peace offer. [Elite Boar Meat]. Go hunt. Look bushes up north.",
    "dst": "Offrir aux gardes cadeau de paix. [Elite Boar Meat]. Chasser. Chercher buissons au nord.",
    "role": "desc",
@@ -300,7 +310,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#029": {
+  "All Roads to Peace#030": {
    "src": "If want walk away like coward, do now. If human trust me...meet by fort after get meat.",
    "dst": "Si vouloir fuir comme lâche, faire maintenant. Si humain confiance... voir au fort après viande.",
    "role": "desc",
@@ -310,7 +320,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#030": {
+  "All Roads to Peace#031": {
    "src": "Travel to the hunting grounds at [-{~}, {~}, -{~}]",
    "dst": "Rendez-vous au terrain de chasse en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -320,7 +330,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#031": {
+  "All Roads to Peace#032": {
    "src": "Speak to Zuett with the Elite Boar Meat at [-{~}, {~}, -{~}]",
    "dst": "Parlez à Zuett avec l'Elite Boar Meat en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -330,7 +340,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#032": {
+  "All Roads to Peace#033": {
    "src": "Hmh. Hunt like child, but succeed anyway. Human should rely less on magic. Human serious, though.",
    "dst": "Hmh. Chasser comme enfant, mais réussir quand même. Humain devoir moins compter sur magie. Mais humain sérieux.",
    "role": "desc",
@@ -340,7 +350,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#033": {
+  "All Roads to Peace#034": {
    "src": "Good. Human really want peace. Help stop stupid war... Even though human and villager start anyway...",
    "dst": "Bien. Humain vraiment vouloir paix. Aider finir guerre stupide... Même si humain et villageois commencer...",
    "role": "desc",
@@ -350,7 +360,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#034": {
+  "All Roads to Peace#035": {
    "src": "Follow. We go Centerworld. Guards still angry, but can say good for you. Stay quiet- Zuett do talk.",
    "dst": "Suivre. Aller Centerworld. Gardes encore fâchés, mais pouvoir parler pour toi. Silence- Zuett parler.",
    "role": "desc",
@@ -360,7 +370,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#035": {
+  "All Roads to Peace#036": {
    "src": "Zuett! What you do? Thought drag away human to kill for good! Why bringing back now?",
    "dst": "Zuett! Toi faire quoi? Croire emmener humain pour tuer pour de bon! Pourquoi ramener maintenant?",
    "role": "desc",
@@ -370,7 +380,7 @@
    "speaker": "Guard Serepe",
    "source": "wiki"
   },
-  "All Roads to Peace#036": {
+  "All Roads to Peace#037": {
    "src": "Zuett bleeding heart. Strong in compassion. Saw hurt, thought help. Stupid, but can respect.",
    "dst": "Zuett coeur tendre. Fort en compassion. Voir blessé, penser aider. Stupide, mais respecter.",
    "role": "desc",
@@ -380,7 +390,7 @@
    "speaker": "Guard Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#037": {
+  "All Roads to Peace#038": {
    "src": "Listen to Zuett! Human want peace. Came for peace, but was taught peace come from idiot-killing by villager.",
    "dst": "Écouter Zuett! Humain vouloir paix. Venir pour paix, mais villageois apprendre que paix venir de tuerie idiote.",
    "role": "desc",
@@ -390,7 +400,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#038": {
+  "All Roads to Peace#039": {
    "src": "Grrrh! All human say! What special about this human?",
    "dst": "Grrrh! Tous humains dire ça! Quoi spécial chez cet humain?",
    "role": "desc",
@@ -400,7 +410,7 @@
    "speaker": "Guard Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#039": {
+  "All Roads to Peace#040": {
    "src": "Human listen to Zuett. Hunt spineback boar, bring meat. See? If human not care, human not listen. Not hunt.",
    "dst": "Humain écouter Zuett. Chasser sanglier dos-épineux, rapporter viande. Voir? Si humain s'en ficher, pas écouter. Pas chasser.",
    "role": "desc",
@@ -410,7 +420,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#040": {
+  "All Roads to Peace#041": {
    "src": "But strong not mean trust! Strength of body only one thing.",
    "dst": "Mais fort pas vouloir dire confiance! Force du corps juste une chose.",
    "role": "desc",
@@ -420,7 +430,7 @@
    "speaker": "Guard Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#041": {
+  "All Roads to Peace#042": {
    "src": "RESSINTER HURT! RESSINTER HURT BAD! NEED HELP!! HELP NOW!!",
    "dst": "RESSINTER BLESSÉ! RESSINTER TRÈS BLESSÉ! BESOIN AIDE!! AIDE MAINTENANT!!",
    "role": "desc",
@@ -430,7 +440,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "All Roads to Peace#042": {
+  "All Roads to Peace#043": {
    "src": "Onluk! Tell what happen! Ressinter...healer hurt?",
    "dst": "Onluk! Dire quoi arriver! Ressinter... guérisseur blessé?",
    "role": "desc",
@@ -440,7 +450,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#043": {
+  "All Roads to Peace#044": {
    "src": "KREIMU! Get Kreimu! Mudspring camp! She good healer!",
    "dst": "KREIMU! Chercher Kreimu! Camp Mudspring! Elle bonne guérisseuse!",
    "role": "desc",
@@ -450,7 +460,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#044": {
+  "All Roads to Peace#045": {
    "src": "Will go! Fast runner! Ressinter no die today! Serepe, deal with human!",
    "dst": "Moi aller! Courir vite! Ressinter pas mourir aujourd'hui! Serepe, garder humain!",
    "role": "desc",
@@ -460,7 +470,7 @@
    "speaker": "Guard Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#045": {
+  "All Roads to Peace#046": {
    "src": "Gwuh?! Zuett! Lying bad! Human idiot no hea-",
    "dst": "Gwuh?! Zuett! Mentir mal! Humain idiot pas soi-",
    "role": "desc",
@@ -470,7 +480,7 @@
    "speaker": "Guard Serepe",
    "source": "wiki"
   },
-  "All Roads to Peace#046": {
+  "All Roads to Peace#047": {
    "src": "RESSINTER DYING! NO CARE IF LIE! ANY HEALER BETTER THAN NO HEALER!",
    "dst": "RESSINTER MOURIR! MENSONGE PAS GRAVE! GUÉRISSEUR MIEUX QUE PAS GUÉRISSEUR!",
    "role": "desc",
@@ -480,7 +490,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#047": {
+  "All Roads to Peace#048": {
    "src": "HEY! ONLUK IDIOT! NO LET HUMAN IN!",
    "dst": "HÉ! ONLUK IDIOT! PAS LAISSER HUMAIN ENTRER!",
    "role": "desc",
@@ -490,7 +500,7 @@
    "speaker": "Guard Serepe",
    "source": "wiki"
   },
-  "All Roads to Peace#048": {
+  "All Roads to Peace#049": {
    "src": "Onluk, tell! How Ressinter hurt?",
    "dst": "Onluk, dire! Comment Ressinter blessé?",
    "role": "desc",
@@ -500,7 +510,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#049": {
+  "All Roads to Peace#050": {
    "src": "Follow Onluk to the Medicine Tent through the fortress",
    "dst": "Suivez Onluk à travers la forteresse jusqu'à la tente des remèdes",
    "role": "desc",
@@ -510,7 +520,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#050": {
+  "All Roads to Peace#051": {
    "src": "Cannon backfire! Caught in blast! Cut up all over, bleeding bad! Healer already brought medicine tent!",
    "dst": "Canon exploser! Pris dans souffle! Coupures partout, saigner beaucoup! Guérisseur déjà amené tente des remèdes!",
    "role": "desc",
@@ -520,7 +530,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#051": {
+  "All Roads to Peace#052": {
    "src": "Hhhgh. Bad injury... Human. Heal Ressinter, fast!",
    "dst": "Hhhgh. Blessure grave... Humain. Soigner Ressinter, vite!",
    "role": "desc",
@@ -530,7 +540,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#052": {
+  "All Roads to Peace#053": {
    "src": "Make balm to keep healer alive! Even if only keep alive for Kreimu to heal, keep Ressinter alive!",
    "dst": "Faire baume pour garder guérisseur en vie! Même si juste tenir jusqu'à Kreimu, garder Ressinter en vie!",
    "role": "desc",
@@ -540,7 +550,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#053": {
+  "All Roads to Peace#054": {
    "src": "Mix herbs. Use medicine book. And stay in tent!",
    "dst": "Mélanger herbes. Utiliser livre de remèdes. Et rester dans tente!",
    "role": "desc",
@@ -550,7 +560,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#054": {
+  "All Roads to Peace#055": {
    "src": "Save the injured orc, or keep it alive until rescue arrives",
    "dst": "Sauvez l'orque blessé, ou maintenez-le en vie jusqu'à l'arrivée des secours",
    "role": "desc",
@@ -560,7 +570,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#055": {
+  "All Roads to Peace#056": {
    "src": "This is the medicine book Zuett talked about...but almost all of the words are in Orcish! There are pictures of each plant, and readable names, but...",
    "dst": "Voici le livre de remèdes dont parlait Zuett...mais presque tout est en orque! Il y a des dessins de chaque plante et des noms lisibles, mais...",
    "role": "desc",
@@ -570,7 +580,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#056": {
+  "All Roads to Peace#057": {
    "src": "Look up Sweetgale.",
    "dst": "Chercher le myrte des marais.",
    "role": "desc",
@@ -580,7 +590,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#057": {
+  "All Roads to Peace#058": {
    "src": "KREIMU HERE! HEAL RESSINTER!! NOW!!!",
    "dst": "KREIMU ICI! SOIGNER RESSINTER!! MAINTENANT!!!",
    "role": "desc",
@@ -590,7 +600,7 @@
    "speaker": "Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#058": {
+  "All Roads to Peace#059": {
    "src": "Gwuh, yes! Stop shouting! I- Urgh!",
    "dst": "Gwuh, oui! Arrêter crier! Je- Urgh!",
    "role": "desc",
@@ -600,7 +610,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#059": {
+  "All Roads to Peace#060": {
    "src": "Here in time. Ressinter still alive...why other balm on cuts?",
    "dst": "Arriver à temps. Ressinter encore vivant...pourquoi autre baume sur coupures?",
    "role": "desc",
@@ -610,7 +620,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#060": {
+  "All Roads to Peace#061": {
    "src": "Wait, why human here? Ressinter hurt because human?",
    "dst": "Attendre, pourquoi humain ici? Ressinter blessé à cause humain?",
    "role": "desc",
@@ -620,7 +630,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#061": {
+  "All Roads to Peace#062": {
    "src": "No, human try heal Ressinter!",
    "dst": "Non, humain essayer soigner Ressinter!",
    "role": "desc",
@@ -630,7 +640,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#062": {
+  "All Roads to Peace#063": {
    "src": "Human try heal Ressinter. Thought better healer than Zuett. Try hard to keep Ressinter alive.",
    "dst": "Humain essayer soigner Ressinter. Croire meilleur que Zuett. Tout faire pour garder Ressinter en vie.",
    "role": "desc",
@@ -640,7 +650,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#063": {
+  "All Roads to Peace#064": {
    "src": "... ... ...Nunexetor. You sensible. Is true? Human try heal Ressinter?",
    "dst": "... ... ...Nunexetor. Toi sensé. Vrai? Humain essayer soigner Ressinter?",
    "role": "desc",
@@ -650,7 +660,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#064": {
+  "All Roads to Peace#065": {
    "src": "Yes. The human made herb balms and tried to heal Ressinter.",
    "dst": "Oui. L'humain a préparé des baumes d'herbes et a tenté de soigner Ressinter.",
    "role": "desc",
@@ -660,7 +670,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#065": {
+  "All Roads to Peace#066": {
    "src": "So Zuett not lie. Human care about orc?",
    "dst": "Donc Zuett pas mentir. Humain se soucier d'orque?",
    "role": "desc",
@@ -670,7 +680,7 @@
    "speaker": "Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#066": {
+  "All Roads to Peace#067": {
    "src": "See? Human try. Maybe not heal Ressinter full, but try save life of someone call enemy by idiot Villager.",
    "dst": "Voir? Humain essayer. Pas soigner Ressinter tout à fait, mais essayer sauver vie d'ennemi de Villageois idiot.",
    "role": "desc",
@@ -680,7 +690,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#067": {
+  "All Roads to Peace#068": {
    "src": "Human learn Villagers lie. Trying learn about us. War only because Villagers trick! Not because human bad!",
    "dst": "Humain apprendre Villageois mentir. Essayer nous connaître. Guerre juste car Villageois tromper! Pas car humain mauvais!",
    "role": "desc",
@@ -690,7 +700,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#068": {
+  "All Roads to Peace#069": {
    "src": "...hmh! Can respect. Strong in mind if able to learn.",
    "dst": "...hmh! Pouvoir respecter. Esprit fort si capable apprendre.",
    "role": "desc",
@@ -700,7 +710,7 @@
    "speaker": "Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#069": {
+  "All Roads to Peace#070": {
    "src": "Agree with Bitteliso and Zuett!",
    "dst": "D'accord avec Bitteliso et Zuett!",
    "role": "desc",
@@ -710,7 +720,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#070": {
+  "All Roads to Peace#071": {
    "src": "Will stay for while in case Ressinter need medicine more.",
    "dst": "Rester un peu au cas où Ressinter besoin plus remède.",
    "role": "desc",
@@ -720,7 +730,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#071": {
+  "All Roads to Peace#072": {
    "src": "Sorry to put human up to task sudden, but now more orc trust you.",
    "dst": "Pardon tâche soudaine, humain, mais maintenant plus d'orques confiance en toi.",
    "role": "desc",
@@ -730,7 +740,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#072": {
+  "All Roads to Peace#073": {
    "src": "Since orc trust...maybe can talk to Arrai-Veretel now. Follow.",
    "dst": "Puisque orques confiance... peut-être parler à Arrai-Veretel maintenant. Suivre.",
    "role": "desc",
@@ -740,7 +750,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#073": {
+  "All Roads to Peace#074": {
    "src": "Whuh! LOMOSTER! LOMOSTER HURT!",
    "dst": "Whuh! LOMOSTER! LOMOSTER BLESSÉ!",
    "role": "desc",
@@ -750,7 +760,7 @@
    "speaker": "Ressinter",
    "source": "wiki"
   },
-  "All Roads to Peace#074": {
+  "All Roads to Peace#075": {
    "src": "No! Lomoster okay! Ressinter not okay- Wait. Ressinter sort of okay! Need rest still!",
    "dst": "Non! Lomoster bien! Ressinter pas bien- Attendre. Ressinter à peu près bien! Encore besoin repos!",
    "role": "desc",
@@ -760,7 +770,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#075": {
+  "All Roads to Peace#076": {
    "src": "But Lomoster at cannon when explode!",
    "dst": "Mais Lomoster près canon quand exploser!",
    "role": "desc",
@@ -770,7 +780,7 @@
    "speaker": "Ressinter",
    "source": "wiki"
   },
-  "All Roads to Peace#076": {
+  "All Roads to Peace#077": {
    "src": "Lomoster wear armor. Armor took hurt, Lomoster okay!",
    "dst": "Lomoster porter armure. Armure prendre coup, Lomoster bien!",
    "role": "desc",
@@ -780,7 +790,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#077": {
+  "All Roads to Peace#078": {
    "src": "...mmmh, fine... Wait, why human here?",
    "dst": "...mmmh, bon... Attendre, pourquoi humain ici?",
    "role": "desc",
@@ -790,7 +800,7 @@
    "speaker": "Ressinter",
    "source": "wiki"
   },
-  "All Roads to Peace#078": {
+  "All Roads to Peace#079": {
    "src": "Human heal Ressinter. See? Human good healer!",
    "dst": "Humain soigner Ressinter. Voir? Humain bon guérisseur!",
    "role": "desc",
@@ -800,7 +810,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#079": {
+  "All Roads to Peace#080": {
    "src": "I don't believe it. How did-",
    "dst": "Je n'y crois pas. Comment a-",
    "role": "desc",
@@ -810,7 +820,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#080": {
+  "All Roads to Peace#081": {
    "src": "Gwuh, yes! Stop shouting! I- Whuh...",
    "dst": "Gwuh, oui! Arrêter crier! Je- Whuh...",
    "role": "desc",
@@ -820,7 +830,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#081": {
+  "All Roads to Peace#082": {
    "src": "Ressinter already okay! Bitteliso lying?!",
    "dst": "Ressinter déjà bien! Bitteliso mentir?!",
    "role": "desc",
@@ -830,7 +840,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#082": {
+  "All Roads to Peace#083": {
    "src": "Wait, Ressinter okay? How did- HUMAN?! WHY HUMAN IN CAMP?!",
    "dst": "Attendre, Ressinter bien? Comment- HUMAIN?! POURQUOI HUMAIN DANS CAMP?!",
    "role": "desc",
@@ -840,7 +850,7 @@
    "speaker": "Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#083": {
+  "All Roads to Peace#084": {
    "src": "Human heal Ressinter! Not know how, but human save Ressinter life!",
    "dst": "Humain soigner Ressinter! Pas savoir comment, mais humain sauver vie Ressinter!",
    "role": "desc",
@@ -850,7 +860,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#084": {
+  "All Roads to Peace#085": {
    "src": "Told Bitteliso. Human learning! Save life of orc, even though idiot Villager say kill.",
    "dst": "Dire à Bitteliso. Humain apprendre! Sauver vie d'orque, même si Villageois idiot dire tuer.",
    "role": "desc",
@@ -860,7 +870,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#085": {
+  "All Roads to Peace#086": {
    "src": "...how. How. HOW! How human so good at healing?! Why human help?",
    "dst": "...comment. Comment. COMMENT! Humain si bon guérisseur?! Pourquoi aider?",
    "role": "desc",
@@ -870,7 +880,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#086": {
+  "All Roads to Peace#087": {
    "src": "Can trust human. Human try unlearn bad villager teach.",
    "dst": "Pouvoir faire confiance humain. Humain essayer oublier leçons de villageois.",
    "role": "desc",
@@ -880,7 +890,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#087": {
+  "All Roads to Peace#088": {
    "src": "...fine. Good human, not stupid human. Bitteliso sorry for beating. Here.",
    "dst": "...bon. Bon humain, pas humain stupide. Bitteliso désolé pour raclée. Tenir.",
    "role": "desc",
@@ -890,7 +900,7 @@
    "speaker": "Bitteliso",
    "source": "wiki"
   },
-  "All Roads to Peace#088": {
+  "All Roads to Peace#089": {
    "src": "Shouldn't we get back to what we were doing?",
    "dst": "Ne devrions-nous pas reprendre ce que nous faisions?",
    "role": "desc",
@@ -900,7 +910,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#089": {
+  "All Roads to Peace#090": {
    "src": "...will stay in case Ressinter need help.",
    "dst": "...rester au cas où Ressinter besoin aide.",
    "role": "desc",
@@ -910,7 +920,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#090": {
+  "All Roads to Peace#091": {
    "src": "Ressinter not old man! No need sitter!",
    "dst": "Ressinter pas vieillard! Pas besoin nounou!",
    "role": "desc",
@@ -920,7 +930,7 @@
    "speaker": "Ressinter",
    "source": "wiki"
   },
-  "All Roads to Peace#091": {
+  "All Roads to Peace#092": {
    "src": "Not know that human actually good at heal! Very good! Healer, not hunter. More orc trust you now.",
    "dst": "Pas savoir humain vraiment bon soigner! Très bon! Guérisseur, pas chasseur. Plus d'orques confiance en toi.",
    "role": "desc",
@@ -930,7 +940,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#092": {
+  "All Roads to Peace#093": {
    "src": "Since orc trust...maybe can talk to Arrai-Veretel now. Follow!",
    "dst": "Puisque orques confiance... peut-être parler à Arrai-Veretel maintenant. Suivre!",
    "role": "desc",
@@ -940,7 +950,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#093": {
+  "All Roads to Peace#094": {
    "src": "Follow Zuett through the Orcish Fortress",
    "dst": "Suivez Zuett à travers la forteresse orque",
    "role": "desc",
@@ -950,7 +960,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#094": {
+  "All Roads to Peace#095": {
    "src": "No enter! Much camp see human heal, but still no trust human!",
    "dst": "Pas entrer! Beaucoup camp voir humain soigner, mais toujours pas confiance humain!",
    "role": "desc",
@@ -960,7 +970,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#095": {
+  "All Roads to Peace#096": {
    "src": "Ureietun! Human save Ressinter life! Why no trust?",
    "dst": "Ureietun! Humain sauver vie Ressinter! Pourquoi pas confiance?",
    "role": "desc",
@@ -970,7 +980,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#096": {
+  "All Roads to Peace#097": {
    "src": "Human being led by you. Human led by villager too! Teach good thing, yes, but what if human just copying?",
    "dst": "Humain guidé par toi. Humain guidé par villageois aussi! Apprendre bonne chose, oui, mais si humain juste copier?",
    "role": "desc",
@@ -980,7 +990,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#097": {
+  "All Roads to Peace#098": {
    "src": "Human can earn trust alone! Zuett, stay in Arrai-room.",
    "dst": "Humain gagner confiance seul! Zuett, rester dans salle d'Arrai.",
    "role": "desc",
@@ -990,7 +1000,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#098": {
+  "All Roads to Peace#099": {
    "src": "But-",
    "dst": "Mais-",
    "role": "desc",
@@ -1000,7 +1010,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#099": {
+  "All Roads to Peace#100": {
    "src": "RRRRRGH! STUPID ZUETT! WAR HAPPEN FOR REASON! GO AWAY!",
    "dst": "RRRRRGH! ZUETT STUPIDE! GUERRE ARRIVER POUR RAISON! PARTIR!",
    "role": "desc",
@@ -1010,7 +1020,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#100": {
+  "All Roads to Peace#101": {
    "src": "Can trust human not kill. Human can walk around Centerworld. But human no see Arrai-Veretel!",
    "dst": "Pouvoir croire humain pas tuer. Humain marcher dans Centerworld. Mais pas voir Arrai-Veretel!",
    "role": "desc",
@@ -1020,17 +1030,17 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#101": {
-   "src": "Ask various orcs if they need any help at the Orcish Fortress at [-{~}, {~}, -{~}].",
+  "All Roads to Peace#102": {
+   "src": "Ask various orcs if they need any help in the Orcish Fortress at [-{~}, {~}, -{~}]",
    "dst": "Demandez à divers orques s'ils ont besoin d'aide dans la forteresse orque en [-{~}, {~}, -{~}].",
    "role": "desc",
    "kind": "objective",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
-  "All Roads to Peace#102": {
+  "All Roads to Peace#103": {
    "src": "Hm! Human, hunter, healer, halfwit soldier. Many things! Human also runner?",
    "dst": "Hm! Humain, chasseur, guérisseur, soldat benêt. Beaucoup choses! Humain aussi coureur?",
    "role": "desc",
@@ -1040,7 +1050,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#103": {
+  "All Roads to Peace#104": {
    "src": "Peloros from Holehold. Camp home to messengers and runners. Have thing to deliver to Fruludir in green tower.",
    "dst": "Peloros de Holehold. Camp de messagers et coureurs. Avoir chose à livrer à Fruludir dans tour verte.",
    "role": "desc",
@@ -1050,7 +1060,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#104": {
+  "All Roads to Peace#105": {
    "src": "Sure, I can try.",
    "dst": "Bien sûr, je peux essayer.",
    "role": "desc",
@@ -1060,7 +1070,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#105": {
+  "All Roads to Peace#106": {
    "src": "Then human run fast to green tower- deliver in {~} seconds! Or else come back. Not urgent delivery, so delay fine.",
    "dst": "Alors humain courir vite à tour verte- livrer en {~} secondes! Sinon revenir. Pas urgent, retard pas grave.",
    "role": "desc",
@@ -1070,7 +1080,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#106": {
+  "All Roads to Peace#107": {
    "src": "Will know human delivered in time. How? Human will see if run fast!",
    "dst": "Savoir si humain livrer à temps. Comment? Humain voir si courir vite!",
    "role": "desc",
@@ -1080,7 +1090,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#107": {
+  "All Roads to Peace#108": {
    "src": "Um, human no runner.",
    "dst": "Euh, humain pas coureur.",
    "role": "desc",
@@ -1090,7 +1100,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#108": {
+  "All Roads to Peace#109": {
    "src": "RGH! Can understand just fine, just not speak as good! No mock us!",
    "dst": "RGH! Comprendre très bien, juste pas parler aussi bien! Pas se moquer!",
    "role": "desc",
@@ -1100,7 +1110,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#109": {
+  "All Roads to Peace#110": {
    "src": "Hm! Human have Peloros box. Peloros give human run training. Give here.",
    "dst": "Hm! Humain avoir boîte Peloros. Peloros faire courir humain. Donner ici.",
    "role": "desc",
@@ -1110,7 +1120,7 @@
    "speaker": "Fruludir",
    "source": "wiki"
   },
-  "All Roads to Peace#110": {
+  "All Roads to Peace#111": {
    "src": "More than Zuett with human? Good sign. Maybe fighting stop soon.",
    "dst": "Plus que Zuett avec humain? Bon signe. Peut-être combats finir bientôt.",
    "role": "desc",
@@ -1120,7 +1130,7 @@
    "speaker": "Fruludir",
    "source": "wiki"
   },
-  "All Roads to Peace#111": {
+  "All Roads to Peace#112": {
    "src": "Patience, human. Box full of signal flare. Will light one to show Peloros human got here in time.",
    "dst": "Patience, humain. Boîte pleine fusées éclairantes. Allumer une pour montrer à Peloros humain arrivé à temps.",
    "role": "desc",
@@ -1130,7 +1140,7 @@
    "speaker": "Fruludir",
    "source": "wiki"
   },
-  "All Roads to Peace#112": {
+  "All Roads to Peace#113": {
    "src": "Saw the firework. Human did well, finishing single morning exercise!",
    "dst": "Voir feu d'artifice. Humain bien faire, finir exercice du matin!",
    "role": "desc",
@@ -1140,7 +1150,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#113": {
+  "All Roads to Peace#114": {
    "src": "Orc do much training to stay strong. Orc runners must be fast and not tire to become Marathon!",
    "dst": "Orque s'entraîner beaucoup pour rester fort. Coureurs orques rapides, infatigables, pour devenir Marathon!",
    "role": "desc",
@@ -1150,7 +1160,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#114": {
+  "All Roads to Peace#115": {
    "src": "Here. Human take. Train harder. Maybe visit Holehold- also place for relax, not just run. Stamina good for all.",
    "dst": "Tenir. Prendre. S'entraîner plus. Visiter Holehold- lieu de détente aussi, pas juste course. Endurance bonne pour tous.",
    "role": "desc",
@@ -1160,7 +1170,7 @@
    "speaker": "Peloros",
    "source": "wiki"
   },
-  "All Roads to Peace#115": {
+  "All Roads to Peace#116": {
    "src": "Oh. Human who help Ressinter. You are strange. Not like other human at all.",
    "dst": "Oh. Humain qui aider Ressinter. Toi bizarre. Pas du tout comme autres humains.",
    "role": "desc",
@@ -1170,7 +1180,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#116": {
+  "All Roads to Peace#117": {
    "src": "This? This food storage. Mostly for meats and roots. Though, large ritual happening soon.",
    "dst": "Ça? Ça réserve de nourriture. Surtout viandes et racines. Mais grand rituel bientôt.",
    "role": "desc",
@@ -1180,7 +1190,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#117": {
+  "All Roads to Peace#118": {
    "src": "Festival with Earthpit. Will be coming soon- so stocking up food for that.",
    "dst": "Fête avec Earthpit. Arriver bientôt- donc faire réserves de nourriture.",
    "role": "desc",
@@ -1190,7 +1200,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#118": {
+  "All Roads to Peace#119": {
    "src": "...human look like want help. You...really are strange. I suppose...if you want help with food, could do some fishing.",
    "dst": "...humain avoir l'air vouloir aider. Toi... vraiment bizarre. Je suppose... si vouloir aider pour nourriture, pouvoir pêcher.",
    "role": "desc",
@@ -1200,7 +1210,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#119": {
+  "All Roads to Peace#120": {
    "src": "Won't ask human to do everything- just [{~} Carp Meat] enough to help. Though, could bring more if wanted.",
    "dst": "Pas demander tout à humain- juste [{~} Carp Meat], assez pour aider. Mais pouvoir rapporter plus si vouloir.",
    "role": "desc",
@@ -1210,7 +1220,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#120": {
+  "All Roads to Peace#121": {
    "src": "If want bring more than {~}, will accept more than {~}.",
    "dst": "Si vouloir rapporter plus de {~}, accepter plus de {~}.",
    "role": "desc",
@@ -1220,7 +1230,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#121": {
+  "All Roads to Peace#122": {
    "src": "Mhm, mhm. You are strange human, but not bad human. This enough meat.",
    "dst": "Mhm, mhm. Toi humain bizarre, mais pas mauvais humain. Ça assez viande.",
    "role": "desc",
@@ -1230,7 +1240,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#122": {
+  "All Roads to Peace#123": {
    "src": "Festival will still be long time away, but here. Since human help, you get reward. Only fair.",
    "dst": "Fête encore loin, mais tenir. Humain aider, donc toi avoir récompense. Normal.",
    "role": "desc",
@@ -1240,7 +1250,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#123": {
+  "All Roads to Peace#124": {
    "src": "Oh, you brought more fish than asked. Twice as much as asked!",
    "dst": "Oh, toi rapporter plus de poisson que demandé. Deux fois plus!",
    "role": "desc",
@@ -1250,7 +1260,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#124": {
+  "All Roads to Peace#125": {
    "src": "You are good human. Strange, but not bad. Willing to put in extra effort.",
    "dst": "Toi bon humain. Bizarre, mais pas mauvais. Prêt à faire effort en plus.",
    "role": "desc",
@@ -1260,7 +1270,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#125": {
+  "All Roads to Peace#126": {
    "src": "Here- will also share some meat that won't be for festival. Other rewards too.",
    "dst": "Tenir- partager aussi viande pas pour fête. Autres récompenses aussi.",
    "role": "desc",
@@ -1270,7 +1280,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#126": {
+  "All Roads to Peace#127": {
    "src": "...that is...much fish. You heard me when I said five, right?",
    "dst": "...ça... beaucoup poisson. Toi entendre quand dire cinq, hein?",
    "role": "desc",
@@ -1280,7 +1290,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#127": {
+  "All Roads to Peace#128": {
    "src": "Four times as much as fair share. Why human like this?",
    "dst": "Quatre fois part juste. Pourquoi humain comme ça?",
    "role": "desc",
@@ -1290,7 +1300,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#128": {
+  "All Roads to Peace#129": {
    "src": "Humans are supposed to be selfish. Listen to villager and kill orc. But you are not like that at all.",
    "dst": "Humains censés être égoïstes. Écouter villageois et tuer orque. Mais toi pas du tout comme ça.",
    "role": "desc",
@@ -1300,7 +1310,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#129": {
+  "All Roads to Peace#130": {
    "src": "Then here- Will share extra meat. Not for festival, but still good. Other thing too. Thank you very much, human.",
    "dst": "Alors tenir- Partager viande en plus. Pas pour fête, mais bonne quand même. Autre chose aussi. Merci beaucoup, humain.",
    "role": "desc",
@@ -1310,7 +1320,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#130": {
+  "All Roads to Peace#131": {
    "src": "I. What. Human, you... That.",
    "dst": "Je. Quoi. Humain, toi... Ça.",
    "role": "desc",
@@ -1320,7 +1330,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#131": {
+  "All Roads to Peace#132": {
    "src": "Said five. You have thirty. I...how and why.",
    "dst": "Dire cinq. Toi avoir trente. Je... comment et pourquoi.",
    "role": "desc",
@@ -1330,7 +1340,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#132": {
+  "All Roads to Peace#133": {
    "src": "You just did work of six orc. You are...overachieving human. But that is not bad thing!",
    "dst": "Toi faire travail de six orques. Toi... humain qui en fait trop. Mais pas mauvaise chose!",
    "role": "desc",
@@ -1340,7 +1350,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#133": {
+  "All Roads to Peace#134": {
    "src": "Here, then. This meat not for festival, but you deserve hearty meal for all effort!",
    "dst": "Alors tenir. Viande pas pour fête, mais toi mériter bon repas pour tout effort!",
    "role": "desc",
@@ -1350,7 +1360,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#134": {
+  "All Roads to Peace#135": {
    "src": "That much fish actually meet quota! Thank you so much, strange, kind human!",
    "dst": "Tant de poisson remplir quota! Merci beaucoup, humain bizarre et gentil!",
    "role": "desc",
@@ -1360,7 +1370,7 @@
    "speaker": "Durbeo",
    "source": "wiki"
   },
-  "All Roads to Peace#135": {
+  "All Roads to Peace#136": {
    "src": "Human OFFERING help- Hmh! Very good human! Task simple. Southeast of fort, past ridge, Teiren old camp.",
    "dst": "Humain PROPOSER aide- Hmh! Très bon humain! Tâche simple. Sud-est du fort, après crête, vieux camp de Teiren.",
    "role": "desc",
@@ -1370,7 +1380,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#136": {
+  "All Roads to Peace#137": {
    "src": "Used to live, but left because Freelancer jump down from mountain. Forgot important thing there!",
    "dst": "Vivre là avant, mais partir car Freelancer sauter de montagne. Oublier chose importante là-bas!",
    "role": "desc",
@@ -1380,7 +1390,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#137": {
+  "All Roads to Peace#138": {
    "src": "Need stay here, make sure stupid Peloros no run into firepit. Has done before. So, you go get!",
    "dst": "Devoir rester ici, empêcher Peloros stupide courir dans feu. Déjà arriver. Donc toi aller chercher!",
    "role": "desc",
@@ -1390,7 +1400,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#138": {
+  "All Roads to Peace#139": {
    "src": "Oi, oi! Y'oughta gimme 'at back right now, li'l lady!",
    "dst": "Hé, hé! Tu vas m'rendre ça tout d'suite, ma p'tite dame!",
    "role": "desc",
@@ -1400,7 +1410,7 @@
    "speaker": "Freelancer",
    "source": "wiki"
   },
-  "All Roads to Peace#139": {
+  "All Roads to Peace#140": {
    "src": "Absolutely NOT, you craven wind spirit! This belongs to me now!",
    "dst": "Certainement PAS, lâche esprit du vent! Ceci m'appartient désormais!",
    "role": "desc",
@@ -1410,7 +1420,7 @@
    "speaker": "Alraune",
    "source": "wiki"
   },
-  "All Roads to Peace#140": {
+  "All Roads to Peace#141": {
    "src": "Nonsense! This camp was built by those who respected the earth and its bounties. Now that its inhabitants have left, nature is free to reclaim it, as is right!",
    "dst": "Sottises! Ce camp fut bâti par ceux qui respectaient la terre et ses bienfaits. Ses habitants partis, la nature est libre de le reprendre, comme il se doit!",
    "role": "desc",
@@ -1420,7 +1430,7 @@
    "speaker": "Alraune",
    "source": "wiki"
   },
-  "All Roads to Peace#141": {
+  "All Roads to Peace#142": {
    "src": "Aw yeah? Issat it? You're a peach, gal, but I'll clip those petals, you don't give it up right now!",
    "dst": "Ah ouais? C'est ça? T'es mignonne, ma jolie, mais j'vais t'couper les pétales si tu m'rends pas ça tout d'suite!",
    "role": "desc",
@@ -1430,7 +1440,7 @@
    "speaker": "Freelancer",
    "source": "wiki"
   },
-  "All Roads to Peace#142": {
+  "All Roads to Peace#143": {
    "src": "What a brutish lout you are, threatening an embodiment of nature! I won't give this up without a fight!",
    "dst": "Quel rustre brutal vous faites, à menacer une incarnation de la nature! Je ne céderai pas sans me battre!",
    "role": "desc",
@@ -1440,7 +1450,7 @@
    "speaker": "Alraune",
    "source": "wiki"
   },
-  "All Roads to Peace#143": {
+  "All Roads to Peace#144": {
    "src": "...hm? And who might you be? What brings a human to this disused place?",
    "dst": "...hm? Et qui êtes-vous donc? Qu'est-ce qui amène un humain en ce lieu abandonné?",
    "role": "desc",
@@ -1450,7 +1460,7 @@
    "speaker": "Alraune",
    "source": "wiki"
   },
-  "All Roads to Peace#144": {
+  "All Roads to Peace#145": {
    "src": "Oh no, you want this too?! I have claimed it for my own! Leave me be, go! Get out of here!",
    "dst": "Oh non, vous le voulez aussi?! Je l'ai revendiqué! Laissez-moi, partez! Hors d'ici!",
    "role": "desc",
@@ -1460,7 +1470,7 @@
    "speaker": "Alraune",
    "source": "wiki"
   },
-  "All Roads to Peace#145": {
+  "All Roads to Peace#146": {
    "src": "Shouldn'ta crossed me, doll! Remember who spreads your pollen next time, huh?! Now to just take this back up the mountain...",
    "dst": "Fallait pas m'chercher, poupée! La prochaine fois, souviens-toi qui répand ton pollen, hein?! Bon, plus qu'à remonter ça sur la montagne...",
    "role": "desc",
@@ -1470,17 +1480,17 @@
    "speaker": "Freelancer",
    "source": "wiki"
   },
-  "All Roads to Peace#146": {
-   "src": "OI! Who's THIS joker now? You lookin' ta empty your wallet for me or something?",
+  "All Roads to Peace#147": {
+   "src": "Oi! Who's THIS joker now? You lookin' ta empty your wallet for me or something?",
    "dst": "HÉ! C'est qui, CE guignol? Tu viens vider ton porte-monnaie pour moi ou quoi?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "Freelancer",
-   "source": "wiki"
+   "source": "captured"
   },
-  "All Roads to Peace#147": {
+  "All Roads to Peace#148": {
    "src": "What, you want this thing too?! It's mine, y'hear? MINE! You can't have it!",
    "dst": "Quoi, tu veux ce truc toi aussi?! C'est à moi, t'entends? A MOI! Tu l'auras pas!",
    "role": "desc",
@@ -1490,7 +1500,7 @@
    "speaker": "Freelancer",
    "source": "wiki"
   },
-  "All Roads to Peace#148": {
+  "All Roads to Peace#149": {
    "src": "Human! Was right to send out. Peloros fall over chair and almost burn! Did find thing? Very distinctive, only thing left at camp.",
    "dst": "Humain! Bien faire d'envoyer. Peloros tomber de chaise et presque brûler! Trouver chose? Très reconnaissable, seule chose restée au camp.",
    "role": "desc",
@@ -1500,7 +1510,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#149": {
+  "All Roads to Peace#150": {
    "src": "Hmhm!! Yes! This what looking for! Very good human! Human deserve reward for be good human!",
    "dst": "Hmhm!! Oui! Ça ce que chercher! Très bon humain! Humain mériter récompense pour être bon humain!",
    "role": "desc",
@@ -1510,7 +1520,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#150": {
+  "All Roads to Peace#151": {
    "src": "Oh? Human not know what thing is? Want know?",
    "dst": "Oh? Humain pas savoir quoi être chose? Vouloir savoir?",
    "role": "desc",
@@ -1520,7 +1530,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#151": {
+  "All Roads to Peace#152": {
    "src": "Silly! If human not know what thing is, no tell! Can learn for self.",
    "dst": "Bête! Si humain pas savoir quoi être chose, pas dire! Pouvoir apprendre seul.",
    "role": "desc",
@@ -1530,7 +1540,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#152": {
+  "All Roads to Peace#153": {
    "src": "Still. Here, for good human!",
    "dst": "Quand même. Tenir, pour bon humain!",
    "role": "desc",
@@ -1540,7 +1550,7 @@
    "speaker": "Teiren",
    "source": "wiki"
   },
-  "All Roads to Peace#153": {
+  "All Roads to Peace#154": {
    "src": "Grrh...stupid Jixy. Dumb human language!",
    "dst": "Grrh... Jixy stupide. Langue humaine bête!",
    "role": "desc",
@@ -1550,7 +1560,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#154": {
+  "All Roads to Peace#155": {
    "src": "Hrrh! Human! You language dumb! Name smart, flow like water in Orc language, look like dungpile on paper in human language!",
    "dst": "Hrrh! Humain! Ta langue bête! Nom intelligent, couler comme eau en orque, ressembler à tas de fumier en lettres humaines!",
    "role": "desc",
@@ -1560,7 +1570,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#155": {
+  "All Roads to Peace#156": {
    "src": "Say name! Look at spell, say name! Try!! TRY!!!",
    "dst": "Dire nom! Regarder lettres, dire nom! Essayer!! ESSAYER!!!",
    "role": "desc",
@@ -1570,7 +1580,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#156": {
+  "All Roads to Peace#157": {
    "src": "GRRRH! Confusing name! Not confusing in orcish! Human say all wrong!",
    "dst": "GRRRH! Nom confus! Pas confus en orque! Humain tout dire mal!",
    "role": "desc",
@@ -1580,7 +1590,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#157": {
+  "All Roads to Peace#158": {
    "src": "Hmh. That right, human. Willing to try at least. See how bad name look?",
    "dst": "Hmh. Ça juste, humain. Au moins prêt à essayer. Voir comme nom moche écrit?",
    "role": "desc",
@@ -1590,7 +1600,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#158": {
+  "All Roads to Peace#159": {
    "src": "Said \"shoon-bur.\" Not even LOOK like that in human letter!",
    "dst": "Dire \"choune-beur\". Même pas RESSEMBLER à ça en lettres humaines!",
    "role": "desc",
@@ -1600,7 +1610,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#159": {
+  "All Roads to Peace#160": {
    "src": "Here. Needed show anger at stupid language, not show anger at human.",
    "dst": "Tenir. Besoin montrer colère contre langue stupide, pas contre humain.",
    "role": "desc",
@@ -1610,7 +1620,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#160": {
+  "All Roads to Peace#161": {
    "src": "Stupid stupid STUPID! Not at all say like spell! See stupid language now?!",
    "dst": "Stupide stupide STUPIDE! Pas dire comme écrire! Voir langue stupide maintenant?!",
    "role": "desc",
@@ -1620,7 +1630,7 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#161": {
+  "All Roads to Peace#162": {
    "src": "GAAAH!! No, no, no, no!!! Why need learn human language?!",
    "dst": "GAAAH!! Non, non, non, non!!! Pourquoi devoir apprendre langue humaine?!",
    "role": "desc",
@@ -1630,17 +1640,17 @@
    "speaker": "Xoeinbor",
    "source": "wiki"
   },
-  "All Roads to Peace#162": {
-   "src": "NAME NOT JOE! WHAT KIND NAME JOE?! JOE STUPID NAME!!! AAAAHH!!",
+  "All Roads to Peace#163": {
+   "src": "NAME NOT JOE! WHAT KIND NAME JOE?! JOE STUPID NAME!!! AAAAHH!!!",
    "dst": "NOM PAS JOE! QUEL GENRE NOM JOE?! JOE NOM STUPIDE!!! AAAAHH!!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "Stage 7",
    "speaker": "Xoeinbor",
-   "source": "wiki"
+   "source": "captured"
   },
-  "All Roads to Peace#163": {
+  "All Roads to Peace#164": {
    "src": "HRRRGH!",
    "dst": "HRRRGH!",
    "role": "desc",
@@ -1650,7 +1660,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#164": {
+  "All Roads to Peace#165": {
    "src": "GRRGH! GRRGAAAH! MOOOOOOVE!",
    "dst": "GRRGH! GRRGAAAH! BOOOOOUGE!",
    "role": "desc",
@@ -1660,7 +1670,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#165": {
+  "All Roads to Peace#166": {
    "src": "YUNELSU NOT BEATEN...HRRRK...BY ROCK!!",
    "dst": "YUNELSU PAS VAINCU...HRRRK...PAR ROCHER!!",
    "role": "desc",
@@ -1670,7 +1680,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#166": {
+  "All Roads to Peace#167": {
    "src": "Hrrf...haaah...hhhuman! Weird...weird kind human!",
    "dst": "Hrrf...haaah...hhhumain! Bizarre...humain bizarre!",
    "role": "desc",
@@ -1680,7 +1690,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#167": {
+  "All Roads to Peace#168": {
    "src": "Rock stuck. Trying to lift- for train strength! No one able to lift rock.",
    "dst": "Rocher coincé. Essayer soulever- entraîner force! Personne capable soulever rocher.",
    "role": "desc",
@@ -1690,7 +1700,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#168": {
+  "All Roads to Peace#169": {
    "src": "Yunelsu try throw rock into river! Have thrown other rock, not this one.",
    "dst": "Yunelsu essayer jeter rocher dans rivière! Avoir jeté autres rochers, pas celui-là.",
    "role": "desc",
@@ -1700,7 +1710,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#169": {
+  "All Roads to Peace#170": {
    "src": "Hmm...human magic strong, but rock still not moving.",
    "dst": "Hmm...magie humain forte, mais rocher toujours pas bouger.",
    "role": "desc",
@@ -1710,7 +1720,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#170": {
+  "All Roads to Peace#171": {
    "src": "Work together! Cast magic at rock, I try lift again! Ready!",
    "dst": "Travailler ensemble! Lancer magie sur rocher, moi essayer soulever encore! Prêt!",
    "role": "desc",
@@ -1720,7 +1730,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#171": {
+  "All Roads to Peace#172": {
    "src": "HGGGGRRK! GO!",
    "dst": "HGGGGRRK! VAS-Y!",
    "role": "desc",
@@ -1730,7 +1740,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#172": {
+  "All Roads to Peace#173": {
    "src": "Hrrgh... Hrrf. Must be...old earth rock.",
    "dst": "Hrrgh... Hrrf. Devoir être...vieux rocher de la terre.",
    "role": "desc",
@@ -1740,7 +1750,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#173": {
+  "All Roads to Peace#174": {
    "src": "Been here very long time. Stuck here, rock where earth wants rock to be.",
    "dst": "Être ici très longtemps. Coincé ici, rocher où terre vouloir rocher.",
    "role": "desc",
@@ -1750,7 +1760,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#174": {
+  "All Roads to Peace#175": {
    "src": "Yunelsu find other rock then. Sometimes rock break, though.",
    "dst": "Alors Yunelsu trouver autre rocher. Mais parfois rocher casser.",
    "role": "desc",
@@ -1760,7 +1770,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#175": {
+  "All Roads to Peace#176": {
    "src": "See? Many broken rock. Hear can be good for armor though. You take.",
    "dst": "Voir? Beaucoup rochers cassés. Entendre bon pour armure, par contre. Toi prendre.",
    "role": "desc",
@@ -1770,7 +1780,7 @@
    "speaker": "Yunelsu",
    "source": "wiki"
   },
-  "All Roads to Peace#176": {
+  "All Roads to Peace#177": {
    "src": "Oh! You! Saw Zuett dragging you to camp. And saw other thing.",
    "dst": "Oh! Toi! Voir Zuett traîner toi au camp. Et voir autre chose.",
    "role": "desc",
@@ -1780,7 +1790,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#177": {
+  "All Roads to Peace#178": {
    "src": "And you helped Ressinter! Will apologize later. Was my fault. Human seen Freelancers?",
    "dst": "Et toi aider Ressinter! S'excuser plus tard. Ma faute. Humain voir Freelancers?",
    "role": "desc",
@@ -1790,7 +1800,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#178": {
+  "All Roads to Peace#179": {
    "src": "Freelancers think everything belong to them. Loiter around fortress a lot, try to jump in sometimes.",
    "dst": "Freelancers croire tout leur appartenir. Traîner beaucoup autour forteresse, parfois essayer sauter dedans.",
    "role": "desc",
@@ -1800,7 +1810,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#179": {
+  "All Roads to Peace#180": {
    "src": "Was trying to shoot flying one down, but cannon broke, and cannonball explode.",
    "dst": "Essayer abattre un volant, mais canon cassé, et boulet exploser.",
    "role": "desc",
@@ -1810,7 +1820,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#180": {
+  "All Roads to Peace#181": {
    "src": "Now Ressinter okay, but still need repair cannon. Human feel like helping, will need [{~} Iron Ingots] to repair.",
    "dst": "Ressinter bien maintenant, mais toujours réparer canon. Si humain vouloir aider, besoin [{~} Iron Ingots] pour réparer.",
    "role": "desc",
@@ -1820,7 +1830,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#181": {
+  "All Roads to Peace#182": {
    "src": "Long walk, but there iron in valley east of villager quarry. There also other villager there, with weapons. Not sure why.",
    "dst": "Long trajet, mais fer dans vallée à l'est de carrière villageoise. Aussi autres villageois là-bas, avec armes. Pas savoir pourquoi.",
    "role": "desc",
@@ -1830,7 +1840,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#182": {
+  "All Roads to Peace#183": {
    "src": "Human being weirdly helpful. That good though! Make Lomoster job of shooting enemy easier.",
    "dst": "Humain étrangement serviable. Mais bien! Rendre travail de Lomoster, tirer sur ennemi, plus facile.",
    "role": "desc",
@@ -1840,7 +1850,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#183": {
+  "All Roads to Peace#184": {
    "src": "Here. Freelancer like steal metal and other thing too, have found a lot from shooting. Human can have.",
    "dst": "Tenir. Freelancer aimer voler métal et autres choses, beaucoup trouvé en tirant. Humain pouvoir garder.",
    "role": "desc",
@@ -1850,7 +1860,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#184": {
+  "All Roads to Peace#185": {
    "src": "Not good for repair cannon, but probably good for make other thing.",
    "dst": "Pas bon pour réparer canon, mais sûrement bon pour fabriquer autre chose.",
    "role": "desc",
@@ -1860,7 +1870,7 @@
    "speaker": "Lomoster",
    "source": "wiki"
   },
-  "All Roads to Peace#185": {
+  "All Roads to Peace#186": {
    "src": "Her name, my name, sound same. Don't sound same in Orcish! But in YOUR language, sound same!",
    "dst": "Son nom, mon nom, sonner pareil. Pas pareil en orque! Mais dans TA langue, sonner pareil!",
    "role": "desc",
@@ -1870,7 +1880,7 @@
    "speaker": "Creinu",
    "source": "wiki"
   },
-  "All Roads to Peace#186": {
+  "All Roads to Peace#187": {
    "src": "Grrmbl... Dumb Kreimu... Human have stalks?",
    "dst": "Grrmbl... Kreimu bête... Humain avoir tiges?",
    "role": "desc",
@@ -1880,7 +1890,7 @@
    "speaker": "Creinu",
    "source": "wiki"
   },
-  "All Roads to Peace#187": {
+  "All Roads to Peace#188": {
    "src": "Good. Can take these, then- Alraune girl have sometimes. Tasty, but not good medicine.",
    "dst": "Bien. Pouvoir prendre ça, alors- fille Alraune en avoir parfois. Bon goût, mais pas bon remède.",
    "role": "desc",
@@ -1890,7 +1900,7 @@
    "speaker": "Creinu",
    "source": "wiki"
   },
-  "All Roads to Peace#188": {
+  "All Roads to Peace#189": {
    "src": "Durbeo might like, actually. Durbeo orc in food storage tower behind me. Maybe he want help too?",
    "dst": "Durbeo aimer peut-être, en fait. Durbeo orque dans tour de réserve derrière moi. Peut-être vouloir aide aussi?",
    "role": "desc",
@@ -1900,7 +1910,7 @@
    "speaker": "Creinu",
    "source": "wiki"
   },
-  "All Roads to Peace#189": {
+  "All Roads to Peace#190": {
    "src": "Oh, that human who healed Ressinter. Yes, I've heard of you already. News travels fast here.",
    "dst": "Oh, l'humain qui a soigné Ressinter. Oui, j'ai déjà entendu parler de toi. Les nouvelles vont vite ici.",
    "role": "desc",
@@ -1910,7 +1920,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#190": {
+  "All Roads to Peace#191": {
    "src": "You have a weird face. Uh, a weird look on your face, I mean. What, not used to a more eloquent orc?",
    "dst": "Tu as une drôle de tête. Euh, une drôle d'expression, je veux dire. Quoi, pas habitué à un orque éloquent?",
    "role": "desc",
@@ -1920,7 +1930,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#191": {
+  "All Roads to Peace#192": {
    "src": "I'm studying languages, is why. I haven't got everything known yet, so if you feel like helping, I could use it.",
    "dst": "J'étudie les langues, voilà pourquoi. Je ne sais pas encore tout, donc si tu veux aider, ça me rendrait service.",
    "role": "desc",
@@ -1930,7 +1940,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#192": {
+  "All Roads to Peace#193": {
    "src": "I used to have a very smart hobbit friend who lived nearby. They've left, but I want you to check their hobbit hole to see if they left behind any language books.",
    "dst": "J'avais un ami hobbit très malin qui vivait près d'ici. Il est parti, mais j'aimerais que tu fouilles son terrier, voir s'il a laissé des livres de langues.",
    "role": "desc",
@@ -1940,7 +1950,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#193": {
+  "All Roads to Peace#194": {
    "src": "It should be close to the blue tower on the hill. That should be easy, right?",
    "dst": "Ça devrait être près de la tour bleue sur la colline. Facile, non?",
    "role": "desc",
@@ -1950,7 +1960,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#194": {
+  "All Roads to Peace#195": {
    "src": "Oh, good, they did leave a book behind. This even completes the collection I have. I have the first, second, fourth, fifth, and sixth volumes of this.",
    "dst": "Oh, bien, il a laissé un livre. Ça complète même ma collection. J'ai les tomes un, deux, quatre, cinq et six.",
    "role": "desc",
@@ -1960,7 +1970,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#195": {
+  "All Roads to Peace#196": {
    "src": "Hopefully I can learn something new here. I still don't understand what all these weird \"figures of speech\" are supposed to mean...",
    "dst": "J'espère apprendre quelque chose de nouveau. Je ne comprends toujours pas le sens de toutes ces drôles d'\"expressions\"...",
    "role": "desc",
@@ -1970,7 +1980,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#196": {
+  "All Roads to Peace#197": {
    "src": "What does busting your hump mean? Or two shakes of a lamb tail? Well, anyway. You probably know, so me trying to guess is boring.",
    "dst": "Que veut dire \"se mettre en quatre\"? Ou \"en deux temps trois mouvements\"? Bref. Tu le sais sûrement, donc deviner, c'est ennuyeux.",
    "role": "desc",
@@ -1980,7 +1990,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#197": {
+  "All Roads to Peace#198": {
    "src": "Here, then. That friend of mine wrote everything he came across down in some diaries, and he gave me them to keep, but I can't read them.",
    "dst": "Tiens, alors. Cet ami notait tout ce qu'il voyait dans des carnets, et me les a confiés, mais je ne peux pas les lire.",
    "role": "desc",
@@ -1990,7 +2000,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#198": {
+  "All Roads to Peace#199": {
    "src": "The pages are too flimsy- I'll rip them if I turn them. It's a good thing the book you gave me is bound with strong leather, but I still need to be careful not to ruin it...",
    "dst": "Les pages sont trop fragiles- je les déchirerais en les tournant. Heureusement, le livre que tu m'as donné est relié en cuir solide, mais je dois quand même faire attention...",
    "role": "desc",
@@ -2000,7 +2010,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#199": {
+  "All Roads to Peace#200": {
    "src": "Well, maybe if you read what these have written in them you can learn some things yourself.",
    "dst": "Bon, si tu lis ce qu'ils contiennent, tu pourras peut-être apprendre des choses toi-même.",
    "role": "desc",
@@ -2010,7 +2020,7 @@
    "speaker": "Jixy",
    "source": "wiki"
   },
-  "All Roads to Peace#200": {
+  "All Roads to Peace#201": {
    "src": "Huh. You again. That weird human who helped Ressinter. Something wrong?",
    "dst": "Tiens. Encore toi. L'humain bizarre qui a aidé Ressinter. Un problème?",
    "role": "desc",
@@ -2020,7 +2030,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#201": {
+  "All Roads to Peace#202": {
    "src": "Hm. Looking to help out still? What is it with you looking to be helpful? Have to say I'm not used to this. But, I can think of something.",
    "dst": "Hm. Toujours envie d'aider? Qu'est-ce que t'as à vouloir rendre service? Je n'ai pas l'habitude, je l'avoue. Mais j'ai une idée.",
    "role": "desc",
@@ -2030,7 +2040,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#202": {
+  "All Roads to Peace#203": {
    "src": "HEY! Any of you feel like playing a game?",
    "dst": "HÉ! Quelqu'un veut jouer à un jeu?",
    "role": "desc",
@@ -2040,7 +2050,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#203": {
+  "All Roads to Peace#204": {
    "src": "Ugh, yeah! We're so BORED in here!",
    "dst": "Oh oui! On s'ENNUIE tellement ici!",
    "role": "desc",
@@ -2050,7 +2060,7 @@
    "speaker": "?????",
    "source": "wiki"
   },
-  "All Roads to Peace#204": {
+  "All Roads to Peace#205": {
    "src": "Well, sure, but...even if you say this one isn't so scary, I know I don't wanna tell them my real name!",
    "dst": "Bon, d'accord, mais... même si tu dis que celui-là fait pas si peur, je veux pas lui dire mon vrai nom!",
    "role": "desc",
@@ -2060,7 +2070,7 @@
    "speaker": "???????",
    "source": "wiki"
   },
-  "All Roads to Peace#205": {
+  "All Roads to Peace#206": {
    "src": "Didn't we just eat a bunch of fruit though? We can use those as fake names!",
    "dst": "On vient pas de manger plein de fruits? On peut s'en servir comme faux noms!",
    "role": "desc",
@@ -2070,7 +2080,7 @@
    "speaker": "??????",
    "source": "wiki"
   },
-  "All Roads to Peace#206": {
+  "All Roads to Peace#207": {
    "src": "Okay then. Well, call me Mango then, weird human!",
    "dst": "D'accord. Bon, appelle-moi Mango, humain bizarre!",
    "role": "desc",
@@ -2080,7 +2090,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#207": {
+  "All Roads to Peace#208": {
    "src": "I just ate a bunch of blueberries, so I guess I'm Blueberry for now?",
    "dst": "J'ai mangé plein de myrtilles, alors je suis Blueberry pour l'instant?",
    "role": "desc",
@@ -2090,7 +2100,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#208": {
+  "All Roads to Peace#209": {
    "src": "Hey, I wouldn't mind being called Grapes by anyone, really!",
    "dst": "Hé, ça me dérangerait pas qu'on m'appelle Grapes, franchement!",
    "role": "desc",
@@ -2100,7 +2110,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#209": {
+  "All Roads to Peace#210": {
    "src": "Then I'm Peaches! So we're just doing a little hide and seek game?",
    "dst": "Alors moi, je suis Peaches! On fait juste une petite partie de cache-cache?",
    "role": "desc",
@@ -2110,7 +2120,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#210": {
+  "All Roads to Peace#211": {
    "src": "Yes. Just hide around the fort someplace. If the human doesn't find you, you win.",
    "dst": "Oui. Cachez-vous quelque part dans le fort. Si l'humain ne vous trouve pas, vous gagnez.",
    "role": "desc",
@@ -2120,7 +2130,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#211": {
+  "All Roads to Peace#212": {
    "src": "Well, that's kinda boring, so I'm gonna go find a really tough to reach spot!",
    "dst": "Bon, c'est un peu nul, alors je vais me trouver une cachette super dure à atteindre!",
    "role": "desc",
@@ -2130,7 +2140,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#212": {
+  "All Roads to Peace#213": {
    "src": "NYAHAHA! Everyone scatter!!",
    "dst": "NYAHAHA! Tout le monde se disperse!!",
    "role": "desc",
@@ -2140,7 +2150,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#213": {
+  "All Roads to Peace#214": {
    "src": "Well, there you go. I'll tell you how many you have left to find if you talk with me.",
    "dst": "Et voilà. Je te dirai combien il t'en reste à trouver si tu viens me parler.",
    "role": "desc",
@@ -2150,7 +2160,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#214": {
+  "All Roads to Peace#215": {
    "src": "...wow. You're good. I thought you might be able to see me up here, but I didn't think you'd be able to reach me!",
    "dst": "...waouh. Chapeau. Je pensais que tu me verrais peut-être ici, mais pas que tu pourrais m'atteindre!",
    "role": "desc",
@@ -2160,7 +2170,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#215": {
+  "All Roads to Peace#216": {
    "src": "I don't really care about the fact you're human. As long as I get my entertainment I'm happy. Which kinda isn't so great, cause there isn't a lot here to tinker with.",
    "dst": "Que tu sois humain, je m'en fiche. Tant que je m'amuse, je suis contente. Ce qui est pas génial, vu qu'il y a pas grand-chose à bricoler ici.",
    "role": "desc",
@@ -2170,7 +2180,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#216": {
+  "All Roads to Peace#217": {
    "src": "Tinkernook is so much better about having machines and metals and things to experiment and build than here is.",
    "dst": "A Tinkernook, il y a bien plus de machines, de métaux et de trucs pour expérimenter et construire qu'ici.",
    "role": "desc",
@@ -2180,7 +2190,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#217": {
+  "All Roads to Peace#218": {
    "src": "Anyways, you win, I lose, so I better get back to stick-in-the-mud Nunexetor. See ya!",
    "dst": "Bref, t'as gagné, j'ai perdu, alors je retourne voir ce rabat-joie de Nunexetor. A plus!",
    "role": "desc",
@@ -2190,7 +2200,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#218": {
+  "All Roads to Peace#219": {
    "src": "NYACK! For such a big human you really know how to sneak up on someone!!",
    "dst": "NYACK! Pour un humain si grand, tu sais vraiment surprendre les gens!!",
    "role": "desc",
@@ -2200,7 +2210,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#219": {
+  "All Roads to Peace#220": {
    "src": "Gah, I thought I was a goner for a second there... If Nunny says you're okay then I'll trust him, but that doesn't make you less intimidating!",
    "dst": "Gah, j'ai cru que j'étais fichu une seconde... Si Nunny dit que t'es réglo, je le crois, mais ça te rend pas moins impressionnant!",
    "role": "desc",
@@ -2210,7 +2220,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#220": {
+  "All Roads to Peace#221": {
    "src": "And, I guess out in the open like this, the other orcs wouldn't let you bully us, so...",
    "dst": "Et puis, à découvert comme ça, les autres orques te laisseraient pas nous embêter, donc...",
    "role": "desc",
@@ -2220,7 +2230,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#221": {
+  "All Roads to Peace#222": {
    "src": "Suppose you're alright, maybe. But even still, you found me, so I lose. Unless you can't find everyone else!",
    "dst": "T'es peut-être correct, va. Mais quand même, tu m'as trouvé, donc j'ai perdu. Sauf si tu trouves pas les autres!",
    "role": "desc",
@@ -2230,7 +2240,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#222": {
+  "All Roads to Peace#223": {
    "src": "I bet you'll NEVER find Mango, hahaah! She always takes these games SUPER seriously!",
    "dst": "Je parie que tu trouveras JAMAIS Mango, hahaah! Elle prend toujours ces jeux SUPER au sérieux!",
    "role": "desc",
@@ -2240,7 +2250,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#223": {
+  "All Roads to Peace#224": {
    "src": "Aw darn it. I guess it's pretty easy to see me up here.",
    "dst": "Oh zut. Je suppose qu'on me voit facilement ici en haut.",
    "role": "desc",
@@ -2250,7 +2260,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#224": {
+  "All Roads to Peace#225": {
    "src": "I mean, I knew that, but I thought you wouldn't think to climb the tower!",
    "dst": "Enfin, je le savais, mais je pensais pas que t'aurais l'idée de grimper sur la tour!",
    "role": "desc",
@@ -2260,7 +2270,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#225": {
+  "All Roads to Peace#226": {
    "src": "Well, anyway...you really went and tried to heal Ressinter? That's pretty admirable!",
    "dst": "Bref... t'as vraiment essayé de soigner Ressinter? C'est plutôt admirable!",
    "role": "desc",
@@ -2270,7 +2280,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#226": {
+  "All Roads to Peace#227": {
    "src": "Aaaand then a human went and killed her, because I guess they got told to do so! At least you seem halfway decent.",
    "dst": "Eeeet ensuite un humain est venu la tuer, sûrement parce qu'on lui avait ordonné! Toi au moins, t'as l'air à peu près correct.",
    "role": "desc",
@@ -2280,7 +2290,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#227": {
+  "All Roads to Peace#228": {
    "src": "Anyway, back to the quiet ol' grouch with me!",
    "dst": "Bref, je retourne voir le vieux grincheux silencieux!",
    "role": "desc",
@@ -2290,7 +2300,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#228": {
+  "All Roads to Peace#229": {
    "src": "Ack! Thought you wouldn't notice me behind the stairs!",
    "dst": "Aïe! Je pensais que tu me verrais pas derrière l'escalier!",
    "role": "desc",
@@ -2300,7 +2310,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#229": {
+  "All Roads to Peace#230": {
    "src": "Ugh, you...you human types are scary up close. Is Nunexetor really sure you're not a bad guy?",
    "dst": "Beurk, vous... vous les humains, vous faites peur de près. Nunexetor est sûr que t'es pas un méchant?",
    "role": "desc",
@@ -2310,7 +2320,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#230": {
+  "All Roads to Peace#231": {
    "src": "I mean, look at your armor! You, you look like you could splat me against the wall in a snap!",
    "dst": "Enfin, regarde ton armure! Tu, tu as l'air de pouvoir m'écraser contre le mur en un clin d'oeil!",
    "role": "desc",
@@ -2320,7 +2330,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#231": {
+  "All Roads to Peace#232": {
    "src": "...I feel like I just gave you an idea and I'm not sticking around to find out! You win!",
    "dst": "...j'ai l'impression de t'avoir donné une idée et je reste pas pour vérifier! T'as gagné!",
    "role": "desc",
@@ -2330,7 +2340,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#232": {
+  "All Roads to Peace#233": {
    "src": "Looks like the human wins. Guess I know how you managed to find that spineback boar.",
    "dst": "On dirait que l'humain gagne. Je comprends comment tu as trouvé ce sanglier dos-épineux.",
    "role": "desc",
@@ -2340,7 +2350,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#233": {
+  "All Roads to Peace#234": {
    "src": "There's no way you REALLY hunted one of those things. Those even give the orc hunters trouble!",
    "dst": "Impossible que t'aies VRAIMENT chassé une de ces bêtes. Même les chasseurs orques en bavent!",
    "role": "desc",
@@ -2350,7 +2360,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#234": {
+  "All Roads to Peace#235": {
    "src": "Are you kidding me? Humans are terrifying, Blueberry! They've hunted way stronger stuff than some stupid pig!",
    "dst": "Tu rigoles? Les humains sont terrifiants, Blueberry! Ils ont chassé des trucs bien plus forts qu'un cochon débile!",
    "role": "desc",
@@ -2360,7 +2370,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#235": {
+  "All Roads to Peace#236": {
    "src": "But, the game was fun, right?",
    "dst": "Mais c'était amusant, non?",
    "role": "desc",
@@ -2370,7 +2380,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#236": {
+  "All Roads to Peace#237": {
    "src": "That's all I wanted from you. Can go back to whatever it was you were doing now.",
    "dst": "C'est tout ce que je voulais. Vous pouvez retourner à ce que vous faisiez.",
    "role": "desc",
@@ -2380,7 +2390,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#237": {
+  "All Roads to Peace#238": {
    "src": "Yes, finally! I don't have to spend time wondering if the human's gonna try and poke my eyes out!",
    "dst": "Oui, enfin! Plus besoin de me demander si l'humain va essayer de m'arracher les yeux!",
    "role": "desc",
@@ -2390,7 +2400,7 @@
    "speaker": "Peaches",
    "source": "wiki"
   },
-  "All Roads to Peace#238": {
+  "All Roads to Peace#239": {
    "src": "Oh, quit being such a scaredy-baby. This one's nice!",
    "dst": "Oh, arrête de faire le bébé trouillard. Celui-là est gentil!",
    "role": "desc",
@@ -2400,7 +2410,7 @@
    "speaker": "Grapes",
    "source": "wiki"
   },
-  "All Roads to Peace#239": {
+  "All Roads to Peace#240": {
    "src": "Good game, I guess! Back to being bored again.",
    "dst": "Bien joué, j'imagine! Retour à l'ennui.",
    "role": "desc",
@@ -2410,7 +2420,7 @@
    "speaker": "Mango",
    "source": "wiki"
   },
-  "All Roads to Peace#240": {
+  "All Roads to Peace#241": {
    "src": "...",
    "dst": "...",
    "role": "desc",
@@ -2420,7 +2430,7 @@
    "speaker": "Blueberry",
    "source": "wiki"
   },
-  "All Roads to Peace#241": {
+  "All Roads to Peace#242": {
    "src": "What, nothing to say?",
    "dst": "Quoi, rien à dire?",
    "role": "desc",
@@ -2430,7 +2440,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#242": {
+  "All Roads to Peace#243": {
    "src": "What? You aren't even wearing those kinds of shoes.",
    "dst": "Quoi? Tu ne portes même pas ce genre de chaussures.",
    "role": "desc",
@@ -2440,7 +2450,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#243": {
+  "All Roads to Peace#244": {
    "src": "Anyways, to the winner goes the spoils. Here, for entertaining them for a bit.",
    "dst": "Bref, au vainqueur le butin. Tiens, pour les avoir divertis un peu.",
    "role": "desc",
@@ -2450,7 +2460,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#244": {
+  "All Roads to Peace#245": {
    "src": "They have me watch the goblins but I'm no good at having fun with them, so thanks I suppose.",
    "dst": "On me fait surveiller les gobelins, mais je ne sais pas m'amuser avec eux, alors merci, je suppose.",
    "role": "desc",
@@ -2460,7 +2470,7 @@
    "speaker": "Nunexetor",
    "source": "wiki"
   },
-  "All Roads to Peace#245": {
+  "All Roads to Peace#246": {
    "src": "Ah, the weird human. Why you looking to be helpful?",
    "dst": "Ah, humain bizarre. Pourquoi vouloir aider?",
    "role": "desc",
@@ -2470,7 +2480,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#246": {
+  "All Roads to Peace#247": {
    "src": "The cave outside the villager bridge, with the pond and arch by it. Go in, and there will be blue flowers.",
    "dst": "Grotte près pont villageois, avec étang et arche à côté. Entrer, et fleurs bleues là.",
    "role": "desc",
@@ -2480,7 +2490,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#247": {
+  "All Roads to Peace#248": {
    "src": "Get [{~} Terramarine Buds] so can make more dyes. Don't know why you helping, but won't turn down help either.",
    "dst": "Rapporter [{~} Terramarine Buds] pour faire plus teintures. Pas savoir pourquoi toi aider, mais pas refuser aide.",
    "role": "desc",
@@ -2490,7 +2500,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#248": {
+  "All Roads to Peace#249": {
    "src": "The weird human again? You all covered in blue powder. You found the flowers then!",
    "dst": "Humain bizarre encore? Toi couvert poudre bleue. Donc trouver fleurs!",
    "role": "desc",
@@ -2500,7 +2510,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#249": {
+  "All Roads to Peace#250": {
    "src": "Here. Will get that for you. The buds are enough for what need, but you can keep the dust.",
    "dst": "Tenir. Prendre ça. Boutons assez pour besoin, mais toi garder poussière.",
    "role": "desc",
@@ -2510,7 +2520,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#250": {
+  "All Roads to Peace#251": {
    "src": "Little more, too. But, again- why you looking to be helpful? Don't understand. Humans kill orcs a lot.",
    "dst": "Un peu plus, aussi. Mais, encore- pourquoi vouloir aider? Pas comprendre. Humains tuer beaucoup orques.",
    "role": "desc",
@@ -2520,7 +2530,7 @@
    "speaker": "Miliyus",
    "source": "wiki"
   },
-  "All Roads to Peace#251": {
+  "All Roads to Peace#252": {
    "src": "You that weird human helping instead killing, right? Nunexetor and little goblins talking about you.",
    "dst": "Toi humain bizarre qui aider au lieu tuer, hein? Nunexetor et petits gobelins parler de toi.",
    "role": "desc",
@@ -2530,7 +2540,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#252": {
+  "All Roads to Peace#253": {
    "src": "Trying to make weapons and tools better. Training, but running out of grindstones. Etemitoro- that is me, my name... That how say it?",
    "dst": "Essayer améliorer armes et outils. S'entraîner, mais plus de pierres à aiguiser. Etemitoro- ça moi, mon nom... Ça comment dire?",
    "role": "desc",
@@ -2540,7 +2550,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#253": {
+  "All Roads to Peace#254": {
    "src": "Weird human language. Anyway, know where good grindstone is- top of mountain east of fortress.",
    "dst": "Langue humaine bizarre. Bref, savoir où bonne pierre à aiguiser- sommet montagne à l'est de forteresse.",
    "role": "desc",
@@ -2550,7 +2560,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#254": {
+  "All Roads to Peace#255": {
    "src": "There shortcut running through top by Ledant cave. Maybe dangerous, but not too much. Follow dead bushes on road and can get to top quickly.",
    "dst": "Raccourci par sommet près grotte Ledant. Peut-être dangereux, mais pas trop. Suivre buissons morts sur route pour arriver vite en haut.",
    "role": "desc",
@@ -2560,7 +2570,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#255": {
+  "All Roads to Peace#256": {
    "src": "May have something useful if bring me [Leaden Stone] for grind metal.",
    "dst": "Peut-être avoir chose utile si rapporter [Leaden Stone] pour aiguiser métal.",
    "role": "desc",
@@ -2570,7 +2580,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#256": {
+  "All Roads to Peace#257": {
    "src": "Look- human want help? Then get Etemitoro- that is me, my name... Get-",
    "dst": "Écouter- humain vouloir aider? Alors chercher Etemitoro- ça moi, mon nom... Chercher-",
    "role": "desc",
@@ -2580,7 +2590,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#257": {
+  "All Roads to Peace#258": {
    "src": "Oh! You have [Leaden Stone]! Was focusing on work, didn't notice.",
    "dst": "Oh! Toi avoir [Leaden Stone]! Concentré sur travail, pas remarquer.",
    "role": "desc",
@@ -2590,7 +2600,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#258": {
+  "All Roads to Peace#259": {
    "src": "Here. Human like green gem for money, right? Not good for smithing though.",
    "dst": "Tenir. Humain aimer pierre verte pour argent, hein? Mais pas bon pour forge.",
    "role": "desc",
@@ -2600,7 +2610,7 @@
    "speaker": "Etemitoro",
    "source": "wiki"
   },
-  "All Roads to Peace#259": {
+  "All Roads to Peace#260": {
    "src": "Hm, healer human. Could swear, saw you walking around plains some time ago. What here for? Ressinter hurt again?",
    "dst": "Hm, humain guérisseur. Pouvoir jurer, voir toi marcher dans plaines il y a quelque temps. Pourquoi ici? Ressinter encore blessé?",
    "role": "desc",
@@ -2610,7 +2620,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#260": {
+  "All Roads to Peace#261": {
    "src": "No? Well, am curious now. You try heal Ressinter...luck, maybe? Or did human really know what herbs do?",
    "dst": "Non? Bon, maintenant curieuse. Toi soigner Ressinter... chance, peut-être? Ou humain vraiment connaître herbes?",
    "role": "desc",
@@ -2620,7 +2630,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#261": {
+  "All Roads to Peace#262": {
    "src": "Want review. Want see human medicine knowledge. Will ask questions, human give answer. Simple. Ready?",
    "dst": "Vouloir vérifier. Vouloir voir savoir médical humain. Poser questions, humain répondre. Simple. Prêt?",
    "role": "desc",
@@ -2630,7 +2640,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#262": {
+  "All Roads to Peace#263": {
    "src": "Yes, I'm ready.",
    "dst": "Oui, allons-y.",
    "role": "desc",
@@ -2640,7 +2650,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#263": {
+  "All Roads to Peace#264": {
    "src": "Good! So, first question. Ginkgo Leaf. What Gingko Leaf good for?",
    "dst": "Bien! Alors, première question. Feuille de ginkgo. Feuille de ginkgo bonne pour quoi?",
    "role": "desc",
@@ -2650,7 +2660,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#264": {
+  "All Roads to Peace#265": {
    "src": "Yes! Good. Gingko leaf help brain. Make feel better when stress, but make blood runny. Can be good for sometimes, but can be dangerous.",
    "dst": "Oui! Bien. Feuille de ginkgo aider cerveau. Calmer stress, mais rendre sang fluide. Parfois bon, mais pouvoir être dangereux.",
    "role": "desc",
@@ -2660,7 +2670,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#265": {
+  "All Roads to Peace#266": {
    "src": "So, second question. Sweetgale. What Sweetgale good for?",
    "dst": "Alors, deuxième question. Myrte des marais. Myrte des marais bon pour quoi?",
    "role": "desc",
@@ -2670,7 +2680,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#266": {
+  "All Roads to Peace#267": {
    "src": "It helps lessen bruises.",
    "dst": "Ça aide à réduire les bleus.",
    "role": "desc",
@@ -2680,7 +2690,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#267": {
+  "All Roads to Peace#268": {
    "src": "Nope. Sweetgale not for helping with that. Hm, maybe human heal Ressinter through luck... Can try again if want.",
    "dst": "Non. Myrte pas pour ça. Hm, peut-être humain soigner Ressinter par chance... Pouvoir réessayer.",
    "role": "desc",
@@ -2690,7 +2700,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#268": {
+  "All Roads to Peace#269": {
    "src": "It sweetens mixtures.",
    "dst": "Ça adoucit les mélanges.",
    "role": "desc",
@@ -2700,7 +2710,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#269": {
+  "All Roads to Peace#270": {
    "src": "It repels bugs.",
    "dst": "Ça repousse les insectes.",
    "role": "desc",
@@ -2710,7 +2720,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#270": {
+  "All Roads to Peace#271": {
    "src": "Here third question. Elderberry. Elderberry good for two thing. What Elderberry good for?",
    "dst": "Voilà troisième question. Sureau. Sureau bon pour deux choses. Sureau bon pour quoi?",
    "role": "desc",
@@ -2720,7 +2730,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#271": {
+  "All Roads to Peace#272": {
    "src": "No, Elderberry not good for those. Hm, maybe human heal Ressinter through luck... Can try again if want.",
    "dst": "Non, sureau pas bon pour ça. Hm, peut-être humain soigner Ressinter par chance... Pouvoir réessayer.",
    "role": "desc",
@@ -2730,7 +2740,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#272": {
+  "All Roads to Peace#273": {
    "src": "It soothes pain and treats c",
    "dst": "Ça calme la douleur et soigne les maux comme le rhume.",
    "role": "desc",
@@ -2740,7 +2750,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#273": {
+  "All Roads to Peace#274": {
    "src": "Yes! Though, Elderberry also good for third thing. Can make good drink! Get drunk if ferment Elderberry, but that not medicine.",
    "dst": "Oui! Mais sureau bon pour troisième chose aussi. Faire bonne boisson! Saoul si fermenter sureau, mais ça pas remède.",
    "role": "desc",
@@ -2750,7 +2760,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#274": {
+  "All Roads to Peace#275": {
    "src": "Last question for human. Feverfew. What Feverfew NOT help with?",
    "dst": "Dernière question. Matricaire. Matricaire PAS aider pour quoi?",
    "role": "desc",
@@ -2760,7 +2770,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#275": {
+  "All Roads to Peace#276": {
    "src": "Lessening fevers.",
    "dst": "Faire baisser la fièvre.",
    "role": "desc",
@@ -2770,7 +2780,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#276": {
+  "All Roads to Peace#277": {
    "src": "Feverfew very good for heal that. Hm, maybe human heal Ressinter through luck... Can try again if want.",
    "dst": "Matricaire très bonne pour ça. Hm, peut-être humain soigner Ressinter par chance... Pouvoir réessayer.",
    "role": "desc",
@@ -2780,7 +2790,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#277": {
+  "All Roads to Peace#278": {
    "src": "Soothing stomach pains.",
    "dst": "Calmer les maux de ventre.",
    "role": "desc",
@@ -2790,7 +2800,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#278": {
+  "All Roads to Peace#279": {
    "src": "Getting a date with you.",
    "dst": "Obtenir un rendez-vous avec toi.",
    "role": "desc",
@@ -2800,7 +2810,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#279": {
+  "All Roads to Peace#280": {
    "src": "... ... ...",
    "dst": "... ... ...",
    "role": "desc",
@@ -2810,7 +2820,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#280": {
+  "All Roads to Peace#281": {
    "src": "Pfff...hawhawhawhaw!!! H-Human, yahoo! I- Harhar!",
    "dst": "Pfff...hawhawhawhaw!!! H-Humain, youhou! Je- Harhar!",
    "role": "desc",
@@ -2820,7 +2830,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#281": {
+  "All Roads to Peace#282": {
    "src": "That...correct! Not right, but correct! You...haha, you only help Ressinter through luck, right? Human not actually healer.",
    "dst": "Ça... bonne réponse! Pas vraie, mais bonne! Toi... haha, toi aider Ressinter juste par chance, hein? Humain pas vrai guérisseur.",
    "role": "desc",
@@ -2830,7 +2840,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#282": {
+  "All Roads to Peace#283": {
    "src": "Human have humor though! And human try hard to help. More than can say for most humans. Here then- try more heal, instead of be soldier.",
    "dst": "Mais humain avoir humour! Et humain beaucoup essayer aider. Plus que plupart humains. Tenir- essayer soigner plus, au lieu être soldat.",
    "role": "desc",
@@ -2840,7 +2850,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#283": {
+  "All Roads to Peace#284": {
    "src": "World need more people to help other people. That human was willing to try mean many good thing.",
    "dst": "Monde avoir besoin plus de gens pour aider autres gens. Humain vouloir essayer, ça vouloir dire beaucoup.",
    "role": "desc",
@@ -2850,7 +2860,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#284": {
+  "All Roads to Peace#285": {
    "src": "It aids in sleep and soothes",
    "dst": "Ça aide à dormir et apaise l'inflammation.",
    "role": "desc",
@@ -2860,7 +2870,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#285": {
+  "All Roads to Peace#286": {
    "src": "No. Gingko Leaf bad for that. Hm, maybe human heal Ressinter through luck... Can try again if want.",
    "dst": "Non. Ginkgo mauvais pour ça. Hm, peut-être humain soigner Ressinter par chance... Pouvoir réessayer.",
    "role": "desc",
@@ -2870,7 +2880,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#286": {
+  "All Roads to Peace#287": {
    "src": "It lessens bleeding.",
    "dst": "Ça réduit les saignements.",
    "role": "desc",
@@ -2880,7 +2890,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#287": {
+  "All Roads to Peace#288": {
    "src": "Give me a moment, actually.",
    "dst": "En fait, laisse-moi un moment.",
    "role": "desc",
@@ -2890,7 +2900,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#288": {
+  "All Roads to Peace#289": {
    "src": "Fine. Take your time. Will be here for while to make sure other healer okay.",
    "dst": "Bon. Prendre ton temps. Rester ici un moment pour vérifier autre guérisseur bien.",
    "role": "desc",
@@ -2900,7 +2910,7 @@
    "speaker": "Kreimu",
    "source": "wiki"
   },
-  "All Roads to Peace#289": {
+  "All Roads to Peace#290": {
    "src": "Human healer! Hello! This Onluk tower. Onluk tower two! Human help, so human welcome.",
    "dst": "Humain guérisseur! Salut! Ça tour d'Onluk. Tour d'Onluk deux! Humain aider, donc humain bienvenu.",
    "role": "desc",
@@ -2910,7 +2920,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#290": {
+  "All Roads to Peace#291": {
    "src": "Tower one call tower one cause Onluk build tower one! This not usual spot for Onluk.",
    "dst": "Tour un appeler tour un car Onluk construire tour un! Ici pas place habituelle d'Onluk.",
    "role": "desc",
@@ -2920,7 +2930,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#291": {
+  "All Roads to Peace#292": {
    "src": "Usually at tower on small hill, across bridge. But because build tower by self, tower rickety.",
    "dst": "D'habitude à tour sur petite colline, après pont. Mais construire tour seul, donc tour branlante.",
    "role": "desc",
@@ -2930,7 +2940,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#292": {
+  "All Roads to Peace#293": {
    "src": "Human helpful. Human get sturdy wood for fix tower? {p} has sturdy wood. Forest has wood too, but more magical than sturdy.",
    "dst": "Humain serviable. Humain chercher bois solide pour réparer tour? {p} avoir bois solide. Forêt avoir bois aussi, mais plus magique que solide.",
    "role": "desc",
@@ -2940,7 +2950,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#293": {
+  "All Roads to Peace#294": {
    "src": "Aha! Human have willow wood! Onluk fix tower now!",
    "dst": "Aha! Humain avoir bois de saule! Onluk réparer tour maintenant!",
    "role": "desc",
@@ -2950,7 +2960,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#294": {
+  "All Roads to Peace#295": {
    "src": "Will repair Onluk tower one! Come see after fix!",
    "dst": "Réparer tour d'Onluk un! Venir voir après réparation!",
    "role": "desc",
@@ -2960,7 +2970,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#295": {
+  "All Roads to Peace#296": {
    "src": "TOWER ONE REPAIRED! Hrahaaah! Yes! Human very helpful!",
    "dst": "TOUR UN RÉPARÉE! Hrahaaah! Oui! Humain très serviable!",
    "role": "desc",
@@ -2970,7 +2980,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#296": {
+  "All Roads to Peace#297": {
    "src": "Should go and see! Climb tower, shoot crossbow at Freelancer!",
    "dst": "Devoir aller voir! Grimper tour, tirer arbalète sur Freelancer!",
    "role": "desc",
@@ -2980,7 +2990,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#297": {
+  "All Roads to Peace#298": {
    "src": "See? Onluk tower one much better than Onluk tower two! Cozy up here, and can see Fruludir tower too!",
    "dst": "Voir? Tour d'Onluk un bien mieux que tour d'Onluk deux! Confortable ici, et voir tour de Fruludir aussi!",
    "role": "desc",
@@ -2990,7 +3000,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#298": {
+  "All Roads to Peace#299": {
    "src": "Human very helpful. Healer and woodcutter! Repairer of tower- Well, human not repair tower. Helper of repairer of tower!",
    "dst": "Humain très serviable. Guérisseur et bûcheron! Réparateur de tour- Enfin, humain pas réparer tour. Aide de réparateur de tour!",
    "role": "desc",
@@ -3000,7 +3010,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#299": {
+  "All Roads to Peace#300": {
    "src": "Here, for help repair Onluk tower one!",
    "dst": "Tenir, pour aider réparer tour d'Onluk un!",
    "role": "desc",
@@ -3010,7 +3020,7 @@
    "speaker": "Onluk",
    "source": "wiki"
   },
-  "All Roads to Peace#300": {
+  "All Roads to Peace#301": {
    "src": "Speak to Ureietun at [-{~}, {~}, -{~}] to gain access to the Chieftess' hut",
    "dst": "Parlez à Ureietun en [-{~}, {~}, -{~}] pour accéder à la hutte de la cheffe",
    "role": "desc",
@@ -3020,7 +3030,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#301": {
+  "All Roads to Peace#302": {
    "src": "...fine. Maybe human not so bad.",
    "dst": "...bon. Peut-être humain pas si mauvais.",
    "role": "desc",
@@ -3030,7 +3040,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#302": {
+  "All Roads to Peace#303": {
    "src": "Human want talk Arrai-Veretel. In hut. Follow.",
    "dst": "Humain vouloir parler Arrai-Veretel. Dans hutte. Suivre.",
    "role": "desc",
@@ -3040,7 +3050,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#303": {
+  "All Roads to Peace#304": {
    "src": "Arrai-Veretel! Human try help orc around fortress. Want talk.",
    "dst": "Arrai-Veretel! Humain essayer aider orques autour forteresse. Vouloir parler.",
    "role": "desc",
@@ -3050,7 +3060,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#304": {
+  "All Roads to Peace#305": {
    "src": "Up to human now. Will not help more- choice is up to Arrai-Veretel.",
    "dst": "Maintenant, à humain de jouer. Pas aider plus- choix à Arrai-Veretel.",
    "role": "desc",
@@ -3060,7 +3070,7 @@
    "speaker": "Ureietun",
    "source": "wiki"
   },
-  "All Roads to Peace#305": {
+  "All Roads to Peace#306": {
    "src": "Hmh. Zuett spoke about you. So you are human trying to end war?",
    "dst": "Hmh. Zuett parler de toi. Donc toi humain qui essayer finir guerre?",
    "role": "desc",
@@ -3070,7 +3080,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#306": {
+  "All Roads to Peace#307": {
    "src": "!!!",
    "dst": "!!!",
    "role": "desc",
@@ -3080,7 +3090,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#307": {
+  "All Roads to Peace#308": {
    "src": "YOU! You human who kill Rai-Poxper! You human who attack other fort!",
    "dst": "TOI! Toi humain qui tuer Rai-Poxper! Toi humain qui attaquer autre fort!",
    "role": "desc",
@@ -3090,7 +3100,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#308": {
+  "All Roads to Peace#309": {
    "src": "Need talk with Zuett again. You follow. And you stay quiet. Understand?",
    "dst": "Besoin reparler avec Zuett. Toi suivre. Et toi silence. Compris?",
    "role": "desc",
@@ -3100,7 +3110,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#309": {
+  "All Roads to Peace#310": {
    "src": "Follow Arrai-Veretel into the meeting room at [-{~}, {~}, -{~}]",
    "dst": "Suivez Arrai-Veretel jusqu'à la salle de réunion en [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -3110,7 +3120,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#310": {
+  "All Roads to Peace#311": {
    "src": "ZUETT! You say human want peace. Do you know who human is?!",
    "dst": "ZUETT! Toi dire humain vouloir paix. Toi savoir qui être humain?!",
    "role": "desc",
@@ -3120,7 +3130,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#311": {
+  "All Roads to Peace#312": {
    "src": "Whuh- This good human! Heal Ressinter-",
    "dst": "Whuh- Ça bon humain! Soigner Ressinter-",
    "role": "desc",
@@ -3130,7 +3140,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#312": {
+  "All Roads to Peace#313": {
    "src": "Human ALSO kill Rai-Poxper!",
    "dst": "Humain AUSSI tuer Rai-Poxper!",
    "role": "desc",
@@ -3140,7 +3150,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#313": {
+  "All Roads to Peace#314": {
    "src": "Wha- no-",
    "dst": "Qu- non-",
    "role": "desc",
@@ -3150,7 +3160,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#314": {
+  "All Roads to Peace#315": {
    "src": "Human ALSO attack other fort! Many orcs dead because this human!",
    "dst": "Humain AUSSI attaquer autre fort! Beaucoup orques morts à cause humain!",
    "role": "desc",
@@ -3160,7 +3170,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#315": {
+  "All Roads to Peace#316": {
    "src": "Only because villager-",
    "dst": "Seulement car villageois-",
    "role": "desc",
@@ -3170,7 +3180,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#316": {
+  "All Roads to Peace#317": {
    "src": "Human attack! Rai-Poxper take rightful toll for break cease-fire, but not war yet. Take magic axe from Villager city while magic power gone bad.",
    "dst": "Humain attaquer! Rai-Poxper prendre juste tribut pour trêve rompue, mais pas encore guerre. Prendre hache magique dans cité villageoise pendant magie détraquée.",
    "role": "desc",
@@ -3180,7 +3190,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#317": {
+  "All Roads to Peace#318": {
    "src": "Villager and human attack first, but attack orc for take rightful toll like orc attack first! And human kill Rai-Poxper!",
    "dst": "Villageois et humain attaquer d'abord, mais attaquer orque pour juste tribut comme si orque attaquer d'abord! Et humain tuer Rai-Poxper!",
    "role": "desc",
@@ -3190,7 +3200,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#318": {
+  "All Roads to Peace#319": {
    "src": "Then same human who kill Rai-Poxper come, kill bathing orc, break in fort, kill many Centerworld orc! Villager start, orc finish, villager no respect end!",
    "dst": "Puis même humain venir, tuer orque au bain, entrer dans fort, tuer beaucoup orques Centerworld! Villageois commencer, orque finir, villageois pas respecter fin!",
    "role": "desc",
@@ -3200,7 +3210,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#319": {
+  "All Roads to Peace#320": {
    "src": "Yes, human tricked by Villager. But human still attack orc. Human still kill many orc! Human say want peace now?",
    "dst": "Oui, humain trompé par Villageois. Mais humain attaquer orque quand même. Tuer beaucoup orques! Et maintenant vouloir paix?",
    "role": "desc",
@@ -3210,7 +3220,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#320": {
+  "All Roads to Peace#321": {
    "src": "What human done? Hunt boar? Help healer? Done busywork for other orc? That not make up for life lost.",
    "dst": "Humain faire quoi? Chasser sanglier? Aider guérisseur? Faire corvées pour orques? Ça pas compenser vies perdues.",
    "role": "desc",
@@ -3220,7 +3230,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#321": {
+  "All Roads to Peace#322": {
    "src": "...Arrai-Veretel right. What human done good, not make up for that. But, human still trying. If one human try to stop, more human can try to stop.",
    "dst": "...Arrai-Veretel avoir raison. Bien fait par humain, pas compenser ça. Mais humain continuer essayer. Si un humain essayer arrêter, plus humains pouvoir essayer.",
    "role": "desc",
@@ -3230,7 +3240,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#322": {
+  "All Roads to Peace#323": {
    "src": "Maybe. Maybe more orc be dead instead. Zuett, you cannot say what would happened. Wishful thinking, and I wish would happened too!",
    "dst": "Peut-être. Peut-être plus orques morts à la place. Zuett, toi pas pouvoir dire ce qui arriver. Doux rêve, et moi aussi rêver ça!",
    "role": "desc",
@@ -3240,7 +3250,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#323": {
+  "All Roads to Peace#324": {
    "src": "But with unfinished Wynnic, orc cannot talk well. YOU try learn language when idiot killing you! All sound stupid, and no time to learn for most!",
    "dst": "Mais avec langue de Wynn à moitié apprise, orque mal parler. TOI apprendre langue quand idiot te tuer! Tout sonner stupide, et pas temps apprendre!",
    "role": "desc",
@@ -3250,7 +3260,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#324": {
+  "All Roads to Peace#325": {
    "src": "But human listen to Zuett, even if not sound smart. Arrai-Veretel not respect human. Justified, but still cause problem.",
    "dst": "Mais humain écouter Zuett, même si pas parler intelligent. Arrai-Veretel pas respecter humain. Justifié, mais causer problème quand même.",
    "role": "desc",
@@ -3260,7 +3270,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#325": {
+  "All Roads to Peace#326": {
    "src": "Grrh. FINE! Zuett want peace so bad? Human want peace so bad? Human spilled much orc blood. Only way out of war, is through. We will battle.",
    "dst": "Grrh. BIEN! Zuett vouloir paix tant que ça? Humain aussi? Humain verser beaucoup sang orque. Seule sortie de guerre, la traverser. Nous combattre.",
    "role": "desc",
@@ -3270,7 +3280,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#326": {
+  "All Roads to Peace#327": {
    "src": "No tricks. No backup. Nothing but battle between human and myself. If human can fight in ritual arena and win, then will listen.",
    "dst": "Pas de ruse. Pas de renfort. Rien que combat entre humain et moi. Si humain combattre dans arène rituelle et gagner, alors écouter.",
    "role": "desc",
@@ -3280,7 +3290,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#327": {
+  "All Roads to Peace#328": {
    "src": "Try threaten us with iron corpse machine! So, battle will happen. Will prepare ritual and gather crowd. Prepare, human.",
    "dst": "Essayer menacer nous avec machine-cadavre de fer! Donc, combat avoir lieu. Préparer rituel et rassembler foule. Prépare-toi, humain.",
    "role": "desc",
@@ -3290,7 +3300,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#328": {
+  "All Roads to Peace#329": {
    "src": "Defeat Arrai-Veretel in combat in the arena below the orcish meeting room.",
    "dst": "Battez Arrai-Veretel dans l'arène sous la salle de réunion orque.",
    "role": "desc",
@@ -3300,7 +3310,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#329": {
+  "All Roads to Peace#330": {
    "src": "May the earth herself hear us... Though we do not speak as we once have...",
    "dst": "Que la terre elle-même nous entende... Même si nous ne parlons plus comme jadis...",
    "role": "desc",
@@ -3310,7 +3320,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#330": {
+  "All Roads to Peace#331": {
    "src": "We, as humble inhabitants of the land she has gifted us, pledge this show in honor of her.",
    "dst": "Nous, humbles habitants de la terre qu'elle nous a offerte, lui dédions ce combat en son honneur.",
    "role": "desc",
@@ -3320,7 +3330,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#331": {
+  "All Roads to Peace#332": {
    "src": "May she be sated, grow healthy, and honor us in turn for this offering.",
    "dst": "Puisse-t-elle être rassasiée, prospérer, et nous honorer pour cette offrande.",
    "role": "desc",
@@ -3330,7 +3340,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#332": {
+  "All Roads to Peace#333": {
    "src": "HMH! HAH!",
    "dst": "HMH! HAH!",
    "role": "desc",
@@ -3340,7 +3350,7 @@
    "speaker": "Watching Orcs",
    "source": "wiki"
   },
-  "All Roads to Peace#333": {
+  "All Roads to Peace#334": {
    "src": "Now...begin!",
    "dst": "Maintenant...commencer!",
    "role": "desc",
@@ -3350,7 +3360,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#334": {
+  "All Roads to Peace#335": {
    "src": "HMH! Human tough. Fine- Will take battle seriously now!",
    "dst": "HMH! Humain coriace. Bien- Combattre sérieusement maintenant!",
    "role": "desc",
@@ -3360,7 +3370,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#335": {
+  "All Roads to Peace#336": {
    "src": "For sake of those killed before me, I will not lose!",
    "dst": "Pour ceux tombés avant moi, je ne perdrai pas!",
    "role": "desc",
@@ -3370,7 +3380,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#336": {
+  "All Roads to Peace#337": {
    "src": "Ghh...hrrgh...",
    "dst": "Ghh...hrrgh...",
    "role": "desc",
@@ -3380,7 +3390,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#337": {
+  "All Roads to Peace#338": {
    "src": "Arrai-Veretel...lose?!",
    "dst": "Arrai-Veretel...perdre?!",
    "role": "desc",
@@ -3390,7 +3400,7 @@
    "speaker": "Audience Orc",
    "source": "wiki"
   },
-  "All Roads to Peace#338": {
+  "All Roads to Peace#339": {
    "src": "No, no! Arrai-Veretel hurt bad! Human try kill Arrai-Veretel!!",
    "dst": "Non, non! Arrai-Veretel très blessée! Humain essayer tuer Arrai-Veretel!!",
    "role": "desc",
@@ -3400,7 +3410,7 @@
    "speaker": "Audience Orc",
    "source": "wiki"
   },
-  "All Roads to Peace#339": {
+  "All Roads to Peace#340": {
    "src": "AM FINE! Stupid, idiot! No interrupting while ritual fight!",
    "dst": "MOI BIEN! Stupide, idiot! Pas interrompre pendant combat rituel!",
    "role": "desc",
@@ -3410,7 +3420,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#340": {
+  "All Roads to Peace#341": {
    "src": "Human win. Hate to say, but human win. Not even try kill me.",
    "dst": "Humain gagner. Détester dire, mais humain gagner. Même pas essayer tuer moi.",
    "role": "desc",
@@ -3420,7 +3430,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#341": {
+  "All Roads to Peace#342": {
    "src": "Give time. Battle hard-fought- Need to wind down. Wait in meeting room. Will...discuss terms.",
    "dst": "Donner temps. Combat difficile- Besoin récupérer. Attendre dans salle de réunion. Discuter...conditions.",
    "role": "desc",
@@ -3430,7 +3440,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#342": {
+  "All Roads to Peace#343": {
    "src": "Feel like insult to stop war we did not start. But, gave promise. Human strong. Still not make up for so much death...",
    "dst": "Sentir comme insulte arrêter guerre que nous pas commencer. Mais promesse donnée. Humain fort. Toujours pas compenser tant de morts...",
    "role": "desc",
@@ -3440,7 +3450,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#343": {
+  "All Roads to Peace#344": {
    "src": "But human trying. Really, really trying. Will admit, did not know about human killing all when saw... Still. If war ending, deaths also ending.",
    "dst": "Mais humain essayer. Vraiment, vraiment essayer. Admettre, pas savoir humain tuer tous quand voir... Quand même. Si guerre finir, morts aussi finir.",
    "role": "desc",
@@ -3450,7 +3460,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#344": {
+  "All Roads to Peace#345": {
    "src": "Will stop attacking cities. Orcs still defend selves! Will not turn bellies for spears. Still not trust villagers- only give cease-fire.",
    "dst": "Arrêter attaquer cités. Orques toujours se défendre! Pas offrir ventre aux lances. Toujours pas confiance villageois- seulement donner cessez-le-feu.",
    "role": "desc",
@@ -3460,7 +3470,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#345": {
+  "All Roads to Peace#346": {
    "src": "Will say- many orc hold grudge, in plains. Many orc probably still attack. If so, human also can defend self. But, human should avoid fight there.",
    "dst": "Prévenir- beaucoup orques garder rancune, dans plaines. Beaucoup orques sûrement encore attaquer. Si oui, humain pouvoir se défendre. Mais humain éviter combat là-bas.",
    "role": "desc",
@@ -3470,7 +3480,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#346": {
+  "All Roads to Peace#347": {
    "src": "...if villager continue attack, will defend selves as before. Human, make sure villager know this.",
    "dst": "...si villageois continuer attaquer, se défendre comme avant. Humain, faire savoir ça à villageois.",
    "role": "desc",
@@ -3480,7 +3490,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#347": {
+  "All Roads to Peace#348": {
    "src": "Mhm. Villager more stupid than human. Villager do many terrible thing. But endless war not help fix.",
    "dst": "Mhm. Villageois plus stupide qu'humain. Villageois faire choses terribles. Mais guerre sans fin pas réparer.",
    "role": "desc",
@@ -3490,7 +3500,7 @@
    "speaker": "Zuett",
    "source": "wiki"
   },
-  "All Roads to Peace#348": {
+  "All Roads to Peace#349": {
    "src": "So Zuett not naive. Some things...cannot...be...forgiven. Villager treading line close.",
    "dst": "Donc Zuett pas naïf. Certaines choses...pas...pouvoir...être pardonnées. Villageois frôler limite.",
    "role": "desc",
@@ -3500,7 +3510,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#349": {
+  "All Roads to Peace#350": {
    "src": "Human seen earth rotting in north. Have to have, since took fort in rotting place. Forest used to be living thing. Now dying. Dead in north-east.",
    "dst": "Humain voir terre pourrir au nord. Forcément, puisque prendre fort dans lieu pourri. Forêt avant être vivante. Maintenant mourir. Morte au nord-est.",
    "role": "desc",
@@ -3510,7 +3520,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#350": {
+  "All Roads to Peace#351": {
    "src": "Start happening only few decades before Villager leave across ocean! Villager always run away from problem.",
    "dst": "Commencer seulement quelques décennies avant Villageois partir de l'autre côté océan! Villageois toujours fuir problème.",
    "role": "desc",
@@ -3520,7 +3530,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#351": {
+  "All Roads to Peace#352": {
    "src": "And villager create own problems. Can only mean villager hurt earth, and make her die, slow and sure. Many orc used to live there.",
    "dst": "Et villageois créer propres problèmes. Donc villageois blesser terre, la faire mourir, lentement, sûrement. Beaucoup orques vivre là avant.",
    "role": "desc",
@@ -3530,7 +3540,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#352": {
+  "All Roads to Peace#353": {
    "src": "Even after villager move in, try kick orc out, many orc live there...then earth start to die. Has not come south- and we are south!",
    "dst": "Même après arrivée villageois, qui chasser orques, beaucoup orques vivre là...puis terre commencer mourir. Pas encore au sud- et nous au sud!",
    "role": "desc",
@@ -3540,7 +3550,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#353": {
+  "All Roads to Peace#354": {
    "src": "But...that off-track. No more war. Give this to whatever villager need to see it.",
    "dst": "Mais...ça hors sujet. Plus de guerre. Donner ça à villageois qui devoir voir.",
    "role": "desc",
@@ -3550,7 +3560,7 @@
    "speaker": "Arrai-Veretel",
    "source": "wiki"
   },
-  "All Roads to Peace#354": {
+  "All Roads to Peace#355": {
    "src": "Show Captain Goruca the Cease-Fire Agreement.",
    "dst": "Montrez l'accord de cessez-le-feu au capitaine Goruca.",
    "role": "desc",
@@ -3560,7 +3570,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "All Roads to Peace#355": {
+  "All Roads to Peace#356": {
    "src": "Human! You're back! That certainly took you a while. I suppose all things considered I shouldn't be surprised. Those orcs are tough.",
    "dst": "Humain! Vous voilà de retour! Vous en avez mis, du temps. Remarquez, vu les circonstances, ça ne devrait pas m'étonner. Ces orques sont coriaces.",
    "role": "desc",
@@ -3570,7 +3580,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#356": {
+  "All Roads to Peace#357": {
    "src": "What's this? You actually managed to get the brutes to sign a ceasefire?! I was expecting you to come back with a bloody prize, not a signature!",
    "dst": "Qu'est-ce que c'est? Vous avez vraiment fait signer un cessez-le-feu à ces brutes?! Je m'attendais à un trophée sanglant, pas à une signature!",
    "role": "desc",
@@ -3580,7 +3590,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#357": {
+  "All Roads to Peace#358": {
    "src": "Still, this is good! The terms are a bit more airtight than I'd prefer, but I suppose as long as they're out of our hair anything will do.",
    "dst": "Quoi qu'il en soit, c'est une bonne nouvelle! Les conditions sont plus strictes que je ne voudrais, mais tant qu'ils nous fichent la paix, ça me va.",
    "role": "desc",
@@ -3590,7 +3600,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#358": {
+  "All Roads to Peace#359": {
    "src": "Hm? The orcs were talking about the decay up north? Not sure how that matters. It isn't like anyone knows what's causing it.",
    "dst": "Hm? Les orques parlaient de la Décadence au nord? Je ne vois pas le rapport. Personne ne sait ce qui la cause.",
    "role": "desc",
@@ -3600,7 +3610,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#359": {
+  "All Roads to Peace#360": {
    "src": "I mean, have you heard the rumors flying from {p}? Saying witches are cursing the land, hah! Well, that's besides the point.",
    "dst": "Enfin, vous avez entendu les rumeurs qui viennent de {p}? Il paraît que des sorcières maudissent la terre, ha! Bref, là n'est pas la question.",
    "role": "desc",
@@ -3610,7 +3620,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#360": {
+  "All Roads to Peace#361": {
    "src": "Here- your reward. I'd intended on giving you the mask so you could try and sneak in like one of them, but I...well, I forgot about it til you'd already left.",
    "dst": "Tenez- votre récompense. Je comptais vous donner le masque pour vous infiltrer parmi eux, mais... eh bien, je l'ai oublié jusqu'à votre départ.",
    "role": "desc",
@@ -3620,7 +3630,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#361": {
+  "All Roads to Peace#362": {
    "src": "But I DID magically fortify it into a potent piece of gear instead! So it ought to serve you well. We thank you for your service, human!",
    "dst": "Mais je l'ai BIEN renforcé par magie pour en faire un équipement redoutable! Il devrait vous être utile. Merci pour vos services, humain!",
    "role": "desc",
@@ -3630,7 +3640,7 @@
    "speaker": "Captain Goruca",
    "source": "wiki"
   },
-  "All Roads to Peace#362": {
+  "All Roads to Peace#363": {
    "src": "...A CATAPULT! Since when did orcs have the knowhow to make a CATAPULT?!",
    "dst": "...UNE CATAPULTE! Depuis quand les orques savent fabriquer une CATAPULTE?!",
    "role": "desc",
@@ -3640,7 +3650,7 @@
    "speaker": "Soldier",
    "source": "captured"
   },
-  "All Roads to Peace#363": {
+  "All Roads to Peace#364": {
    "src": "Nonono, you don't understand- a CATAPULT?! Seriously, I can't get over this! Orc catapult! What's the world coming to?!",
    "dst": "Non non non, vous ne comprenez pas- une CATAPULTE?! Sérieusement, je n'en reviens pas! Une catapulte orque! Où va le monde?!",
    "role": "desc",
@@ -3650,7 +3660,7 @@
    "speaker": "Soldier",
    "source": "captured"
   },
-  "All Roads to Peace#364": {
+  "All Roads to Peace#365": {
    "src": "Obviously it seems we need some backup, soldier. Would you mind coming along to the medical tent with me?",
    "dst": "Visiblement, il nous faut du renfort, soldat. Ça vous dérangerait de m'accompagner à la tente médicale?",
    "role": "desc",
@@ -3660,7 +3670,7 @@
    "speaker": "Captain Goruca",
    "source": "captured"
   },
-  "All Roads to Peace#365": {
+  "All Roads to Peace#366": {
    "src": "ORC CATAPULT! I'm telling you, Captain! They crushed our guard golems with huge honking boulders! What are we supposed to do against that?!",
    "dst": "CATAPULTE ORQUE! Je vous le dis, capitaine! Ils ont écrasé nos golems de garde avec d'énormes rochers! Qu'est-ce qu'on est censés faire contre ça?!",
    "role": "desc",
@@ -3670,7 +3680,7 @@
    "speaker": "Soldier",
    "source": "captured"
   },
-  "All Roads to Peace#366": {
+  "All Roads to Peace#367": {
    "src": "He's right, captain. After the golems were crushed, the orcs spilled out from the fortress. If we didn't retreat we would've been killed, with just the four of us.",
    "dst": "Il a raison, capitaine. Une fois les golems écrasés, les orques ont déferlé de la forteresse. Sans retraite, on se serait fait tuer, à quatre seulement.",
    "role": "desc",
@@ -3680,7 +3690,7 @@
    "speaker": "Soldier",
    "source": "captured"
   },
-  "All Roads to Peace#367": {
+  "All Roads to Peace#368": {
    "src": "Human! Let me give you the lowdown. Since you helped us reclaim the outpost up north, the orcs have gotten much more aggressive.",
    "dst": "Humain! Je vous mets au parfum. Depuis que vous nous avez aidés à reprendre l'avant-poste du nord, les orques sont devenus bien plus agressifs.",
    "role": "desc",
@@ -3690,7 +3700,7 @@
    "speaker": "Captain Goruca",
    "source": "captured"
   },
-  "All Roads to Peace#368": {
+  "All Roads to Peace#369": {
    "src": "And that's where you come in, soldier. We need you to go to the orc fortress and break through their line of defenses. Maybe if we show them we can equal their force, they'll listen, right?",
    "dst": "Et c'est là que vous intervenez, soldat. Allez à la forteresse orque et percez leur ligne de défense. Si on leur montre qu'on peut égaler leur force, ils écouteront peut-être, non?",
    "role": "desc",
@@ -3700,7 +3710,7 @@
    "speaker": "Captain Goruca",
    "source": "captured"
   },
-  "All Roads to Peace#369": {
+  "All Roads to Peace#370": {
    "src": "One against four... Human not beat even one. Ismikku! Hulve!",
    "dst": "Un contre quatre... Humain pas battre même un seul. Ismikku! Hulve!",
    "role": "desc",
@@ -3710,7 +3720,7 @@
    "speaker": "Guard Serepe",
    "source": "captured"
   },
-  "All Roads to Peace#370": {
+  "All Roads to Peace#371": {
    "src": "Mmh. Get up. Human! Get up! See human breathing, you awake!",
    "dst": "Mmh. Debout. Humain! Debout! Voir humain respirer, toi réveillé!",
    "role": "desc",
@@ -3720,7 +3730,7 @@
    "speaker": "???",
    "source": "captured"
   },
-  "All Roads to Peace#371": {
+  "All Roads to Peace#372": {
    "src": "Anyway. Why you here? Why now? Give me good reason. Because kill orcs for \"peace\"?",
    "dst": "Bref. Pourquoi toi ici? Pourquoi maintenant? Bonne raison. Parce que tuer orques pour la \"paix\"?",
    "role": "desc",
@@ -3730,7 +3740,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#372": {
+  "All Roads to Peace#373": {
    "src": "[!] An Elite Boar has been spotted. The hunt begins!",
    "dst": "[!] Un Elite Boar a été repéré. Que la chasse commence!",
    "role": "desc",
@@ -3740,7 +3750,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#373": {
+  "All Roads to Peace#374": {
    "src": "[!] The Elite Boar can be identified by the particles above it's head.",
    "dst": "[!] On reconnaît l'Elite Boar aux particules au-dessus de sa tête.",
    "role": "desc",
@@ -3750,7 +3760,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#374": {
+  "All Roads to Peace#375": {
    "src": "[!] The boars will try to hide in the bushes around the hunting grounds.",
    "dst": "[!] Les sangliers vont tenter de se cacher dans les buissons autour du terrain de chasse.",
    "role": "desc",
@@ -3760,7 +3770,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#375": {
+  "All Roads to Peace#376": {
    "src": "[!] Pay attention to what bush the Elite Boar is hiding in and give that bush a rustle with right-click to get the boars out of their hiding spots.",
    "dst": "[!] Repérez dans quel buisson se cache l'Elite Boar et secouez-le d'un clic droit pour faire sortir les sangliers de leur cachette.",
    "role": "desc",
@@ -3770,7 +3780,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#376": {
+  "All Roads to Peace#377": {
    "src": "...hm. ... ... ...can respect human strength. Can hunt spineback, mean strong.",
    "dst": "...hm. ... ... ...pouvoir respecter force d'humain. Chasser dos-épineux, vouloir dire fort.",
    "role": "desc",
@@ -3780,7 +3790,7 @@
    "speaker": "Guard Serepe",
    "source": "captured"
   },
-  "All Roads to Peace#377": {
+  "All Roads to Peace#378": {
    "src": "!! Ressinter only healer! Zuett want be healer, Creinu want be healer, but not!",
    "dst": "!! Ressinter seul guérisseur! Zuett vouloir être guérisseur, Creinu vouloir être guérisseur, mais non!",
    "role": "desc",
@@ -3796,7 +3806,7 @@
     "reason": "placeholders"
    }
   },
-  "All Roads to Peace#378": {
+  "All Roads to Peace#379": {
    "src": "Hm... HM!! Human, uh, human good healer! Heal own injury with medicine! Human will help!",
    "dst": "Hm... HM!! Humain, euh, humain bon guérisseur! Soigner propre blessure avec remède! Humain va aider!",
    "role": "desc",
@@ -3806,7 +3816,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#379": {
+  "All Roads to Peace#380": {
    "src": "The book depicts a tall, vine-like plant with red buds.",
    "dst": "Le livre montre une grande plante grimpante aux bourgeons rouges.",
    "role": "desc",
@@ -3816,7 +3826,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#380": {
+  "All Roads to Peace#381": {
    "src": "The illustration shows a body with splotchy red patches, and seems to depict pulped buds being applied to them.",
    "dst": "L'illustration montre un corps couvert de plaques rouges, sur lesquelles on semble appliquer des bourgeons écrasés.",
    "role": "desc",
@@ -3826,7 +3836,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#381": {
+  "All Roads to Peace#382": {
    "src": "There's a picture of fire on the skin...? Is it trying to say that sweetgale helps heal inflammation?",
    "dst": "Il y a un dessin de feu sur la peau...? Ça voudrait dire que le myrte des marais aide à soigner l'inflammation?",
    "role": "desc",
@@ -3836,7 +3846,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#382": {
+  "All Roads to Peace#383": {
    "src": "Another diagram shows grubs on the body, and seems to show that applying the pulped buds kills the bugs? That's what the big red X over the grub implies...",
    "dst": "Un autre schéma montre des larves sur le corps, et semble indiquer que les bourgeons écrasés tuent les bestioles? C'est ce que suggère le gros X rouge sur la larve...",
    "role": "desc",
@@ -3846,7 +3856,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#383": {
+  "All Roads to Peace#384": {
    "src": "Look up Yarrow.",
    "dst": "Chercher l'achillée.",
    "role": "desc",
@@ -3856,7 +3866,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#384": {
+  "All Roads to Peace#385": {
    "src": "The book depicts large groups of flowers in various colors, but primarily yellow.",
    "dst": "Le livre montre de grandes grappes de fleurs de couleurs variées, surtout jaunes.",
    "role": "desc",
@@ -3866,7 +3876,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#385": {
+  "All Roads to Peace#386": {
    "src": "Seems like yarrow can do a lot- there's a lot of disparate illustrations. One depicts a sneezing orc with two yarrow plants pointing at it, and the sneezing stopping.",
    "dst": "L'achillée semble servir à beaucoup de choses: les illustrations sont très variées. L'une montre un orque qui éternue, deux plants d'achillée pointés vers lui, puis les éternuements cessent.",
    "role": "desc",
@@ -3876,7 +3886,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#386": {
+  "All Roads to Peace#387": {
    "src": "A similar illustration shows an orc that appears to be having stomach cramps, if its hands being crossed over its stomach is any indication, with two yarrow plants pointed at it.",
    "dst": "Une illustration semblable montre un orque qui semble avoir des crampes d'estomac, à en juger par ses mains croisées sur le ventre, avec deux plants d'achillée pointés vers lui.",
    "role": "desc",
@@ -3886,7 +3896,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#387": {
+  "All Roads to Peace#388": {
    "src": "The third one shows an orc seemingly cut up, with red droplets coming off it. Again, two yarrow plants are pointed at it, and the next picture shows the cuts and droplets gone.",
    "dst": "La troisième montre un orque apparemment tailladé, d'où tombent des gouttes rouges. Là encore, deux plants d'achillée sont pointés vers lui, et sur l'image suivante, coupures et gouttes ont disparu.",
    "role": "desc",
@@ -3896,7 +3906,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#388": {
+  "All Roads to Peace#389": {
    "src": "Look up Chamomile.",
    "dst": "Chercher la camomille.",
    "role": "desc",
@@ -3906,7 +3916,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#389": {
+  "All Roads to Peace#390": {
    "src": "The book depicts small, dainty flowers with white petals.",
    "dst": "Le livre montre de petites fleurs délicates aux pétales blancs.",
    "role": "desc",
@@ -3916,7 +3926,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#390": {
+  "All Roads to Peace#391": {
    "src": "There's a detailed picture of the plant, with arrows pointing to multiple different illustrated orcs each showing different things.",
    "dst": "Il y a un dessin détaillé de la plante, avec des flèches pointant vers plusieurs orques illustrés, chacun montrant quelque chose de différent.",
    "role": "desc",
@@ -3926,7 +3936,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#391": {
+  "All Roads to Peace#392": {
    "src": "One orc is shown to be agitated, and then subsequently sleeping. Another is...shown with red patches on the skin, and fire next to it, which is replaced with water droplets in the next drawing. The red patches are gone.",
    "dst": "Un orque est d'abord agité, puis endormi. Un autre est... dessiné avec des plaques rouges sur la peau et du feu à côté, remplacé par des gouttes d'eau sur le dessin suivant. Les plaques rouges ont disparu.",
    "role": "desc",
@@ -3936,7 +3946,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#392": {
+  "All Roads to Peace#393": {
    "src": "The last one shows various cuts and gashes on a third orc that's emitting red droplets, and then smaller cuts without any red drops on the next depiction...",
    "dst": "Le dernier montre diverses coupures et entailles sur un troisième orque d'où tombent des gouttes rouges, puis des coupures plus petites, sans gouttes, sur l'image suivante...",
    "role": "desc",
@@ -3946,7 +3956,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#393": {
+  "All Roads to Peace#394": {
    "src": "...but the next page is showing an orc with X's over its eyes, and arrows from multiple chamomile plants pointing to it. Does that mean too much chamomile is bad?",
    "dst": "...mais la page suivante montre un orque avec des X sur les yeux, et des flèches allant de plusieurs plants de camomille vers lui. Trop de camomille serait donc mauvais?",
    "role": "desc",
@@ -3956,7 +3966,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#394": {
+  "All Roads to Peace#395": {
    "src": "Look up Feverfew.",
    "dst": "Chercher la matricaire.",
    "role": "desc",
@@ -3966,7 +3976,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#395": {
+  "All Roads to Peace#396": {
    "src": "The book depicts a shrub-like plant with white petals and buds.",
    "dst": "Le livre montre une plante buissonnante aux pétales et bourgeons blancs.",
    "role": "desc",
@@ -3976,7 +3986,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#396": {
+  "All Roads to Peace#397": {
    "src": "It looks like this is good for healing a lot of things. The pictures show a sweating, feverish orc, one clutching its stomach, a female one clutching her stomach, and what can be assumed to be an orc with...a toothache?",
    "dst": "On dirait que ça soigne beaucoup de choses. Les dessins montrent un orque fiévreux en sueur, un autre qui se tient le ventre, une orque qui se tient le ventre, et ce qui semble être un orque avec... une rage de dents?",
    "role": "desc",
@@ -3986,7 +3996,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#397": {
+  "All Roads to Peace#398": {
    "src": "Seems to imply that feverfew is good for dealing with all of those kinds of maladies.",
    "dst": "La matricaire serait donc efficace contre tous ces maux.",
    "role": "desc",
@@ -3996,7 +4006,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#398": {
+  "All Roads to Peace#399": {
    "src": "Look up Gingko Leaf.",
    "dst": "Chercher la feuille de ginkgo.",
    "role": "desc",
@@ -4006,7 +4016,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#399": {
+  "All Roads to Peace#400": {
    "src": "The bleeding seems to have slowed down a little bit, but the medicine orc is still badly injured. The balm must not have been effective. You'll have to make another one.",
    "dst": "Le saignement semble avoir un peu ralenti, mais l'orque des remèdes est toujours gravement blessé. Le baume n'a pas dû fonctionner. Il va falloir en préparer un autre.",
    "role": "desc",
@@ -4016,27 +4026,27 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#400": {
+  "All Roads to Peace#401": {
    "src": "Not know much about medicine yet. Medicine give to you, last one- Was made before. Know this though.",
    "dst": "Pas savoir beaucoup sur remèdes encore. Remède donné à toi, le dernier- Fait avant. Mais savoir ça.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#401": {
+  "All Roads to Peace#402": {
    "src": "Ressinter bleeding bad. Find herb good for bleeding. Won't need more than two herb of type, too.",
    "dst": "Ressinter saigner beaucoup. Trouver herbe bonne pour saignement. Pas plus de deux herbes par sorte.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#402": {
+  "All Roads to Peace#403": {
    "src": "The book depicts broad, yellow-green leaves.",
    "dst": "Le livre montre de larges feuilles vert-jaune.",
    "role": "desc",
@@ -4046,7 +4056,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#403": {
+  "All Roads to Peace#404": {
    "src": "There's an image of an orc with red droplets coming off it, and an arrow with a picture of a gingko leaf pointing at it- the arrow is crossed out. That could mean multiple things.",
    "dst": "On voit un orque d'où tombent des gouttes rouges, et une flèche ornée d'une feuille de ginkgo pointée vers lui; la flèche est barrée. Ça pourrait vouloir dire plusieurs choses.",
    "role": "desc",
@@ -4056,7 +4066,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#404": {
+  "All Roads to Peace#405": {
    "src": "The next page shows a gingko leaf pointed at an illustration of a brain, and a similar arrow points from a frowning orc to a smiling one.",
    "dst": "La page suivante montre une feuille de ginkgo pointée vers le dessin d'un cerveau, et une flèche semblable va d'un orque renfrogné à un orque souriant.",
    "role": "desc",
@@ -4066,7 +4076,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#405": {
+  "All Roads to Peace#406": {
    "src": "So that means it's good for mood and mental health...and that it does something with bleeding, but you can't tell whether it would be good or bad for it.",
    "dst": "Donc c'est bon pour l'humeur et la santé mentale... et ça agit sur les saignements, mais impossible de dire si c'est en bien ou en mal.",
    "role": "desc",
@@ -4076,7 +4086,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#406": {
+  "All Roads to Peace#407": {
    "src": "Look up Pyrola.",
    "dst": "Chercher la pyrole.",
    "role": "desc",
@@ -4086,7 +4096,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#407": {
+  "All Roads to Peace#408": {
    "src": "The book depicts red-orange flowering stalks, almost like cattails.",
    "dst": "Le livre montre des tiges fleuries rouge orangé, presque comme des massettes.",
    "role": "desc",
@@ -4096,7 +4106,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#408": {
+  "All Roads to Peace#409": {
    "src": "There's a large illustration of an orc with big purple blotches all over it, and next to it there's a similar illustration with orange splotches instead.",
    "dst": "Il y a une grande illustration d'un orque couvert de grosses taches violettes, et à côté, une illustration semblable avec des taches orange à la place.",
    "role": "desc",
@@ -4106,7 +4116,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#409": {
+  "All Roads to Peace#410": {
    "src": "That implies that ground-up pyrola goes on there...probably depicting bruises.",
    "dst": "Il faudrait donc appliquer de la pyrole broyée là... sûrement sur des bleus.",
    "role": "desc",
@@ -4116,7 +4126,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#410": {
+  "All Roads to Peace#411": {
    "src": "Similar orange splotches are shown applied to what is clearly a cut, and the next illustration over shows the same cut having become smaller.",
    "dst": "Des taches orange semblables sont appliquées sur ce qui est clairement une coupure, et l'illustration suivante montre cette même coupure, devenue plus petite.",
    "role": "desc",
@@ -4126,7 +4136,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#411": {
+  "All Roads to Peace#412": {
    "src": "Then there's illustrations of what look like...veins? There's a lot of orcish script next to it, so you can't make heads or tails of what that much could mean.",
    "dst": "Puis viennent des illustrations de ce qui ressemble à... des veines? Il y a beaucoup d'écriture orque à côté, impossible d'y comprendre quoi que ce soit.",
    "role": "desc",
@@ -4136,7 +4146,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#412": {
+  "All Roads to Peace#413": {
    "src": "Look up Elderberry.",
    "dst": "Chercher la baie de sureau.",
    "role": "desc",
@@ -4146,7 +4156,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#413": {
+  "All Roads to Peace#414": {
    "src": "The book depicts a short shrub covered in vibrant red berries on small stalks.",
    "dst": "Le livre montre un petit arbuste couvert de baies rouge vif sur de fines tiges.",
    "role": "desc",
@@ -4156,7 +4166,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#414": {
+  "All Roads to Peace#415": {
    "src": "There are multiple illustrations of what look like sick orcs- sneezing and coughing shown in pictures.",
    "dst": "Il y a plusieurs illustrations de ce qui ressemble à des orques malades: éternuements et toux sont dessinés.",
    "role": "desc",
@@ -4166,7 +4176,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#415": {
+  "All Roads to Peace#416": {
    "src": "One illustration shows what looks to be an orc in great pain, and arrows pointing from the elderberries to those figures.",
    "dst": "Une illustration montre ce qui semble être un orque qui souffre beaucoup, et des flèches allant des baies de sureau vers ces silhouettes.",
    "role": "desc",
@@ -4176,7 +4186,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#416": {
+  "All Roads to Peace#417": {
    "src": "Your best guess is that elderberries are good for healing mild illnesses, and maybe for dulling pain.",
    "dst": "Votre meilleure hypothèse: les baies de sureau soignent les maladies bénignes, et calment peut-être la douleur.",
    "role": "desc",
@@ -4186,7 +4196,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#417": {
+  "All Roads to Peace#418": {
    "src": "Close the book.",
    "dst": "Fermer le livre.",
    "role": "desc",
@@ -4196,7 +4206,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#418": {
+  "All Roads to Peace#419": {
    "src": "The balm doesn't seem to have worked this time either. He's still bleeding badly. Maybe you can just...cover up all the cuts and hope for the best? Or maybe that's not a good idea.",
    "dst": "Le baume ne semble pas avoir marché cette fois non plus. Il saigne toujours beaucoup. Peut-être simplement... couvrir toutes les coupures et espérer le mieux? Ou peut-être pas.",
    "role": "desc",
@@ -4206,7 +4216,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#419": {
+  "All Roads to Peace#420": {
    "src": "Still no significant effect. The orc's breathing is getting shallower...",
    "dst": "Toujours aucun effet notable. La respiration de l'orque faiblit...",
    "role": "desc",
@@ -4216,7 +4226,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#420": {
+  "All Roads to Peace#421": {
    "src": "... Agreed. We should get back to our tasks though.",
    "dst": "... D'accord. Mais nous devrions retourner à nos tâches.",
    "role": "desc",
@@ -4226,7 +4236,7 @@
    "speaker": "Nunexetor",
    "source": "captured"
   },
-  "All Roads to Peace#421": {
+  "All Roads to Peace#422": {
    "src": "If she's worried about you just following orders, then if you go and help out some orcs on your own, Ureietun might change her mind.",
    "dst": "Si elle craint que vous ne fassiez qu'obéir aux ordres, aider quelques orques de votre propre chef pourrait faire changer d'avis Ureietun.",
    "role": "desc",
@@ -4236,7 +4246,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#422": {
+  "All Roads to Peace#423": {
    "src": "There are lots of orcs around. Asking them if they need help should be simple enough.",
    "dst": "Il y a plein d'orques dans le coin. Leur demander s'ils ont besoin d'aide devrait être assez simple.",
    "role": "desc",
@@ -4246,17 +4256,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#423": {
+  "All Roads to Peace#424": {
    "src": "Human stupid? I say no see Arrai-Veretel!",
    "dst": "Humain stupide? Moi dire pas voir Arrai-Veretel!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
-  "All Roads to Peace#424": {
+  "All Roads to Peace#425": {
    "src": "Suppose that's that, then- Fruludir has his package. Time to go back to Peloros.",
    "dst": "Bon, voilà qui est fait: Fruludir a son colis. Il est temps de retourner voir Peloros.",
    "role": "desc",
@@ -4266,37 +4276,37 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#425": {
+  "All Roads to Peace#426": {
    "src": "Peloros train hard. Peloros work hard. Peloros work everyone hard, do everything hard.",
    "dst": "Peloros entraîner dur. Peloros travailler dur. Peloros faire bosser tous dur, tout faire dur.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
-  "All Roads to Peace#426": {
+  "All Roads to Peace#427": {
    "src": "Heard that Peloros thinking of making more race spot.",
    "dst": "Entendu que Peloros penser faire plus de pistes de course.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
-  "All Roads to Peace#427": {
+  "All Roads to Peace#428": {
    "src": "Maybe if war stop, then all orc can try run. Maybe human try run too.",
    "dst": "Si guerre finir, tous orques essayer courir. Humain aussi, peut-être.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fruludir",
    "source": "captured"
   },
-  "All Roads to Peace#428": {
+  "All Roads to Peace#429": {
    "src": "NO! Wrong! Say wrong, all wrong! Sound even stupider than normal!",
    "dst": "NON! Faux! Dire faux, tout faux! Sonner encore plus bête que d'habitude!",
    "role": "desc",
@@ -4306,47 +4316,47 @@
    "speaker": "Xoeinbor",
    "source": "captured"
   },
-  "All Roads to Peace#429": {
+  "All Roads to Peace#430": {
    "src": "Want human try again! Feel pain of good name in stupid language! SAY NAME!",
    "dst": "Vouloir humain réessayer! Sentir douleur de bon nom dans langue stupide! DIRE NOM!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
-  "All Roads to Peace#430": {
+  "All Roads to Peace#431": {
    "src": "Supposed to learn human language for peace. Show orc good because big-nose grub say bad.",
    "dst": "Devoir apprendre langue humaine pour paix. Montrer orque bon, parce que larves à gros nez dire mauvais.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
-  "All Roads to Peace#431": {
+  "All Roads to Peace#432": {
    "src": "Idiot villager get human before orc, so human greet orc with weapon and death!",
    "dst": "Villageois idiots atteindre humain avant orque, alors humain saluer orque avec arme et mort!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
-  "All Roads to Peace#432": {
+  "All Roads to Peace#433": {
    "src": "Now learn language but only in half, and name all stupid!",
    "dst": "Maintenant apprendre langue qu'à moitié, et noms tous stupides!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Xoeinbor",
    "source": "captured"
   },
-  "All Roads to Peace#433": {
+  "All Roads to Peace#434": {
    "src": "His breathing is steady...better let him sleep.",
    "dst": "Il respire normalement... mieux vaut le laisser dormir.",
    "role": "desc",
@@ -4356,7 +4366,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#434": {
+  "All Roads to Peace#435": {
    "src": "Just need [{~} Carp Meat] from human. Could bring more if wanted, but will not force you.",
    "dst": "Juste besoin [{~} Carp Meat] de humain. Pouvoir apporter plus si vouloir, mais pas forcer toi.",
    "role": "desc",
@@ -4366,7 +4376,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#435": {
+  "All Roads to Peace#436": {
    "src": "All must work together to survive on earth. All have places, all have paths.",
    "dst": "Tous travailler ensemble pour survivre sur terre. Tous avoir place, tous avoir chemin.",
    "role": "desc",
@@ -4376,7 +4386,7 @@
    "speaker": "Durbeo",
    "source": "captured"
   },
-  "All Roads to Peace#436": {
+  "All Roads to Peace#437": {
    "src": "Many just take and not give. Villager, bugs, other human... You are different.",
    "dst": "Beaucoup prendre sans donner. Villageois, bestioles, autres humains... Toi différent.",
    "role": "desc",
@@ -4386,7 +4396,7 @@
    "speaker": "Durbeo",
    "source": "captured"
   },
-  "All Roads to Peace#437": {
+  "All Roads to Peace#438": {
    "src": "Still not understand why helping so much. It good, but was not expecting from human.",
    "dst": "Toujours pas comprendre pourquoi aider autant. C'est bien, mais pas attendre ça de humain.",
    "role": "desc",
@@ -4396,7 +4406,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#438": {
+  "All Roads to Peace#439": {
    "src": "Can say, happy to be wrong about this.",
    "dst": "Pouvoir dire, content avoir tort pour ça.",
    "role": "desc",
@@ -4406,7 +4416,7 @@
    "speaker": "Durbeo",
    "source": "captured"
   },
-  "All Roads to Peace#439": {
+  "All Roads to Peace#440": {
    "src": "Well, it seems like just trying to lift it won't work. Maybe casting some spells at it will dislodge it? Try casting multiple spells in a row.",
    "dst": "Bon, essayer de la soulever ne suffira pas. Peut-être qu'en lui lançant quelques sorts, elle se décrochera? Essayez de lancer plusieurs sorts d'affilée.",
    "role": "desc",
@@ -4416,7 +4426,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#440": {
+  "All Roads to Peace#441": {
+   "src": "Human! Try move rock!",
+   "dst": "Humain! Essayer bouger rocher!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Yunelsu",
+   "source": "captured"
+  },
+  "All Roads to Peace#442": {
    "src": "Human! Try move rock, use magic!",
    "dst": "Humain! Bouger rocher avec magie!",
    "role": "desc",
@@ -4426,7 +4446,7 @@
    "speaker": "Yunelsu",
    "source": "captured"
   },
-  "All Roads to Peace#441": {
+  "All Roads to Peace#443": {
    "src": "Human can't find iron? There some in valley east of villager quarry, around villager with weapons.",
    "dst": "Humain pas trouver fer? Y en avoir dans vallée à l'est de carrière des villageois, près des villageois armés.",
    "role": "desc",
@@ -4436,7 +4456,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#442": {
+  "All Roads to Peace#444": {
    "src": "Maybe someplace closer. If so, not know where. Need [{~} Iron Ingots] total though.",
    "dst": "Peut-être endroit plus près. Si oui, pas savoir où. Mais besoin [{~} Iron Ingots] en tout.",
    "role": "desc",
@@ -4446,7 +4466,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#443": {
+  "All Roads to Peace#445": {
    "src": "Grrmb. Dumb Kreimu. Stupid Wynn language...Gavel language...pfeh. Whatever language. Not orc language.",
    "dst": "Grrmb. Kreimu bête. Langue de Wynn stupide... langue de Gavel... pfeh. Peu importe langue. Pas langue orque.",
    "role": "desc",
@@ -4456,7 +4476,7 @@
    "speaker": "Creinu",
    "source": "captured"
   },
-  "All Roads to Peace#444": {
+  "All Roads to Peace#446": {
    "src": "Not just that- Learning to be medicine orc. She medicine orc too! Healer, brewer, herbalist, whatever. Too much same!",
    "dst": "Pas juste ça- Apprendre à être orque des remèdes. Elle orque des remèdes aussi! Guérisseuse, brasseuse, herboriste, peu importe. Trop pareil!",
    "role": "desc",
@@ -4466,7 +4486,7 @@
    "speaker": "Creinu",
    "source": "captured"
   },
-  "All Roads to Peace#445": {
+  "All Roads to Peace#447": {
    "src": "Angry about it. Been distracting from training too. Human want help like help with Ressinter? Get Creinu- Crei...nu...not Kreimu...ingredient for medicine.",
    "dst": "En colère pour ça. Distraire de l'entraînement aussi. Humain vouloir aider comme Ressinter? Trouver pour Creinu- Crei...nu...pas Kreimu...ingrédient pour remède.",
    "role": "desc",
@@ -4476,7 +4496,7 @@
    "speaker": "Creinu",
    "source": "captured"
   },
-  "All Roads to Peace#446": {
+  "All Roads to Peace#448": {
    "src": "[{~} Leafy Stalk]. Need to learn how to make much medicine out of little herb. Easy?",
    "dst": "[{~} Leafy Stalk]. Devoir apprendre faire beaucoup remède avec peu d'herbe. Facile?",
    "role": "desc",
@@ -4486,7 +4506,7 @@
    "speaker": "Creinu",
    "source": "captured"
   },
-  "All Roads to Peace#447": {
+  "All Roads to Peace#449": {
    "src": "[{~}/{~}] Onluk [{~} Willow Planks] enough to make tower better, maybe. Willow strong wood! Can get?",
    "dst": "[{~}/{~}] Onluk [{~} Willow Planks] assez pour rendre tour meilleure, peut-être. Saule bois solide! Pouvoir trouver?",
    "role": "desc",
@@ -4502,7 +4522,7 @@
     "reason": "placeholders"
    }
   },
-  "All Roads to Peace#448": {
+  "All Roads to Peace#450": {
    "src": "Human welcome in Onluk tower two, but Onluk tower one better. Not safe to be on without fix tower though.",
    "dst": "Humain bienvenu sur tour deux d'Onluk, mais tour un d'Onluk meilleure. Mais pas sûr de monter sans réparer tour.",
    "role": "desc",
@@ -4512,7 +4532,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#449": {
+  "All Roads to Peace#451": {
    "src": "If want go on Onluk tower one, bring [{~} Willow Planks] so Onluk can fix!",
    "dst": "Si vouloir monter sur tour un d'Onluk, apporter [{~} Willow Planks] pour réparer!",
    "role": "desc",
@@ -4522,7 +4542,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#450": {
+  "All Roads to Peace#452": {
    "src": "If bring up lots of arrow, maybe can shoot Freelancer. Like to run through sky. Cause problem for everyone, and Freelancer never actually die, just dissipate.",
    "dst": "Si monter beaucoup de flèches, peut-être tirer sur Freelancer. Aimer courir dans ciel. Causer problèmes à tous, et Freelancer jamais vraiment mourir, juste se dissiper.",
    "role": "desc",
@@ -4532,7 +4552,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#451": {
+  "All Roads to Peace#453": {
    "src": "Fun time sometimes! Though sometimes Freelancer shoot back. That how Onluk tower one broke.",
    "dst": "Parfois bien rigoler! Mais parfois Freelancer tirer aussi. Comme ça que tour un d'Onluk cassée.",
    "role": "desc",
@@ -4542,7 +4562,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#452": {
+  "All Roads to Peace#454": {
    "src": "Must be some reason. Not sure if tired of fighting or some other reason, but if human feel like helping, can use some help.",
    "dst": "Devoir avoir une raison. Pas sûr si fatigué de combattre ou autre raison, mais si humain vouloir aider, aide bienvenue.",
    "role": "desc",
@@ -4552,7 +4572,7 @@
    "speaker": "Miliyus",
    "source": "captured"
   },
-  "All Roads to Peace#453": {
+  "All Roads to Peace#455": {
    "src": "Running low on blue dyes. Have plenty of the other colors, but need blue. Know where to get them, too.",
    "dst": "Plus beaucoup de teinture bleue. Avoir plein d'autres couleurs, mais besoin bleu. Savoir où trouver, aussi.",
    "role": "desc",
@@ -4562,7 +4582,7 @@
    "speaker": "Miliyus",
    "source": "captured"
   },
-  "All Roads to Peace#454": {
+  "All Roads to Peace#456": {
    "src": "Can't find the cave? Is outside the villager bridge, with the pond and arch by it.",
    "dst": "Pas trouver la grotte? Être dehors du pont des villageois, avec mare et arche à côté.",
    "role": "desc",
@@ -4572,7 +4592,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#455": {
+  "All Roads to Peace#457": {
    "src": "Get [{~} Terramarine Buds] so can make more dyes. Bright blue flowers, very dusty.",
    "dst": "Apporter [{~} Terramarine Buds] pour plus de teintures. Fleurs bleu vif, très poussiéreuses.",
    "role": "desc",
@@ -4582,7 +4602,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#456": {
+  "All Roads to Peace#458": {
    "src": "You unlearn villager stupidity, maybe? In the middle of unlearning? Perhaps a sign from the earth things will heal. Perhaps not. We will see.",
    "dst": "Toi désapprendre bêtise villageoise, peut-être? En train de désapprendre? Peut-être signe de la terre que choses guérir. Peut-être pas. On verra.",
    "role": "desc",
@@ -4592,7 +4612,7 @@
    "speaker": "Miliyus",
    "source": "captured"
   },
-  "All Roads to Peace#457": {
+  "All Roads to Peace#459": {
    "src": "Mhm. Good! Sweetgale pulp make bugs avoid. Also make irritated skin soothe. Very good for bug bite.",
    "dst": "Mhm. Bien! Pulpe de myrte faire fuir bestioles. Aussi apaiser peau irritée. Très bon pour piqûres.",
    "role": "desc",
@@ -4602,7 +4622,7 @@
    "speaker": "Kreimu",
    "source": "captured"
   },
-  "All Roads to Peace#458": {
+  "All Roads to Peace#460": {
    "src": "Broken weapon parts not good alone, but still sharp. Can be used to make other weapons! Reuse good for earth- waste not!",
    "dst": "Morceaux d'arme cassée pas bons seuls, mais encore tranchants. Servir à faire autres armes! Réutiliser bon pour terre- pas gaspiller!",
    "role": "desc",
@@ -4612,7 +4632,7 @@
    "speaker": "Etemitoro",
    "source": "captured"
   },
-  "All Roads to Peace#459": {
+  "All Roads to Peace#461": {
    "src": "What in the... HEY! Why's one of those big, scary humans in here?! Nunny, I thought you said we were gonna play a game!",
    "dst": "Qu'est-ce que... HÉ! Pourquoi y a un de ces grands humains effrayants ici?! Nunny, tu avais dit qu'on allait jouer!",
    "role": "desc",
@@ -4622,7 +4642,7 @@
    "speaker": "?????????",
    "source": "captured"
   },
-  "All Roads to Peace#460": {
+  "All Roads to Peace#462": {
    "src": "We are. This human isn't actually so bad. Care to introduce yourselves?",
    "dst": "C'est le cas. Cet humain n'est pas si méchant. Vous vous présentez?",
    "role": "desc",
@@ -4632,7 +4652,7 @@
    "speaker": "Nunexetor",
    "source": "captured"
   },
-  "All Roads to Peace#461": {
+  "All Roads to Peace#463": {
    "src": "Silly little goblins. Who goes and names themself after fruits?",
    "dst": "Petits gobelins idiots. Qui irait se donner un nom de fruit?",
    "role": "desc",
@@ -4642,7 +4662,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#462": {
+  "All Roads to Peace#464": {
    "src": "Guess goblins are just sort of fickle like that. But again, you just have to find all four of them.",
    "dst": "Les gobelins sont sans doute capricieux comme ça. Mais encore une fois, il suffit de trouver les quatre.",
    "role": "desc",
@@ -4652,7 +4672,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#463": {
+  "All Roads to Peace#465": {
    "src": "None of them will have left the fortress, so it shouldn't take too long.",
    "dst": "Aucun d'eux n'aura quitté le fort, ça ne devrait pas être trop long.",
    "role": "desc",
@@ -4662,7 +4682,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#464": {
+  "All Roads to Peace#466": {
    "src": "I hear most humans are bullies. It's why Veltu over at the Trunkstump camp was training us to be tougher.",
    "dst": "Il paraît que les humains sont des brutes. C'est pour ça que Veltu, du camp Trunkstump, nous endurcissait.",
    "role": "desc",
@@ -4672,7 +4692,7 @@
    "speaker": "Grapes",
    "source": "captured"
   },
-  "All Roads to Peace#465": {
+  "All Roads to Peace#467": {
    "src": "I lost, so I don't care about the game anymore. I saw Blueberry over by that one orc who keeps trying to lift that rock.",
    "dst": "J'ai perdu, alors le jeu ne m'intéresse plus. J'ai vu Blueberry près de cet orque qui n'arrête pas d'essayer de soulever ce rocher.",
    "role": "desc",
@@ -4682,7 +4702,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#466": {
+  "All Roads to Peace#468": {
    "src": "Ack! I saw Grapes on the hanging flag! Don't hurt me!",
    "dst": "Aïe! J'ai vu Grapes sur le drapeau! Me fais pas mal!",
    "role": "desc",
@@ -4692,7 +4712,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#467": {
+  "All Roads to Peace#469": {
    "src": "Y'know, I probably shouldn't tell you this, but I could actually see Mango over in the other tower! She probably figured it was tough to get to.",
    "dst": "Tu sais, je ne devrais sûrement pas te le dire, mais je vois Mango dans l'autre tour! Elle a dû se dire que c'était dur d'y accéder.",
    "role": "desc",
@@ -4702,7 +4722,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#468": {
+  "All Roads to Peace#470": {
    "src": "Uh... I wonder where Peaches went? I know he loves playing in the creeks at Waterway, so... Oh. I shouldn't spoil their spot.",
    "dst": "Euh... Où est passé Peaches? Je sais qu'il adore jouer dans les ruisseaux de Waterway, alors... Oh. Je ne devrais pas trahir sa cachette.",
    "role": "desc",
@@ -4712,7 +4732,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#469": {
+  "All Roads to Peace#471": {
    "src": "Yeah, I guess it wasn't as boring as I thought.",
    "dst": "Ouais, c'était pas aussi ennuyeux que je pensais.",
    "role": "desc",
@@ -4722,7 +4742,7 @@
    "speaker": "Mango",
    "source": "captured"
   },
-  "All Roads to Peace#470": {
+  "All Roads to Peace#472": {
    "src": "...Your shoe's unlaced, human.",
    "dst": "...Ton lacet est défait, humain.",
    "role": "desc",
@@ -4732,7 +4752,7 @@
    "speaker": "Blueberry",
    "source": "captured"
   },
-  "All Roads to Peace#471": {
+  "All Roads to Peace#473": {
    "src": "Not much else to say. Was fun, I suppose.",
    "dst": "Rien d'autre à dire. C'était drôle, je suppose.",
    "role": "desc",
@@ -4742,7 +4762,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#472": {
+  "All Roads to Peace#474": {
    "src": "Hey! Human! Human who hunt spineback boar and help heal healer!",
    "dst": "Hé! Humain! Humain qui chasser dos-épineux et aider soigner guérisseur!",
    "role": "desc",
@@ -4752,7 +4772,7 @@
    "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#473": {
+  "All Roads to Peace#475": {
    "src": "Not stupid human who go around kill other orc! Good human! Can trust. So trust, will ask for small thing.",
    "dst": "Pas humain stupide qui tuer autres orques! Bon humain! Pouvoir faire confiance. Alors confiance, demander petite chose.",
    "role": "desc",
@@ -4762,27 +4782,27 @@
    "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#474": {
+  "All Roads to Peace#476": {
    "src": "Oh, human forget. Teiren tell again! Southeast of fort, past ridge, Teiren old camp.",
    "dst": "Oh, humain oublier. Teiren redire! Au sud-est du fort, après la crête, vieux camp de Teiren.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#475": {
+  "All Roads to Peace#477": {
    "src": "Forgot important thing there. Need make sure Peloros no run into firepit. So, you go get!",
    "dst": "Oublié chose importante là-bas. Vérifier Peloros pas courir dans foyer. Toi aller chercher!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#476": {
+  "All Roads to Peace#478": {
    "src": "Lady, everything the wind touches is OURS! Not ta mention we're so close to the mountains we live on! This camp's our property, and that thing you got's part of the camp!",
    "dst": "Ma p'tite dame, tout ce que touche le vent est A NOUS! Sans compter qu'on est tout près des montagnes où on vit! Ce camp est à nous, et ce truc que t'as fait partie du camp!",
    "role": "desc",
@@ -4792,7 +4812,7 @@
    "speaker": "Freelancer",
    "source": "captured"
   },
-  "All Roads to Peace#477": {
+  "All Roads to Peace#479": {
    "src": "One so brazen as yourself could never share in the bounties of nature! Now begone, and leave me be!",
    "dst": "Un être si effronté ne partagera jamais les bienfaits de la nature! Hors d'ici, laissez-moi en paix!",
    "role": "desc",
@@ -4802,67 +4822,67 @@
    "speaker": "Alraune",
    "source": "captured"
   },
-  "All Roads to Peace#478": {
+  "All Roads to Peace#480": {
    "src": "Will say, got thing from Earthpit. Was brought by Holehold gofer during party.",
    "dst": "Pour dire, chose venir d'Earthpit. Apportée par coursier de Holehold pendant la fête.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#479": {
+  "All Roads to Peace#481": {
    "src": "Special thing! Kept for long time. Important, so was bad to forget.",
    "dst": "Chose spéciale! Gardée longtemps. Importante, alors mal d'oublier.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#480": {
+  "All Roads to Peace#482": {
    "src": "Will maybe invite human to next party!",
    "dst": "Peut-être inviter humain à prochaine fête!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Teiren",
    "source": "captured"
   },
-  "All Roads to Peace#481": {
+  "All Roads to Peace#483": {
    "src": "Earth say what earth should be. Only need to listen to her.",
    "dst": "Terre dire ce que terre doit être. Seulement besoin de l'écouter.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
-  "All Roads to Peace#482": {
+  "All Roads to Peace#484": {
    "src": "Earth say rock should stay here, then rock stays here. Simple.",
    "dst": "Terre dire rocher rester ici, alors rocher reste ici. Simple.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
-  "All Roads to Peace#483": {
+  "All Roads to Peace#485": {
    "src": "Hurts, seeing earth rot in north. Big-nose grubs should feel her pain too- they make earth sick!",
    "dst": "Mal de voir terre pourrir au nord. Larves à gros nez devoir sentir sa douleur- elles rendre terre malade!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yunelsu",
    "source": "captured"
   },
-  "All Roads to Peace#484": {
+  "All Roads to Peace#486": {
    "src": "How can Zuett say human trying end war, when human START WAR AGAIN?!",
    "dst": "Comment Zuett dire humain essayer finir guerre, quand humain RECOMMENCER GUERRE?!",
    "role": "desc",
@@ -4872,7 +4892,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#485": {
+  "All Roads to Peace#487": {
    "src": "THAT. IS. THE. POINT!! Villager get human to fight for them! Cease-fire say Villager not attack orc. Then, human come over ocean. Try make peace- get attack!",
    "dst": "C'EST. TOUT. LE. PROBLÈME!! Villageois faire combattre humain pour eux! Trêve dire villageois pas attaquer orque. Puis humain traverser océan. Essayer paix- être attaqué!",
    "role": "desc",
@@ -4882,7 +4902,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#486": {
+  "All Roads to Peace#488": {
    "src": "See human attack. Villager get human to attack, say lies to trick humans. Orcs defend self. Then, three Rai-orc die at Earthpit, Cliffhearth, Trunkstump goblin camp.",
    "dst": "Voir humain attaquer. Villageois pousser humain à attaquer, mentir pour tromper humains. Orques se défendre. Puis trois orques Rai mourir à Earthpit, Cliffhearth, camp gobelin de Trunkstump.",
    "role": "desc",
@@ -4892,7 +4912,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#487": {
+  "All Roads to Peace#489": {
    "src": "Orc take human fort built in dying earth forest. Cannot know if human planning another attack! But not kill human. Hold human instead.",
    "dst": "Orque prendre fort humain bâti dans forêt de terre mourante. Impossible savoir si humain préparer autre attaque! Mais pas tuer humain. Garder humain plutôt.",
    "role": "desc",
@@ -4902,7 +4922,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#488": {
+  "All Roads to Peace#490": {
    "src": "War only killing us! If tried talk to human instead of go to sharpen spear and fight back, maybe human would learned faster than now.",
    "dst": "Guerre seulement nous tuer! Si essayer parler à humain au lieu d'aiguiser lance et riposter, peut-être humain apprendre plus vite que maintenant.",
    "role": "desc",
@@ -4912,7 +4932,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#489": {
+  "All Roads to Peace#491": {
    "src": "Listen. Zuett. I want war stop too. But you must understand the risk here. Cannot make decision lightly. Villager go back on word- see writing, find way around writing.",
    "dst": "Écoute. Zuett. Moi vouloir fin de guerre aussi. Mais toi devoir comprendre risque. Pas décider à la légère. Villageois revenir sur parole- voir écrit, trouver moyen contourner écrit.",
    "role": "desc",
@@ -4922,7 +4942,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#490": {
+  "All Roads to Peace#492": {
    "src": "...that right. Prepare, human. Arrai-Veretel strongest orc. Strong in everything. Mind, body, power, spirit.",
    "dst": "...c'est vrai. Prépare-toi, humain. Arrai-Veretel orque la plus forte. Forte en tout. Esprit, corps, puissance, âme.",
    "role": "desc",
@@ -4932,7 +4952,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#491": {
+  "All Roads to Peace#493": {
    "src": "Zuett still think human trying to be good. Still think can help stupid war end. Knock sense into Arrai-Veretel. Arena is down stairs.",
    "dst": "Zuett encore penser humain essayer être bon. Encore penser pouvoir aider finir guerre stupide. Ramener Arrai-Veretel à la raison. Arène en bas des marches.",
    "role": "desc",
@@ -4942,7 +4962,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#492": {
+  "All Roads to Peace#494": {
    "src": "Before fight... Must perform ritual. This challenge need respect. I do not respect you, human, but will show respect anyway.",
    "dst": "Avant combat... Devoir faire rituel. Ce défi demander respect. Moi pas te respecter, humain, mais montrer respect quand même.",
    "role": "desc",
@@ -4952,7 +4972,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#493": {
+  "All Roads to Peace#495": {
    "src": "Hmh. Human probably trying end war to start with. Just on wrong side. Can agree, Zuett.",
    "dst": "Hmh. Humain sûrement vouloir finir guerre depuis début. Juste mauvais camp. Être d'accord, Zuett.",
    "role": "desc",
@@ -4962,7 +4982,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#494": {
+  "All Roads to Peace#496": {
    "src": "Give opportunity for human to learn and villager to show respect. They not attack, then will be open to more negotiation.",
    "dst": "Donner chance à humain d'apprendre et à villageois de montrer respect. Eux pas attaquer, alors ouverts à plus de négociation.",
    "role": "desc",
@@ -4972,7 +4992,7 @@
    "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#495": {
+  "All Roads to Peace#497": {
    "src": "Peace first step to heal. ...unless villager keep doing stupid thing. Then may need fight anyway.",
    "dst": "Paix premier pas pour guérir. ...sauf si villageois faire bêtises. Alors peut-être combattre quand même.",
    "role": "desc",
@@ -4982,7 +5002,7 @@
    "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#496": {
+  "All Roads to Peace#498": {
    "src": "That's the cease-fire agreement! You need to hand this to Captain Goruca- He should be waiting in {p} still.",
    "dst": "C'est l'accord de cessez-le-feu! Vous devez le remettre au capitaine Goruca- il devrait toujours attendre à {p}.",
    "role": "desc",
@@ -4992,47 +5012,47 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#497": {
+  "All Roads to Peace#499": {
    "src": "Maybe see human again soon. Hopefully in good spirit and on good faith.",
    "dst": "Peut-être revoir humain bientôt. Espérer avec bon esprit et bonne foi.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Zuett",
    "source": "captured"
   },
-  "All Roads to Peace#498": {
+  "All Roads to Peace#500": {
    "src": "Go on. Give to whatever villager need to see it. Let them learn.",
    "dst": "Aller. Donner à villageois qui devoir voir. Les laisser apprendre.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arrai-Veretel",
    "source": "captured"
   },
-  "All Roads to Peace#499": {
+  "All Roads to Peace#501": {
    "src": "...Think new thoughts. Difficult ones, from now on.",
    "dst": "...Penser pensées nouvelles. Difficiles, désormais.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
-  "All Roads to Peace#500": {
+  "All Roads to Peace#502": {
    "src": "Keep thinking too. Not just copy what see. Figure for self what good and bad.",
    "dst": "Continuer penser aussi. Pas copier ce que voir. Trouver soi-même bien et mal.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ureietun",
    "source": "captured"
   },
-  "All Roads to Peace#501": {
+  "All Roads to Peace#503": {
    "src": "After the way they so savagely attacked our outpost and the way they've rebuffed our diplomacy squads, I wasn't expecting this.",
    "dst": "Vu la sauvagerie de leur attaque contre notre avant-poste et la façon dont ils ont repoussé nos diplomates, je ne m'attendais pas à ça.",
    "role": "desc",
@@ -5042,9 +5062,19 @@
    "speaker": "Captain Goruca",
    "source": "captured"
   },
-  "All Roads to Peace#502": {
+  "All Roads to Peace#504": {
    "src": "You know, that one guy was going off about that orc catapult or whatever the entire time you were gone. He's shut up now, but criminy!",
    "dst": "Ce type n'a pas cessé de râler sur cette catapulte orque ou je ne sais quoi pendant votre absence. Il s'est tu, mais bon sang!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "",
+   "speaker": "Captain Goruca",
+   "source": "captured"
+  },
+  "All Roads to Peace#505": {
+   "src": "The cuts are closing underneath the balm, and his breathing is becoming more steady. Did you do it...?",
+   "dst": "Les coupures se referment sous le baume, et sa respiration devient plus régulière. Vous avez réussi...?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
@@ -5052,13 +5082,163 @@
    "speaker": "",
    "source": "captured"
   },
-  "All Roads to Peace#503": {
-   "src": "The cuts are closing underneath the balm, and his breathing is becoming more steady. Did you do it...?",
-   "dst": "Les coupures se referment sous le baume, et sa respiration devient plus régulière. Vous avez réussi...?",
+  "All Roads to Peace#506": {
+   "src": "Make whatever preparations you need to break through the orcish defenses, and then go to the orcish fortress!",
+   "dst": "Faites tous les préparatifs nécessaires pour percer les défenses orques, puis rendez-vous à la forteresse orque!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "All Roads to Peace",
    "stage": "",
+   "speaker": "Captain Goruca",
+   "source": "captured"
+  },
+  "All Roads to Peace#507": {
+   "src": "Remember, don't come back without a cease-fire...or if peace is out of the question, the chieftain's head!",
+   "dst": "N'oubliez pas: ne revenez pas sans un cessez-le-feu... ou, si la paix est impossible, la tête du chef!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "",
+   "speaker": "Captain Goruca",
+   "source": "captured"
+  },
+  "All Roads to Peace#508": {
+   "src": "Hunt an Elite Boar for its meat at the hunting grounds at [-{~}, {~}, -{~}]",
+   "dst": "Chassez un Elite Boar pour sa viande au terrain de chasse en [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#509": {
+   "src": "You need to make an herbal balm to try and heal the orc with.",
+   "dst": "Vous devez préparer un baume aux herbes pour tenter de soigner l'orque.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#510": {
+   "src": "Human do instead. Want to see if human able. Supposed to be soldier- soldier must run to battlefield fast!",
+   "dst": "Humain faire à la place. Vouloir voir si humain capable. Censé être soldat- soldat devoir courir vite au champ de bataille!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured"
+  },
+  "All Roads to Peace#511": {
+   "src": "Cliffhearth also have runners, but Cliffhearth more for communication. Make message instead of bring message.",
+   "dst": "Cliffhearth aussi avoir coureurs, mais Cliffhearth plutôt pour communication. Faire message au lieu de porter message.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured"
+  },
+  "All Roads to Peace#512": {
+   "src": "All camp have purpose. Was more camp before, then villagers chase orcs away and make earth rot!",
+   "dst": "Chaque camp avoir but. Avant, plus de camps, puis villageois chasser orques et faire pourrir terre!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured"
+  },
+  "All Roads to Peace#513": {
+   "src": "Maybe half many camp as before now. Need to be strong so big grubs not chase away again!",
+   "dst": "Peut-être moitié moins de camps qu'avant maintenant. Devoir être fort pour que grosses larves pas chasser encore!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Peloros",
+   "source": "captured"
+  },
+  "All Roads to Peace#514": {
+   "src": "She thrusts a piece of thick, leathery paper at you- the black ink reads 'Xoeinbor.' That could be said many different ways...",
+   "dst": "Elle vous tend un morceau de papier épais, comme du cuir- l'encre noire indique 'Xoeinbor'. Ça pourrait se prononcer de bien des façons...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#515": {
+   "src": "Bah... Kreimu worry too much. Will be fine now.",
+   "dst": "Bah... Kreimu trop s'inquiéter. Aller bien maintenant.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured"
+  },
+  "All Roads to Peace#516": {
+   "src": "...did not expect see good human in lifetime.",
+   "dst": "...pas croire voir bon humain dans toute vie.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured"
+  },
+  "All Roads to Peace#517": {
+   "src": "Armour still look gaudy though. Should wear orc leathers if want match style.",
+   "dst": "Armure toujours tape-à-l'oeil quand même. Devoir porter cuir orque si vouloir assorti au style.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "Ressinter",
+   "source": "captured"
+  },
+  "All Roads to Peace#518": {
+   "src": "That should be enough helping to convince Ureietun to let you through.",
+   "dst": "Ça devrait suffire comme aide pour convaincre Ureietun de vous laisser passer.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#519": {
+   "src": "Prepare, human. Arrai-Veretel strongest orc. Strong in everything. Mind, body, power, spirit.",
+   "dst": "Prépare-toi, humain. Arrai-Veretel orque la plus forte. Forte en tout. Esprit, corps, puissance, âme.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 8",
+   "speaker": "Zuett",
+   "source": "captured"
+  },
+  "All Roads to Peace#520": {
+   "src": "Speak to Arrai-Veretel in the meeting room to discuss the terms of peace",
+   "dst": "Parlez à Arrai-Veretel dans la salle de réunion pour discuter des conditions de paix",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 10",
+   "speaker": "",
+   "source": "captured"
+  },
+  "All Roads to Peace#521": {
+   "src": "Return to Captain Goruca at [-{~}, {~}, -{~}] with the cease-fire agreement",
+   "dst": "Retournez voir le capitaine Goruca en [-{~}, {~}, -{~}] avec l'accord de cessez-le-feu",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "All Roads to Peace",
+   "stage": "Stage 11",
    "speaker": "",
    "source": "captured"
   }

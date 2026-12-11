@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lost Soles",
-  "count": 69,
-  "translated": 69,
+  "count": 73,
+  "translated": 73,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#002": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#008": {
@@ -207,14 +207,14 @@
    "source": "wiki"
   },
   "Lost Soles#020": {
-   "src": "Ferndor sent you here, correct? That must mean you’re here to help find the hidden {~} digit code in the manor.",
+   "src": "Ferndor sent you here, correct? That must mean you're here to help find the hidden {~} digit code in the manor.",
    "dst": "O Ferndor te mandou aqui, certo? Então você veio ajudar a achar o código oculto de {~} dígitos da mansão.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 3",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#021": {
    "src": "The book is actually a diary written by our ancestors decades ago. It is actually very interesting, how they remodeled almost the whole house.",
@@ -637,14 +637,14 @@
    "source": "wiki"
   },
   "Lost Soles#063": {
-   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren’t evil! Feel free to visit us at any time!",
+   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren't evil! Feel free to visit us at any time!",
    "dst": "Tome, que tal umas esmeraldas e estas botas? São relíquias que a guilda Sodeta, antiga dona desta mansão, deu à minha família. Juro que não são malignas! Visite-nos quando quiser!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 10",
    "speaker": "Ferndor",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#064": {
    "src": "I wonder where those boots have gone... It's been such a long time. Do you know about the [Abysso Galoshes]?",
@@ -693,6 +693,46 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#069": {
+   "src": "It would be nice if you hurried and brought me the [Abysso Galoshes] and the [Boot Container] as fast as possible",
+   "dst": "Seria ótimo se você se apressasse e me trouxesse as [Abysso Galoshes] e o [Boot Container] o quanto antes",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "",
+   "speaker": "Ferndor",
+   "source": "captured"
+  },
+  "Lost Soles#070": {
+   "src": "You should tell Grandon about your discoveries.",
+   "dst": "Você deveria contar a Grandon sobre suas descobertas.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lost Soles",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lost Soles#071": {
+   "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement!",
+   "dst": "\"Jogue algo atrás do mapa na parede para revelar uma parte do código\"? Espere, deve ser o código do porão!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 7",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#072": {
+   "src": "It doesn't say where they are, just that they're well hidden and that there are additional clues around the house.",
+   "dst": "Não diz onde estão, só que estão bem escondidos e que há mais pistas pela casa.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 8",
    "speaker": "Grandon",
    "source": "captured"
   }

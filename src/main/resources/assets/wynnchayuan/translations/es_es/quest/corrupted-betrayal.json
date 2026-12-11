@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Corrupted Betrayal",
-  "count": 72,
-  "translated": 72,
+  "count": 84,
+  "translated": 84,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lanu",
    "source": "captured"
   },
   "Corrupted Betrayal#001": {
@@ -297,14 +297,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#029": {
-   "src": "Near a corrupted bridge, a ruin past its prime..",
+   "src": "Near a corrupted bridge, a ruin past its prime...",
    "dst": "Junto a un puente corrupto, una ruina que nadie estima..",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 1",
    "speaker": "Lanu",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#030": {
    "src": "Lives a cursed sheep, with the color of lime...",
@@ -437,14 +437,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#043": {
-   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there.",
+   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there at",
    "dst": "Ve a la residencia de Slykaar en [-{~}, {~}, -{~}] para descubrir qué se oculta allí.",
    "role": "desc",
    "kind": "objective",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#044": {
    "src": "By order of the city of {p}, I am here to keep other citizens from entering this house.",
@@ -567,14 +567,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#056": {
-   "src": "You all strive to be that hero of heroes, “Bob”, but here's the truth. He's lost. You're lost.",
+   "src": "You all strive to be that hero of heroes, \"Bob\", but here's the truth. He's lost. You're lost.",
    "dst": "Todos aspiráis a ser ese héroe de héroes, “Bob”, pero esta es la verdad. Él está perdido. Y tú también.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 5",
    "speaker": "Slykaar",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#057": {
    "src": "No one in the Wynn province is willing to make the sacrifices I am to gain power.",
@@ -725,6 +725,126 @@
    "stage": "Stage 6",
    "speaker": "Lanu",
    "source": "wiki"
+  },
+  "Corrupted Betrayal#072": {
+   "src": "Experiment Notes: Project \"Slingra\"",
+   "dst": "Notas del experimento: Proyecto \"Slingra\"",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#073": {
+   "src": "Entry {~}: Began collecting jungle animals of all types. Placed them in cages to ensure they won't escape. Will begin extracting DNA soon.",
+   "dst": "Entrada {~}: He empezado a reunir animales de la jungla de todo tipo. Los he metido en jaulas para que no escapen. Pronto empezaré a extraer su ADN.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#074": {
+   "src": "Entry {~}: All animal DNA has been extracted. Starting mutation of DNA; will collect results when finished.",
+   "dst": "Entrada {~}: Se ha extraído el ADN de todos los animales. Comienza la mutación del ADN; recogeré los resultados cuando termine.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#075": {
+   "src": "Entry {~}: All animal DNA failed to mutate. Turned into a slimy mass upon completion of mutation process. Will continue testing to get better results.",
+   "dst": "Entrada {~}: El ADN de ningún animal ha logrado mutar. Al completarse el proceso de mutación, se convirtió en una masa viscosa. Seguiré con las pruebas para obtener mejores resultados.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#076": {
+   "src": "Entry {~}: Still not getting substantial results. I have found however that the undead produce slime masses closer to a successful mutation.",
+   "dst": "Entrada {~}: Sigo sin obtener resultados sustanciales. Sin embargo, he descubierto que los no muertos producen masas viscosas más cercanas a una mutación exitosa.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#077": {
+   "src": "Entry {~}: Had the first successful mutation today. Achieved by combining two undead animals together. Very powerful; could be a good candidate for a soldier.",
+   "dst": "Entrada {~}: Hoy he logrado la primera mutación exitosa, combinando dos animales no muertos. Muy poderoso; podría ser un buen candidato a soldado.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#078": {
+   "src": "Entry {~}: I have discovered something darker. Stronger. If I can harness this power, I can be come the GOD of this world.",
+   "dst": "Entrada {~}: He descubierto algo más oscuro. Más fuerte. Si logro dominar este poder, podré convertirme en el DIOS de este mundo.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#079": {
+   "src": "You find a chest filled with dusty vials of...something. You begin to read the labels...",
+   "dst": "Encuentras un cofre lleno de viales polvorientos de... algo. Empiezas a leer las etiquetas...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#080": {
+   "src": "Jungle Ocelot DNA. Dire Wolf DNA. Even Jungle Fetish DNA? You begin to feel uncomfortable, but you keep looking.",
+   "dst": "ADN de ocelote de la jungla. ADN de lobo terrible. ¿Incluso ADN de fetiche de la jungla? Empiezas a sentirte incómodo, pero sigues mirando.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#081": {
+   "src": "You find a vial at the very bottom. It seems to have burned a hole of darkness right through the bottom of the chest...",
+   "dst": "Encuentras un vial al fondo del todo. Parece haber quemado un agujero de oscuridad que atraviesa el fondo del cofre...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#082": {
+   "src": "You try to read the label, but it strains your eyes just looking at it. All you can make out is \"Vial of Dernic Essence\"...",
+   "dst": "Intentas leer la etiqueta, pero solo con mirarla te duelen los ojos. Lo único que logras distinguir es \"Vial de esencia Dernic\"...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#083": {
+   "src": "...it's probably best to stop looking now.",
+   "dst": "...mejor dejar de mirar ya.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }
