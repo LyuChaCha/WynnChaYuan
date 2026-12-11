@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25260,
-  "translated": 25258,
+  "count": 25275,
+  "translated": 25273,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -108888,18 +108888,19 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#001": {
    "src": "Hm, I just now am seeing a strange trail on the ground... it matches the color of the gemstone! It may take you to him, please, follow it!",
-   "dst": "む… 今、地面に妙な跡があるのに気づきました… 宝石と同じ色です！息子の元へ導くかもしれません、どうか追ってください！",
+   "dst": "む… 今、{c2}地面に妙な跡{/}があるのに気づきました… 宝石と同じ色です！息子の元へ導くかもしれません、どうか{c2}追ってください{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Gracen",
+   "source": "captured",
+   "note": "{c2}a strange trail on the ground...{/} , {c2}follow it{/}"
   },
   "Lost in the Jungle#002": {
    "src": "You should talk to Aryn now...",
@@ -108928,7 +108929,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#005": {
@@ -109002,14 +109003,14 @@
    "source": "wiki"
   },
   "Lost in the Jungle#012": {
-   "src": "You Wynn warriors, however... great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
+   "src": "You Wynn warriors, however... Great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
    "dst": "ですが、あなた方 Wynn の戦士の武勇は語り草です。あなたならきっと、ジャングルにも立ち向かえるでしょう？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "Stage 1",
    "speaker": "Gracen",
-   "source": "wiki"
+   "source": "capture"
   },
   "Lost in the Jungle#013": {
    "src": "I beg of you, please, find my son. I do not know quite where he is, but undoubtedly he has been taken quite a ways in...",
@@ -109211,6 +109212,16 @@
    "speaker": "Gracen",
    "source": "wiki"
   },
+  "Lost in the Jungle#033": {
+   "src": "Welcome back to the village, friend. May good fortune always find you.",
+   "dst": "村へようこそ、友よ。これからもずっと幸運があなたに訪れますように。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost in the Jungle",
+   "stage": "",
+   "speaker": "Gracen",
+   "source": "capture"
+  },
   "Lost Royalty#000": {
    "src": "Have you gotten the king's son freed yet? The jungle mercenaries most likely have him held near that run-down old farm.",
    "dst": "王の息子は解放できたか？ジャングルの傭兵たちは、あの荒れ果てた古い農場の近くに彼を閉じ込めている可能性が高い。",
@@ -109218,7 +109229,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Yavlis",
    "source": "captured"
   },
   "Lost Royalty#001": {
@@ -109228,7 +109239,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#002": {
@@ -109238,7 +109249,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#003": {
@@ -109248,7 +109259,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#004": {
@@ -109258,7 +109269,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#005": {
@@ -109268,7 +109279,7 @@
    "kind": "dialogue",
    "quest": "Lost Royalty",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prince of Troms",
    "source": "captured"
   },
   "Lost Royalty#006": {
@@ -109332,14 +109343,14 @@
    "source": "wiki"
   },
   "Lost Royalty#012": {
-   "src": "Talk to the Mercenary Leader in their hideout outside {p}",
-   "dst": "{p} の外の隠れ家で傭兵の頭と話す",
+   "src": "Talk to the mercenary leader in their hideout outside {p} at [-{~}, {~}, -{~}]",
+   "dst": "{p} の [-{~}, {~}, -{~}] にある外の隠れ家で傭兵の頭と話す",
    "role": "desc",
    "kind": "objective",
    "quest": "Lost Royalty",
    "stage": "Stage 2",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Lost Royalty#013": {
    "src": "Excuse me?! What are you doing here, how did you find our secret hideout?",
@@ -109530,6 +109541,16 @@
    "stage": "Stage 6",
    "speaker": "Yavlis",
    "source": "wiki"
+  },
+  "Lost Royalty#032": {
+   "src": "Hm...one problem, straight into another. The king's son is fine, but now the king himself is indisposed and unavailable...",
+   "dst": "うーん……一つの問題が解決したかと思えば、すぐにまた別の問題が……王子のほうは大丈夫だが、今度は王様ご自身が体調を崩して、お会いできないようだ……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Royalty",
+   "stage": "",
+   "speaker": "Yavlis",
+   "source": "capture"
   },
   "Lost Soles#000": {
    "src": "You can keep them for now but i will need them back if your mission is successful!",
@@ -129452,7 +129473,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Out of my Mind#001": {
@@ -129472,7 +129493,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#003": {
@@ -129492,7 +129513,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#005": {
@@ -129502,7 +129523,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#006": {
@@ -129532,7 +129553,7 @@
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ariodo",
    "source": "captured"
   },
   "Out of my Mind#009": {
@@ -129607,13 +129628,14 @@
   },
   "Out of my Mind#016": {
    "src": "You tell the group of kids your experiences of strange creatures, even stranger men as well as a hazy memory about... a coconut?",
-   "dst": "子供たちに、奇妙な生き物やもっと奇妙な男たちの話、そしてぼんやりした記憶を語る…ココナッツの？",
+   "dst": "{c1}子供たちに、奇妙な生き物やもっと奇妙な男たちの話、そしてぼんやりした記憶を語る…ココナッツの？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}You tell the group of kids your experiences of strange creatures, even stranger men as well as a hazy memory about... a coconut?{/}"
   },
   "Out of my Mind#017": {
    "src": "Speak with the {p} children in the treehouse.",
@@ -129716,14 +129738,14 @@
    "source": "wiki"
   },
   "Out of my Mind#027": {
-   "src": "Find a way inside the house at [-{~},-{~}]",
-   "dst": "[-{~},-{~}] の家に入る方法を探す",
+   "src": "Find a way inside the house at [-{~}, {~}, -{~}]",
+   "dst": "[-{~}, {~}, -{~}] の家に入る方法を探す",
    "role": "desc",
    "kind": "objective",
    "quest": "Out of my Mind",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Out of my Mind#028": {
    "src": "Explore the hidden lab in search of information",
@@ -129786,14 +129808,14 @@
    "source": "wiki"
   },
   "Out of my Mind#034": {
-   "src": "Let us go now, time is precious.",
-   "dst": "さあ行こう、時間は貴重だ。",
+   "src": "Let us go now, time is precious!",
+   "dst": "さあ行こう、時間は貴重だ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 4",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "capture"
   },
   "Out of my Mind#035": {
    "src": "I'm just a normal guy, so why can't anyone appreciate me for once? I'm sure you do, right?",
@@ -129866,14 +129888,14 @@
    "source": "wiki"
   },
   "Out of my Mind#042": {
-   "src": "Just stay here for one more momen...",
-   "dst": "もう少しだけここにいてく…",
+   "src": "Just stay here for one more momen-",
+   "dst": "もう少しだけここにいてく-",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "capture"
   },
   "Out of my Mind#043": {
    "src": "Oh my, a ghost? Wait, is this just you, my trusty friend, playing a prank on me? No? Well that certainly is a problem!",
@@ -129897,23 +129919,25 @@
   },
   "Out of my Mind#045": {
    "src": "The [Cart] can carry the coconut from one end of the platform to another for a few tiles, while the [Fan] can push the coconut even further.",
-   "dst": "[Cart] はココナッツを台の端から端へ数マス運べて、[Fan] はココナッツをさらに遠くへ押し出せる。",
+   "dst": "{c2}[Cart]{/} はココナッツを台の端から端へ数マス運べて、{c2}[Fan]{/} はココナッツをさらに遠くへ押し出せる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[Cart]{/} , {c2}[Fan]{/}"
   },
   "Out of my Mind#046": {
    "src": "The [Hammer] is able to knock the coconut over a one space gap while the [Cannon] can shoot the coconut one grid up diagonally in the direction it is facing.",
-   "dst": "[Hammer] はココナッツを1マスの隙間越しに打ち飛ばせて、[Cannon] は向いている方向の斜め上1マスにココナッツを撃ち出せる。",
+   "dst": "{c2}[Hammer]{/} はココナッツを1マスの隙間越しに打ち飛ばせて、{c2}[Cannon]{/} は向いている方向の斜め上1マスにココナッツを撃ち出せる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 5",
    "speaker": "Ariodo",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[Hammer]{/} , {c2}[Cannon]{/}"
   },
   "Out of my Mind#047": {
    "src": "I think I hit my head too, so I'll need your help deciding where to place each part. You want to get the coconut across to the green tile, remember?",
@@ -130016,14 +130040,15 @@
    "source": "wiki"
   },
   "Out of my Mind#057": {
-   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One... two... two huge bumps!",
-   "dst": "ヤシガニにやられたとか言ってたのは確かだぜ、頭を見てみろよ。一つ…二つ…でっかいこぶが二つ！",
+   "src": "I'm pretty sure they mentioned something about being hit by coconut crabs, and just look at their head. One.. two.. two huge bumps!",
+   "dst": "ヤシガニにやられたとか言ってたのは確かだぜ、頭を見てみろよ。一つ…二つ…でっかいこぶが{c2}二つ{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Out of my Mind",
    "stage": "Stage 6",
    "speaker": "Prentiss",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "two.. {c2}two{/} huge {c2} は太字"
   },
   "Out of my Mind#058": {
    "src": "Oh fine... whatever you say, Prentiss. I'm sure they'll bring you on some wacky adventures next time around!",
@@ -130063,6 +130088,116 @@
    "quest": "Out of my Mind",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#062": {
+   "src": "How's it looking, found anything yet? We're waiting here eagerly for you! Be sure to check out that house near the spooky ruins outside of town.",
+   "dst": "どう？　もう何か見つかった？　こっちでは、君を心待ちにしているよ！　町の外にある不気味な廃墟のそばにある家も、忘れずにチェックしてね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#063": {
+   "src": "In case you lost the key, we have some spares back inside our base.",
+   "dst": "もし一鍵をなくしちゃっても、基地の中に予備がいくつかあるよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "Stage 1",
+   "speaker": "Prentiss",
+   "source": "captured"
+  },
+  "Out of my Mind#064": {
+   "src": "So this must be the house that the kids were talking about.. perhaps there is a way inside?",
+   "dst": "これが子供たちが話していた家なんだろう……もしかすると、中に入る方法があるかも？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 2",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#065": {
+   "src": "As Ariodo continues to tell every excrutiating detail of the book, you start to notice some of the library's residents.",
+   "dst": "Ariodo がこの本の痛ましいほどの細部を次々と語り続けるにつれ、図書館に住む住人たちの姿が徐々に目につくようになる。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#066": {
+   "src": "Perhaps it is best to stay quiet until the exit.",
+   "dst": "おそらく、出口に着くまでは黙っているのが一番だろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#067": {
+   "src": "As you are about to leave the lab, an issue arises.",
+   "dst": "研究室を出ようとしたその時、問題が発生した。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#068": {
+   "src": "The entrance has been cleared. What could lay behind it?",
+   "dst": "入り口は片付いた。その先には何があるのだろうか？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#069": {
+   "src": "After whatever that was, nothing could possibly surprise you. Time to get back to the {p} Kids before things go awry again.",
+   "dst": "あれが何であれ、もう驚かせるものなど何もないだろう。また事態が悪化する前に、{p} にいる子供達のところに戻る時だ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Out of my Mind",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Out of my Mind#070": {
+   "src": "Hello again, our honorary group member! Find anything else weird about town?",
+   "dst": "また会ったね、僕たちの名誉メンバー！ 町で他に何か変なことは見つかった？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Todd",
+   "source": "captured"
+  },
+  "Out of my Mind#071": {
+   "src": "I thought we decided to pretend we forgot about that, Todd!",
+   "dst": "Todd 、あの件は忘れたふりをするって決めたはずじゃなかったの！？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Viola",
+   "source": "captured"
+  },
+  "Out of my Mind#072": {
+   "src": "Oh my gosh Viola, you can't just say that! They're right in front of you!",
+   "dst": "えーっ、 Viola 、そんなこと言っちゃダメだよ！ 目の前にいるんだから！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Out of my Mind",
+   "stage": "",
+   "speaker": "Prentiss",
    "source": "captured"
   },
   "Overture to Despair#000": {
@@ -214594,13 +214729,14 @@
   },
   "The Passage (Quest)#002": {
    "src": "If you want access, talk to him, he's the recruiter of the town! His name is Ildan. He's just southwest of here.",
-   "dst": "通りたいなら父ちゃんと話して、町の勧誘係だから！名前は Ildan、ここの南西にいるよ。",
+   "dst": "通りたいなら父ちゃんと話して、町の勧誘係だから！名前は Ildan、{c2}ここの南西にいるよ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "Stage 1",
    "speaker": "Wirt",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}He's just southwest of here.{/}"
   },
   "The Passage (Quest)#003": {
    "src": "Find Ildan in {p} at [-{~}, {~}, -{~}] and ask to be a member of the town",
@@ -214664,33 +214800,36 @@
   },
   "The Passage (Quest)#009": {
    "src": "You can access the tomb from a sacrificial shrine, I've heard, but I'm not sure how. There are probably hints nearby the shrine.",
-   "dst": "生贄の祠から墓に入れると聞いたが、方法はわからん。祠の近くに手がかりがあるはずだ。",
+   "dst": "{c2}生贄の祠から{/}墓に入れると聞いたが、方法はわからん。{c2}祠の近くに手がかり{/}があるはずだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "Stage 2",
    "speaker": "Ildan",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}from a sacrificial shrine,{/} , {c2}hints nearby the shrine.{/}"
   },
   "The Passage (Quest)#010": {
    "src": "Bring me back [{~} Antic Bead] as a proof of its death, and I will let you become a citizen.",
-   "dst": "死んだ証に [{~} 奇妙なビーズ] を持ち帰ってくれれば、町民にしてやろう。",
+   "dst": "死んだ証に {c2}[{~} 奇妙なビーズ] {/}を持ち帰ってくれれば、町民にしてやろう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "Stage 2",
    "speaker": "Ildan",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[{~} Antic Bead]{/}"
   },
   "The Passage (Quest)#011": {
    "src": "I've marked the direction to the shrine in your book. Remember, there should be hints right nearby the shrine. Good luck.",
-   "dst": "祠への方角を君の本に記しておいた。いいか、手がかりは祠のすぐ近くにあるはずだ。幸運を。",
+   "dst": "祠への方角を君の本に記しておいた。いいか、{c2}手がかりは祠のすぐ近くにあるはずだ。{/}幸運を。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "Stage 2",
    "speaker": "Ildan",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}there should be hints right nearby the shrine.{/}"
   },
   "The Passage (Quest)#012": {
    "src": "Search for clues near [-{~}, {~}, -{~}] and bring back [{~} Antic Bead] to Ildan.",
@@ -214829,7 +214968,7 @@
    "kind": "dialogue",
    "quest": "The Passage (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ildan",
    "source": "captured"
   },
   "The Passage (Quest)#026": {
@@ -214866,6 +215005,16 @@
    "quest": "The Passage (Quest)",
    "stage": "",
    "speaker": "Troms Citizen",
+   "source": "captured"
+  },
+  "The Passage (Quest)#029": {
+   "src": "Talk to Wirt in {p} at [-{~}, {~}, -{~}]",
+   "dst": "{p} の [-{~}, {~}, -{~}] にいる Wirt に話しかける",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Passage (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "The Price of Ingenuity#000": {
@@ -253713,6 +253862,16 @@
    "quest": "WynnExcavation Site D",
    "stage": "",
    "speaker": "Retired Clockmaker",
+   "source": "captured"
+  },
+  "WynnExcavation Site D#143": {
+   "src": "Help, the king is... wait. No you're not strong enough yet, come back when you reached Level {~}.",
+   "dst": "助けてくれ、王が… いや待て。君はまだ力不足だ。レベル {~} になったらまた来てくれ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "WynnExcavation Site D",
+   "stage": "",
+   "speaker": "Royal Advisor Carlos",
    "source": "captured"
   },
   "Zhight Island (Quest)#000": {
