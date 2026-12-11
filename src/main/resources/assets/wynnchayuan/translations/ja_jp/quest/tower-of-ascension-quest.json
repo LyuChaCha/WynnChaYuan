@@ -18,13 +18,14 @@
   },
   "Tower of Ascension (Quest)#001": {
    "src": "Welcome to the {p}!",
-   "dst": "{p} へようこそ！",
+   "dst": "{c2}{p}{/} へようこそ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
    "speaker": "Ankou",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}{p}{/} {c2}は太字"
   },
   "Tower of Ascension (Quest)#002": {
    "src": "I challenge you to reach the final floor!",
@@ -108,13 +109,14 @@
   },
   "Tower of Ascension (Quest)#010": {
    "src": "Turn left and head to the first floor...if you dare...",
-   "dst": "左へ曲がって第一階層へ…勇気があるならな…",
+   "dst": "{c1}左へ曲がって第一階層へ…勇気があるならな…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
    "speaker": "Ankou",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c1}Turn left and head to the first floor...if you dare...{/}"
   },
   "Tower of Ascension (Quest)#011": {
    "src": "Well done, adventurer, you have successfully completed this floor! You may proceed.",
@@ -193,7 +195,7 @@
    "kind": "dialogue",
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Floormaster",
    "source": "captured"
   },
   "Tower of Ascension (Quest)#019": {
@@ -204,6 +206,96 @@
    "quest": "Tower of Ascension (Quest)",
    "stage": "",
    "speaker": "Ankou",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#020": {
+   "src": "Collect {~} tokens and hand them to the Floor Master [Floor {~}, Level {~}]",
+   "dst": "トークンを{~}個集めて、フロアマスター [第{~}階層、レベル {~}] に渡す。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#021": {
+   "src": "Collect the boss token and hand it to the Floor Master [Floor {~}, Level {~}]",
+   "dst": "ボストークンを個集めて、フロアマスター [第{~}階層、レベル {~}] に渡す。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#022": {
+   "src": "Begin the Second Floor (Recommended Level: {~}-{~})",
+   "dst": "第二階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#023": {
+   "src": "Begin the Third Floor (Recommended Level: {~}-{~})",
+   "dst": "第三階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#024": {
+   "src": "Begin the Fourth Floor (Recommended Level: {~}-{~})",
+   "dst": "第四階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#025": {
+   "src": "Begin the Fifth Floor (Recommended Level: {~}-{~})",
+   "dst": "第五階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#026": {
+   "src": "Begin the Sixth Floor (Recommended Level: {~}-{~})",
+   "dst": "第六階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#027": {
+   "src": "Begin the Seventh Floor (Recommended Level: {~}-{~})",
+   "dst": "第七階層へ進む（推奨レベル：{~}-{~}）",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Tower of Ascension (Quest)#028": {
+   "src": "Talk to Ankou",
+   "dst": "Ankou と話す",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Tower of Ascension (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }
