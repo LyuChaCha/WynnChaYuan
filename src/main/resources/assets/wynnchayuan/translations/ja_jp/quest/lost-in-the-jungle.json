@@ -13,18 +13,19 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#001": {
    "src": "Hm, I just now am seeing a strange trail on the ground... it matches the color of the gemstone! It may take you to him, please, follow it!",
-   "dst": "む… 今、地面に妙な跡があるのに気づきました… 宝石と同じ色です！息子の元へ導くかもしれません、どうか追ってください！",
+   "dst": "む… 今、{c2}地面に妙な跡{/}があるのに気づきました… 宝石と同じ色です！息子の元へ導くかもしれません、どうか{c2}追ってください{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Gracen",
+   "source": "captured",
+   "note":"{c2}a strange trail on the ground...{/} , {c2}follow it{/}"
   },
   "Lost in the Jungle#002": {
    "src": "You should talk to Aryn now...",
@@ -53,7 +54,7 @@
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "",
-   "speaker": "",
+   "speaker": "Gracen",
    "source": "captured"
   },
   "Lost in the Jungle#005": {
@@ -127,14 +128,14 @@
    "source": "wiki"
   },
   "Lost in the Jungle#012": {
-   "src": "You Wynn warriors, however... great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
+   "src": "You Wynn warriors, however... Great stories are told of your exploits. Surely, you will be able to brave the jungle, yes?",
    "dst": "ですが、あなた方 Wynn の戦士の武勇は語り草です。あなたならきっと、ジャングルにも立ち向かえるでしょう？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost in the Jungle",
    "stage": "Stage 1",
    "speaker": "Gracen",
-   "source": "wiki"
+   "source": "capture"
   },
   "Lost in the Jungle#013": {
    "src": "I beg of you, please, find my son. I do not know quite where he is, but undoubtedly he has been taken quite a ways in...",
@@ -335,6 +336,16 @@
    "stage": "Stage 5",
    "speaker": "Gracen",
    "source": "wiki"
+  },
+  "Lost in the Jungle#033": {
+   "src": "Welcome back to the village, friend. May good fortune always find you.",
+   "dst": "村へようこそ、友よ。これからもずっと幸運があなたに訪れますように。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost in the Jungle",
+   "stage": "",
+   "speaker": "Gracen",
+   "source": "capture"
   }
  }
 }
