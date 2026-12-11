@@ -23,7 +23,7 @@ final class DialogueAccents {
         for (LineParts.Piece piece : inked) {
             length += piece.text().length();
         }
-        TextColor[] at = new TextColor[length];
+        Style[] at = new Style[length];
         int cursor = 0;
         for (int n = 0; n < rows.size(); n++) {
             String row = rows.get(n);
@@ -48,9 +48,7 @@ final class DialogueAccents {
                 boolean cut = k == text.length()
                         || !Objects.equals(at[pos + k], at[pos + from]);
                 if (cut) {
-                    TextColor colour = at[pos + from];
-                    Style style = colour == null ? piece.style()
-                            : piece.style().withColor(colour);
+                    Style style = DialogueLook.onto(piece.style(), at[pos + from]);
                     out.add(new LineParts.Piece(text.substring(from, k), style));
                     from = k;
                 }
@@ -93,29 +91,56 @@ final class DialogueAccents {
         return best;
     }
 
+    static Style base(List<String> texts, List<Style> styles,
+                      List<Integer> body, List<Integer> ends, TextColor tone) {
+        List<Style> seen = new ArrayList<>();
+        for (int n = 0; n < body.size(); n++) {
+            for (int i = body.get(n); i <= ends.get(n); i++) {
+                if (!shaderKey(styles.get(i).getColor()) && DialogueFonts.readable(texts.get(i))) {
+                    seen.add(styles.get(i));
+                }
+            }
+        }
+        return DialogueLook.shared(seen, tone);
+    }
+
     static List<LineParts.Piece> accents(
             List<String> texts, List<Style> styles,
             List<Integer> body, List<Integer> ends, TextColor tone) {
+        Style base = base(texts, styles, body, ends, tone);
         List<LineParts.Piece> out = new ArrayList<>();
         StringBuilder run = new StringBuilder();
         List<String> parts = new ArrayList<>();
         Style paint = null;
+        boolean settled = false;
         boolean wrapped = false;
         for (int n = 0; n < body.size(); n++) {
             for (int i = body.get(n); i <= ends.get(n); i++) {
                 Style style = styles.get(i);
-                if (Objects.equals(style.getColor(), tone)
-                        || shaderKey(style.getColor())) {
+                boolean readable = DialogueFonts.readable(texts.get(i));
+                Style look = DialogueLook.of(style);
+                if (shaderKey(style.getColor()) || (Objects.equals(style.getColor(), tone)
+                        && (!readable || DialogueLook.same(look, base)))) {
                     paint = flush(out, run, parts, paint);
                     continue;
                 }
-                if (paint == null || !Objects.equals(style.getColor(), paint.getColor())) {
+                boolean joins = paint != null && (readable && settled
+                        ? DialogueLook.same(look, paint)
+                        : ShaderColours.same(style.getColor(), paint.getColor()));
+                if (!joins) {
                     flush(out, run, parts, paint);
-                    paint = style;
-                } else if (wrapped && run.length() > 0
-                        && run.charAt(run.length() - 1) != ' '
-                        && !texts.get(i).startsWith(" ")) {
-                    run.append(' ');
+                    paint = look;
+                    settled = readable;
+                } else {
+                    if (readable && !settled) {
+                        paint = look;
+                        settled = true;
+                    }
+                    if (wrapped && run.length() > 0
+                            && run.charAt(run.length() - 1) != ' '
+                            && !texts.get(i).startsWith(" ")) {
+                        run.append(' ');
+                    }
                 }
                 wrapped = false;
                 run.append(texts.get(i));
@@ -236,7 +261,7 @@ final class DialogueAccents {
             }
             int stop = bracket(row, at, at + take);
             out.add(new LineParts.Piece(row.substring(at, stop),
-                    base.withColor(accents.get(which).style().getColor())));
+                    DialogueLook.onto(base, accents.get(which).style())));
             used[which] = true;
             from = stop;
         }

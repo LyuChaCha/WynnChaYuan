@@ -271,10 +271,11 @@ final class DialogueLayout {
         if (DialogueFonts.drawable(text, DialogueFonts.fontOf(original))) {
             return width(Component.literal(text).withStyle(original));
         }
-        FontDescription pair = DialogueFonts.paired(DialogueFonts.fontOf(original));
-        return width(Component.literal(text).withStyle(
-                pair == null ? original.withFont(FontDescription.DEFAULT)
-                        : original.withFont(pair)));
+        int total = 0;
+        for (String run : DialogueLook.scriptRuns(text, original)) {
+            total += width(Component.literal(run).withStyle(fitted(run, original, original)));
+        }
+        return total;
     }
 
     static ToIntFunction<String> widthForTest;
@@ -287,8 +288,13 @@ final class DialogueLayout {
         return widthForTest != null ? widthForTest.applyAsInt(text) : text.length() * 6;
     }
 
+    static ToIntFunction<Component> componentWidthForTest;
+
     static int width(Component text) {
         Minecraft mc = Minecraft.getInstance();
-        return mc == null ? 0 : mc.font.width(text);
+        if (mc != null) {
+            return mc.font.width(text);
+        }
+        return componentWidthForTest == null ? 0 : componentWidthForTest.applyAsInt(text);
     }
 }
