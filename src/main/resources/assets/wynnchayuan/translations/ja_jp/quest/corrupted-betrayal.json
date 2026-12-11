@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Corrupted Betrayal",
-  "count": 72,
-  "translated": 72,
+  "count": 84,
+  "translated": 84,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lanu",
    "source": "captured"
   },
   "Corrupted Betrayal#001": {
@@ -48,7 +48,7 @@
   },
   "Corrupted Betrayal#004": {
    "src": "You seem to have fallen into an ancient ruin of some sort. Maybe the incantation is somewhere inside...",
-   "dst": "どうやら古代の遺跡のようなところに落ちてしまったらしい。あの呪文はこの中のどこかにあるのかもしれない……",
+   "dst": "{c1}どうやら古代の遺跡のようなところに落ちてしまったらしい。あの呪文はこの中のどこかにあるのかもしれない……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -58,7 +58,7 @@
   },
   "Corrupted Betrayal#005": {
    "src": "The King sought the help of a shaman, Slykaar. Shamans use the life of sacrifices to inflict damage. Dark magic.",
-   "dst": "王は Slykaar というシャーマンに助けを求めた。シャーマンは生贄の命を使って傷を与える。闇の魔法だ。",
+   "dst": "{c1}王は Slykaar というシャーマンに助けを求めた。シャーマンは生贄の命を使って傷を与える。闇の魔法だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -68,7 +68,7 @@
   },
   "Corrupted Betrayal#006": {
    "src": "Slykaar defended {p}. At an immense cost. Slykaar loved the attention and power. He controlled the city.",
-   "dst": "Slykaar は {p} を守り切った。途方もない犠牲を払って。Slykaar はその注目と力に酔いしれ、街を支配した。",
+   "dst": "{c1}Slykaar は {p} を守り切った。途方もない犠牲を払って。Slykaar はその注目と力に酔いしれ、街を支配した。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -78,7 +78,7 @@
   },
   "Corrupted Betrayal#007": {
    "src": "{p} had suffered from the hordes and from the endless sacrifices of Slykaar for years.",
-   "dst": "{p} は何年ものあいだ、群れの襲撃と Slykaar の果てしない生贄の両方に苦しんだ。",
+   "dst": "{c1}{p} は何年ものあいだ、群れの襲撃と Slykaar の果てしない生贄の両方に苦しんだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -88,7 +88,7 @@
   },
   "Corrupted Betrayal#008": {
    "src": "Then... Bob appeared. The people of {p} instantly dropped their horrible shaman for the pure hero.",
-   "dst": "そこへ…… Bob が現れた。{p} の人々はたちまちあの恐ろしいシャーマンを捨て、この純粋な英雄のもとへ走った。",
+   "dst": "{c1}そこへ…… Bob が現れた。{p} の人々はたちまちあの恐ろしいシャーマンを捨て、この純粋な英雄のもとへ走った。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -98,7 +98,7 @@
   },
   "Corrupted Betrayal#009": {
    "src": "Slykaar, bitter and humiliated, sunk underground to restart his demonic experiments for an army.",
-   "dst": "恨みと屈辱にまみれた Slykaar は地下へ潜り、軍を作るための悪魔の実験を再び始めた。",
+   "dst": "{c1}恨みと屈辱にまみれた Slykaar は地下へ潜り、軍を作るための悪魔の実験を再び始めた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -108,7 +108,7 @@
   },
   "Corrupted Betrayal#010": {
    "src": "It appears the mutant contained the key for that door.",
-   "dst": "どうやら、あの扉の鍵はその突然変異体が持っていたらしい。",
+   "dst": "{c1}どうやら、あの扉の鍵はその突然変異体が持っていたらしい。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -118,7 +118,7 @@
   },
   "Corrupted Betrayal#011": {
    "src": "It's an old, dusty journal. It seems to be left open to a page. You begin to read it out of curiosity...",
-   "dst": "埃をかぶった古い日記だ。あるページで開いたままになっているようだ。あなたは好奇心から読み始める……",
+   "dst": "{c1}埃をかぶった古い日記だ。あるページで開いたままになっているようだ。あなたは好奇心から読み始める……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -128,7 +128,7 @@
   },
   "Corrupted Betrayal#012": {
    "src": "...{p} is beginning to grow suspicious of me...some guy named Robert came into town...",
-   "dst": "...{p} は私を疑い始めている……Robert という男が町に来た……",
+   "dst": "{c1}...{p} は私を疑い始めている……Robert という男が町に来た……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -138,7 +138,7 @@
   },
   "Corrupted Betrayal#013": {
    "src": "...I know they will banish me...he is too good...too nice...",
-   "dst": "……奴らは私を追放するだろう……あの男は善良すぎる……やさしすぎる……",
+   "dst": "{c1}……奴らは私を追放するだろう……あの男は善良すぎる……やさしすぎる……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -148,7 +148,7 @@
   },
   "Corrupted Betrayal#014": {
    "src": "...I must open a portal...make a dimension to become more powerful...",
-   "dst": "……ポータルを開かねばならない……より強くなるために次元を作るのだ……",
+   "dst": "{c1}……ポータルを開かねばならない……より強くなるために次元を作るのだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -158,7 +158,7 @@
   },
   "Corrupted Betrayal#015": {
    "src": "...the books...I have prepared well for this...",
-   "dst": "……あの書物たち……このために十分に備えてきた……",
+   "dst": "{c1}……あの書物たち……このために十分に備えてきた……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -168,7 +168,7 @@
   },
   "Corrupted Betrayal#016": {
    "src": "...I will carve a hidden room...behind a visible wall...to create my world...my revenge...",
-   "dst": "……隠し部屋を掘ろう……見える壁の裏側に……私の世界を作るために……私の復讐のために……",
+   "dst": "{c1}……隠し部屋を掘ろう……見える壁の裏側に……私の世界を作るために……私の復讐のために……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -188,7 +188,7 @@
   },
   "Corrupted Betrayal#018": {
    "src": "You should head back to Lanu...",
-   "dst": "Lanu のところへ戻るべきだ……",
+   "dst": "{c1}Lanu のところへ戻るべきだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -208,7 +208,7 @@
   },
   "Corrupted Betrayal#020": {
    "src": "In {~} AP, {p} was on its knees. Hordes of undead were crippling the army and castle.",
-   "dst": "{~} AP、{p} は屈しかけていた。アンデッドの大群が軍と城を追い詰めていた。",
+   "dst": "{c1}{~} AP、{p} は屈しかけていた。アンデッドの大群が軍と城を追い詰めていた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -258,7 +258,7 @@
   },
   "Corrupted Betrayal#025": {
    "src": "Haven't found much... except this verse, 'scribed into the wall over there. Go on, check it out and let me know what you think.",
-   "dst": "大して見つからなかった…あそこの壁に刻まれたこの詩以外はな。見て、どう思うか聞かせてくれ。",
+   "dst": "大して見つからなかった…あそこの壁に刻まれたこの詩以外はな。{c2}見て、どう思うか{/}聞かせてくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -278,7 +278,7 @@
   },
   "Corrupted Betrayal#027": {
    "src": "The first line is obviously talking about the Great Bridge, but I've no clue what the rest means. Head over there, take a look around, and tell me if you find anything interesting.",
-   "dst": "一行目は明らかに Great Bridge のことだが、残りはさっぱりだ。行って辺りを見て、面白い物があれば教えてくれ。",
+   "dst": "一行目は明らかに {c2}Great Bridge{/} のことだが、残りはさっぱりだ。行って辺りを見て、面白い物があれば教えてくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -297,18 +297,18 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#029": {
-   "src": "Near a corrupted bridge, a ruin past its prime..",
-   "dst": "腐敗の橋のそば、盛りを過ぎた廃墟あり…",
+   "src": "Near a corrupted bridge, a ruin past its prime...",
+   "dst": "{c1}腐敗の橋のそば、盛りを過ぎた廃墟あり…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 1",
    "speaker": "Lanu",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#030": {
    "src": "Lives a cursed sheep, with the color of lime...",
-   "dst": "呪われし羊住む、ライムのごとき色をして…",
+   "dst": "{c1}呪われし羊住む、ライムのごとき色をして…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -318,7 +318,7 @@
   },
   "Corrupted Betrayal#031": {
    "src": "Lead it down the trail, headed to the slime...",
-   "dst": "小道を導き、スライムのもとへ連れゆき…",
+   "dst": "{c1}小道を導き、スライムのもとへ連れゆき…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -328,7 +328,7 @@
   },
   "Corrupted Betrayal#032": {
    "src": "Sacrifice its soul, in the blood and the grime.",
-   "dst": "その魂を捧げよ、血と泥の中にて。",
+   "dst": "{c1}その魂を捧げよ、血と泥の中にて。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -388,7 +388,7 @@
   },
   "Corrupted Betrayal#038": {
    "src": "You find a tattered journal on the ground in front of this slimy cave. You skim through some of the pages...",
-   "dst": "このぬるぬるした洞窟の前の地面に、ぼろぼろの日記が落ちている。何ページかめくってみる……",
+   "dst": "{c1}このぬるぬるした洞窟の前の地面に、ぼろぼろの日記が落ちている。何ページかめくってみる……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -398,7 +398,7 @@
   },
   "Corrupted Betrayal#039": {
    "src": "...this cave...for some reason it seems to erupt with fresh slime masses every minute...",
-   "dst": "……この洞窟……なぜか一分ごとに新しいスライムの塊が湧き出してくるようだ……",
+   "dst": "{c1}……この洞窟……なぜか一分ごとに新しいスライムの塊が湧き出してくるようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -408,7 +408,7 @@
   },
   "Corrupted Betrayal#040": {
    "src": "...the bottom...has a weird pit...maybe used to sacrifice something...",
-   "dst": "……一番下に……奇妙な穴がある……何かを捧げるのに使われていたのかもしれない……",
+   "dst": "{c1}……一番下に……奇妙な穴がある……何かを捧げるのに使われていたのかもしれない……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -418,7 +418,7 @@
   },
   "Corrupted Betrayal#041": {
    "src": "...maybe...if you bring a mob there...by letting it follow you...you can do something...dark ...",
-   "dst": "……もしかしたら……モブをそこへ連れていけば……ついてこさせれば……何か……よくないことができる ……",
+   "dst": "{c1}……もしかしたら……モブをそこへ連れていけば……ついてこさせれば……何か……よくないことができる……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
@@ -437,14 +437,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#043": {
-   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there.",
+   "src": "Go to Slykaar's residence at [-{~}, {~}, -{~}] to find out what is hidden there at",
    "dst": "[-{~}, {~}, -{~}] の Slykaar の住居へ行き、隠されたものを突き止める。",
    "role": "desc",
    "kind": "objective",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 4",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#044": {
    "src": "By order of the city of {p}, I am here to keep other citizens from entering this house.",
@@ -567,14 +567,14 @@
    "source": "wiki"
   },
   "Corrupted Betrayal#056": {
-   "src": "You all strive to be that hero of heroes, “Bob”, but here's the truth. He's lost. You're lost.",
+   "src": "You all strive to be that hero of heroes, \"Bob\", but here's the truth. He's lost. You're lost.",
    "dst": "誰もが英雄の中の英雄「Bob」を目指す。だが真実を教えよう。奴は迷った。お前もだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Corrupted Betrayal",
    "stage": "Stage 5",
    "speaker": "Slykaar",
-   "source": "wiki"
+   "source": "captured"
   },
   "Corrupted Betrayal#057": {
    "src": "No one in the Wynn province is willing to make the sacrifices I am to gain power.",
@@ -725,6 +725,126 @@
    "stage": "Stage 6",
    "speaker": "Lanu",
    "source": "wiki"
+  },
+  "Corrupted Betrayal#072": {
+   "src": "Experiment Notes: Project \"Slingra\"",
+   "dst": "実験ノート: プロジェクト「Slingra」",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#073": {
+   "src": "Entry {~}: Began collecting jungle animals of all types. Placed them in cages to ensure they won't escape. Will begin extracting DNA soon.",
+   "dst": "{c1}記録 {~}: あらゆる種類のジャングルの動物の収集を開始した。逃げ出さないよう檻に入れた。まもなくDNAの抽出を開始する予定だ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#074": {
+   "src": "Entry {~}: All animal DNA has been extracted. Starting mutation of DNA; will collect results when finished.",
+   "dst": "{c1}記録 {~}: すべての動物のDNAの抽出が完了した。DNAの突然変異を開始する。完了次第、結果を収集する。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#075": {
+   "src": "Entry {~}: All animal DNA failed to mutate. Turned into a slimy mass upon completion of mutation process. Will continue testing to get better results.",
+   "dst": "{c1}記録 {~}: すべての動物のDNAで突然変異は発生しなかった。突然変異の過程が完了すると、ぬるぬるした塊へと変化した。より良い結果を得るため、引き続き試験を行う。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#076": {
+   "src": "Entry {~}: Still not getting substantial results. I have found however that the undead produce slime masses closer to a successful mutation.",
+   "dst": "{c1}記録 {~}: 依然として目立った成果は得られていない。しかしアンデッドからは、変異が成功した状態に近いスライムの塊が生成されることがわかった。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#077": {
+   "src": "Entry {~}: Had the first successful mutation today. Achieved by combining two undead animals together. Very powerful; could be a good candidate for a soldier.",
+   "dst": "{c1}記録 {~}: 本日、初の変異に成功した。2匹のアンデッド動物を組み合わせることで達成した。非常に強力で、兵士としての有力な候補となりそうだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#078": {
+   "src": "Entry {~}: I have discovered something darker. Stronger. If I can harness this power, I can be come the GOD of this world.",
+   "dst": "{c1}記録 {~}: もっと闇に満ちた、もっと強力な何かを発見した。この力を手中に収めれば、私はこの世界の「神」になれるだろう。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#079": {
+   "src": "You find a chest filled with dusty vials of...something. You begin to read the labels...",
+   "dst": "{c1}ほこりをかぶった小瓶がぎっしり詰まった箱を見つける。その中には……何かが入っているようだ。ラベルを読み始める……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#080": {
+   "src": "Jungle Ocelot DNA. Dire Wolf DNA. Even Jungle Fetish DNA? You begin to feel uncomfortable, but you keep looking.",
+   "dst": "{c1}Jungle Ocelot のDNA。Dire Wolf のDNA。まさかJungle Fetish のDNAまで？ 少し居心地が悪くなってくるが、それでも見続けてしまう。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#081": {
+   "src": "You find a vial at the very bottom. It seems to have burned a hole of darkness right through the bottom of the chest...",
+   "dst": "{c1}一番奥に小瓶が見つかった。その小瓶のせいで、宝箱の底に闇の穴が焼き抜かれたようだ……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#082": {
+   "src": "You try to read the label, but it strains your eyes just looking at it. All you can make out is \"Vial of Dernic Essence\"...",
+   "dst": "{c1}ラベルを読もうとするが、それを見るだけで目が疲れてしまう。かろうじて読み取れるのは「Vial of Dernic Ess{c2}ence」{c1}という文字だけだ……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Corrupted Betrayal#083": {
+   "src": "...it's probably best to stop looking now.",
+   "dst": "{c1}…これ以上探すのはやめたほうがいいだろう。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Corrupted Betrayal",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

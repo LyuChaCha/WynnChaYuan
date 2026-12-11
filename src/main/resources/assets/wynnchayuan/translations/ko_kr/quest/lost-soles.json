@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lost Soles",
-  "count": 69,
-  "translated": 69,
+  "count": 73,
+  "translated": 73,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -13,7 +13,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#001": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#002": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
-   "speaker": "",
+   "speaker": "Ferndor",
    "source": "captured"
   },
   "Lost Soles#008": {
@@ -207,14 +207,14 @@
    "source": "wiki"
   },
   "Lost Soles#020": {
-   "src": "Ferndor sent you here, correct? That must mean you’re here to help find the hidden {~} digit code in the manor.",
+   "src": "Ferndor sent you here, correct? That must mean you're here to help find the hidden {~} digit code in the manor.",
    "dst": "Ferndor가 보냈죠? 그럼 저택에 숨겨진 {~}자리 암호를 찾는 걸 도와주러 오신 거군요.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 3",
    "speaker": "Grandon",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#021": {
    "src": "The book is actually a diary written by our ancestors decades ago. It is actually very interesting, how they remodeled almost the whole house.",
@@ -637,14 +637,14 @@
    "source": "wiki"
   },
   "Lost Soles#063": {
-   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren’t evil! Feel free to visit us at any time!",
+   "src": "Here, how about some emeralds, and these boots? They're heirlooms given to my family by the Sodeta Guild who once owned this mansion. I promise they aren't evil! Feel free to visit us at any time!",
    "dst": "여기, 에메랄드 좀 받으시고, 이 부츠도요. 한때 이 저택을 소유했던 Sodeta 길드가 우리 가문에 준 가보예요. 사악하지 않다고 약속해요! 언제든 놀러 오세요!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "Stage 10",
    "speaker": "Ferndor",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lost Soles#064": {
    "src": "I wonder where those boots have gone... It's been such a long time. Do you know about the [Abysso Galoshes]?",
@@ -693,6 +693,46 @@
    "kind": "dialogue",
    "quest": "Lost Soles",
    "stage": "",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#069": {
+   "src": "It would be nice if you hurried and brought me the [Abysso Galoshes] and the [Boot Container] as fast as possible",
+   "dst": "[Abysso Galoshes]와 [부츠 보관함]을 최대한 서둘러 가져다주시면 좋겠어요",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "",
+   "speaker": "Ferndor",
+   "source": "captured"
+  },
+  "Lost Soles#070": {
+   "src": "You should tell Grandon about your discoveries.",
+   "dst": "Grandon에게 발견한 것을 알려야 한다.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lost Soles",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lost Soles#071": {
+   "src": "\"Throw something behind the map on the wall to uncover a piece of the code\"? Wait, that probably means the code to the basement!",
+   "dst": "\"벽의 지도 뒤로 무언가를 던지면 암호 한 조각이 드러난다\"? 잠깐, 아마 지하실 암호 얘기일 거예요!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 7",
+   "speaker": "Grandon",
+   "source": "captured"
+  },
+  "Lost Soles#072": {
+   "src": "It doesn't say where they are, just that they're well hidden and that there are additional clues around the house.",
+   "dst": "어디 있는지는 안 써 있고, 잘 숨겨져 있으며 집 곳곳에 단서가 더 있다고만 해요.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lost Soles",
+   "stage": "Stage 8",
    "speaker": "Grandon",
    "source": "captured"
   }

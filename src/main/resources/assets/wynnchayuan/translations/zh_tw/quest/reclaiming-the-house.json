@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Reclaiming the House",
-  "count": 68,
-  "translated": 68,
+  "count": 81,
+  "translated": 81,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -12,8 +12,8 @@
    "role": "desc",
    "kind": "dialogue",
    "quest": "Reclaiming the House",
-   "stage": "",
-   "speaker": "",
+   "stage": "Stage 1",
+   "speaker": "Elphaba",
    "source": "captured"
   },
   "Reclaiming the House#001": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Elphaba",
    "source": "captured"
   },
   "Reclaiming the House#003": {
@@ -63,7 +63,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#006": {
@@ -73,7 +73,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#007": {
@@ -83,7 +83,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#008": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#009": {
@@ -103,7 +103,7 @@
    "kind": "dialogue",
    "quest": "Reclaiming the House",
    "stage": "",
-   "speaker": "",
+   "speaker": "Orc Guard",
    "source": "captured"
   },
   "Reclaiming the House#010": {
@@ -257,14 +257,14 @@
    "source": "wiki"
   },
   "Reclaiming the House#025": {
-   "src": "Talk to Elphaba for information on the upcoming attack.",
+   "src": "Talk to Elphaba for more information on the attack.",
    "dst": "跟 Elphaba 談談接下來的攻擊。",
    "role": "desc",
    "kind": "objective",
    "quest": "Reclaiming the House",
    "stage": "Stage 3",
    "speaker": "",
-   "source": "wiki"
+   "source": "captured"
   },
   "Reclaiming the House#026": {
    "src": "Ugh, I think that was all of them... Come here now, I'll start up where we left off.",
@@ -684,6 +684,136 @@
    "quest": "Reclaiming the House",
    "stage": "",
    "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#068": {
+   "src": "Talk to Elphaba to find another way of entering the outpost.",
+   "dst": "跟 Elphaba 談談，找出進入哨站的另一條路。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#069": {
+   "src": "That orc was completely covered in mud. It seems to have left a trail of mud clods behind it... Maybe you can use that somehow.",
+   "dst": "那個獸人全身都裹滿了泥巴，身後似乎留下了一路泥塊……也許你能想辦法利用這點。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#070": {
+   "src": "Without the orcs to bother you, you should be able to concentrate and break this barricade with a spell...",
+   "dst": "沒有獸人來打擾，你應該能集中精神，用法術破壞這道路障……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#071": {
+   "src": "The orcs are taking a mud bath, it looks like. Some of them you can barely even tell are orcs underneath it. Maybe you can disguise yourself!",
+   "dst": "看來獸人們正在泡泥巴浴。有些泡得幾乎認不出底下是獸人。也許你可以偽裝起來！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#072": {
+   "src": "They didn't see you before you covered yourself in mud... and they aren't hostile! The disguise is working!",
+   "dst": "你把自己裹上泥巴之前，他們沒看見你……而且他們沒有敵意！偽裝奏效了！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#073": {
+   "src": "You should be able to trick the guard orcs into letting you enter the outpost now!",
+   "dst": "現在你應該能騙過守門的獸人，讓他們放你進哨站了！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#074": {
+   "src": "While covered in mud, you may enter now, the orcs do not seem to see past your disguise.",
+   "dst": "身上沾滿泥巴，你現在可以進去了，獸人似乎沒有識破你的偽裝。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#075": {
+   "src": "You can't let the orcs see you cutting the ropes, or they'll see through your disguise.",
+   "dst": "不能讓獸人看到你在割繩子，不然他們會識破你的偽裝。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#076": {
+   "src": "You can't cut the rope while the orcs are looking...",
+   "dst": "獸人在看的時候，你沒辦法割繩子……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#077": {
+   "src": "Cast a spell to re-open the Outpost.",
+   "dst": "施放法術重新開啟哨站。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Reclaiming the House",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Reclaiming the House#078": {
+   "src": "Good to see people doing well in the army still. Tell me, has the situation in Wynn improved at all in the last few years?",
+   "dst": "很高興看到還有人在軍中過得不錯。說說看，這幾年 Wynn 的情況有沒有好轉一點？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Reclaiming the House",
+   "stage": "",
+   "speaker": "Wynnic Soldier",
+   "source": "captured"
+  },
+  "Reclaiming the House#079": {
+   "src": "Oh, {u}! Good to see you're doing well. Wish I could say the same for the repair work, but it's not my responsibility anymore.",
+   "dst": "噢，{u}！很高興看到你過得不錯。真希望修繕工作也能這麼說，不過那已經不歸我管了。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Reclaiming the House",
+   "stage": "",
+   "speaker": "Elphaba",
+   "source": "captured"
+  },
+  "Reclaiming the House#080": {
+   "src": "One of my old friends called me to go on a mission far more important than guarding this fortress. I suppose I'll say hello if our paths cross again in the future.",
+   "dst": "我的一位老朋友找我去執行一項任務，比守這座要塞重要得多。如果將來我們再有機會碰面，我會跟你打聲招呼的。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Reclaiming the House",
+   "stage": "",
+   "speaker": "Elphaba",
    "source": "captured"
   }
  }

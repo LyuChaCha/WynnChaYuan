@@ -1,8 +1,8 @@
 {
  "_meta": {
   "source": "由模組從原始 action bar 抽出來收集（見 DialogueChoices）。Wynntils 的對話事件裡沒有選項的文字。",
-  "count": 1358,
-  "translated": 1356
+  "count": 1362,
+  "translated": 1360
  },
  "entries": {
   "choice#c000": {
@@ -14374,6 +14374,50 @@
    "speaker": "",
    "source": "captured",
    "note":"{c1}What is a Spell Combo?{/}"
+  },
+  "choice/npc#006": {
+   "src": "Sorry, but no.",
+   "dst": "ごめん、それは無理。",
+   "role": "desc",
+   "kind": "dialogue",
+   "full": "",
+   "quest": "choice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "choice/npc#007": {
+   "src": "What is this village?",
+   "dst": "ここはどんな村?",
+   "role": "desc",
+   "kind": "dialogue",
+   "full": "",
+   "quest": "choice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "choice/npc#008": {
+   "src": "What's with that weird cryst",
+   "dst": "外にあるあの変なクリスタルは何?",
+   "role": "desc",
+   "kind": "dialogue",
+   "full": "What's with that weird crystal you got outside?",
+   "quest": "choice",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "choice/The Order of the Grook#000": {
+   "src": "Don't go to the graduation y",
+   "dst": "まだ卒業式には行かない……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Order of the Grook",
+   "stage": "",
+   "speaker": "",
+   "source": "captured",
+   "full": "Don't go to the graduation yet..."
   }
  }
 }
