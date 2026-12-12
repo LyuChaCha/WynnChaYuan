@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lazarus Pit (Quest)",
-  "count": 94,
-  "translated": 94,
+  "count": 102,
+  "translated": 102,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -457,14 +457,14 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#045": {
-   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}]",
+   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}].",
    "dst": "부탁해요, 친절한 모험가님! Mrs. Fluffles에게 밥 좀 주세요. [-{~}, {~}, -{~}]의 크고 낡은 집에서 분명 외로울 거예요",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "Stage 6",
    "speaker": "Poclo Wabblebuff of Gelibord",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lazarus Pit (Quest)#046": {
    "src": "Feed Poclo's cat",
@@ -717,6 +717,16 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#071": {
+   "src": "Only one apart from our... of it, and they have... secrecy, even... immortality.",
+   "dst": "우리 외에 오직 한 명만이... 알고 있으며, 그자는... 비밀을, 심지어... 불멸까지.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 13",
+   "speaker": "Old Book",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#072": {
    "src": "Only one apart from our... of it, and they have... secrecy, even... immmortality.",
    "dst": "우리 외에 오직 한 명만이... 알고 있으며, 그자는... 비밀을, 심지어... 불멸까지.",
    "role": "desc",
@@ -726,7 +736,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#072": {
+  "Lazarus Pit (Quest)#073": {
    "src": "The lich, Espera... keeper of the Order. We ...an outside influence will not...",
    "dst": "리치 Espera... 교단의 수호자. 우리는... 외부의 영향이 결코...",
    "role": "desc",
@@ -736,7 +746,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#073": {
+  "Lazarus Pit (Quest)#074": {
    "src": "Looks like there's some debris blocking the path, but perhaps you could blast it away with a spell up close?",
    "dst": "잔해가 길을 막고 있는 듯하다. 가까이서 주문으로 날려 버리면 되지 않을까?",
    "role": "desc",
@@ -746,7 +756,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#074": {
+  "Lazarus Pit (Quest)#075": {
    "src": "Hey! Over there, you alright? Come talk to me, I can explain what just happened.",
    "dst": "이봐! 이쪽이야, 괜찮아? 이리 와, 방금 무슨 일인지 설명해 줄게.",
    "role": "desc",
@@ -756,7 +766,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#075": {
+  "Lazarus Pit (Quest)#076": {
    "src": "The ones around here all come up from the river, though, and since it runs right through town, well... You can see the problem.",
    "dst": "그런데 이 근처 것들은 다 강에서 올라와. 그 강이 마을을 관통하니까, 뭐... 문제가 뭔지 알겠지.",
    "role": "desc",
@@ -766,7 +776,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#076": {
+  "Lazarus Pit (Quest)#077": {
    "src": "It's...probably just Referick having made the rounds to any drunk who would listen a while back, but it's also our only shot. If you could give it a search, and a yay or nay?",
    "dst": "그건…… 아마 Referick이 얼마 전에 귀를 기울이는 술꾼만 보면 떠들어 댄 소리겠지만, 그게 우리의 유일한 희망이기도 해. 한번 찾아보고, 있는지 없는지 알려 줄래?",
    "role": "desc",
@@ -776,7 +786,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#077": {
+  "Lazarus Pit (Quest)#078": {
    "src": "It looks like the revived mage dropped some kind of talisman...",
    "dst": "되살아난 마법사가 어떤 부적 같은 것을 떨어뜨린 듯하다……",
    "role": "desc",
@@ -786,7 +796,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#078": {
+  "Lazarus Pit (Quest)#079": {
    "src": "Oh, you found something? Well, color me shocked that there was any stock to Referick's ranting...",
    "dst": "오, 뭔가 찾았어? 허, Referick의 헛소리에 조금이라도 근거가 있었다니 놀랍네...",
    "role": "desc",
@@ -796,7 +806,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#079": {
+  "Lazarus Pit (Quest)#080": {
    "src": "'Chapel of an ancient order'? There's a chapel just northwest of here. I'd say investigate that! I have to stick around here in case of another attack, but...",
    "dst": "옛 교단의 예배당? 바로 북서쪽에 예배당이 하나 있어. 거길 조사해 봐! 난 또 습격이 있을까 봐 여기 있어야 하지만...",
    "role": "desc",
@@ -806,7 +816,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#080": {
+  "Lazarus Pit (Quest)#081": {
    "src": "Well, you'll just have to hope that putting Uggword to rest counts as his blessing to open the crypt.",
    "dst": "그럼 Uggword를 편히 쉬게 한 것이 지하 묘실을 여는 그의 축복이라고 믿어야겠군.",
    "role": "desc",
@@ -816,7 +826,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#081": {
+  "Lazarus Pit (Quest)#082": {
    "src": "There's no sound from within the bloodstained grave... Looks like Uggword's getting his...beauty...death.",
    "dst": "피에 젖은 무덤 안에서는 아무 소리도 나지 않는다…… Uggword는…… 미용…… 죽음을 즐기고 있는 듯하다.",
    "role": "desc",
@@ -826,7 +836,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#082": {
+  "Lazarus Pit (Quest)#083": {
    "src": "That's most of the ghouls killed. You should head back to Lord Plaatic.",
    "dst": "구울은 거의 다 처리했다. Plaatic 경에게 돌아가야 한다.",
    "role": "desc",
@@ -836,7 +846,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#083": {
+  "Lazarus Pit (Quest)#084": {
    "src": "Lord Plaatic's tomb is cold and empty.",
    "dst": "Plaatic 경의 무덤은 차갑고 텅 비어 있다.",
    "role": "desc",
@@ -846,7 +856,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#084": {
+  "Lazarus Pit (Quest)#085": {
    "src": "The crypt, you say? I can offer my blessing to enter, but you'll need to check with the other tombs around as well. Farewell!",
    "dst": "지하 묘실이요? 들어가도록 축복해 드릴 순 있지만, 다른 무덤들에게도 확인해야 해요. 잘 가요!",
    "role": "desc",
@@ -856,7 +866,7 @@
    "speaker": "Sir Pigglesworth the Thirty-Fifth",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#085": {
+  "Lazarus Pit (Quest)#086": {
    "src": "Sir Pigglesworth's tomb is silent and still. Seems he thought that \"Til death do us part\" was for quitters.",
    "dst": "Pigglesworth 경의 무덤은 조용하고 고요하다. 그는 \"죽음이 우리를 갈라놓을 때까지\"가 포기하는 자들의 말이라고 여긴 듯하다.",
    "role": "desc",
@@ -866,7 +876,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#086": {
+  "Lazarus Pit (Quest)#087": {
    "src": "Looks like this is the house Poclo was talking about... you should check inside.",
    "dst": "Poclo가 말한 집이 이것인 듯하다…… 안을 살펴봐야 한다.",
    "role": "desc",
@@ -876,7 +886,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#087": {
+  "Lazarus Pit (Quest)#088": {
    "src": "Poclo's grave is eerily silent.",
    "dst": "Poclo의 무덤은 으스스하게 조용하다.",
    "role": "desc",
@@ -886,17 +896,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#088": {
+  "Lazarus Pit (Quest)#089": {
    "src": "It's an old book, rather ripped and torn...",
    "dst": "낡은 책이다. 꽤 찢기고 해어져 있다……",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
-   "speaker": "Old Book",
+   "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#089": {
+  "Lazarus Pit (Quest)#090": {
    "src": "This must be the entrance to the Lazarus Pit... Seems like it goes down rather far. Better jump in.",
    "dst": "이것이 Lazarus 구덩이의 입구가 틀림없다…… 꽤 깊이 내려가는 듯하다. 뛰어드는 게 좋겠다.",
    "role": "desc",
@@ -906,7 +916,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#090": {
+  "Lazarus Pit (Quest)#091": {
    "src": "Is the water going... upwards? You should look around for a way to cut it off.",
    "dst": "물이…… 위로 흐르고 있나? 그것을 끊을 방법이 없는지 둘러봐야 한다.",
    "role": "desc",
@@ -916,7 +926,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#091": {
+  "Lazarus Pit (Quest)#092": {
    "src": "Looks like you managed to block off the Pit from the river... You should tell Burtur what you've done.",
    "dst": "구덩이를 강에서 끊어내는 데 성공한 듯하다…… 네가 한 일을 Burtur에게 알려야 한다.",
    "role": "desc",
@@ -926,7 +936,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#092": {
+  "Lazarus Pit (Quest)#093": {
    "src": "The bird looks pretty angry, you probably don't want to get in her way.",
    "dst": "그 새는 꽤 화가 난 듯하다. 길을 막고 싶지는 않을 것이다.",
    "role": "desc",
@@ -936,7 +946,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#093": {
+  "Lazarus Pit (Quest)#094": {
    "src": "Once you reach level {~}, the town as a whole could ask a big favor of you, though. So, if you could spare yourself at some point?",
    "dst": "그래도 레벨 {~}에 도달하면, 마을 전체가 너한테 큰 부탁을 할 수도 있어. 그러니 언젠가 시간 좀 내 줄 수 있겠어?",
    "role": "desc",
@@ -944,6 +954,76 @@
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
    "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#095": {
+   "src": "The door shakes slightly, and an inscription appears on the wood...",
+   "dst": "문이 살짝 흔들리더니, 나무에 글귀가 떠오른다……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#096": {
+   "src": "Burtur mentioned something about the water from the Pit leaking into the river... Perhaps you could collect some from a stream nearby?",
+   "dst": "Burtur가 구덩이의 물이 강으로 새어 나온다고 했었다…… 근처 개울에서 물을 좀 떠 올 수 있지 않을까?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#097": {
+   "src": "There are a few more intact pages, but it's nothing relevant for now. You need to find the Lazarus Pit first.",
+   "dst": "온전한 페이지가 몇 장 더 있지만, 지금은 별 상관없는 내용이다. 우선 Lazarus 구덩이부터 찾아야 한다.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#098": {
+   "src": "Jump down to the Lazarus Pit and investigate the water pillar at [-{~}, {~}, -{~}].",
+   "dst": "Lazarus 구덩이로 뛰어내려 [-{~}, {~}, -{~}]의 물기둥을 조사하세요.",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#099": {
+   "src": "Ah, the town's in much better spirits after that. It's good to see able-bodied folks like you willing to help so broadly.",
+   "dst": "아, 그 일 덕분에 마을 분위기가 훨씬 나아졌네. 자네처럼 몸 성한 사람이 이리저리 손을 보태 주니 고맙지.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#100": {
+   "src": "It's the book that had the location of the Lazarus Pit written in it. There's some other intact pages you didn't check before.",
+   "dst": "Lazarus 구덩이의 위치가 적혀 있던 그 책이다. 전에 확인하지 못한 온전한 페이지가 몇 장 더 있다.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#101": {
+   "src": "The rest is unreadable.",
+   "dst": "나머지는 읽을 수 없다.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }

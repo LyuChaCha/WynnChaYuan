@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lazarus Pit (Quest)",
-  "count": 94,
-  "translated": 94,
+  "count": 102,
+  "translated": 102,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -68,7 +68,7 @@
   },
   "Lazarus Pit (Quest)#006": {
    "src": "We need help with this! Defend the town with us!",
-   "dst": "助けが要る！一緒に町を守ってくれ！",
+   "dst": "助けが要る！一緒に{c2}町を守ってくれ{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -148,7 +148,7 @@
   },
   "Lazarus Pit (Quest)#014": {
    "src": "Some conspiracy theorists think that the Lazarus Pit is the issue. It's an urban legend, a well of water that can revive the dead.",
-   "dst": "陰謀論者の中には、Lazarus の穴が原因だと考える奴もいる。死者を蘇らせる井戸だっていう都市伝説さ。",
+   "dst": "陰謀論者の中には、{c2}Lazarus の穴{/}が原因だと考える奴もいる。死者を蘇らせる井戸だっていう都市伝説さ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -168,7 +168,7 @@
   },
   "Lazarus Pit (Quest)#016": {
    "src": "Of course, no one knows where it is, since it's just rumors, but there's supposedly an \"Order\" of pit-keepers. Conveniently long dead, and buried in that small graveyard just north of here.",
-   "dst": "もちろん、ただの噂だから場所は誰も知らない。でも穴の番人の「教団」がいたらしい。都合よくとっくに死んで、北の小さな墓地に埋まってるそうだ。",
+   "dst": "もちろん、ただの噂だから場所は誰も知らない。でも穴の番人の「教団」がいたらしい。都合よくとっくに死んで、{c2}北の小さな墓地{/}に埋まってるそうだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -188,7 +188,7 @@
   },
   "Lazarus Pit (Quest)#018": {
    "src": "Have you checked out that small graveyard north of here yet? Remember, you're looking for any clues about that Lazarus Pit \"Order.\"",
-   "dst": "北の小さな墓地はもう調べたか？忘れるなよ、探すのは Lazarus の穴の「教団」の手がかりだ。",
+   "dst": "{c2}北の小さな墓地{/}はもう調べたか？忘れるなよ、探すのは Lazarus の穴の「教団」の手がかりだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -248,7 +248,7 @@
   },
   "Lazarus Pit (Quest)#024": {
    "src": "Perhaps you could use this water to revive some of the graves around the crypt...",
-   "dst": "この水を使えば、地下墓地の周りの墓をいくつか蘇らせられるかもしれない…",
+   "dst": "{c1}この水を使えば、地下墓地の周りの墓をいくつか蘇らせられるかもしれない…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -288,7 +288,7 @@
   },
   "Lazarus Pit (Quest)#028": {
    "src": "I want them gone! Get rid of, say, {~} Ghastly Ghouls. Then perhaps I'll give you the time of day, you strange, small-nosed lookyloo!",
-   "dst": "奴らを消せ！そうだな、{~} 体の Ghastly Ghoul を始末しろ。そうすれば相手をしてやらんでもない、この妙な鼻の低い野次馬め！",
+   "dst": "奴らを消せ！そうだな、{c2}{~} 体の Ghastly Ghoul{/} を始末しろ。そうすれば相手をしてやらんでもない、この妙な鼻の低い野次馬め！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -298,7 +298,7 @@
   },
   "Lazarus Pit (Quest)#029": {
    "src": "Agh! Stop sneaking up on me! Have you killed those {~} Ghastly Ghouls I asked you to, yet?",
-   "dst": "ひっ！こっそり近づくな！頼んだ {~} 体の Ghastly Ghoul はもう倒したのか？",
+   "dst": "ひっ！こっそり近づくな！頼んだ {c2}{~} 体の Ghastly Ghoul{/} はもう倒したのか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -368,7 +368,7 @@
   },
   "Lazarus Pit (Quest)#036": {
    "src": "Bring it back, could you? I died around that old lich's tower to the east. Do that, and I'll be happy to give you my blessing!",
-   "dst": "取り戻してくれるかね？東の古いリッチの塔の辺りで死んだのだ。そうしてくれたら、喜んで許しを与えよう！",
+   "dst": "取り戻してくれるかね？{c2}東{/}の古いリッチの{c2}塔{/}の辺りで死んだのだ。そうしてくれたら、喜んで許しを与えよう！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -378,7 +378,7 @@
   },
   "Lazarus Pit (Quest)#037": {
    "src": "Bring my wedding band back, could you? I died around that old lich's tower to the east. Do that, and I'll be happy to give you my blessing!",
-   "dst": "結婚指輪を取り戻してくれるかね？東の古いリッチの塔の辺りで死んだのだ。そうしてくれたら、喜んで許しを与えよう！",
+   "dst": "結婚指輪を取り戻してくれるかね？{c2}東{/}の古いリッチの{c2}塔{/}の辺りで死んだのだ。そうしてくれたら、喜んで許しを与えよう！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -448,7 +448,7 @@
   },
   "Lazarus Pit (Quest)#044": {
    "src": "Could you feed my cat for me? I know Mrs. Fluffles must be so lonely after all these years. My old house is just south of here, over at [-{~}, {~}, -{~}], just pop some food down for her? Thank you!",
-   "dst": "私の猫に餌をあげてくださらない？Mrs. Fluffles はずっと寂しかったはずよ。私の古い家はすぐ南の [-{~}, {~}, -{~}] にあるの、餌を置いてきてくれる？ありがとう！",
+   "dst": "私の猫に餌をあげてくださらない？Mrs. Fluffles はずっと寂しかったはずよ。私の古い家はすぐ南の {c2}[-{~}, {~}, -{~}]{/} にあるの、餌を置いてきてくれる？頼むわ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -457,14 +457,14 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#045": {
-   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}]",
-   "dst": "お願い、優しい冒険者さん！Mrs. Fluffles に餌を。[-{~}, {~}, -{~}] の大きな古い家で、きっと寂しがってるわ",
+   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}].",
+   "dst": "お願い、優しい冒険者さん！Mrs. Fluffles に餌を。{c2}[-{~}, {~}, -{~}]{/} の大きな古い家で、きっと寂しがってるわ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "Stage 6",
    "speaker": "Poclo Wabblebuff of Gelibord",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lazarus Pit (Quest)#046": {
    "src": "Feed Poclo's cat",
@@ -478,7 +478,7 @@
   },
   "Lazarus Pit (Quest)#047": {
    "src": "Mrs. Fluffles doesn't look to be in the best of shape...",
-   "dst": "Mrs. Fluffles はあまり具合がよくないようだ……",
+   "dst": "{c1}Mrs. Fluffles はあまり具合がよくないようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -578,7 +578,7 @@
   },
   "Lazarus Pit (Quest)#057": {
    "src": "... the Lazarus Pi... said to bring back the dead.",
-   "dst": "…Lazarus の穴… 死者を蘇らせるという。",
+   "dst": "…{c2}Lazarus の穴{/}… 死者を蘇らせるという。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -598,7 +598,7 @@
   },
   "Lazarus Pit (Quest)#059": {
    "src": "... In times of great need, one can find... at [-{~}, {~}, -{~}].",
-   "dst": "…大いなる危急の時には… [-{~}, {~}, -{~}] にて見出せる。",
+   "dst": "…大いなる危急の時には… {c2}[-{~}, {~}, -{~}]{/} にて見出せる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -717,6 +717,16 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#071": {
+   "src": "Only one apart from our... of it, and they have... secrecy, even... immortality.",
+   "dst": "我ら以外に…を知る者はただ一人、その者は… 秘密を、さらには… 不死を。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 13",
+   "speaker": "Old Book",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#072": {
    "src": "Only one apart from our... of it, and they have... secrecy, even... immmortality.",
    "dst": "我ら以外に…を知る者はただ一人、その者は… 秘密を、さらには… 不死を。",
    "role": "desc",
@@ -726,7 +736,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#072": {
+  "Lazarus Pit (Quest)#073": {
    "src": "The lich, Espera... keeper of the Order. We ...an outside influence will not...",
    "dst": "リッチ、Espera… 教団の守り手。我らは… 外部の干渉は…",
    "role": "desc",
@@ -736,9 +746,9 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#073": {
+  "Lazarus Pit (Quest)#074": {
    "src": "Looks like there's some debris blocking the path, but perhaps you could blast it away with a spell up close?",
-   "dst": "瓦礫が道をふさいでいるようだ。近づいて呪文で吹き飛ばせるかもしれない。",
+   "dst": "{c1}瓦礫が道をふさいでいるようだ。近づいて{c2}呪文{c1}で吹き飛ばせるかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -746,9 +756,9 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#074": {
+  "Lazarus Pit (Quest)#075": {
    "src": "Hey! Over there, you alright? Come talk to me, I can explain what just happened.",
-   "dst": "おい！こっちだ、大丈夫か？話そう、今何が起きたか説明する。",
+   "dst": "おい！こっちだ、大丈夫か？{c2}話そう{/}、今何が起きたか説明する。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -756,7 +766,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#075": {
+  "Lazarus Pit (Quest)#076": {
    "src": "The ones around here all come up from the river, though, and since it runs right through town, well... You can see the problem.",
    "dst": "でもこの辺の奴らはみんな川から上がってくる。その川が町のど真ん中を流れてるもんだから… 分かるだろ。",
    "role": "desc",
@@ -766,9 +776,9 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#076": {
+  "Lazarus Pit (Quest)#077": {
    "src": "It's...probably just Referick having made the rounds to any drunk who would listen a while back, but it's also our only shot. If you could give it a search, and a yay or nay?",
-   "dst": "たぶん、前に Referick が耳を貸す酔っぱらいに片っ端から言いふらしてただけの話だ。でも俺たちにはこれしかない。探してみて、あるかないか教えてくれないか？",
+   "dst": "{c2}たぶん{/}、前に Referick が耳を貸す酔っぱらいに片っ端から言いふらしてただけの話だ。でも俺たちにはこれしかない。探してみて、あるかないか教えてくれないか？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -776,9 +786,9 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#077": {
+  "Lazarus Pit (Quest)#078": {
    "src": "It looks like the revived mage dropped some kind of talisman...",
-   "dst": "蘇った魔術師が、何かのタリスマンを落としたようだ……",
+   "dst": "{c1}蘇った魔術師が、何かのタリスマンを落としたようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -786,7 +796,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#078": {
+  "Lazarus Pit (Quest)#079": {
    "src": "Oh, you found something? Well, color me shocked that there was any stock to Referick's ranting...",
    "dst": "おっ、何か見つけたのか？驚いたな、Referick のわめきに少しは根拠があったとは…",
    "role": "desc",
@@ -796,9 +806,9 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#079": {
+  "Lazarus Pit (Quest)#080": {
    "src": "'Chapel of an ancient order'? There's a chapel just northwest of here. I'd say investigate that! I have to stick around here in case of another attack, but...",
-   "dst": "古い教団の礼拝堂？北西にちょうど礼拝堂がある。そこを調べてみろ！俺はまた襲われた時のためにここにいないといけないが…",
+   "dst": "{c2}古い教団の礼拝堂{/}？{c3}北西{/}にちょうど礼拝堂がある。そこを調べてみろ！俺はまた襲われた時のためにここにいないといけないが…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -806,19 +816,9 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#080": {
-   "src": "Well, you'll just have to hope that putting Uggword to rest counts as his blessing to open the crypt.",
-   "dst": "では、Uggword を安らかに眠らせたことが、地下墓所を開く彼の祝福だと信じるしかないな。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Lazarus Pit (Quest)",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
   "Lazarus Pit (Quest)#081": {
-   "src": "There's no sound from within the bloodstained grave... Looks like Uggword's getting his...beauty...death.",
-   "dst": "血に染まった墓の中からは何の音もしない……Uggword は……美容の……永眠中のようだ。",
+   "src": "Well, you'll just have to hope that putting Uggword to rest counts as his blessing to open the crypt.",
+   "dst": "{c1}まあ、Uggword を安らかに眠らせたことが、地下墓所を開く彼の祝福だと信じるしかないな。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -827,8 +827,8 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#082": {
-   "src": "That's most of the ghouls killed. You should head back to Lord Plaatic.",
-   "dst": "グールはおおよそ片付いた。Plaatic 卿のところへ戻るべきだ。",
+   "src": "There's no sound from within the bloodstained grave... Looks like Uggword's getting his...beauty...death.",
+   "dst": "{c1}血に染まった墓の中からは何の音もしない……Uggword は……美容の……永眠中のようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -837,8 +837,8 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#083": {
-   "src": "Lord Plaatic's tomb is cold and empty.",
-   "dst": "Plaatic 卿の墓は冷たく、空っぽだ。",
+   "src": "That's most of the ghouls killed. You should head back to Lord Plaatic.",
+   "dst": "{c1}グールはおおよそ片付いた。{c2}Plaatic 卿のところへ戻る{c1}べきだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -847,6 +847,16 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#084": {
+   "src": "Lord Plaatic's tomb is cold and empty.",
+   "dst": "{c1}Plaatic 卿の墓は冷たく、空っぽだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#085": {
    "src": "The crypt, you say? I can offer my blessing to enter, but you'll need to check with the other tombs around as well. Farewell!",
    "dst": "地下墓所とな？入る許しは与えられるが、他の墓にも確認せねばならんぞ。ごきげんよう！",
    "role": "desc",
@@ -856,19 +866,9 @@
    "speaker": "Sir Pigglesworth the Thirty-Fifth",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#085": {
-   "src": "Sir Pigglesworth's tomb is silent and still. Seems he thought that \"Til death do us part\" was for quitters.",
-   "dst": "Pigglesworth 卿の墓は静まりかえって動かない。「死が二人を分かつまで」は諦める者の言葉だと考えていたようだ。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Lazarus Pit (Quest)",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
   "Lazarus Pit (Quest)#086": {
-   "src": "Looks like this is the house Poclo was talking about... you should check inside.",
-   "dst": "Poclo が話していた家はこれのようだ……中を調べるべきだ。",
+   "src": "Sir Pigglesworth's tomb is silent and still. Seems he thought that \"Til death do us part\" was for quitters.",
+   "dst": "{c1}Pigglesworth 卿の墓は静まりかえって動かない。「死が二人を分かつまで」は諦める者の言葉だと考えていたようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -877,8 +877,8 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#087": {
-   "src": "Poclo's grave is eerily silent.",
-   "dst": "Poclo の墓は不気味なほど静かだ。",
+   "src": "Looks like this is the house Poclo was talking about... you should check inside.",
+   "dst": "{c1}Poclo が話していた家はこれのようだ……中を調べるべきだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -887,18 +887,18 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#088": {
-   "src": "It's an old book, rather ripped and torn...",
-   "dst": "古い本だ。かなり裂けて破れている……",
+   "src": "Poclo's grave is eerily silent.",
+   "dst": "{c1}Poclo の墓は不気味なほど静かだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
-   "speaker": "Old Book",
+   "speaker": "",
    "source": "captured"
   },
   "Lazarus Pit (Quest)#089": {
-   "src": "This must be the entrance to the Lazarus Pit... Seems like it goes down rather far. Better jump in.",
-   "dst": "ここが Lazarus の穴の入り口に違いない……かなり深くまで続いているようだ。飛び込むしかない。",
+   "src": "It's an old book, rather ripped and torn...",
+   "dst": "{c1}古い本だ。かなり裂けて破れている……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -907,8 +907,8 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#090": {
-   "src": "Is the water going... upwards? You should look around for a way to cut it off.",
-   "dst": "水が……上へ流れているのか？断ち切る方法がないか、あたりを探すべきだ。",
+   "src": "This must be the entrance to the Lazarus Pit... Seems like it goes down rather far. Better jump in.",
+   "dst": "{c1}ここが Lazarus の穴の入り口に違いない……かなり深くまで続いているようだ。飛び込むしかない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -917,8 +917,8 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#091": {
-   "src": "Looks like you managed to block off the Pit from the river... You should tell Burtur what you've done.",
-   "dst": "穴を川から断ち切ることができたようだ……何をしたか Burtur に伝えるべきだ。",
+   "src": "Is the water going... upwards? You should look around for a way to cut it off.",
+   "dst": "{c1}水が……上へ流れているのか？断ち切る方法がないか、あたりを探すべきだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
@@ -927,6 +927,16 @@
    "source": "captured"
   },
   "Lazarus Pit (Quest)#092": {
+   "src": "Looks like you managed to block off the Pit from the river... You should tell Burtur what you've done.",
+   "dst": "{c1}穴を川から断ち切ることができたようだ……何をしたか Burtur に伝えるべきだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#093": {
    "src": "The bird looks pretty angry, you probably don't want to get in her way.",
    "dst": "あの鳥はかなり怒っているようだ。行く手を邪魔したくはないだろう。",
    "role": "desc",
@@ -936,7 +946,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#093": {
+  "Lazarus Pit (Quest)#094": {
    "src": "Once you reach level {~}, the town as a whole could ask a big favor of you, though. So, if you could spare yourself at some point?",
    "dst": "ただ、レベル{~}に達すると、町全体から大きな頼み事をされるかもしれない。だから、いつかお時間のある時に手伝ってもらえないだろうか？",
    "role": "desc",
@@ -944,6 +954,76 @@
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
    "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#095": {
+   "src": "The door shakes slightly, and an inscription appears on the wood...",
+   "dst": "扉がわずかに揺れ、木に文字が現れた……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#096": {
+   "src": "Burtur mentioned something about the water from the Pit leaking into the river... Perhaps you could collect some from a stream nearby?",
+   "dst": "Burtur は、穴からの水が川に流れ出ている、といったことを言っていた……近くの小川から、その水を少し汲んでみてはどうだろうか？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#097": {
+   "src": "There are a few more intact pages, but it's nothing relevant for now. You need to find the Lazarus Pit first.",
+   "dst": "{c1}まだ数ページはそのまま残っているが、今のところ特に関連性のある内容はない。まずは Lazarus の穴を見つける必要がある。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#098": {
+   "src": "Jump down to the Lazarus Pit and investigate the water pillar at [-{~}, {~}, -{~}].",
+   "dst": "Lazarus の穴を飛び降りて、[-{~}, {~}, -{~}] にある水の柱を調べる。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#099": {
+   "src": "Ah, the town's in much better spirits after that. It's good to see able-bodied folks like you willing to help so broadly.",
+   "dst": "ああ、あれのおかげで町の雰囲気がずいぶん良くなった。あんたのような元気な者が、あちこちで手を貸してくれるのはありがたいよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#100": {
+   "src": "It's the book that had the location of the Lazarus Pit written in it. There's some other intact pages you didn't check before.",
+   "dst": "{c1}Lazarus の穴の場所が記されていた本だ。前に確認し忘れた、無傷のページが他にもいくつかある。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#101": {
+   "src": "The rest is unreadable.",
+   "dst": "{c1}残りの部分は判読できない。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }

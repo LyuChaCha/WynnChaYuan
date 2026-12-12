@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lazarus Pit (Quest)",
-  "count": 94,
-  "translated": 94,
+  "count": 102,
+  "translated": 102,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -457,14 +457,14 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#045": {
-   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}]",
+   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}].",
    "dst": "ได้โปรด นักผจญภัยผู้ใจดี! ช่วยให้อาหาร Mrs. Fluffles ที นางคงเหงามากในบ้านหลังใหญ่ที่ [-{~}, {~}, -{~}]",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "Stage 6",
    "speaker": "Poclo Wabblebuff of Gelibord",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lazarus Pit (Quest)#046": {
    "src": "Feed Poclo's cat",
@@ -717,6 +717,16 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#071": {
+   "src": "Only one apart from our... of it, and they have... secrecy, even... immortality.",
+   "dst": "มีเพียงหนึ่งนอกจากพวกเรา... เรื่องนี้ และได้... เก็บความลับ แม้... ความเป็นอมตะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 13",
+   "speaker": "Old Book",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#072": {
    "src": "Only one apart from our... of it, and they have... secrecy, even... immmortality.",
    "dst": "มีเพียงหนึ่งนอกจากพวกเรา... เรื่องนี้ และได้... เก็บความลับ แม้... ความเป็นอมตะ",
    "role": "desc",
@@ -726,7 +736,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#072": {
+  "Lazarus Pit (Quest)#073": {
    "src": "The lich, Espera... keeper of the Order. We ...an outside influence will not...",
    "dst": "ลิช Espera... ผู้พิทักษ์แห่งภาคี เรา ...อิทธิพลภายนอกจะไม่...",
    "role": "desc",
@@ -736,7 +746,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#073": {
+  "Lazarus Pit (Quest)#074": {
    "src": "Looks like there's some debris blocking the path, but perhaps you could blast it away with a spell up close?",
    "dst": "ดูเหมือนมีเศษซากขวางทาง แต่บางทีคุณอาจระเบิดมันด้วยเวทในระยะประชิดได้?",
    "role": "desc",
@@ -746,7 +756,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#074": {
+  "Lazarus Pit (Quest)#075": {
    "src": "Hey! Over there, you alright? Come talk to me, I can explain what just happened.",
    "dst": "เฮ้! ทางนี้ เป็นอะไรไหม? มาคุยกับผม ผมอธิบายได้ว่าเกิดอะไรขึ้น",
    "role": "desc",
@@ -756,7 +766,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#075": {
+  "Lazarus Pit (Quest)#076": {
    "src": "The ones around here all come up from the river, though, and since it runs right through town, well... You can see the problem.",
    "dst": "แต่พวกที่อยู่แถวนี้ล้วนขึ้นมาจากแม่น้ำ แล้วแม่น้ำก็ไหลผ่านกลางเมืองพอดี เลย... คุณก็เห็นปัญหาแล้ว",
    "role": "desc",
@@ -766,7 +776,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#076": {
+  "Lazarus Pit (Quest)#077": {
    "src": "It's...probably just Referick having made the rounds to any drunk who would listen a while back, but it's also our only shot. If you could give it a search, and a yay or nay?",
    "dst": "มัน...คงแค่เป็นเรื่องที่ Referick เที่ยวเล่าให้ขี้เมาคนไหนก็ได้ที่ยอมฟังเมื่อนานมาแล้ว แต่มันก็เป็นทางเดียวของเรา ช่วยไปค้นดูแล้วบอกว่าใช่หรือไม่ได้ไหม?",
    "role": "desc",
@@ -776,7 +786,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#077": {
+  "Lazarus Pit (Quest)#078": {
    "src": "It looks like the revived mage dropped some kind of talisman...",
    "dst": "ดูเหมือนจอมเวทที่ฟื้นขึ้นมาจะทำเครื่องรางบางอย่างหล่นไว้...",
    "role": "desc",
@@ -786,7 +796,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#078": {
+  "Lazarus Pit (Quest)#079": {
    "src": "Oh, you found something? Well, color me shocked that there was any stock to Referick's ranting...",
    "dst": "โอ้ เจออะไรเหรอ? ช็อกเลยแฮะ ที่คำเพ้อของ Referick มีมูลอยู่บ้าง...",
    "role": "desc",
@@ -796,7 +806,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#079": {
+  "Lazarus Pit (Quest)#080": {
    "src": "'Chapel of an ancient order'? There's a chapel just northwest of here. I'd say investigate that! I have to stick around here in case of another attack, but...",
    "dst": "'โบสถ์ของภาคีโบราณ'? มีโบสถ์อยู่ทางตะวันตกเฉียงเหนือของที่นี่ ผมว่าไปสำรวจดู! ผมต้องอยู่ที่นี่เผื่อถูกบุกอีก แต่...",
    "role": "desc",
@@ -806,7 +816,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#080": {
+  "Lazarus Pit (Quest)#081": {
    "src": "Well, you'll just have to hope that putting Uggword to rest counts as his blessing to open the crypt.",
    "dst": "เอาเถอะ คงต้องหวังว่าการให้ Uggword ได้พักผ่อน จะนับเป็นพรของเขาให้เปิดสุสานใต้ดิน",
    "role": "desc",
@@ -816,7 +826,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#081": {
+  "Lazarus Pit (Quest)#082": {
    "src": "There's no sound from within the bloodstained grave... Looks like Uggword's getting his...beauty...death.",
    "dst": "หลุมศพเปื้อนเลือดไร้เสียงใดๆ... ดูเหมือน Uggword กำลังได้...นอนตาย...สวย",
    "role": "desc",
@@ -826,7 +836,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#082": {
+  "Lazarus Pit (Quest)#083": {
    "src": "That's most of the ghouls killed. You should head back to Lord Plaatic.",
    "dst": "ฆ่าพวกกูลไปเกือบหมดแล้ว คุณควรกลับไปหา Lord Plaatic",
    "role": "desc",
@@ -836,7 +846,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#083": {
+  "Lazarus Pit (Quest)#084": {
    "src": "Lord Plaatic's tomb is cold and empty.",
    "dst": "หลุมศพของ Lord Plaatic เย็นและว่าง",
    "role": "desc",
@@ -846,7 +856,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#084": {
+  "Lazarus Pit (Quest)#085": {
    "src": "The crypt, you say? I can offer my blessing to enter, but you'll need to check with the other tombs around as well. Farewell!",
    "dst": "สุสานใต้ดินเหรอ? ฉันให้พรเข้าไปได้ แต่เธอต้องไปถามหลุมศพอื่นรอบๆ ด้วย ลาก่อน!",
    "role": "desc",
@@ -856,7 +866,7 @@
    "speaker": "Sir Pigglesworth the Thirty-Fifth",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#085": {
+  "Lazarus Pit (Quest)#086": {
    "src": "Sir Pigglesworth's tomb is silent and still. Seems he thought that \"Til death do us part\" was for quitters.",
    "dst": "หลุมศพของ Sir Pigglesworth เงียบสนิท ดูเหมือนจะคิดว่า \"จนกว่าความตายจะพรากเรา\" มีไว้สำหรับพวกยอมแพ้",
    "role": "desc",
@@ -866,7 +876,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#086": {
+  "Lazarus Pit (Quest)#087": {
    "src": "Looks like this is the house Poclo was talking about... you should check inside.",
    "dst": "ดูเหมือนนี่คือบ้านที่ Poclo พูดถึง... คุณควรเข้าไปดูข้างใน",
    "role": "desc",
@@ -876,7 +886,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#087": {
+  "Lazarus Pit (Quest)#088": {
    "src": "Poclo's grave is eerily silent.",
    "dst": "หลุมศพของ Poclo เงียบจนน่าขนลุก",
    "role": "desc",
@@ -886,17 +896,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#088": {
+  "Lazarus Pit (Quest)#089": {
    "src": "It's an old book, rather ripped and torn...",
    "dst": "หนังสือเก่า ขาดวิ่นยับเยิน...",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
-   "speaker": "Old Book",
+   "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#089": {
+  "Lazarus Pit (Quest)#090": {
    "src": "This must be the entrance to the Lazarus Pit... Seems like it goes down rather far. Better jump in.",
    "dst": "นี่ต้องเป็นทางเข้าบ่อ Lazarus แน่... ดูเหมือนลึกมาก กระโดดลงไปดีกว่า",
    "role": "desc",
@@ -906,7 +916,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#090": {
+  "Lazarus Pit (Quest)#091": {
    "src": "Is the water going... upwards? You should look around for a way to cut it off.",
    "dst": "น้ำไหล... ขึ้นข้างบน? คุณควรมองหาวิธีตัดมันรอบๆ",
    "role": "desc",
@@ -916,7 +926,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#091": {
+  "Lazarus Pit (Quest)#092": {
    "src": "Looks like you managed to block off the Pit from the river... You should tell Burtur what you've done.",
    "dst": "ดูเหมือนคุณกั้นบ่อจากแม่น้ำได้แล้ว... ควรไปบอก Burtur ว่าทำอะไรไป",
    "role": "desc",
@@ -926,7 +936,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#092": {
+  "Lazarus Pit (Quest)#093": {
    "src": "The bird looks pretty angry, you probably don't want to get in her way.",
    "dst": "นกตัวนั้นดูโกรธมาก คุณคงไม่อยากไปขวางทางนางหรอก",
    "role": "desc",
@@ -936,7 +946,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#093": {
+  "Lazarus Pit (Quest)#094": {
    "src": "Once you reach level {~}, the town as a whole could ask a big favor of you, though. So, if you could spare yourself at some point?",
    "dst": "แต่พอคุณถึงเลเวล {~} ทั้งเมืองอาจมีเรื่องใหญ่จะขอให้คุณช่วย งั้นถ้าวันไหนพอมีเวลา ช่วยหน่อยได้ไหม?",
    "role": "desc",
@@ -944,6 +954,76 @@
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
    "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#095": {
+   "src": "The door shakes slightly, and an inscription appears on the wood...",
+   "dst": "ประตูสั่นเล็กน้อย แล้วมีจารึกปรากฏขึ้นบนเนื้อไม้...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#096": {
+   "src": "Burtur mentioned something about the water from the Pit leaking into the river... Perhaps you could collect some from a stream nearby?",
+   "dst": "Burtur เคยพูดถึงน้ำจากบ่อที่ไหลซึมลงแม่น้ำ... บางทีคุณอาจตักน้ำจากลำธารใกล้ๆ มาได้บ้าง?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#097": {
+   "src": "There are a few more intact pages, but it's nothing relevant for now. You need to find the Lazarus Pit first.",
+   "dst": "ยังมีอีกไม่กี่หน้าที่ยังสมบูรณ์ แต่ตอนนี้ยังไม่มีอะไรเกี่ยวข้อง คุณต้องหาบ่อ Lazarus ให้เจอก่อน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#098": {
+   "src": "Jump down to the Lazarus Pit and investigate the water pillar at [-{~}, {~}, -{~}].",
+   "dst": "กระโดดลงไปในบ่อ Lazarus แล้วสำรวจเสาน้ำที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#099": {
+   "src": "Ah, the town's in much better spirits after that. It's good to see able-bodied folks like you willing to help so broadly.",
+   "dst": "อ้า หลังจากนั้นเมืองก็มีชีวิตชีวาขึ้นเยอะ ดีใจที่เห็นคนแข็งแรงอย่างคุณเต็มใจช่วยเหลือหลายด้านแบบนี้",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#100": {
+   "src": "It's the book that had the location of the Lazarus Pit written in it. There's some other intact pages you didn't check before.",
+   "dst": "นี่คือหนังสือที่เขียนตำแหน่งของบ่อ Lazarus ไว้ ยังมีหน้าอื่นที่ยังสมบูรณ์ซึ่งคุณยังไม่ได้อ่าน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#101": {
+   "src": "The rest is unreadable.",
+   "dst": "ส่วนที่เหลืออ่านไม่ออก",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }
