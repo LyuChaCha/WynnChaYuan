@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Lazarus Pit (Quest)",
-  "count": 94,
-  "translated": 94,
+  "count": 102,
+  "translated": 102,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -457,14 +457,14 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#045": {
-   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}]",
+   "src": "Please, kind adventurer! Feed Mrs. Fluffles for me. I'm sure she's just so lonely, in that big old house at [-{~}, {~}, -{~}].",
    "dst": "Bitte, freundlicher Abenteurer! Füttere Mrs. Fluffles für mich. Sie ist bestimmt so einsam in dem großen alten Haus bei [-{~}, {~}, -{~}]",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "Stage 6",
    "speaker": "Poclo Wabblebuff of Gelibord",
-   "source": "wiki"
+   "source": "captured"
   },
   "Lazarus Pit (Quest)#046": {
    "src": "Feed Poclo's cat",
@@ -717,6 +717,16 @@
    "source": "wiki"
   },
   "Lazarus Pit (Quest)#071": {
+   "src": "Only one apart from our... of it, and they have... secrecy, even... immortality.",
+   "dst": "Nur einer außer unserem... davon, und er hat... Verschwiegenheit, sogar... Unsterblichkeit.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 13",
+   "speaker": "Old Book",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#072": {
    "src": "Only one apart from our... of it, and they have... secrecy, even... immmortality.",
    "dst": "Nur einer außer unserem... davon, und er hat... Verschwiegenheit, sogar... Unsterblichkeit.",
    "role": "desc",
@@ -726,7 +736,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#072": {
+  "Lazarus Pit (Quest)#073": {
    "src": "The lich, Espera... keeper of the Order. We ...an outside influence will not...",
    "dst": "Der Lich, Espera... Hüter des Ordens. Wir ...ein äußerer Einfluss wird nicht...",
    "role": "desc",
@@ -736,7 +746,7 @@
    "speaker": "Old Book",
    "source": "wiki"
   },
-  "Lazarus Pit (Quest)#073": {
+  "Lazarus Pit (Quest)#074": {
    "src": "Looks like there's some debris blocking the path, but perhaps you could blast it away with a spell up close?",
    "dst": "Geröll scheint den Weg zu blockieren, aber vielleicht kannst du es aus nächster Nähe mit einem Zauber wegsprengen?",
    "role": "desc",
@@ -746,7 +756,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#074": {
+  "Lazarus Pit (Quest)#075": {
    "src": "Hey! Over there, you alright? Come talk to me, I can explain what just happened.",
    "dst": "He! Da drüben, alles in Ordnung? Komm her, ich erklär dir, was gerade passiert ist.",
    "role": "desc",
@@ -756,7 +766,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#075": {
+  "Lazarus Pit (Quest)#076": {
    "src": "The ones around here all come up from the river, though, and since it runs right through town, well... You can see the problem.",
    "dst": "Die hier kommen aber alle aus dem Fluss, und weil der mitten durchs Dorf fließt, na ja... Du siehst das Problem.",
    "role": "desc",
@@ -766,7 +776,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#076": {
+  "Lazarus Pit (Quest)#077": {
    "src": "It's...probably just Referick having made the rounds to any drunk who would listen a while back, but it's also our only shot. If you could give it a search, and a yay or nay?",
    "dst": "Das ist... wohl nur Referick, der vor einer Weile jedem Betrunkenen davon erzählt hat, der zuhörte, aber es ist unsere einzige Chance. Könntest du suchen und mir Ja oder Nein sagen?",
    "role": "desc",
@@ -776,7 +786,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#077": {
+  "Lazarus Pit (Quest)#078": {
    "src": "It looks like the revived mage dropped some kind of talisman...",
    "dst": "Der wiederbelebte Magier hat wohl eine Art Talisman fallen lassen...",
    "role": "desc",
@@ -786,7 +796,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#078": {
+  "Lazarus Pit (Quest)#079": {
    "src": "Oh, you found something? Well, color me shocked that there was any stock to Referick's ranting...",
    "dst": "Oh, du hast was gefunden? Na, da bin ich platt, dass an Refericks Geschwafel was dran war...",
    "role": "desc",
@@ -796,7 +806,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#079": {
+  "Lazarus Pit (Quest)#080": {
    "src": "'Chapel of an ancient order'? There's a chapel just northwest of here. I'd say investigate that! I have to stick around here in case of another attack, but...",
    "dst": "'Kapelle eines alten Ordens'? Gleich nordwestlich von hier gibt es eine Kapelle. Die würde ich untersuchen! Ich muss hierbleiben, falls es noch einen Angriff gibt, aber...",
    "role": "desc",
@@ -806,7 +816,7 @@
    "speaker": "Burtur",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#080": {
+  "Lazarus Pit (Quest)#081": {
    "src": "Well, you'll just have to hope that putting Uggword to rest counts as his blessing to open the crypt.",
    "dst": "Tja, du musst einfach hoffen, dass es als sein Segen zum Öffnen der Gruft zählt, wenn du Uggword zur Ruhe bettest.",
    "role": "desc",
@@ -816,7 +826,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#081": {
+  "Lazarus Pit (Quest)#082": {
    "src": "There's no sound from within the bloodstained grave... Looks like Uggword's getting his...beauty...death.",
    "dst": "Aus dem blutbefleckten Grab kommt kein Laut... Sieht aus, als hielte Uggword seinen... Schönheits... tod.",
    "role": "desc",
@@ -826,7 +836,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#082": {
+  "Lazarus Pit (Quest)#083": {
    "src": "That's most of the ghouls killed. You should head back to Lord Plaatic.",
    "dst": "Die meisten Ghule sind erledigt. Du solltest zu Lord Plaatic zurückgehen.",
    "role": "desc",
@@ -836,7 +846,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#083": {
+  "Lazarus Pit (Quest)#084": {
    "src": "Lord Plaatic's tomb is cold and empty.",
    "dst": "Lord Plaatics Grab ist kalt und leer.",
    "role": "desc",
@@ -846,7 +856,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#084": {
+  "Lazarus Pit (Quest)#085": {
    "src": "The crypt, you say? I can offer my blessing to enter, but you'll need to check with the other tombs around as well. Farewell!",
    "dst": "Die Gruft, sagst du? Ich gebe dir gern meinen Segen zum Eintreten, aber du musst auch bei den anderen Gräbern hier nachfragen. Lebe wohl!",
    "role": "desc",
@@ -856,7 +866,7 @@
    "speaker": "Sir Pigglesworth the Thirty-Fifth",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#085": {
+  "Lazarus Pit (Quest)#086": {
    "src": "Sir Pigglesworth's tomb is silent and still. Seems he thought that \"Til death do us part\" was for quitters.",
    "dst": "Das Grab von Sir Pigglesworth ist still und reglos. Offenbar fand er \"Bis dass der Tod uns scheidet\" was für Weicheier.",
    "role": "desc",
@@ -866,7 +876,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#086": {
+  "Lazarus Pit (Quest)#087": {
    "src": "Looks like this is the house Poclo was talking about... you should check inside.",
    "dst": "Das scheint das Haus zu sein, von dem Poclo sprach... du solltest drinnen nachsehen.",
    "role": "desc",
@@ -876,7 +886,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#087": {
+  "Lazarus Pit (Quest)#088": {
    "src": "Poclo's grave is eerily silent.",
    "dst": "Poclos Grab ist unheimlich still.",
    "role": "desc",
@@ -886,17 +896,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#088": {
+  "Lazarus Pit (Quest)#089": {
    "src": "It's an old book, rather ripped and torn...",
    "dst": "Ein altes Buch, ziemlich zerfleddert...",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
-   "speaker": "Old Book",
+   "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#089": {
+  "Lazarus Pit (Quest)#090": {
    "src": "This must be the entrance to the Lazarus Pit... Seems like it goes down rather far. Better jump in.",
    "dst": "Das muss der Eingang zur Lazarus-Grube sein... Scheint ziemlich tief hinunterzugehen. Am besten springst du rein.",
    "role": "desc",
@@ -906,7 +916,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#090": {
+  "Lazarus Pit (Quest)#091": {
    "src": "Is the water going... upwards? You should look around for a way to cut it off.",
    "dst": "Fließt das Wasser etwa... nach oben? Sieh dich nach einer Möglichkeit um, es abzusperren.",
    "role": "desc",
@@ -916,7 +926,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#091": {
+  "Lazarus Pit (Quest)#092": {
    "src": "Looks like you managed to block off the Pit from the river... You should tell Burtur what you've done.",
    "dst": "Du hast die Grube anscheinend vom Fluss abgeschnitten... Du solltest Burtur erzählen, was du getan hast.",
    "role": "desc",
@@ -926,7 +936,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#092": {
+  "Lazarus Pit (Quest)#093": {
    "src": "The bird looks pretty angry, you probably don't want to get in her way.",
    "dst": "Der Vogel sieht ziemlich wütend aus, du kommst ihm besser nicht in die Quere.",
    "role": "desc",
@@ -936,7 +946,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Lazarus Pit (Quest)#093": {
+  "Lazarus Pit (Quest)#094": {
    "src": "Once you reach level {~}, the town as a whole could ask a big favor of you, though. So, if you could spare yourself at some point?",
    "dst": "Sobald du Stufe {~} erreichst, könnte das ganze Dorf dich aber um einen großen Gefallen bitten. Also, falls du irgendwann Zeit für uns hättest?",
    "role": "desc",
@@ -944,6 +954,76 @@
    "quest": "Lazarus Pit (Quest)",
    "stage": "",
    "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#095": {
+   "src": "The door shakes slightly, and an inscription appears on the wood...",
+   "dst": "Die Tür bebt leicht, und auf dem Holz erscheint eine Inschrift...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#096": {
+   "src": "Burtur mentioned something about the water from the Pit leaking into the river... Perhaps you could collect some from a stream nearby?",
+   "dst": "Burtur hat erwähnt, dass Wasser aus der Grube in den Fluss sickert... Vielleicht kannst du an einem Bach in der Nähe etwas davon sammeln?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#097": {
+   "src": "There are a few more intact pages, but it's nothing relevant for now. You need to find the Lazarus Pit first.",
+   "dst": "Es gibt noch ein paar unversehrte Seiten, aber nichts, was jetzt wichtig wäre. Du musst zuerst die Lazarus-Grube finden.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 8",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#098": {
+   "src": "Jump down to the Lazarus Pit and investigate the water pillar at [-{~}, {~}, -{~}].",
+   "dst": "Spring in die Lazarus-Grube hinunter und untersuche die Wassersäule bei [-{~}, {~}, -{~}].",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#099": {
+   "src": "Ah, the town's in much better spirits after that. It's good to see able-bodied folks like you willing to help so broadly.",
+   "dst": "Ah, die Stadt ist danach viel besser gelaunt. Schön zu sehen, dass tatkräftige Leute wie du so vielseitig helfen wollen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "Burtur",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#100": {
+   "src": "It's the book that had the location of the Lazarus Pit written in it. There's some other intact pages you didn't check before.",
+   "dst": "Das ist das Buch, in dem der Ort der Lazarus-Grube stand. Es hat noch andere unversehrte Seiten, die du vorher nicht gelesen hast.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Lazarus Pit (Quest)#101": {
+   "src": "The rest is unreadable.",
+   "dst": "Der Rest ist unleserlich.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Lazarus Pit (Quest)",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }
