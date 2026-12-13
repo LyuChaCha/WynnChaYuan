@@ -85,7 +85,7 @@ What is left to translate, per language. For the overview see the [README](../RE
 | `wynntils.json` | ██████████ 100% | 45 / 45 | Wynntils 自己的介面字串<br>Wynntils' own interface strings |
 | `gear-*.json` | ██████████ 100% | 1,007 / 1,008 | 裝備的傳說敘述（名稱是專有名詞，不計入）<br>Gear lore (names stay in English, not counted) |
 
-## `ja_jp` 日本語 — 99.4%（70,165 / 70,619）
+## `ja_jp` 日本語 — 99.4%（70,229 / 70,683）
 
 | 檔案 / File | 進度 / Progress | 已翻 / Done | 什麼時候會看到 / Where it shows |
 |---|---|---:|---|
@@ -103,7 +103,7 @@ What is left to translate, per language. For the overview see the [README](../RE
 | `major-id.json` | ██████████ 100% | 366 / 366 | 傳奇裝備的特殊詞條<br>Major IDs on mythic gear |
 | `major-id-terms.json` | ██████████ 100% | 3 / 3 | 特殊詞條裡的專有名詞<br>Proper nouns inside Major IDs |
 | `quest-dialogue.json` | ██████████ 100% | 25,318 / 25,320 | 任務對話<br>NPC dialogue (by far the largest file) |
-| `secret-dialogue.json` | ██████████ 100% | 1,722 / 1,722 | 祕密發現的故事<br>Secret discovery stories |
+| `secret-dialogue.json` | ██████████ 100% | 1,786 / 1,786 | 祕密發現的故事<br>Secret discovery stories |
 | `discovery.json` | ██████████ 100% | 541 / 541 | 探索點的說明<br>Discovery descriptions |
 | `discovery-name.json` | ██████████ 100% | 307 / 307 | 探索點的名稱<br>Discovery names |
 | `cave.json` | ██████████ 100% | 206 / 206 | 洞穴探索點的說明<br>Cave discovery descriptions |
