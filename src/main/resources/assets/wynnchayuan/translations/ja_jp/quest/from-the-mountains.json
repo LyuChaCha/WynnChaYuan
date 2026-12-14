@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "From the Mountains",
-  "count": 67,
-  "translated": 67,
+  "count": 78,
+  "translated": 78,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -18,7 +18,7 @@
   },
   "From the Mountains#001": {
    "src": "It's impossible to understand what language this man's speaking, but he's pointing to the house behind him. Is there something that can translate, maybe?",
-   "dst": "この男が何語を話しているのかまったく分からないが、背後の家を指している。何か通訳できるものがあるだろうか？",
+   "dst": "{c1}この男が何語を話しているのかまったく分からないが、{c2}背後{c1}の家を指している。何か通訳できるものがあるだろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -28,7 +28,7 @@
   },
   "From the Mountains#002": {
    "src": "Arnod keeps on pointing at his house. Maybe he needs something that's in there?",
-   "dst": "Arnod はずっと自分の家を指している。中にある何かが必要なのだろうか？",
+   "dst": "{c1}Arnod はずっと自分の家を指している。中にある何かが必要なのだろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -38,7 +38,7 @@
   },
   "From the Mountains#003": {
    "src": "Arnod takes his dentures, and slides them back in his mouth.",
-   "dst": "Arnod は入れ歯を手に取り、口へ戻し入れた。",
+   "dst": "{c1}Arnod は入れ歯を手に取り、口へ戻し入れた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arnod",
    "source": "captured"
   },
   "From the Mountains#005": {
@@ -118,7 +118,7 @@
   },
   "From the Mountains#011": {
    "src": "I've got the cart all repaired and ready, did you get all the Flerisi? Come over to the cart then. We still have work to do.",
-   "dst": "荷車は直して準備万端だ。Flerisi は全部捕まえたか？なら荷車の方へ来てくれ。まだやることがある。",
+   "dst": "荷車は直して準備万端だ。Flerisi は全部捕まえたか？なら{c2}荷車の方へ来てくれ{/}。まだやることがある。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -208,7 +208,7 @@
   },
   "From the Mountains#020": {
    "src": "Check around {p} if you need to, but hurry up already! My house is going to burn to ashes if you don't hurry!",
-   "dst": "必要なら {p} を探し回ってもいい、とにかく急いでくれ！急がないと家が灰になっちまう！",
+   "dst": "{c1}必要なら {p} を探し回ってもいい、とにかく急いでくれ！急がないと家が灰になっちまう！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -238,7 +238,7 @@
   },
   "From the Mountains#023": {
    "src": "Oh, that valley by the gate? I think I know where you mean. Let's walk together. So, tell me what exactly happened?",
-   "dst": "ああ、門のそばの谷か？たぶん分かる。一緒に行こう。で、何があったんだ？",
+   "dst": "ああ、門のそばの谷か？たぶん分かる。{c2}一緒に行こう。{/}で、何があったんだ？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -248,7 +248,7 @@
   },
   "From the Mountains#024": {
    "src": "Ah, so you're like a mercenary then, and you found this man's house on fire. He said...what? It re-ignited itself? Well, that doesn't make any sense.",
-   "dst": "なるほど、傭兵みたいなもんで、その男の家が燃えてるのを見つけたと。で…何？勝手に燃え直す？そんな馬鹿な。",
+   "dst": "なるほど、傭兵みたいなもんで、その男の家が燃えてるのを見つけたと。で…何？勝手に燃え直す？{c2}そんな{/}馬鹿な。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -338,7 +338,7 @@
   },
   "From the Mountains#033": {
    "src": "Let's go talk to the villager outside. He might've seen where the others got off to, or where they came from.",
-   "dst": "外の村人に話を聞こう。他のやつらがどこへ行ったか、どこから来たか見てるかもしれん。",
+   "dst": "{c2}外の村人に話を聞こう。{/}他のやつらがどこへ行ったか、どこから来たか見てるかもしれん。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -378,7 +378,7 @@
   },
   "From the Mountains#037": {
    "src": "Sounds concrete enough to me. Let's check out what's going on on top of the mountain ridge. Check that book of yours if you need directions.",
-   "dst": "十分具体的だ。山の尾根の上で何が起きてるか見に行こう。道が分からなきゃ、その本を見てくれ。",
+   "dst": "十分具体的だ。{c2}山の尾根の上{/}で何が起きてるか見に行こう。道が分からなきゃ、その本を見てくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -447,14 +447,14 @@
    "source": "wiki"
   },
   "From the Mountains#044": {
-   "src": "We'll need to catch these Flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
+   "src": "We'll need to catch these flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
    "dst": "この Flerisi を捕まえなきゃならん。ほら、この網を持ってけ。お前が捕まえてる間に、後で入れられるよう荷車を直しとく。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "Stage 4",
    "speaker": "Axelus",
-   "source": "wiki"
+   "source": "captured"
   },
   "From the Mountains#045": {
    "src": "Capture all of the rogue Flerisi and bring them to Axelus.",
@@ -498,7 +498,7 @@
   },
   "From the Mountains#049": {
    "src": "We're going to have to track it down and subdue it. Here, follow me. I'll dig us down to the valley. Watch a dwarf at work!",
-   "dst": "追いかけて取り押さえるぞ。ほら、ついて来い。谷まで掘って降りる。ドワーフの仕事ぶりを見てな！",
+   "dst": "追いかけて取り押さえるぞ。{c2}ほら、ついて来い。{/}谷まで掘って降りる。ドワーフの仕事ぶりを見てな！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -517,6 +517,16 @@
    "source": "wiki"
   },
   "From the Mountains#051": {
+   "src": "Find Axelus at [-{~}, {~}, -{~}] and investigate the trail of fire",
+   "dst": "[-{~}, {~}, -{~}] で Axelus を探し、火の跡を調べる",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#052": {
    "src": "Investigate the trail of fire.",
    "dst": "火の跡を調べる。",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#052": {
+  "From the Mountains#053": {
    "src": "Not bad, eh? Anyways, dunno what that huge gate's for, but it looks like our Fleris friend has commandeered it for a bonfire.",
    "dst": "悪くないだろ？それより、あのでかい門が何のためかは知らんが、Fleris の友達はあれを焚き火代わりにしたらしい。",
    "role": "desc",
@@ -536,9 +546,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#053": {
+  "From the Mountains#054": {
    "src": "At least it's a little more contained than I thought, being in that cave, but we still have to catch it. Lead the way. I'm right with you.",
-   "dst": "洞窟の中だから思ったより広がってはいないが、捕まえなきゃならんのは同じだ。先導してくれ。すぐ後ろにいる。",
+   "dst": "洞窟の中だから思ったより広がってはいないが、捕まえなきゃならんのは同じだ。{c2}先導してくれ。{/}すぐ後ろにいる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -546,7 +556,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#054": {
+  "From the Mountains#055": {
    "src": "What the...?! It inflamed the creatures in this cave! Fend 'em off!",
    "dst": "なんだ…！？洞窟の生き物に火をつけやがった！追い払え！",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#055": {
+  "From the Mountains#056": {
    "src": "There are more of them coming! Get to the end of the cave!",
    "dst": "まだ来るぞ！洞窟の奥まで行け！",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#056": {
+  "From the Mountains#057": {
    "src": "Gah, more?! Behind you!",
    "dst": "くそ、まだいるのか！？後ろだ！",
    "role": "desc",
@@ -576,7 +586,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#057": {
+  "From the Mountains#058": {
    "src": "Both of us stopping is going to make it take too much time, the traffickers might come back!",
    "dst": "二人して足止めされてたら時間がかかりすぎる、密売人が戻ってくるかもしれん！",
    "role": "desc",
@@ -586,9 +596,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#058": {
+  "From the Mountains#059": {
    "src": "Listen up. I'll handle these things, while you go after the Fleris. If it's a big one like we think, it'll be a downhill battle- It should shrink if you attack it!",
-   "dst": "よく聞け。こいつらは俺が引き受ける、お前は Fleris を追え。思った通りでかいやつなら、戦ううちに楽になる――攻撃すれば縮むはずだ！",
+   "dst": "{c:#FFFFFF}よく聞け。こいつらは俺が引き受ける、お前は {c2}Fleris を追え。思った通りでかいやつなら、戦ううちに楽になる――攻撃すれば縮むはずだ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -596,7 +606,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#059": {
+  "From the Mountains#060": {
    "src": "Alright, time for a little royal rumble!",
    "dst": "よし、ちょっくらロイヤル大乱闘といくか！",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#060": {
+  "From the Mountains#061": {
    "src": "Subdue the Fleris.",
    "dst": "Fleris を取り押さえる。",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#061": {
+  "From the Mountains#062": {
    "src": "Phew, you're alright! Charred and covered in soot, but that's to be expected. Subdued the Fleris, too! I have the net with me, so allow me.",
    "dst": "ふう、無事だったか！焦げて煤まみれだが、まあ当然だな。Fleris も押さえたか！網は俺が持ってる、任せてくれ。",
    "role": "desc",
@@ -626,9 +636,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#062": {
+  "From the Mountains#063": {
    "src": "Well, this is probably a bit of thankless work we just did, but so is a lot of work. Let's get out of here. We can talk outside.",
-   "dst": "まあ、報われない仕事だったかもしれんが、仕事なんて大抵そんなもんだ。ここを出よう。話は外でな。",
+   "dst": "まあ、報われない仕事だったかもしれんが、仕事なんて大抵そんなもんだ。{c2}ここを出よう。{/}話は外でな。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -636,7 +646,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#063": {
+  "From the Mountains#064": {
    "src": "Exit the cave and talk with Axelus at [-{~}, {~}, -{~}].",
    "dst": "洞窟を出て、[-{~}, {~}, -{~}] で Axelus と話す。",
    "role": "desc",
@@ -646,7 +656,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#064": {
+  "From the Mountains#065": {
    "src": "Well, I say the work is thankless, but that won't stop me, anyways. Thank you for the help, human- This would've been overwhelming alone.",
    "dst": "報われない仕事とは言ったが、それでやめる俺じゃない。手伝ってくれてありがとう、人間――一人じゃ手に負えなかった。",
    "role": "desc",
@@ -656,7 +666,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#065": {
+  "From the Mountains#066": {
    "src": "Oh, where are my manners? Never even introduced myself this whole time. The name is Axelus. And yours?",
    "dst": "おっと、俺としたことが。ずっと名乗ってなかったな。俺は Axelus だ。お前は？",
    "role": "desc",
@@ -666,7 +676,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#066": {
+  "From the Mountains#067": {
    "src": "{u}, huh? I'll try and remember that. For now, take this armor for the trouble. Safe travels, {u}!",
    "dst": "{u} か？覚えておくよ。とりあえず、手間賃にこの鎧を持ってけ。気をつけてな、{u}！",
    "role": "desc",
@@ -675,6 +685,106 @@
    "stage": "Stage 9",
    "speaker": "Axelus",
    "source": "wiki"
+  },
+  "From the Mountains#068": {
+   "src": "All of the flerisi have hidden in various fires nearby. To check if there's a fleris in a fire, right click it to extinguish it.",
+   "dst": "すべての {c2}flerisi{/} は、近くのさまざまな{c2}火{/}の中に隠れている。火の中に {c2}fleris{c1} がいるかどうかを確認するには、{c2}火を右クリックして{/}消火しよう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#069": {
+   "src": "There's a fleris! Right click it to capture it!",
+   "dst": "Fleris がいる！{c2}右クリックして捕まえよう！{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#070": {
+   "src": "There are a few fires on top of these trees... Maybe there's a way to get up to them?",
+   "dst": "これらの木々のてっぺんに火がいくつか見える……{c2}もしかすると、そこへ登る方法があるのかもしれない。{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#071": {
+   "src": "The fleris disappeared... Maybe it would be worth looking inside of the cart?",
+   "dst": "Fleris を見失った……{c2}荷車{/}の中を調べてみる価値があるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#072": {
+   "src": "This cave has a few fires inside of it... It may be worth searching in there for any flerisi.",
+   "dst": "この洞窟の中にはいくつかの火が灯っている……{c2}中を調べて{/}Flerisi がないか探してみる価値があるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#073": {
+   "src": "Where did the fleris go? You should check the other tree...",
+   "dst": "Fleris はどこへ行ったんだろう？　{c2}もう一方の木も確認したほうがいいかもしれない……{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#074": {
+   "src": "The fleris appears to be extremely agitated.. you might need to fight it in order to capture it.",
+   "dst": "{c1}Fleris は非常に興奮しているようだ……{c2}捕まえるには戦う必要があるかもしれない。{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#075": {
+   "src": "The fleris seems extremely unstable... You should wait until right after it stops burning to catch it.",
+   "dst": "{c1}Fleris は非常に不安定なようだ……{c2}燃え尽きた直後に右クリック{/}をするといいかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#076": {
+   "src": "You should probably follow the dwarf into that hole..",
+   "dst": "{c2}ドワーフの後を追って{/}、あの穴の中に入ったほうがいいだろう……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#077": {
+   "src": "[{~}/{~}] Axelus: Hey! Back up! Don't approach the enemies!",
+   "dst": "[{~}/{~}] Axelus: おい！下がれ！敵に近づくな！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "Axelus",
+   "source": "captured"
   }
  }
 }
