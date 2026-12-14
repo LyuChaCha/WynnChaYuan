@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "From the Mountains",
-  "count": 67,
-  "translated": 67,
+  "count": 78,
+  "translated": 78,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arnod",
    "source": "captured"
   },
   "From the Mountains#005": {
@@ -447,14 +447,14 @@
    "source": "wiki"
   },
   "From the Mountains#044": {
-   "src": "We'll need to catch these Flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
+   "src": "We'll need to catch these flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
    "dst": "Tendremos que atrapar a estos Flerisi. Toma, coge esta red. Mientras los cazas, repararé la carreta para meterlos luego.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "Stage 4",
    "speaker": "Axelus",
-   "source": "wiki"
+   "source": "captured"
   },
   "From the Mountains#045": {
    "src": "Capture all of the rogue Flerisi and bring them to Axelus.",
@@ -517,6 +517,16 @@
    "source": "wiki"
   },
   "From the Mountains#051": {
+   "src": "Find Axelus at [-{~}, {~}, -{~}] and investigate the trail of fire",
+   "dst": "Busca a Axelus en [-{~}, {~}, -{~}] e investiga el rastro de fuego",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#052": {
    "src": "Investigate the trail of fire.",
    "dst": "Investiga el rastro de fuego.",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#052": {
+  "From the Mountains#053": {
    "src": "Not bad, eh? Anyways, dunno what that huge gate's for, but it looks like our Fleris friend has commandeered it for a bonfire.",
    "dst": "No está mal, ¿eh? En fin, no sé para qué es esa puerta enorme, pero parece que nuestro amigo Fleris la ha requisado para hacer una hoguera.",
    "role": "desc",
@@ -536,7 +546,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#053": {
+  "From the Mountains#054": {
    "src": "At least it's a little more contained than I thought, being in that cave, but we still have to catch it. Lead the way. I'm right with you.",
    "dst": "Al menos está más contenido de lo que pensaba, ahí en la cueva, pero aún hay que atraparlo. Tú delante. Voy contigo.",
    "role": "desc",
@@ -546,7 +556,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#054": {
+  "From the Mountains#055": {
    "src": "What the...?! It inflamed the creatures in this cave! Fend 'em off!",
    "dst": "¿Qué dem...?! ¡Ha incendiado a los bichos de la cueva! ¡Aguántalos!",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#055": {
+  "From the Mountains#056": {
    "src": "There are more of them coming! Get to the end of the cave!",
    "dst": "¡Vienen más! ¡Corre al fondo de la cueva!",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#056": {
+  "From the Mountains#057": {
    "src": "Gah, more?! Behind you!",
    "dst": "¡Gah! ¿¡Más!? ¡Detrás de ti!",
    "role": "desc",
@@ -576,7 +586,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#057": {
+  "From the Mountains#058": {
    "src": "Both of us stopping is going to make it take too much time, the traffickers might come back!",
    "dst": "Si los dos nos paramos tardaremos demasiado, ¡y los traficantes podrían volver!",
    "role": "desc",
@@ -586,7 +596,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#058": {
+  "From the Mountains#059": {
    "src": "Listen up. I'll handle these things, while you go after the Fleris. If it's a big one like we think, it'll be a downhill battle- It should shrink if you attack it!",
    "dst": "Escucha. Yo me encargo de estas cosas y tú vas a por el Fleris. Si es grande como creemos, la pelea irá a mejor- ¡Debería encogerse si lo atacas!",
    "role": "desc",
@@ -596,7 +606,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#059": {
+  "From the Mountains#060": {
    "src": "Alright, time for a little royal rumble!",
    "dst": "¡Bien, hora de una pequeña pelea real!",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#060": {
+  "From the Mountains#061": {
    "src": "Subdue the Fleris.",
    "dst": "Somete al Fleris.",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#061": {
+  "From the Mountains#062": {
    "src": "Phew, you're alright! Charred and covered in soot, but that's to be expected. Subdued the Fleris, too! I have the net with me, so allow me.",
    "dst": "¡Uf, sigues de una pieza! Con quemaduras y hollín, pero era de esperar. ¡Y el Fleris sometido! Tengo la red, déjame a mí.",
    "role": "desc",
@@ -626,7 +636,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#062": {
+  "From the Mountains#063": {
    "src": "Well, this is probably a bit of thankless work we just did, but so is a lot of work. Let's get out of here. We can talk outside.",
    "dst": "Bueno, lo que acabamos de hacer es un trabajo poco agradecido, pero como tantos otros. Salgamos de aquí. Hablamos fuera.",
    "role": "desc",
@@ -636,7 +646,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#063": {
+  "From the Mountains#064": {
    "src": "Exit the cave and talk with Axelus at [-{~}, {~}, -{~}].",
    "dst": "Sal de la cueva y habla con Axelus en [-{~}, {~}, -{~}].",
    "role": "desc",
@@ -646,7 +656,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#064": {
+  "From the Mountains#065": {
    "src": "Well, I say the work is thankless, but that won't stop me, anyways. Thank you for the help, human- This would've been overwhelming alone.",
    "dst": "Digo que el trabajo es ingrato, pero eso no me detendrá. Gracias por la ayuda, humano- Solo, esto me habría superado.",
    "role": "desc",
@@ -656,7 +666,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#065": {
+  "From the Mountains#066": {
    "src": "Oh, where are my manners? Never even introduced myself this whole time. The name is Axelus. And yours?",
    "dst": "Ah, ¿dónde están mis modales? No me he presentado en todo este rato. Me llamo Axelus. ¿Y tú?",
    "role": "desc",
@@ -666,7 +676,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#066": {
+  "From the Mountains#067": {
    "src": "{u}, huh? I'll try and remember that. For now, take this armor for the trouble. Safe travels, {u}!",
    "dst": "{u}, ¿eh? Intentaré recordarlo. Por ahora, toma esta armadura por las molestias. ¡Buen viaje, {u}!",
    "role": "desc",
@@ -675,6 +685,106 @@
    "stage": "Stage 9",
    "speaker": "Axelus",
    "source": "wiki"
+  },
+  "From the Mountains#068": {
+   "src": "All of the flerisi have hidden in various fires nearby. To check if there's a fleris in a fire, right click it to extinguish it.",
+   "dst": "Todos los Flerisi se han escondido en las hogueras de por aquí. Para ver si hay un Fleris en una hoguera, haz clic derecho sobre ella para apagarla.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#069": {
+   "src": "There's a fleris! Right click it to capture it!",
+   "dst": "¡Ahí hay un Fleris! ¡Haz clic derecho sobre él para atraparlo!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#070": {
+   "src": "There are a few fires on top of these trees... Maybe there's a way to get up to them?",
+   "dst": "Hay unas cuantas hogueras en lo alto de estos árboles... ¿Habrá alguna forma de subir hasta ellas?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#071": {
+   "src": "The fleris disappeared... Maybe it would be worth looking inside of the cart?",
+   "dst": "El Fleris ha desaparecido... ¿Quizá valga la pena mirar dentro de la carreta?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#072": {
+   "src": "This cave has a few fires inside of it... It may be worth searching in there for any flerisi.",
+   "dst": "Esta cueva tiene unas cuantas hogueras dentro... Puede que valga la pena buscar Flerisi ahí.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#073": {
+   "src": "Where did the fleris go? You should check the other tree...",
+   "dst": "¿Adónde ha ido el Fleris? Deberías mirar en el otro árbol...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#074": {
+   "src": "The fleris appears to be extremely agitated.. you might need to fight it in order to capture it.",
+   "dst": "El Fleris parece muy agitado... puede que tengas que luchar contra él para atraparlo.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#075": {
+   "src": "The fleris seems extremely unstable... You should wait until right after it stops burning to catch it.",
+   "dst": "El Fleris parece muy inestable... Deberías atraparlo justo después de que deje de arder.",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#076": {
+   "src": "You should probably follow the dwarf into that hole..",
+   "dst": "Seguramente deberías seguir al enano hasta ese agujero...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#077": {
+   "src": "[{~}/{~}] Axelus: Hey! Back up! Don't approach the enemies!",
+   "dst": "[{~}/{~}] Axelus: ¡Eh! ¡Atrás! ¡No te acerques a los enemigos!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "Axelus",
+   "source": "captured"
   }
  }
 }

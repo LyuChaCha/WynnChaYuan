@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "From the Mountains",
-  "count": 67,
-  "translated": 67,
+  "count": 78,
+  "translated": 78,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -53,7 +53,7 @@
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arnod",
    "source": "captured"
   },
   "From the Mountains#005": {
@@ -447,14 +447,14 @@
    "source": "wiki"
   },
   "From the Mountains#044": {
-   "src": "We'll need to catch these Flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
+   "src": "We'll need to catch these flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
    "dst": "เราต้องจับ Flerisi พวกนี้ นี่ เอาตาข่ายไป ระหว่างเจ้าจับ ข้าจะซ่อมเกวียนไว้ใส่มันทีหลัง",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "Stage 4",
    "speaker": "Axelus",
-   "source": "wiki"
+   "source": "captured"
   },
   "From the Mountains#045": {
    "src": "Capture all of the rogue Flerisi and bring them to Axelus.",
@@ -517,6 +517,16 @@
    "source": "wiki"
   },
   "From the Mountains#051": {
+   "src": "Find Axelus at [-{~}, {~}, -{~}] and investigate the trail of fire",
+   "dst": "ตามหา Axelus ที่ [-{~}, {~}, -{~}] แล้วสืบตามรอยไฟ",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#052": {
    "src": "Investigate the trail of fire.",
    "dst": "สืบตามรอยไฟ",
    "role": "desc",
@@ -526,7 +536,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#052": {
+  "From the Mountains#053": {
    "src": "Not bad, eh? Anyways, dunno what that huge gate's for, but it looks like our Fleris friend has commandeered it for a bonfire.",
    "dst": "ไม่เลวใช่ไหม? ช่างเถอะ ไม่รู้ประตูยักษ์นั่นมีไว้ทำอะไร แต่ดูเหมือนเพื่อน Fleris ของเรายึดไว้ก่อกองไฟ",
    "role": "desc",
@@ -536,7 +546,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#053": {
+  "From the Mountains#054": {
    "src": "At least it's a little more contained than I thought, being in that cave, but we still have to catch it. Lead the way. I'm right with you.",
    "dst": "อย่างน้อยอยู่ในถ้ำก็จำกัดวงกว่าที่คิด แต่เรายังต้องจับมัน เจ้านำไป ข้าอยู่ข้างเจ้า",
    "role": "desc",
@@ -546,7 +556,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#054": {
+  "From the Mountains#055": {
    "src": "What the...?! It inflamed the creatures in this cave! Fend 'em off!",
    "dst": "อะไร...?! มันจุดไฟใส่สัตว์ในถ้ำ! ต้านไว้!",
    "role": "desc",
@@ -556,7 +566,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#055": {
+  "From the Mountains#056": {
    "src": "There are more of them coming! Get to the end of the cave!",
    "dst": "มีมาอีก! ไปสุดถ้ำเร็ว!",
    "role": "desc",
@@ -566,7 +576,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#056": {
+  "From the Mountains#057": {
    "src": "Gah, more?! Behind you!",
    "dst": "อีกแล้ว?! ข้างหลังเจ้า!",
    "role": "desc",
@@ -576,7 +586,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#057": {
+  "From the Mountains#058": {
    "src": "Both of us stopping is going to make it take too much time, the traffickers might come back!",
    "dst": "ถ้าหยุดทั้งคู่จะเสียเวลาเกินไป พวกค้าของเถื่อนอาจกลับมา!",
    "role": "desc",
@@ -586,7 +596,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#058": {
+  "From the Mountains#059": {
    "src": "Listen up. I'll handle these things, while you go after the Fleris. If it's a big one like we think, it'll be a downhill battle- It should shrink if you attack it!",
    "dst": "ฟังนะ ข้าจัดการพวกนี้เอง เจ้าไปตาม Fleris ถ้าตัวใหญ่อย่างที่คิด จะสู้ง่ายขึ้นเรื่อยๆ- มันน่าจะหดเมื่อเจ้าโจมตี!",
    "role": "desc",
@@ -596,7 +606,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#059": {
+  "From the Mountains#060": {
    "src": "Alright, time for a little royal rumble!",
    "dst": "เอาล่ะ ได้เวลาซัดกันหน่อยแล้ว!",
    "role": "desc",
@@ -606,7 +616,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#060": {
+  "From the Mountains#061": {
    "src": "Subdue the Fleris.",
    "dst": "ปราบ Fleris",
    "role": "desc",
@@ -616,7 +626,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#061": {
+  "From the Mountains#062": {
    "src": "Phew, you're alright! Charred and covered in soot, but that's to be expected. Subdued the Fleris, too! I have the net with me, so allow me.",
    "dst": "เฮ้อ เจ้าไม่เป็นไร! ไหม้เกรียมเปื้อนเขม่า แต่ก็ว่ากันไป ปราบ Fleris ได้ด้วย! ข้ามีตาข่ายอยู่ ให้ข้าจัดการ",
    "role": "desc",
@@ -626,7 +636,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#062": {
+  "From the Mountains#063": {
    "src": "Well, this is probably a bit of thankless work we just did, but so is a lot of work. Let's get out of here. We can talk outside.",
    "dst": "งานที่เราเพิ่งทำคงไม่มีใครขอบคุณ แต่งานส่วนใหญ่ก็งั้น ออกไปจากที่นี่กัน ไปคุยกันข้างนอก",
    "role": "desc",
@@ -636,7 +646,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#063": {
+  "From the Mountains#064": {
    "src": "Exit the cave and talk with Axelus at [-{~}, {~}, -{~}].",
    "dst": "ออกจากถ้ำและคุยกับ Axelus ที่ [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -646,7 +656,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#064": {
+  "From the Mountains#065": {
    "src": "Well, I say the work is thankless, but that won't stop me, anyways. Thank you for the help, human- This would've been overwhelming alone.",
    "dst": "ข้าว่างานนี้ไม่มีใครขอบคุณ แต่ก็หยุดข้าไม่ได้ ขอบใจที่ช่วย มนุษย์- ลำพังข้าคงรับไม่ไหว",
    "role": "desc",
@@ -656,7 +666,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#065": {
+  "From the Mountains#066": {
    "src": "Oh, where are my manners? Never even introduced myself this whole time. The name is Axelus. And yours?",
    "dst": "โอ้ มารยาทข้าหายไปไหน ยังไม่ได้แนะนำตัวเลย ข้าชื่อ Axelus แล้วเจ้าล่ะ?",
    "role": "desc",
@@ -666,7 +676,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#066": {
+  "From the Mountains#067": {
    "src": "{u}, huh? I'll try and remember that. For now, take this armor for the trouble. Safe travels, {u}!",
    "dst": "{u} สินะ? ข้าจะพยายามจำ ตอนนี้รับเกราะนี่ไปเป็นค่าเหนื่อย เดินทางปลอดภัย {u}!",
    "role": "desc",
@@ -675,6 +685,106 @@
    "stage": "Stage 9",
    "speaker": "Axelus",
    "source": "wiki"
+  },
+  "From the Mountains#068": {
+   "src": "All of the flerisi have hidden in various fires nearby. To check if there's a fleris in a fire, right click it to extinguish it.",
+   "dst": "Flerisi ทั้งหมดซ่อนอยู่ในกองไฟต่างๆ แถวนี้ หากจะดูว่ามี Fleris อยู่ในกองไฟไหม ให้คลิกขวาที่กองไฟเพื่อดับมัน",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#069": {
+   "src": "There's a fleris! Right click it to capture it!",
+   "dst": "มี Fleris อยู่นั่น! คลิกขวาที่มันเพื่อจับ!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#070": {
+   "src": "There are a few fires on top of these trees... Maybe there's a way to get up to them?",
+   "dst": "มีกองไฟอยู่บนยอดต้นไม้พวกนี้หลายกอง... อาจมีทางขึ้นไปถึงก็ได้?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#071": {
+   "src": "The fleris disappeared... Maybe it would be worth looking inside of the cart?",
+   "dst": "Fleris หายไปแล้ว... ลองดูข้างในเกวียนดีไหม?",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#072": {
+   "src": "This cave has a few fires inside of it... It may be worth searching in there for any flerisi.",
+   "dst": "ถ้ำนี้มีกองไฟอยู่ข้างในหลายกอง... น่าจะลองเข้าไปหา Flerisi ดู",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#073": {
+   "src": "Where did the fleris go? You should check the other tree...",
+   "dst": "Fleris ไปไหนแล้ว? คุณควรไปดูต้นไม้อีกต้น...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#074": {
+   "src": "The fleris appears to be extremely agitated.. you might need to fight it in order to capture it.",
+   "dst": "Fleris ตัวนี้ดูกระวนกระวายมาก... คุณอาจต้องสู้กับมันก่อนถึงจะจับได้",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#075": {
+   "src": "The fleris seems extremely unstable... You should wait until right after it stops burning to catch it.",
+   "dst": "Fleris ตัวนี้ดูไม่เสถียรอย่างมาก... คุณควรรอให้มันเพิ่งหยุดลุกไหม้แล้วค่อยจับ",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#076": {
+   "src": "You should probably follow the dwarf into that hole..",
+   "dst": "คุณน่าจะตามคนแคระเข้าไปในหลุมนั้น...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#077": {
+   "src": "[{~}/{~}] Axelus: Hey! Back up! Don't approach the enemies!",
+   "dst": "[{~}/{~}] Axelus: เฮ้! ถอยไป! อย่าเข้าใกล้ศัตรู!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "Axelus",
+   "source": "captured"
   }
  }
 }
