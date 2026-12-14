@@ -76,7 +76,41 @@ public final class ThirdPartyLiteralsTest {
         stats();
         chat();
         readsChatFirst(root);
+        raidSummary(root);
         report();
+    }
+
+    private static void raidSummary(com.google.gson.JsonObject root) {
+        String[] summaries = {
+            "󟿼 the wartorn palace 󟿼\n\nGrand Aisles - 00:03:12 +00:20 (5.1M)\n"
+                    + "Anathema - 00:07:40 +01:10 (21.4M)\n\n"
+                    + "Total Time & Damage: 00:14:02 + 00:01:30 (40.2M)",
+            "󟿼 nest of the grootslangs 󟿼\n\nSlimey Platform - 00:02:10 [--] (3.2M)\n\n"
+                    + "Total Time & Damage: 00:09:44 + 00:00:50 (12.9M)",
+        };
+        String[] wynncraft = {
+            "Time Elapsed: 19:01",
+            "DMG 64.9M/293M (22.13%)  55 Reward Pulls",
+            "Total Damage: 5.1M",
+        };
+        for (boolean chatFirst : new boolean[] {true, false}) {
+            ThirdPartyLiterals.forTestGroups(ThirdPartyLiterals.groups(root,
+                    id -> id.equals("wynnmod"), name -> chatFirst));
+            for (String summary : summaries) {
+                check("WynnMod 的討伐戰分段計時表整則留英文（" + summary.lines().findFirst().orElse("")
+                        + (chatFirst ? "，新版" : "，舊版") + "）",
+                      ThirdPartyLiterals.reserved(summary));
+            }
+        }
+        ThirdPartyLiterals.forTestGroups(ThirdPartyLiterals.groups(root,
+                id -> id.equals("wynnmod"), name -> true));
+        for (String line : wynncraft) {
+            check("Wynncraft 自己的畫面不受計時表那條影響（" + line + "）",
+                  !ThirdPartyLiterals.reserved(line));
+        }
+        check("沒裝 WynnMod：計時表照常翻", ThirdPartyLiterals.groups(root,
+                id -> false, name -> false).isEmpty());
+        ThirdPartyLiterals.forTestGroups(java.util.List.of());
     }
 
     private static void stats() {
