@@ -22,8 +22,10 @@
     "Slay Mobs!",
     "Slay Target!",
     "Spelunk!",
-    "Destroy!"
+    "Destroy!",
+    "Total Time & Damage:"
   ],
+  "_wynnmod_summary": "討伐戰結束時 WynnMod 自己在聊天印一張分段計時表（RaidStatTrackerFeature 的 Raid Summary）。開頭是用 five 字型畫的小寫副本名，寬鬆比對會把它對到「The Wartorn Palace」這類 Wynncraft 自己的副本名，結果只翻了標題、底下全是英文。這張表是 WynnMod 畫的，整則留英文；「Total Time & Damage:」只有這張表有。",
   "_wynnmod_chat_first": "下面這一組的鍵後面多了「@unless:類別名」：那個模組有裝、而且<b>沒有</b>那個類別時才生效。WynnMod 新的版本（2.3.7 看過）是在封包那一層讀聊天的——ClientPacketListenerMixin 包住 handleSystemChat 裡呼叫 ChatListener.handleSystemMessage 那一處，發 S2CPacketEvents$ChatMsg，RaidState.raidEndData 讀的就是它。Wynntils 的事件是在 handleSystemMessage <b>裡面</b>才發的，我們更晚，所以它讀到的一定是原文，結算那幾列翻不翻都不影響它。1.0.0_1 起就地取代模式的面板也守這份清單，有裝 WynnMod 的人整塊結算就留成英文了（使用者 2026-10-12 回報「raid 的翻譯消失了」）。沒有那個類別的舊版照舊留英文。",
   "wynnmod@unless:com.wynnmod.mixin.events.S2CPacketEvents$ChatMsg": [
     "Time Elapsed:",
