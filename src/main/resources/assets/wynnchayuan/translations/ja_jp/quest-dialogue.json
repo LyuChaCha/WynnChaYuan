@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25320,
-  "translated": 25318,
+  "count": 25333,
+  "translated": 25331,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -86017,7 +86017,7 @@
   },
   "Finding the Light#000": {
    "src": "Most of the pages are filled with religious verses. At the very end of the book, there's a card separate from the rest of the pages.",
-   "dst": "ページのほとんどは宗教の詩句で埋まっている。本の最後に、ほかのページとは別に一枚のカードが挟まれている。",
+   "dst": "{c1}ページのほとんどは宗教の詩句で埋まっている。本の最後に、ほかのページとは別に一枚のカードが挟まれている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86027,7 +86027,7 @@
   },
   "Finding the Light#001": {
    "src": "I covered over the way down to that giant archive like you asked. It shouldn't be reachable now.",
-   "dst": "言われたとおり、あの巨大な書庫へ下りる道はふさいでおいた。もう辿り着けないはずだ。",
+   "dst": "{c1}言われたとおり、あの巨大な書庫へ下りる道はふさいでおいた。もう辿り着けないはずだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86037,7 +86037,7 @@
   },
   "Finding the Light#002": {
    "src": "It'd take something really heavy to crack open the foundation- Frankly, that gold church bell might do it if it's not maintained.",
-   "dst": "あの土台をこじ開けるには、よほど重いものが必要だ――正直に言えば、手入れをしなければあの金の教会の鐘でも足りるかもしれん。",
+   "dst": "{c1}あの土台をこじ開けるには、よほど重いものが必要だ――正直に言えば、手入れをしなければあの金の{c2}教会の鐘{c1}でも足りるかもしれん。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86047,7 +86047,7 @@
   },
   "Finding the Light#003": {
    "src": "I left ladders and platforms as access to the bell tower- Make sure you keep it in good condition! I don't want to have to do that kind of work again.",
-   "dst": "鐘楼へ上がれるように梯子と足場を残しておいた――ちゃんと手入れしておけよ！あんな仕事を二度とやりたくはない。",
+   "dst": "{c1}鐘楼へ上がれるように{c2}梯子{c1}と足場を残しておいた――ちゃんと手入れしておけよ！あんな仕事を二度とやりたくはない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86062,77 +86062,77 @@
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Finding the Light#005": {
    "src": "This is enough, Lari. I waken. And thus, your task is complete, {u}. You have done as Orphion asked.",
-   "dst": "もうよい、Lari。私は目覚めた。これでお前の務めは果たされた、{u}。お前は Orphion の求めたとおりに成した。",
+   "dst": "{c1}もうよい、Lari。私は目覚めた。これでお前の務めは果たされた、{u}。お前は Orphion の求めたとおりに成した。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#006": {
    "src": "What connection does a primordial force have with the moral leanings of mortals- or even immortals?",
-   "dst": "原初の力が、定命の者――いや、不死の者であっても――その道徳の傾きと、いかなる関わりを持つというのか？",
+   "dst": "{c1}原初の力が、定命の者――いや、不死の者であっても――その道徳の傾きと、いかなる関わりを持つというのか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#007": {
    "src": "For now, {u} must learn what you have learned, of the nature of realms. They must know what you know if they are to aid you fully.",
-   "dst": "今はまず、{u} がお前の学んだこと、すなわち領域の本質を学ばねばならぬ。彼らが心からお前を助けるには、お前の知ることを知らねばならぬ。",
+   "dst": "{c1}今はまず、{u} がお前の学んだこと、すなわち領域の本質を学ばねばならぬ。彼らが心からお前を助けるには、お前の知ることを知らねばならぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#008": {
    "src": "Allow me to show you our reality, {u}. It is difficult to properly present its scale... So here is an approximation.",
-   "dst": "我らの現実を見せよう、{u}。その規模をそのまま示すのは難しい……ゆえに、これはあくまで近いかたちだ。",
+   "dst": "{c1}我らの現実を見せよう、{u}。その規模をそのまま示すのは難しい……ゆえに、これはあくまで近いかたちだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#009": {
    "src": "The balance shifts, and Orphion grows weary. Angered, desperate. He called to you as a last plea- and you have done admirably, for what he has asked of you.",
-   "dst": "均衡は傾き、Orphion は疲れ果てていく。怒り、そして絶望している。彼は最後の願いとしてお前に呼びかけた――そしてお前は、求められたことを見事に果たした。",
+   "dst": "{c1}均衡は傾き、Orphion は疲れ果てていく。怒り、そして絶望している。彼は最後の願いとしてお前に呼びかけた――そしてお前は、求められたことを見事に果たした。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#010": {
    "src": "Enter the portal, {u}. I shall show you the Gateway to Light... And I shall wish you luck.",
-   "dst": "ポータルに入れ、{u}。光への門を示そう…そして幸運を祈る。",
+   "dst": "{c1}ポータルに入れ、{u}。{c2}光への門{c1}を示そう…そして幸運を祈る。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#011": {
    "src": "What you have done may not have been the right thing, by anyone's account. However, it was necessary. You have thrown off your bonds, in a sense.",
-   "dst": "誰から見ても正しい行いではなかったかもしれぬ。だが、必要だった。ある意味、お前は己の枷を振り払ったのだ。",
+   "dst": "{c1}誰から見ても正しい行いではなかったかもしれぬ。だが、必要だった。ある意味、お前は己の枷を振り払ったのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#012": {
@@ -86147,7 +86147,7 @@
   },
   "Finding the Light#013": {
    "src": "That should have cracked open the foundation! You should check to see if you can reach the archive mentioned by the note card.",
-   "dst": "今ので土台が割れたはずだ！メモのカードにあった書庫へ行けるか確かめよう。",
+   "dst": "{c1}今ので土台が割れたはずだ！メモのカードにあった書庫へ行けるか確かめよう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86157,7 +86157,7 @@
   },
   "Finding the Light#014": {
    "src": "The door down below should open, now that you've activated the mechanisms.",
-   "dst": "仕掛けを作動させたので、下の扉が開くはずだ。",
+   "dst": "{c1}仕掛けを作動させたので、下の扉が開くはずだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86167,7 +86167,7 @@
   },
   "Finding the Light#015": {
    "src": "Some of the few pages are ripped out. It seems to be describing an event occurring with the Guardian of the Forest until the first missing page.",
-   "dst": "何ページか破り取られている。最初の欠けたページまでは、森の守護者に起きた出来事が書かれているようだ。",
+   "dst": "{c1}何ページか破り取られている。最初の欠けたページまでは、森の守護者に起きた出来事が書かれているようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86177,7 +86177,7 @@
   },
   "Finding the Light#016": {
    "src": "The rest of the book is in perfect condition- Who could've done this if the archives were locked away? Did someone enter before you?",
-   "dst": "本の残りは無傷だ。書庫が封じられていたなら誰の仕業だ？先に誰かが入ったのか？",
+   "dst": "{c1}本の残りは無傷だ。書庫が封じられていたなら誰の仕業だ？先に誰かが入ったのか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86187,7 +86187,7 @@
   },
   "Finding the Light#017": {
    "src": "...so it returned, asleep and unwakeable. The light has spoken of a time when the Guardian shall grace us with its presence once more...",
-   "dst": "…こうしてそれは戻り、眠ったまま目覚めなくなった。光は語った、守護者が再び我らの前に現れる時が来ると…",
+   "dst": "{c1}…こうしてそれは戻り、眠ったまま目覚めなくなった。光は語った、守護者が再び我らの前に現れる時が来ると…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86197,7 +86197,7 @@
   },
   "Finding the Light#018": {
    "src": "...but such a time is centuries off, and will require great effort. The spell included is vital to the process.",
-   "dst": "…だがその時は数百年先で、多大な努力を要する。同封の呪文はその過程に不可欠だ。",
+   "dst": "{c1}…だがその時は数百年先で、多大な努力を要する。同封の呪文はその過程に不可欠だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86207,7 +86207,7 @@
   },
   "Finding the Light#019": {
    "src": "The light also warns- If the darkness should encroach and reach the Guardian's roots, it shall never wake... But it seems we will not have to worry of that.",
-   "dst": "光は警告もした。闇が迫り守護者の根に達すれば、二度と目覚めぬと…だが、その心配はなさそうだ。",
+   "dst": "{c1}光は警告もした。闇が迫り守護者の根に達すれば、二度と目覚めぬと…だが、その心配はなさそうだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86217,7 +86217,7 @@
   },
   "Finding the Light#020": {
    "src": "There's another loose page here, with more High Gavellian text on it. Lari should be able to translate this.",
-   "dst": "ここにも破れたページがあり、高位 Gavel 語が書かれている。Lari なら訳せるはずだ。",
+   "dst": "{c1}ここにも破れたページがあり、高位 Gavel 語が書かれている。Lari なら訳せるはずだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86247,7 +86247,7 @@
   },
   "Finding the Light#023": {
    "src": "The voice of the Light told you to pursue her. You shouldn't stop now, should you?",
-   "dst": "光の声は彼女を追えと告げた。今さら止まるわけにはいかないだろう？",
+   "dst": "{c1}光の声は彼女を追えと告げた。今さら止まるわけにはいかないだろう？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86257,7 +86257,7 @@
   },
   "Finding the Light#024": {
    "src": "The building looks climbable... You can probably eavesdrop on the conversation if you climb up the walls.",
-   "dst": "この建物は登れそうだ…壁を登れば、会話を盗み聞きできるかもしれない。",
+   "dst": "{c1}この建物は登れそうだ…{c2}壁を登れば{c1}、会話を盗み聞きできるかもしれない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86272,12 +86272,12 @@
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Finding the Light#026": {
    "src": "You got the plant! You should return by the Guardian of the Forest to proceed.",
-   "dst": "植物を手に入れた！森の守護者のもとへ戻って先へ進もう。",
+   "dst": "{c1}植物を手に入れた！{c2}森の守護者のもとへ戻って{c1}先へ進もう。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86292,7 +86292,7 @@
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Finding the Light#028": {
@@ -86302,7 +86302,7 @@
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#029": {
@@ -86317,302 +86317,302 @@
   },
   "Finding the Light#030": {
    "src": "To do something \"dark,\" you are about to say, and to that I say you have not.",
-   "dst": "「闇」に手を染めた、と言うのだろう。だがそうではない。",
+   "dst": "{c1}「闇」に手を染めた、と言うのだろう。だがそうではない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#031": {
    "src": "For a thousand years or more of your own thoughts, I understand that you are conflicted.",
-   "dst": "千年以上も独りで考え続けたのだ。迷うのも無理はない。",
+   "dst": "{c1}千年以上も独りで考え続けたのだ。迷うのも無理はない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#032": {
    "src": "However... You have, in that time, made a grave error. You have grown to realize an incorrect assumption.",
-   "dst": "だが…その間にお前は重大な過ちを犯した。誤った思い込みを真実と信じたのだ。",
+   "dst": "{c1}だが…その間にお前は重大な過ちを犯した。誤った思い込みを真実と信じたのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#033": {
    "src": "Dark and Light... They oppose. They clash. They create a cloying pox. But, allow me to ask.",
-   "dst": "闇と光…両者は対立し、衝突し、息苦しい病を生む。だが、問わせてほしい。",
+   "dst": "{c1}闇と光…両者は対立し、衝突し、息苦しい病を生む。だが、問わせてほしい。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#034": {
    "src": "Is the axe evil for chopping the tree? Is the wood evil for resisting the metal?",
-   "dst": "木を切る斧は悪か？金属に抗う木は悪か？",
+   "dst": "{c1}木を切る斧は悪か？金属に抗う木は悪か？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#035": {
    "src": "Are the flames evil for burning up the leaves? Is the water evil for dousing the fire?",
-   "dst": "葉を焼く炎は悪か？火を消す水は悪か？",
+   "dst": "{c1}葉を焼く炎は悪か？火を消す水は悪か？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#036": {
    "src": "Is a victim evil for striking back against those that have struck them?",
-   "dst": "自分を傷つけた者に反撃する被害者は悪か？",
+   "dst": "{c1}自分を傷つけた者に反撃する被害者は悪か？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#037": {
    "src": "And most importantly... Are any of these things light, or dark?",
-   "dst": "そして何より…これらのうち、光はどれで、闇はどれだ？",
+   "dst": "{c1}そして何より…これらのうち、光はどれで、闇はどれだ？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#038": {
    "src": "I will not ask you to. You must understand that Orphion has no moral bearings- He simply needs action.",
-   "dst": "無理にとは言わぬ。Orphion に善悪の基準はないと知るのだ。彼はただ行動を求めている。",
+   "dst": "{c1}無理にとは言わぬ。Orphion に善悪の基準はないと知るのだ。彼はただ行動を求めている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#039": {
    "src": "I admit, such a thing is a conundrum. I agree that it is a tragedy to kill, in many instances.",
-   "dst": "確かに難問だ。多くの場合、殺すことは悲劇だと私も思う。",
+   "dst": "{c1}確かに難問だ。多くの場合、殺すことは悲劇だと私も思う。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#040": {
    "src": "Yet when such an action could save the lives of others, it becomes a conundrum with no answer. An impossible value to weigh.",
-   "dst": "だがその行いが他者の命を救うなら、答えのない難問となる。量りようのない重さだ。",
+   "dst": "{c1}だがその行いが他者の命を救うなら、答えのない難問となる。量りようのない重さだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#041": {
    "src": "Despite the circumstances, you have done the best you could. I cannot fault you for your thoughts and morals.",
-   "dst": "あの状況で、お前は最善を尽くした。その考えも良心も責められはせぬ。",
+   "dst": "{c1}あの状況で、お前は最善を尽くした。その考えも良心も責められはせぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#042": {
    "src": "And so... As you are now proven, as I am awoken, the gateway to the Light shall reveal itself to you. Lari... You must prepare for your journey to the Realm of Light.",
-   "dst": "そして…お前が証を立て、私が目覚めた今、光への門が姿を現すだろう。Lari…光の領域への旅に備えるのだ。",
+   "dst": "{c1}そして…お前が証を立て、私が目覚めた今、光への門が姿を現すだろう。Lari…光の領域への旅に備えるのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#043": {
    "src": "I do not blame you for it. By the time you have composed yourself, your ally will be ready. Understand that they are as necessary as you are.",
-   "dst": "お前を責めはせぬ。心が落ち着く頃には、仲間の準備も整っていよう。彼らもお前と同じく欠かせぬ存在なのだ。",
+   "dst": "{c1}お前を責めはせぬ。心が落ち着く頃には、仲間の準備も整っていよう。彼らもお前と同じく欠かせぬ存在なのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#044": {
    "src": "I must ask you to pay close attention. I shall present it simply- though the enormity of this cannot be understated.",
-   "dst": "よく聞いてほしい。簡潔に話そう。事の重大さは言い尽くせぬがな。",
+   "dst": "{c1}よく聞いてほしい。簡潔に話そう。事の重大さは言い尽くせぬがな。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#045": {
    "src": "This is our world, the world we stand in right now. The physical plane of existence.",
-   "dst": "これが我らの世界、今立っている世界。存在の物質界だ。",
+   "dst": "{c1}これが我らの世界、今立っている世界。存在の物質界だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#046": {
    "src": "Only a select few are aware that there is more of the world than this. Even the astronomers and those who view the enormity of the sky cannot understand.",
-   "dst": "これ以上の世界があると知る者はごく僅かだ。広大な空を眺める天文学者でさえ理解できぬ。",
+   "dst": "{c1}これ以上の世界があると知る者はごく僅かだ。広大な空を眺める天文学者でさえ理解できぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#047": {
    "src": "For, you see, this realm, this plane- It is mirrored upon a second plane, as the embodiments of Realms clash.",
-   "dst": "この界は第二の界に映し出されている。そこで諸領域の化身がぶつかり合うのだ。",
+   "dst": "{c1}この界は第二の界に映し出されている。そこで諸領域の化身がぶつかり合うのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#048": {
    "src": "This is the Plane of Influence, comprised of many realms. There are three you must know- But only one you must pay attention to.",
-   "dst": "それが影響界、多くの領域から成る界だ。知るべきは三つ。だが注意すべきは一つだけだ。",
+   "dst": "{c1}それが影響界、多くの領域から成る界だ。知るべきは三つ。だが注意すべきは一つだけだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#049": {
    "src": "The Realms of Influence are connected to the physical plane, tied inexorably so to it. This is why even those gazing at the cosmos cannot grasp the enormity of it.",
-   "dst": "影響の領域は物質界と切っても切れぬほど結びついている。ゆえに宇宙を見つめる者にも全容は掴めぬ。",
+   "dst": "{c1}影響の領域は物質界と切っても切れぬほど結びついている。ゆえに宇宙を見つめる者にも全容は掴めぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#050": {
    "src": "These realms are in a constant push and pull- Battles that could not be seen by those of this world, waged constantly.",
-   "dst": "これらの領域は絶えず押し合い引き合っている。この世界の者には見えぬ戦いが続いているのだ。",
+   "dst": "{c1}これらの領域は絶えず押し合い引き合っている。この世界の者には見えぬ戦いが続いているのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#051": {
    "src": "However, they can be felt. Wide-scale changes to the balance of one realm or another are reflected on the physical plane.",
-   "dst": "だが、感じ取ることはできる。いずれかの領域の均衡が大きく揺らげば、物質界にも表れる。",
+   "dst": "{c1}だが、感じ取ることはできる。いずれかの領域の均衡が大きく揺らげば、物質界にも表れる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#052": {
    "src": "The Realms of Influence are, themselves, reflections of a Beast- They themselves, a physical manifestation of their realm, as their realm is a manifestation of them.",
-   "dst": "影響の領域そのものが、ある獣の映し身だ。獣はその領域の具現であり、領域もまた獣の具現なのだ。",
+   "dst": "{c1}影響の領域そのものが、ある獣の映し身だ。獣はその領域の具現であり、領域もまた獣の具現なのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#053": {
    "src": "So surely, you must know- As Gavel has decayed, it must mean that the Realm of Light is in peril, and thus that Orphion is, as well.",
-   "dst": "ならば分かるだろう。Gavel が腐朽した以上、光の領域は危機にあり、Orphion もまた危ういのだ。",
+   "dst": "{c1}ならば分かるだろう。Gavel が腐朽した以上、光の領域は危機にあり、Orphion もまた危ういのだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#054": {
    "src": "The Light is infected- That abominable parasite has breached the Realm of Light, and sought Orphion to leech away his light.",
-   "dst": "光は侵されている。あの忌まわしき寄生体が光の領域に入り込み、Orphion の光を吸い取ろうとしている。",
+   "dst": "{c1}光は侵されている。あの忌まわしき寄生体が光の領域に入り込み、Orphion の光を吸い取ろうとしている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#055": {
    "src": "And so, as the sun is forced to set, the land of Gavel grows dark. As the dark parasites spread and devour the minds of those here, so too is Orphion subject to this torture.",
-   "dst": "ゆえに陽は沈まされ、Gavel の地は暗くなってゆく。闇の寄生体が人々の心を喰らうように、Orphion もまた同じ責め苦を受けている。",
+   "dst": "{c1}ゆえに陽は沈まされ、Gavel の地は暗くなってゆく。闇の寄生体が人々の心を喰らうように、Orphion もまた同じ責め苦を受けている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#056": {
    "src": "Now, you must enter the Realm of Light, and aid Lari in purging the parasite, before its work is finished and Orphion's mind is consumed.",
-   "dst": "さあ、光の領域へ入り、Lari と共に寄生体を祓うのだ。その企みが成り、Orphion の心が喰い尽くされる前に。",
+   "dst": "{c1}さあ、光の領域へ入り、Lari と共に寄生体を祓うのだ。その企みが成り、Orphion の心が喰い尽くされる前に。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#057": {
    "src": "You must ready yourself before this, of course. To venture to another realm is a lofty task.",
-   "dst": "無論、その前に備えねばならぬ。別の領域へ赴くのは大事業だ。",
+   "dst": "{c1}無論、その前に備えねばならぬ。別の領域へ赴くのは大事業だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#058": {
    "src": "I will bestow upon you two things that will surely aid you in this, however. First, I shall provide you the way to the Gateway to Light.",
-   "dst": "だが、きっと助けとなるものを二つ授けよう。まずは、光への門への道を示す。",
+   "dst": "{c1}だが、きっと助けとなるものを二つ授けよう。まずは、光への門への道を示す。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#059": {
    "src": "Once you have reached it, I shall bestow upon you a personal blessing of mine, in the hopes that your path will become clear.",
-   "dst": "そこに辿り着いたなら、私自らの祝福を授けよう。お前の道が明らかになるように。",
+   "dst": "{c1}そこに辿り着いたなら、私自らの祝福を授けよう。お前の道が明らかになるように。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "",
+   "speaker": "Guardian of the Forest",
    "source": "captured"
   },
   "Finding the Light#060": {
@@ -86697,7 +86697,7 @@
   },
   "Finding the Light#068": {
    "src": "My pulse, it is time. I shall shine my light upon the roots of the Guardian. You and she must learn now.",
-   "dst": "我が脈動よ、時は来た。守護者の根に我が光を照らそう。お前と彼女は、今こそ学ばねばならぬ。",
+   "dst": "{c1}我が脈動よ、時は来た。{c2}守護者の根{c1}に我が光を照らそう。お前と彼女は、今こそ学ばねばならぬ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86737,7 +86737,7 @@
   },
   "Finding the Light#072": {
    "src": "It says... Secrets uncovered in the oldest of libraries in {p}.",
-   "dst": "こう書いてある…秘密は {p} で最も古い図書館で明かされる、と。",
+   "dst": "{c:#FFFFFF}こう書いてある…{c2}秘密は {p} で最も古い図書館で明かされる{c:#FFFFFF}、と。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86747,7 +86747,7 @@
   },
   "Finding the Light#073": {
    "src": "...of course. A place that Elves aren't allowed, but humans are. {u}, you'll have to find this library on your own, it seems.",
-   "dst": "…そういうこと。エルフは入れないけど、人間は入れる場所。{u}、この図書館は自分で探すしかなさそうね。",
+   "dst": "…そういうこと。エルフは入れないけど、人間は入れる場所。{u}、{c2}この図書館は自分で探す{/}しかなさそうね。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86857,7 +86857,7 @@
   },
   "Finding the Light#084": {
    "src": "I suppose that means you need to place it by the inscription. So yet another task that you must finish...",
-   "dst": "つまり、碑文のそばに置けってことね。またあなたがやらなきゃいけない仕事か…",
+   "dst": "つまり、{c2}碑文のそばに置け{/}ってことね。またあなたがやらなきゃいけない仕事ね…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86887,7 +86887,7 @@
   },
   "Finding the Light#087": {
    "src": "It says... Awakening the Guardian of the Forest requires more than just magic. The home of the elves will house the answers and revelations...?",
-   "dst": "こう書いてある…森の守護者を目覚めさせるには魔法だけでは足りない。エルフの故郷に答えと啓示がある…？",
+   "dst": "{c:#FFFFFF}こう書いてある…{c2}森の守護者を目覚めさせるには魔法だけでは足りない。エルフの故郷に答えと啓示がある{c:#FFFFFF}…？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -86937,7 +86937,7 @@
   },
   "Finding the Light#092": {
    "src": "Pursue her, my pulse. She must take dire action- Alone, her light shall illuminate nothing. You must provide her direction.",
-   "dst": "彼女を追え、我が脈動よ。彼女は決死の行動をとらねばならぬ。独りではその光は何も照らさぬ。道を示してやれ。",
+   "dst": "{c1}彼女を追え、{c2}我が脈動よ。彼女は決死の行動をとらねばならぬ。独りではその光は何も照らさぬ。道を示してやれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -87147,7 +87147,7 @@
   },
   "Finding the Light#113": {
    "src": "...Human, I can see you. Consider yourself lucky that she did not. Come talk to me.",
-   "dst": "…人間よ、見えておるぞ。彼女に見つからなかったのは幸運だったな。こちらへ来て話せ。",
+   "dst": "…人間よ、見えておるぞ。彼女に見つからなかったのは幸運だったな。{c2}こちらへ来て話せ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -87277,7 +87277,7 @@
   },
   "Finding the Light#126": {
    "src": "It is north-east from here. The entrance is shaded by giant fern leaves. I only pray that this will be enough.",
-   "dst": "ここから北東だ。入口は巨大なシダの葉に覆われている。これで足りることを祈るばかりだ。",
+   "dst": "ここから{c2}北東{/}だ。入口は{c2}巨大なシダの葉{/}に覆われている。これで足りることを祈るばかりだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -87567,7 +87567,7 @@
   },
   "Finding the Light#155": {
    "src": "My pulse, your light is brilliant... It has shone upon Lari, and soon her light will shine my way...",
-   "dst": "我が脈動よ、お前の光は眩い…それは Lari を照らし、やがて彼女の光も我が方へ届くだろう…",
+   "dst": "{c1}我が脈動よ、お前の光は眩い…それは Lari を照らし、やがて彼女の光も我が方へ届くだろう…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -87577,7 +87577,7 @@
   },
   "Finding the Light#156": {
    "src": "Enter the roots, and witness the path to my realm. And then, prepare yourself. Muster your most blinding light...",
-   "dst": "根に入り、我が領域への道を見届けよ。そして備えよ。最も眩い光を奮い起こすのだ…",
+   "dst": "{c1}根に入り、{c2}我が領域への道を見届けよ。そして備えよ。最も眩い光を奮い起こすのだ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
@@ -87587,41 +87587,61 @@
   },
   "Finding the Light#157": {
    "src": "secrets uncovered in the oldest of libraries in cinfras",
-   "dst": "最も古い図書館で明かされる秘密は Cinfras にある",
+   "dst": "{c1}最も古い図書館で明かされる秘密は Cinfras にある{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "Lari",
+   "speaker": "",
    "source": "captured"
   },
   "Finding the Light#158": {
    "src": "awakening the guardian of the forest requires more than just magic",
-   "dst": "森の守護者を目覚めさせるには、魔法だけでは足りない",
+   "dst": "{c1}awakening the guardian of the forest requires more than just magic{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "Lari",
+   "speaker": "",
    "source": "captured"
   },
   "Finding the Light#159": {
    "src": "the home of the elves will house the answers and revelations",
-   "dst": "エルフの故郷に、答えと啓示が眠っている",
+   "dst": "{c1}the home of the elves will house the answers and revelations{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
-   "speaker": "Lari",
+   "speaker": "",
    "source": "captured"
   },
   "Finding the Light#160": {
    "src": "dire actions in the presence of the guardian will waken many things",
-   "dst": "守護者の御前での決死の行動は、多くのものを目覚めさせる",
+   "dst": "{c1}dire actions in the presence of the guardian will waken many things{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Finding the Light",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Finding the Light#161": {
+   "src": "Lari should be able to translate the spell on the page.",
+   "dst": "{c1}Lari なら、そのページに書かれた呪文を解読できるはずだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Finding the Light",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Finding the Light#162": {
+   "src": "You need the [Spell of the Waking Forest] to wake the Guardian. Perhaps the {p} Library has multiple copies of it?Lari should be able to translate the spell on the page.",
+   "dst": "{c1}守護者を目覚めさせるには、{c2}[目覚めの森の呪文]{c1}が必要だ。もしかすると、{c3}{p} の図書館{c1}には何部かあるかもしれない。Lari なら、そのページに書かれた呪文を解読できるはずだ。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Finding the Light",
+   "stage": "Stage 5",
    "speaker": "",
    "source": "captured"
   },
@@ -91711,7 +91731,7 @@
   },
   "From the Mountains#001": {
    "src": "It's impossible to understand what language this man's speaking, but he's pointing to the house behind him. Is there something that can translate, maybe?",
-   "dst": "この男が何語を話しているのかまったく分からないが、背後の家を指している。何か通訳できるものがあるだろうか？",
+   "dst": "{c1}この男が何語を話しているのかまったく分からないが、{c2}背後{c1}の家を指している。何か通訳できるものがあるだろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91721,7 +91741,7 @@
   },
   "From the Mountains#002": {
    "src": "Arnod keeps on pointing at his house. Maybe he needs something that's in there?",
-   "dst": "Arnod はずっと自分の家を指している。中にある何かが必要なのだろうか？",
+   "dst": "{c1}Arnod はずっと自分の家を指している。中にある何かが必要なのだろうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91731,7 +91751,7 @@
   },
   "From the Mountains#003": {
    "src": "Arnod takes his dentures, and slides them back in his mouth.",
-   "dst": "Arnod は入れ歯を手に取り、口へ戻し入れた。",
+   "dst": "{c1}Arnod は入れ歯を手に取り、口へ戻し入れた。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91746,7 +91766,7 @@
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "",
-   "speaker": "",
+   "speaker": "Arnod",
    "source": "captured"
   },
   "From the Mountains#005": {
@@ -91811,7 +91831,7 @@
   },
   "From the Mountains#011": {
    "src": "I've got the cart all repaired and ready, did you get all the Flerisi? Come over to the cart then. We still have work to do.",
-   "dst": "荷車は直して準備万端だ。Flerisi は全部捕まえたか？なら荷車の方へ来てくれ。まだやることがある。",
+   "dst": "荷車は直して準備万端だ。Flerisi は全部捕まえたか？なら{c2}荷車の方へ来てくれ{/}。まだやることがある。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91901,7 +91921,7 @@
   },
   "From the Mountains#020": {
    "src": "Check around {p} if you need to, but hurry up already! My house is going to burn to ashes if you don't hurry!",
-   "dst": "必要なら {p} を探し回ってもいい、とにかく急いでくれ！急がないと家が灰になっちまう！",
+   "dst": "{c1}必要なら {p} を探し回ってもいい、とにかく急いでくれ！急がないと家が灰になっちまう！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91931,7 +91951,7 @@
   },
   "From the Mountains#023": {
    "src": "Oh, that valley by the gate? I think I know where you mean. Let's walk together. So, tell me what exactly happened?",
-   "dst": "ああ、門のそばの谷か？たぶん分かる。一緒に行こう。で、何があったんだ？",
+   "dst": "ああ、門のそばの谷か？たぶん分かる。{c2}一緒に行こう。{/}で、何があったんだ？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -91941,7 +91961,7 @@
   },
   "From the Mountains#024": {
    "src": "Ah, so you're like a mercenary then, and you found this man's house on fire. He said...what? It re-ignited itself? Well, that doesn't make any sense.",
-   "dst": "なるほど、傭兵みたいなもんで、その男の家が燃えてるのを見つけたと。で…何？勝手に燃え直す？そんな馬鹿な。",
+   "dst": "なるほど、傭兵みたいなもんで、その男の家が燃えてるのを見つけたと。で…何？勝手に燃え直す？{c2}そんな{/}馬鹿な。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92031,7 +92051,7 @@
   },
   "From the Mountains#033": {
    "src": "Let's go talk to the villager outside. He might've seen where the others got off to, or where they came from.",
-   "dst": "外の村人に話を聞こう。他のやつらがどこへ行ったか、どこから来たか見てるかもしれん。",
+   "dst": "{c2}外の村人に話を聞こう。{/}他のやつらがどこへ行ったか、どこから来たか見てるかもしれん。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92071,7 +92091,7 @@
   },
   "From the Mountains#037": {
    "src": "Sounds concrete enough to me. Let's check out what's going on on top of the mountain ridge. Check that book of yours if you need directions.",
-   "dst": "十分具体的だ。山の尾根の上で何が起きてるか見に行こう。道が分からなきゃ、その本を見てくれ。",
+   "dst": "十分具体的だ。{c2}山の尾根の上{/}で何が起きてるか見に行こう。道が分からなきゃ、その本を見てくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92140,14 +92160,14 @@
    "source": "wiki"
   },
   "From the Mountains#044": {
-   "src": "We'll need to catch these Flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
+   "src": "We'll need to catch these flerisi. Here, take this net. While you catch them, I'll repair the cart so we can put them in there later.",
    "dst": "この Flerisi を捕まえなきゃならん。ほら、この網を持ってけ。お前が捕まえてる間に、後で入れられるよう荷車を直しとく。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
    "stage": "Stage 4",
    "speaker": "Axelus",
-   "source": "wiki"
+   "source": "captured"
   },
   "From the Mountains#045": {
    "src": "Capture all of the rogue Flerisi and bring them to Axelus.",
@@ -92191,7 +92211,7 @@
   },
   "From the Mountains#049": {
    "src": "We're going to have to track it down and subdue it. Here, follow me. I'll dig us down to the valley. Watch a dwarf at work!",
-   "dst": "追いかけて取り押さえるぞ。ほら、ついて来い。谷まで掘って降りる。ドワーフの仕事ぶりを見てな！",
+   "dst": "追いかけて取り押さえるぞ。{c2}ほら、ついて来い。{/}谷まで掘って降りる。ドワーフの仕事ぶりを見てな！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92210,6 +92230,16 @@
    "source": "wiki"
   },
   "From the Mountains#051": {
+   "src": "Find Axelus at [-{~}, {~}, -{~}] and investigate the trail of fire",
+   "dst": "[-{~}, {~}, -{~}] で Axelus を探し、火の跡を調べる",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#052": {
    "src": "Investigate the trail of fire.",
    "dst": "火の跡を調べる。",
    "role": "desc",
@@ -92219,7 +92249,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#052": {
+  "From the Mountains#053": {
    "src": "Not bad, eh? Anyways, dunno what that huge gate's for, but it looks like our Fleris friend has commandeered it for a bonfire.",
    "dst": "悪くないだろ？それより、あのでかい門が何のためかは知らんが、Fleris の友達はあれを焚き火代わりにしたらしい。",
    "role": "desc",
@@ -92229,9 +92259,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#053": {
+  "From the Mountains#054": {
    "src": "At least it's a little more contained than I thought, being in that cave, but we still have to catch it. Lead the way. I'm right with you.",
-   "dst": "洞窟の中だから思ったより広がってはいないが、捕まえなきゃならんのは同じだ。先導してくれ。すぐ後ろにいる。",
+   "dst": "洞窟の中だから思ったより広がってはいないが、捕まえなきゃならんのは同じだ。{c2}先導してくれ。{/}すぐ後ろにいる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92239,7 +92269,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#054": {
+  "From the Mountains#055": {
    "src": "What the...?! It inflamed the creatures in this cave! Fend 'em off!",
    "dst": "なんだ…！？洞窟の生き物に火をつけやがった！追い払え！",
    "role": "desc",
@@ -92249,7 +92279,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#055": {
+  "From the Mountains#056": {
    "src": "There are more of them coming! Get to the end of the cave!",
    "dst": "まだ来るぞ！洞窟の奥まで行け！",
    "role": "desc",
@@ -92259,7 +92289,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#056": {
+  "From the Mountains#057": {
    "src": "Gah, more?! Behind you!",
    "dst": "くそ、まだいるのか！？後ろだ！",
    "role": "desc",
@@ -92269,7 +92299,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#057": {
+  "From the Mountains#058": {
    "src": "Both of us stopping is going to make it take too much time, the traffickers might come back!",
    "dst": "二人して足止めされてたら時間がかかりすぎる、密売人が戻ってくるかもしれん！",
    "role": "desc",
@@ -92279,9 +92309,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#058": {
+  "From the Mountains#059": {
    "src": "Listen up. I'll handle these things, while you go after the Fleris. If it's a big one like we think, it'll be a downhill battle- It should shrink if you attack it!",
-   "dst": "よく聞け。こいつらは俺が引き受ける、お前は Fleris を追え。思った通りでかいやつなら、戦ううちに楽になる――攻撃すれば縮むはずだ！",
+   "dst": "{c:#FFFFFF}よく聞け。こいつらは俺が引き受ける、お前は {c2}Fleris を追え。思った通りでかいやつなら、戦ううちに楽になる――攻撃すれば縮むはずだ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92289,7 +92319,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#059": {
+  "From the Mountains#060": {
    "src": "Alright, time for a little royal rumble!",
    "dst": "よし、ちょっくらロイヤル大乱闘といくか！",
    "role": "desc",
@@ -92299,7 +92329,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#060": {
+  "From the Mountains#061": {
    "src": "Subdue the Fleris.",
    "dst": "Fleris を取り押さえる。",
    "role": "desc",
@@ -92309,7 +92339,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#061": {
+  "From the Mountains#062": {
    "src": "Phew, you're alright! Charred and covered in soot, but that's to be expected. Subdued the Fleris, too! I have the net with me, so allow me.",
    "dst": "ふう、無事だったか！焦げて煤まみれだが、まあ当然だな。Fleris も押さえたか！網は俺が持ってる、任せてくれ。",
    "role": "desc",
@@ -92319,9 +92349,9 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#062": {
+  "From the Mountains#063": {
    "src": "Well, this is probably a bit of thankless work we just did, but so is a lot of work. Let's get out of here. We can talk outside.",
-   "dst": "まあ、報われない仕事だったかもしれんが、仕事なんて大抵そんなもんだ。ここを出よう。話は外でな。",
+   "dst": "まあ、報われない仕事だったかもしれんが、仕事なんて大抵そんなもんだ。{c2}ここを出よう。{/}話は外でな。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "From the Mountains",
@@ -92329,7 +92359,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#063": {
+  "From the Mountains#064": {
    "src": "Exit the cave and talk with Axelus at [-{~}, {~}, -{~}].",
    "dst": "洞窟を出て、[-{~}, {~}, -{~}] で Axelus と話す。",
    "role": "desc",
@@ -92339,7 +92369,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "From the Mountains#064": {
+  "From the Mountains#065": {
    "src": "Well, I say the work is thankless, but that won't stop me, anyways. Thank you for the help, human- This would've been overwhelming alone.",
    "dst": "報われない仕事とは言ったが、それでやめる俺じゃない。手伝ってくれてありがとう、人間――一人じゃ手に負えなかった。",
    "role": "desc",
@@ -92349,7 +92379,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#065": {
+  "From the Mountains#066": {
    "src": "Oh, where are my manners? Never even introduced myself this whole time. The name is Axelus. And yours?",
    "dst": "おっと、俺としたことが。ずっと名乗ってなかったな。俺は Axelus だ。お前は？",
    "role": "desc",
@@ -92359,7 +92389,7 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "From the Mountains#066": {
+  "From the Mountains#067": {
    "src": "{u}, huh? I'll try and remember that. For now, take this armor for the trouble. Safe travels, {u}!",
    "dst": "{u} か？覚えておくよ。とりあえず、手間賃にこの鎧を持ってけ。気をつけてな、{u}！",
    "role": "desc",
@@ -92368,6 +92398,106 @@
    "stage": "Stage 9",
    "speaker": "Axelus",
    "source": "wiki"
+  },
+  "From the Mountains#068": {
+   "src": "All of the flerisi have hidden in various fires nearby. To check if there's a fleris in a fire, right click it to extinguish it.",
+   "dst": "すべての {c2}flerisi{/} は、近くのさまざまな{c2}火{/}の中に隠れている。火の中に {c2}fleris{c1} がいるかどうかを確認するには、{c2}火を右クリックして{/}消火しよう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#069": {
+   "src": "There's a fleris! Right click it to capture it!",
+   "dst": "Fleris がいる！{c2}右クリックして捕まえよう！{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#070": {
+   "src": "There are a few fires on top of these trees... Maybe there's a way to get up to them?",
+   "dst": "これらの木々のてっぺんに火がいくつか見える……{c2}もしかすると、そこへ登る方法があるのかもしれない。{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#071": {
+   "src": "The fleris disappeared... Maybe it would be worth looking inside of the cart?",
+   "dst": "Fleris を見失った……{c2}荷車{/}の中を調べてみる価値があるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#072": {
+   "src": "This cave has a few fires inside of it... It may be worth searching in there for any flerisi.",
+   "dst": "この洞窟の中にはいくつかの火が灯っている……{c2}中を調べて{/}Flerisi がないか探してみる価値があるかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#073": {
+   "src": "Where did the fleris go? You should check the other tree...",
+   "dst": "Fleris はどこへ行ったんだろう？　{c2}もう一方の木も確認したほうがいいかもしれない……{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#074": {
+   "src": "The fleris appears to be extremely agitated.. you might need to fight it in order to capture it.",
+   "dst": "{c1}Fleris は非常に興奮しているようだ……{c2}捕まえるには戦う必要があるかもしれない。{/}",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#075": {
+   "src": "The fleris seems extremely unstable... You should wait until right after it stops burning to catch it.",
+   "dst": "{c1}Fleris は非常に不安定なようだ……{c2}燃え尽きた直後に右クリック{/}をするといいかもしれない。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 5",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#076": {
+   "src": "You should probably follow the dwarf into that hole..",
+   "dst": "{c2}ドワーフの後を追って{/}、あの穴の中に入ったほうがいいだろう……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "captured"
+  },
+  "From the Mountains#077": {
+   "src": "[{~}/{~}] Axelus: Hey! Back up! Don't approach the enemies!",
+   "dst": "[{~}/{~}] Axelus: おい！下がれ！敵に近づくな！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "From the Mountains",
+   "stage": "Stage 7",
+   "speaker": "Axelus",
+   "source": "captured"
   },
   "Frost Bite#000": {
    "src": "Hey, Guard! Do you know anything about Electromagic? Come up and take a look at the drill, would you?",
