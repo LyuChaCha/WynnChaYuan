@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25333,
-  "translated": 25331,
+  "count": 25336,
+  "translated": 25334,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -236834,7 +236834,7 @@
   },
   "The Ultimate Weapon#000": {
    "src": "These must be the Wood Sprites Dodegar was talking about...",
-   "dst": "これがきっと Dodegar の言ってた木の精だな…",
+   "dst": "これがきっと Dodegar の言ってた{c2}木の精{/}だな…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -236924,7 +236924,7 @@
   },
   "The Ultimate Weapon#009": {
    "src": "So firstly, I need some living wood for the handle, [{~} Enchanted Stick] should be enough.",
-   "dst": "まず、柄にする生きた木が要る。[{~} Enchanted Stick] あれば足りるはず。",
+   "dst": "まず、柄にする生きた木が要る。{c2}[{~} Enchanted Stick]{/} あれば足りるはず。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -236934,7 +236934,7 @@
   },
   "The Ultimate Weapon#010": {
    "src": "The wood sprites located across the river to the west, in a big tree trunk, have magical properties! The handle can then mold to the user's hand! One shouldn't be too hard to come across!",
-   "dst": "西の川向こう、大きな木の幹にいる木の精には魔力があるんだ！それで柄が使い手の手に馴染むってわけ！一本くらいならすぐ手に入るはずさ！",
+   "dst": "{c2}西の川向こう、大きな木の幹{/}にいる木の精には魔力があるんだ！それで柄が使い手の手に馴染むってわけ！一本くらいならすぐ手に入るはずさ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -236994,7 +236994,7 @@
   },
   "The Ultimate Weapon#016": {
    "src": "The hobbit village, The Shiar, is really close! Follow the southern road. My brother Gogedar should be there!",
-   "dst": "ホビットの村 The Shiar はすぐ近くだよ！南の道を行って。弟の Gogedar がいるはず！",
+   "dst": "ホビットの村 The Shiar はすぐ近くだよ！{c2}南の道を行って。{/}弟の {c2}Gogedar{/} がいるはず！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237064,7 +237064,7 @@
   },
   "The Ultimate Weapon#023": {
    "src": "Maybe ask our cousin, Togedar?",
-   "dst": "いとこの Togedar に聞いてみたら？",
+   "dst": "いとこの {c2}Togedar{/} に聞いてみたら？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237124,7 +237124,7 @@
   },
   "The Ultimate Weapon#029": {
    "src": "I don't have any. Maybe ask my nephew's brother Alegdar?",
-   "dst": "持ってないよ。おいっ子の兄貴の Alegdar に聞いてみたら？",
+   "dst": "持ってないよ。おいっ子の兄貴の {c2}Alegdar{/} に聞いてみたら？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237194,7 +237194,7 @@
   },
   "The Ultimate Weapon#036": {
    "src": "Right sorry... Ask Balegar for any information. He is way smarter.",
-   "dst": "あ、ごめん…話なら Balegar に聞いて。彼の方がずっと賢いから。",
+   "dst": "あ、ごめん…話なら {c2}Balegar{/} に聞いて。彼の方がずっと賢いから。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237254,7 +237254,7 @@
   },
   "The Ultimate Weapon#042": {
    "src": "Maybe my cousin Reyoretrsed knows anything about it.",
-   "dst": "いとこの Reyoretrsed なら何か知ってるかも。",
+   "dst": "いとこの {c2}Reyoretrsed{/} なら何か知ってるかも。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237314,7 +237314,7 @@
   },
   "The Ultimate Weapon#048": {
    "src": "I'm {~}. Now if you excuse me, I am busy standing still. Go bother Richard or something.",
-   "dst": "私は {~}。さて失礼、じっと立っているので忙しいのだ。Richard にでも絡んでくれ。",
+   "dst": "私は {~}。さて失礼、じっと立っているので忙しいのだ。{c2}Richard{/} にでも絡んでくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237394,7 +237394,7 @@
   },
   "The Ultimate Weapon#056": {
    "src": "I need the nectar of a native flower of the forest to attach it. [{~} Diplacus Aurantiacus] would do the trick.",
-   "dst": "取り付けるには森の固有種の花の蜜が要るんだ。[{~} Diplacus Aurantiacus] があればいける。",
+   "dst": "取り付けるには森の固有種の花の蜜が要るんだ。{c2}[{~} Diplacus Aurantiacus]{/} があればいける。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237443,6 +237443,16 @@
    "source": "wiki"
   },
   "The Ultimate Weapon#061": {
+   "src": "Hold up! This feels waaaaaaaaay too easy!",
+   "dst": "待った！簡単すぎーーーる！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Ultimate Weapon",
+   "stage": "Stage 10",
+   "speaker": "Dodegar",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#062": {
    "src": "If I'm going to give you this amazingly, incredible, showstopping, crazy item practically for free, you need to at least work for it!",
    "dst": "この驚異的で信じられないほど最高にぶっ飛んだ品を「タダ」であげるんだから、せめて苦労くらいはしてもらわないと！",
    "role": "desc",
@@ -237452,7 +237462,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#062": {
+  "The Ultimate Weapon#063": {
    "src": "Give me that!",
    "dst": "それをよこせ！",
    "role": "desc",
@@ -237462,7 +237472,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#063": {
+  "The Ultimate Weapon#064": {
    "src": "Let me just...",
    "dst": "ちょっとだけ…",
    "role": "desc",
@@ -237472,7 +237482,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#064": {
+  "The Ultimate Weapon#065": {
    "src": "This looks so much better! Anyway, bring me that flower now!",
    "dst": "こっちの方がずっといい！とにかく、あの花を持ってきて！",
    "role": "desc",
@@ -237482,7 +237492,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#065": {
+  "The Ultimate Weapon#066": {
    "src": "Talk to Dodegar with the Diplacus Aurantiacus.",
    "dst": "Diplacus Aurantiacus を持って Dodegar と話す。",
    "role": "desc",
@@ -237492,7 +237502,27 @@
    "speaker": "",
    "source": "wiki"
   },
-  "The Ultimate Weapon#066": {
+  "The Ultimate Weapon#067": {
+   "src": "Retrieve the flower and bring it back to Dodegar.",
+   "dst": "花を手に入れて Dodegar のもとへ持ち帰る。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Ultimate Weapon",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#068": {
+   "src": "Dodegar takes the sticky flower from your hands and start attaching the pieces.",
+   "dst": "Dodegar はあなたの手からベタベタした花を受け取り、そのパーツを一つずつ貼り付け始めた。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Ultimate Weapon",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#069": {
    "src": "Took you a while, did it not?",
    "dst": "ずいぶん時間がかかったね？",
    "role": "desc",
@@ -237502,7 +237532,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#067": {
+  "The Ultimate Weapon#070": {
    "src": "It's starting to look pretty amazing! Just like it's supposed to I'm sure!",
    "dst": "すごくいい感じになってきた！きっとこれで合ってるはず！",
    "role": "desc",
@@ -237512,7 +237542,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#068": {
+  "The Ultimate Weapon#071": {
    "src": "Maybe this will actually work out. Either way, last ingredient we need!",
    "dst": "本当にうまくいくかも。何にせよ、あと最後の材料だ！",
    "role": "desc",
@@ -237522,7 +237552,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#069": {
+  "The Ultimate Weapon#072": {
    "src": "So to finalize and apply some magical properties to this uniquely amazing item we need something known as Luster Blood.",
    "dst": "この唯一無二の傑作を仕上げて魔力を宿すには、「輝きの血」と呼ばれるものが必要なんだ。",
    "role": "desc",
@@ -237532,9 +237562,9 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#070": {
+  "The Ultimate Weapon#073": {
    "src": "The only known creature in the west, probably the whole world if I'm being frank, is known as the Glow Dust Leaf Beetle of the Underworld, not sure where the name comes from.",
-   "dst": "西で、正直に言えば世界中でも、それを持つと知られる唯一の生き物は 冥界の輝く粉のハムシ。名前の由来は知らない。",
+   "dst": "西で、正直に言えば世界中でも、それを持つと知られる唯一の生き物は{c2}冥界の輝く粉のハムシ{/}。名前の由来は知らない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237542,9 +237572,9 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#071": {
+  "The Ultimate Weapon#074": {
    "src": "I happen to know that this Beetle lives in a cave in the eastern ravine thingy! If you walk straight east you will stumble upon it, I promise!",
-   "dst": "その甲虫は東の峡谷みたいな所の洞窟に住んでるって知ってるんだ！まっすぐ東へ歩けば出くわすはず、約束するよ！",
+   "dst": "その甲虫は{c2}東の峡谷{/}みたいな所の洞窟に住んでるって知ってるんだ！{c2}まっすぐ東へ歩けば{/}出くわすはず、約束するよ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237552,7 +237582,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#072": {
+  "The Ultimate Weapon#075": {
    "src": "Since when do Beetles talk...",
    "dst": "甲虫がいつからしゃべるように…",
    "role": "desc",
@@ -237562,7 +237592,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#073": {
+  "The Ultimate Weapon#076": {
    "src": "You should return to Dodegar with the blood, he should be nearby.",
    "dst": "血を持って Dodegar のもとへ戻ろう。近くにいるはずだ。",
    "role": "desc",
@@ -237572,7 +237602,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#074": {
+  "The Ultimate Weapon#077": {
    "src": "Dodegar smears the weapon with the glowing blood.",
    "dst": "Dodegar は光る血を武器に塗りつけた。",
    "role": "desc",
@@ -237582,9 +237612,9 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#075": {
+  "The Ultimate Weapon#078": {
    "src": "Oh! Almost forgot to mention, about {~} Luster Blood is probably enough.",
-   "dst": "あ！言い忘れてた、輝きの血は {~} 個くらいあれば足りると思う。",
+   "dst": "あ！言い忘れてた、{c2}輝きの血は {~} 個{/}くらいあれば足りると思う。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Ultimate Weapon",
@@ -237592,7 +237622,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#076": {
+  "The Ultimate Weapon#079": {
    "src": "Find the cave at [-{~}, {~}, -{~}] and bring back [{~} Luster Blood] and bring it back to Dodegar.",
    "dst": "[-{~}, {~}, -{~}] の洞窟を見つけ、[{~} Luster Blood] を Dodegar に持ち帰る。",
    "role": "desc",
@@ -237602,7 +237632,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "The Ultimate Weapon#077": {
+  "The Ultimate Weapon#080": {
    "src": "Do not step any closer... Or I will be forced to obliterate you!",
    "dst": "それ以上近づくな…さもなくば消し去るぞ！",
    "role": "desc",
@@ -237612,7 +237642,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "The Ultimate Weapon#078": {
+  "The Ultimate Weapon#081": {
    "src": "The final component! It is finally here!",
    "dst": "最後の材料！ついに揃った！",
    "role": "desc",
@@ -237622,7 +237652,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#079": {
+  "The Ultimate Weapon#082": {
    "src": "Oh my Orphion!",
    "dst": "おお Orphion よ！",
    "role": "desc",
@@ -237632,7 +237662,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#080": {
+  "The Ultimate Weapon#083": {
    "src": "Do you see how it's glowing, sparkling and... and radiating!",
    "dst": "見て、光って、きらめいて…輝きを放ってる！",
    "role": "desc",
@@ -237642,7 +237672,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#081": {
+  "The Ultimate Weapon#084": {
    "src": "You don't? Uhm... maybe you need glasses humie.",
    "dst": "見えない？えっと…メガネが要るんじゃない、人間くん。",
    "role": "desc",
@@ -237652,7 +237682,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#082": {
+  "The Ultimate Weapon#085": {
    "src": "As promised! Here you go! Always happy to practice the art of weapon creation.",
    "dst": "約束通り！はいどうぞ！武器作りの腕を磨けるのはいつでも大歓迎さ。",
    "role": "desc",
@@ -237662,7 +237692,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#083": {
+  "The Ultimate Weapon#086": {
    "src": "The metal is rather rare so I don't know if you can even find it...",
    "dst": "その金属はかなり珍しいから、見つけられるかどうか…",
    "role": "desc",

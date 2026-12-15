@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ru_ru",
-  "count": 25333,
-  "translated": 25331,
+  "count": 25336,
+  "translated": 25334,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -236386,6 +236386,16 @@
    "source": "wiki"
   },
   "The Ultimate Weapon#061": {
+   "src": "Hold up! This feels waaaaaaaaay too easy!",
+   "dst": "Стоп! Как-то слиииишком легко!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Ultimate Weapon",
+   "stage": "Stage 10",
+   "speaker": "Dodegar",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#062": {
    "src": "If I'm going to give you this amazingly, incredible, showstopping, crazy item practically for free, you need to at least work for it!",
    "dst": "Раз уж я отдаю этот потрясающий, невероятный, сногсшибательный, безумный предмет «бесплатно», потрудись хоть немного!",
    "role": "desc",
@@ -236395,7 +236405,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#062": {
+  "The Ultimate Weapon#063": {
    "src": "Give me that!",
    "dst": "Дай сюда!",
    "role": "desc",
@@ -236405,7 +236415,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#063": {
+  "The Ultimate Weapon#064": {
    "src": "Let me just...",
    "dst": "Дайте я только...",
    "role": "desc",
@@ -236415,7 +236425,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#064": {
+  "The Ultimate Weapon#065": {
    "src": "This looks so much better! Anyway, bring me that flower now!",
    "dst": "Так гораздо лучше! Ну всё, неси мне цветок!",
    "role": "desc",
@@ -236425,7 +236435,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#065": {
+  "The Ultimate Weapon#066": {
    "src": "Talk to Dodegar with the Diplacus Aurantiacus.",
    "dst": "Поговори с Dodegar, имея Diplacus Aurantiacus.",
    "role": "desc",
@@ -236435,7 +236445,27 @@
    "speaker": "",
    "source": "wiki"
   },
-  "The Ultimate Weapon#066": {
+  "The Ultimate Weapon#067": {
+   "src": "Retrieve the flower and bring it back to Dodegar.",
+   "dst": "Добудь цветок и отнеси Dodegar.",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Ultimate Weapon",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#068": {
+   "src": "Dodegar takes the sticky flower from your hands and start attaching the pieces.",
+   "dst": "Dodegar берёт у тебя липкий цветок и начинает скреплять детали.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Ultimate Weapon",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Ultimate Weapon#069": {
    "src": "Took you a while, did it not?",
    "dst": "Долго же ты, а?",
    "role": "desc",
@@ -236445,7 +236475,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#067": {
+  "The Ultimate Weapon#070": {
    "src": "It's starting to look pretty amazing! Just like it's supposed to I'm sure!",
    "dst": "Выглядит всё потрясающе! Уверен, так и задумано!",
    "role": "desc",
@@ -236455,7 +236485,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#068": {
+  "The Ultimate Weapon#071": {
    "src": "Maybe this will actually work out. Either way, last ingredient we need!",
    "dst": "Может, и правда получится. Так или иначе, последний ингредиент!",
    "role": "desc",
@@ -236465,7 +236495,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#069": {
+  "The Ultimate Weapon#072": {
    "src": "So to finalize and apply some magical properties to this uniquely amazing item we need something known as Luster Blood.",
    "dst": "Чтобы завершить это уникальное чудо и наделить его магией, нужна так называемая сияющая кровь.",
    "role": "desc",
@@ -236475,7 +236505,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#070": {
+  "The Ultimate Weapon#073": {
    "src": "The only known creature in the west, probably the whole world if I'm being frank, is known as the Glow Dust Leaf Beetle of the Underworld, not sure where the name comes from.",
    "dst": "Единственное известное существо на западе, а если честно, во всём мире, - это Glow Dust Leaf Beetle of the Underworld, уж не знаю, откуда имя.",
    "role": "desc",
@@ -236485,7 +236515,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#071": {
+  "The Ultimate Weapon#074": {
    "src": "I happen to know that this Beetle lives in a cave in the eastern ravine thingy! If you walk straight east you will stumble upon it, I promise!",
    "dst": "Я точно знаю, что этот жук живёт в пещере в восточном овраге-как-его-там! Иди прямо на восток и наткнёшься, обещаю!",
    "role": "desc",
@@ -236495,7 +236525,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#072": {
+  "The Ultimate Weapon#075": {
    "src": "Since when do Beetles talk...",
    "dst": "С каких пор жуки разговаривают...",
    "role": "desc",
@@ -236505,7 +236535,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#073": {
+  "The Ultimate Weapon#076": {
    "src": "You should return to Dodegar with the blood, he should be nearby.",
    "dst": "Отнеси кровь Dodegar, он должен быть поблизости.",
    "role": "desc",
@@ -236515,7 +236545,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#074": {
+  "The Ultimate Weapon#077": {
    "src": "Dodegar smears the weapon with the glowing blood.",
    "dst": "Dodegar смазывает оружие светящейся кровью.",
    "role": "desc",
@@ -236525,7 +236555,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "The Ultimate Weapon#075": {
+  "The Ultimate Weapon#078": {
    "src": "Oh! Almost forgot to mention, about {~} Luster Blood is probably enough.",
    "dst": "О! Чуть не забыл: {~} сияющей крови, наверное, хватит.",
    "role": "desc",
@@ -236535,7 +236565,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#076": {
+  "The Ultimate Weapon#079": {
    "src": "Find the cave at [-{~}, {~}, -{~}] and bring back [{~} Luster Blood] and bring it back to Dodegar.",
    "dst": "Найди пещеру на [-{~}, {~}, -{~}], добудь [{~} Luster Blood] и отнеси Dodegar.",
    "role": "desc",
@@ -236545,7 +236575,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "The Ultimate Weapon#077": {
+  "The Ultimate Weapon#080": {
    "src": "Do not step any closer... Or I will be forced to obliterate you!",
    "dst": "Ни шагу ближе... Или мне придётся тебя уничтожить!",
    "role": "desc",
@@ -236555,7 +236585,7 @@
    "speaker": "???",
    "source": "wiki"
   },
-  "The Ultimate Weapon#078": {
+  "The Ultimate Weapon#081": {
    "src": "The final component! It is finally here!",
    "dst": "Последний ингредиент! Наконец-то!",
    "role": "desc",
@@ -236565,7 +236595,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#079": {
+  "The Ultimate Weapon#082": {
    "src": "Oh my Orphion!",
    "dst": "Orphion всемогущий!",
    "role": "desc",
@@ -236575,7 +236605,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#080": {
+  "The Ultimate Weapon#083": {
    "src": "Do you see how it's glowing, sparkling and... and radiating!",
    "dst": "Видишь, как он светится, искрится и... и сияет!",
    "role": "desc",
@@ -236585,7 +236615,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#081": {
+  "The Ultimate Weapon#084": {
    "src": "You don't? Uhm... maybe you need glasses humie.",
    "dst": "Нет? Эм... может, тебе нужны очки, человечишка.",
    "role": "desc",
@@ -236595,7 +236625,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#082": {
+  "The Ultimate Weapon#085": {
    "src": "As promised! Here you go! Always happy to practice the art of weapon creation.",
    "dst": "Как и обещал! Держи! Всегда рад поупражняться в оружейном деле.",
    "role": "desc",
@@ -236605,7 +236635,7 @@
    "speaker": "Dodegar",
    "source": "wiki"
   },
-  "The Ultimate Weapon#083": {
+  "The Ultimate Weapon#086": {
    "src": "The metal is rather rare so I don't know if you can even find it...",
    "dst": "Металл довольно редкий, так что не знаю, найдёшь ли ты его...",
    "role": "desc",
