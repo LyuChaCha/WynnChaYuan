@@ -16,7 +16,7 @@ public final class ChatReflowTest {
     public static void main(String[] args) throws Exception {
         LineTranslator.measureForTest = c -> {
             int[] w = {0};
-            c.visit((style, text) -> {
+            c.visitUnbounded((style, text) -> {
                 if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                     w[0] += SpaceOffset.decode(text);
                 } else {
@@ -186,7 +186,7 @@ public final class ChatReflowTest {
         int[] x = {0};
         int[] left = {-1};
         int[] right = {0};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 if (r[0] == row) {
                     x[0] += SpaceOffset.decode(text);
@@ -265,7 +265,7 @@ public final class ChatReflowTest {
         int[] lead = {0};
         int[] body = {0};
         boolean[] started = {false};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             String[] parts = text.split("\n", -1);
             for (int p = 0; p < parts.length; p++) {
                 String part = parts[p];
@@ -301,7 +301,7 @@ public final class ChatReflowTest {
             return "(null)";
         }
         StringBuilder sb = new StringBuilder();
-        c.visit((style, t) -> {
+        c.visitUnbounded((style, t) -> {
             if (!(SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(t))) {
                 sb.append(t);
             }

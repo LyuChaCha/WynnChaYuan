@@ -117,7 +117,7 @@ public final class MountHeaderTest {
     private static int inkEnd(Component line) {
         int[] x = {0};
         int[] end = {-1};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             x[0] += text(s);
             if (inked(s)) {
                 end[0] = x[0];
@@ -130,7 +130,7 @@ public final class MountHeaderTest {
     private static int inkStart(Component line) {
         int[] x = {0};
         int[] start = {Integer.MIN_VALUE};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (start[0] == Integer.MIN_VALUE && inked(s)) {
                 start[0] = x[0];
             }
@@ -181,7 +181,7 @@ public final class MountHeaderTest {
 
     private static int width(Component component) {
         int[] w = {0};
-        component.visit((style, s) -> {
+        component.visitUnbounded((style, s) -> {
             w[0] += text(s);
             return Optional.empty();
         }, Style.EMPTY);

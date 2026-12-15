@@ -71,7 +71,7 @@ public final class StatLabelIndentTest {
             int orig = firstTextX(lines.get(i));
             int made = firstTextX(out.get(i));
             StringBuilder fonts = new StringBuilder();
-            out.get(i).visit((st, tx) -> {
+            out.get(i).visitUnbounded((st, tx) -> {
                 fonts.append("[").append(tx.replaceAll("[\\x{D0000}-\\x{DFFFF}\\x{CF000}-\\x{CFFFF}]", "·"))
                      .append("@").append(st.getFont()).append("]");
                 return java.util.Optional.empty();
@@ -194,7 +194,7 @@ public final class StatLabelIndentTest {
     private static int firstTextX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return java.util.Optional.empty();
             }
@@ -232,7 +232,7 @@ public final class StatLabelIndentTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

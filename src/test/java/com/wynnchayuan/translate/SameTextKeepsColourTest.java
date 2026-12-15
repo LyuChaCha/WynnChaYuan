@@ -59,7 +59,7 @@ public final class SameTextKeepsColourTest {
 
     private static String colours(Component c) {
         StringBuilder out = new StringBuilder();
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             out.append('[').append(text).append('|')
                .append(style.getColor() == null ? "-" : style.getColor().serialize())
                .append(']');

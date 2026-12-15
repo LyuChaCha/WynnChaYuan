@@ -71,7 +71,7 @@ public final class LineTranslator {
 
     private static ClickEvent soleClick(Component line) {
         List<ClickEvent> found = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             ClickEvent click = style.getClickEvent();
             if (click != null && !found.contains(click)) {
                 found.add(click);
@@ -83,7 +83,7 @@ public final class LineTranslator {
 
     private static boolean hasClick(Component line) {
         Boolean[] any = {Boolean.FALSE};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (style.getClickEvent() != null) {
                 any[0] = Boolean.TRUE;
                 return Optional.of(Boolean.TRUE);
@@ -100,7 +100,7 @@ public final class LineTranslator {
         boolean[] dropped = {false};
         boolean[] seenText = {false};
         MutableComponent out = Component.empty();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

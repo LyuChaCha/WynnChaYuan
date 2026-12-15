@@ -134,7 +134,7 @@ public final class UprightTest {
     private static boolean flat(Component line, int plain, boolean italic) {
         boolean[] ok = {line != null};
         if (line != null) {
-            line.visit((style, text) -> {
+            line.visitUnbounded((style, text) -> {
                 if (!text.isBlank()) {
                     ok[0] &= style.getColor() != null && style.getColor().getValue() == plain
                             && style.isItalic() == italic;
@@ -153,9 +153,9 @@ public final class UprightTest {
         Component scale = LineTranslator.translate(
                 StyledText.fromComponent(tinted(LINE, SCALE_MOVEMENT)), store, false);
         check("其他 shader 記號不動（縮放動畫）",
-              scale != null && scale.toFlatList(Style.EMPTY).stream().anyMatch(
-                      part -> part.getStyle().getColor() != null
-                              && part.getStyle().getColor().getValue() == SCALE_MOVEMENT));
+              scale != null && scale.visitUnbounded((style, part) -> style.getColor() != null
+                              && style.getColor().getValue() == SCALE_MOVEMENT
+                              ? Optional.of(Boolean.TRUE) : Optional.<Boolean>empty(), Style.EMPTY).isPresent());
     }
 
     private static TranslationStore storeWith(String... pairs) throws IOException {

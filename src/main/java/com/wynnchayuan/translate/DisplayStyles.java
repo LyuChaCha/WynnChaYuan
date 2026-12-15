@@ -121,7 +121,7 @@ final class DisplayStyles {
 
     private static Component rebuilt(Component line, boolean upright) {
         MutableComponent out = Component.empty();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 Style plain = withoutShaderSlant(style);
                 out.append(Component.literal(text).withStyle(
@@ -133,7 +133,7 @@ final class DisplayStyles {
     }
 
     private static boolean hasShaderSlant(Component line) {
-        return line.visit((style, text) -> plainOfShaderSlant(style.getColor()) == NO_SHADER_SLANT
+        return line.visitUnbounded((style, text) -> plainOfShaderSlant(style.getColor()) == NO_SHADER_SLANT
                 ? Optional.<Boolean>empty() : Optional.of(true), Style.EMPTY).isPresent();
     }
 

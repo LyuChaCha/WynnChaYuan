@@ -21,7 +21,7 @@ final class GoldenWidth {
 
     static int of(Component component) {
         int[] width = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 width[0] += SpaceOffset.decode(text);
                 return Optional.empty();

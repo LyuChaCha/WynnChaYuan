@@ -151,7 +151,7 @@ public final class NpcChatLineTest {
 
     private static int colourOf(Component whole, String piece) {
         int[] found = {-1};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             if (found[0] < 0 && text.contains(piece) && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

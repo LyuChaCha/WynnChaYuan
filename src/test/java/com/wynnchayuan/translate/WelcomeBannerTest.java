@@ -173,7 +173,7 @@ public final class WelcomeBannerTest {
         }
         List<List<Object[]>> rows = new java.util.ArrayList<>();
         rows.add(new java.util.ArrayList<>());
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             for (int k = 0; k < piece.length(); ) {
                 int cp = piece.codePointAt(k);
                 if (cp == '\n') {
@@ -336,7 +336,7 @@ public final class WelcomeBannerTest {
 
     private static int colourOf(Component component, String text) {
         int[] found = {-1};
-        component.visit((style, piece) -> {
+        component.visitUnbounded((style, piece) -> {
             if (found[0] < 0 && piece.contains(text)) {
                 found[0] = style.getColor() == null ? -2 : style.getColor().getValue();
             }

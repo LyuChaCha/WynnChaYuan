@@ -11,12 +11,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(targets = "com.wynntils.screens.base.widgets.SearchWidget", remap = false)
 public abstract class WynntilsSearchBoxMixin {
 
-    @Inject(method = "doRenderWidget", at = @At("HEAD"), remap = false, require = 0)
+    @Inject(method = "doExtractWidgetRenderState", at = @At("HEAD"), remap = false, require = 0)
     private void wynnchayuan$holdRaw(CallbackInfo ci) {
         WynntilsText.holdRawText(TypedText.present(this));
     }
 
-    @Inject(method = "doRenderWidget", at = @At("RETURN"), remap = false, require = 0)
+    @Inject(method = "doExtractWidgetRenderState", at = @At("RETURN"), remap = false, require = 0)
     private void wynnchayuan$releaseRaw(CallbackInfo ci) {
         WynntilsText.holdRawText(false);
     }

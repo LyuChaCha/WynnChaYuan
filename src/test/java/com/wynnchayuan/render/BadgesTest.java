@@ -249,7 +249,7 @@ public final class BadgesTest {
         if (line == null) {
             return out;
         }
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (Badges.FONT.equals(style.getFont())) {
                 for (int i = 0; i < text.length(); i++) {
                     out.add(style.getColor() == null ? -1 : style.getColor().getValue());
@@ -265,7 +265,7 @@ public final class BadgesTest {
         if (line == null) {
             return out;
         }
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (style.getColor() != null && !text.isEmpty()) {
                 out.add(style.getColor().getValue());
             }

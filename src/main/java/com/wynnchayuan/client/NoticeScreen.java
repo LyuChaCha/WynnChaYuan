@@ -40,12 +40,12 @@ public final class NoticeScreen extends CanvasScreen {
             return;
         }
         var mc = Minecraft.getInstance();
-        if (mc == null || mc.player == null || mc.level == null || mc.screen != null) {
+        if (mc == null || mc.player == null || mc.level == null || mc.gui.screen() != null) {
             return;
         }
         pending = false;
         shownThisSession = true;
-        mc.setScreen(new NoticeScreen(null));
+        mc.gui.setScreen(new NoticeScreen(null));
     }
 
     @Override

@@ -1,5 +1,6 @@
 package com.wynnchayuan.client;
 
+import com.mojang.blaze3d.Blaze3D;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.LanguageLayers;
 import com.wynnchayuan.ModChat;
@@ -12,10 +13,9 @@ import com.wynnchayuan.client.ui.Ui;
 import com.wynnchayuan.translate.RemoteSync;
 import com.wynnchayuan.translate.TranslationUpdate;
 import net.minecraft.ChatFormatting;
+import com.mojang.blaze3d.Blaze3D;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.network.chat.Component;
-import net.minecraft.util.Util;
 
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -74,7 +74,7 @@ final class ToolsTab {
                 .run(this::exportCorpus));
         rows.add(Row.action("data.submit", SettingsScreen.t("data.submit"), SettingsScreen.t("data.submit.hint"))
                 .label(SettingsScreen.t("data.submit.button"))
-                .run(() -> ConfirmLinkScreen.confirmLinkNow(screen, CorpusExport.ISSUE_URL)));
+                .run(() -> Links.confirm(screen, CorpusExport.ISSUE_URL)));
         return rows;
     }
 
@@ -166,7 +166,7 @@ final class ToolsTab {
                     } else {
                         screen.say(T.s("data.export.done", result.count()), Ui.GREEN);
                     }
-                    Util.getPlatform().openPath(result.file().getParent());
+                    Blaze3D.openPath(result.file().getParent());
                 });
             } catch (Exception e) {
                 client.execute(() -> screen.say(T.s("data.export.failed", String.valueOf(e.getMessage())),

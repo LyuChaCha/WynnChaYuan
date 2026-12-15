@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 public abstract class WynntilsFontMixin {
 
     @ModifyVariable(
-            method = "renderText(Lnet/minecraft/client/gui/GuiGraphics;"
+            method = "renderText(Lnet/minecraft/client/gui/GuiGraphicsExtractor;"
                     + "Lcom/wynntils/core/text/StyledText;FF"
                     + "Lcom/wynntils/utils/colors/CustomColor;"
                     + "Lcom/wynntils/utils/render/type/HorizontalAlignment;"
@@ -24,7 +24,7 @@ public abstract class WynntilsFontMixin {
 
     // renderScrollingText 先量寬度決定捲不捲，要在入口就換
     @ModifyVariable(
-            method = "renderScrollingText(Lnet/minecraft/client/gui/GuiGraphics;"
+            method = "renderScrollingText(Lnet/minecraft/client/gui/GuiGraphicsExtractor;"
                     + "Lcom/wynntils/core/text/StyledText;FFF"
                     + "Lcom/wynntils/utils/colors/CustomColor;"
                     + "Lcom/wynntils/utils/render/type/HorizontalAlignment;"

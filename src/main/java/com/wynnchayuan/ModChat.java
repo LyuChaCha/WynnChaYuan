@@ -38,6 +38,6 @@ public final class ModChat {
             return;
         }
         OwnOutputs.note(bare);
-        ChatBlock.sendOurs(shown, () -> client.player.displayClientMessage(shown, false));
+        ChatBlock.sendOurs(shown, () -> client.gui.chatListener().handleSystemMessage(shown, false));
     }
 }

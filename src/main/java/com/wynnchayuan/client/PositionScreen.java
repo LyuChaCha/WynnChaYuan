@@ -14,7 +14,7 @@ import com.wynnchayuan.render.PanelBox;
 import com.wynnchayuan.render.PanelPlace;
 import com.wynnchayuan.render.PanelPreview;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 
 import java.util.List;
@@ -55,20 +55,20 @@ public final class PositionScreen extends CanvasScreen {
     }
 
     @Override
-    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    public void extractBackground(GuiGraphicsExtractor g) {
         if (this.minecraft == null || this.minecraft.level == null) {
-            super.renderBackground(g, mouseX, mouseY, delta);
+            super.extractBackground(g);
         }
     }
 
     @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    public void extractRenderState(GuiGraphicsExtractor g) {
         preview = drawPreview(g);
         g.nextStratum();
-        super.render(g, mouseX, mouseY, delta);
+        super.extractRenderState(g);
     }
 
-    private Shown drawPreview(GuiGraphics g) {
+    private Shown drawPreview(GuiGraphicsExtractor g) {
         try {
             Overlay which = Overlay.valueOf(view.showing());
             if (which == Overlay.TOOLTIP && view.follows()) {

@@ -289,7 +289,7 @@ public final class ColumnCentreTest {
 
     private static java.util.List<Component> flatten(Component c) {
         java.util.List<Component> out = new java.util.ArrayList<>();
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 out.add(Component.literal(text).withStyle(style));
             }

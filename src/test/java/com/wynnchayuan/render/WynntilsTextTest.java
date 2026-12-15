@@ -99,7 +99,7 @@ public final class WynntilsTextTest {
                 tracker, new StyledText[] {fonted}, config, store);
         String[] font = {null};
         Integer[] colour = {null};
-        withFont[0].getComponent().visit((style, text) -> {
+        withFont[0].getComponent().visitUnbounded((style, text) -> {
             if (text.contains("音容宛在")) {
                 font[0] = String.valueOf(style.getFont());
                 colour[0] = style.getColor() == null ? null : style.getColor().getValue();
@@ -377,7 +377,7 @@ public final class WynntilsTextTest {
         String drawn = null;
         boolean seen = false;
         for (MethodNode method : book.methods) {
-            if (!method.name.equals("doRender")) {
+            if (!method.name.equals("doExtractRenderState")) {
                 continue;
             }
             for (AbstractInsnNode insn : method.instructions) {
@@ -419,7 +419,8 @@ public final class WynntilsTextTest {
     private static String targetOf(AnnotationNode modifyArg) {
         for (int i = 0; i + 1 < modifyArg.values.size(); i += 2) {
             if ("at".equals(modifyArg.values.get(i))) {
-                AnnotationNode at = (AnnotationNode) modifyArg.values.get(i + 1);
+                Object value = modifyArg.values.get(i + 1);
+                AnnotationNode at = (AnnotationNode) (value instanceof List<?> list ? list.get(0) : value);
                 for (int j = 0; j + 1 < at.values.size(); j += 2) {
                     if ("target".equals(at.values.get(j))) {
                         return String.valueOf(at.values.get(j + 1));

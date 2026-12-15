@@ -233,7 +233,7 @@ public final class AlignPointTest {
 
     private static int gearWidth(net.minecraft.network.chat.Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             int i = 0;
             while (i < text.length()) {
                 int cp = text.codePointAt(i);

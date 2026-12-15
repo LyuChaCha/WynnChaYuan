@@ -242,7 +242,7 @@ public final class PageNamesTest {
             StyledText shown = WynntilsScreenText.screenText(clashRow, config, store);
             check("★ 內容書的清單跟卡片同一個名字：" + clash + "（實際 " + plain(shown) + "）", cardName.equals(plain(shown)));
             net.minecraft.network.chat.TextColor[] colour = {null};
-            shown.getComponent().visit((style, part) -> {
+            shown.getComponent().visitUnbounded((style, part) -> {
                 if (!part.isEmpty() && colour[0] == null) {
                     colour[0] = style.getColor();
                 }
@@ -368,7 +368,7 @@ public final class PageNamesTest {
     private static Style styleAt(Component line, int index) {
         Style[] hit = {null};
         int[] at = {0};
-        line.visit((style, part) -> {
+        line.visitUnbounded((style, part) -> {
             if (hit[0] == null && index < at[0] + part.length()) {
                 hit[0] = style;
             }

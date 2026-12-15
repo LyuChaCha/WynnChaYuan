@@ -17,7 +17,7 @@ public final class TooltipWidenTest {
 
     private static final ToIntFunction<Component> WIDTH = c -> {
         int[] w = {0};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {
@@ -271,7 +271,7 @@ public final class TooltipWidenTest {
         List<Integer> s = new ArrayList<>();
         int[] x = {0};
         boolean[] inText = {false};
-        row.visit((style, text) -> {
+        row.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return java.util.Optional.empty();
             }
@@ -297,7 +297,7 @@ public final class TooltipWidenTest {
         int[] w = new int[count];
         int[] st = new int[count];
         boolean[] inText = {false};
-        row.visit((style, text) -> {
+        row.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return java.util.Optional.empty();
             }
@@ -366,7 +366,7 @@ public final class TooltipWidenTest {
     private static int leadOf(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return java.util.Optional.empty();
             }
@@ -383,7 +383,7 @@ public final class TooltipWidenTest {
     private static int gapOf(Component line) {
         int[] px = {0};
         boolean[] text = {false};
-        line.visit((style, run) -> {
+        line.visitUnbounded((style, run) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(run)) {
                 if (text[0]) {
                     px[0] += SpaceOffset.decode(run);

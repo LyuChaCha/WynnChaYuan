@@ -85,7 +85,7 @@ public final class ItemGuessListTest {
         check("★ 最後一列的縮排還在（實際 " + show(last) + "）",
                 last.getString().startsWith(INDENT));
         check("名字照原文的顏色（實際 " + colourOf(out.get(first), SHOWN[0]) + "）",
-                ChatFormatting.AQUA.getColor().equals(colourOf(out.get(first), SHOWN[0])));
+                Integer.valueOf(TextColor.fromLegacyFormat(ChatFormatting.AQUA).getValue()).equals(colourOf(out.get(first), SHOWN[0])));
         check("收藏的那一件照樣有底線", underlined(out.get(first + 1), SHOWN[1])
                 && !underlined(out.get(first), SHOWN[0]));
         same("標題與等級列不動", t.get(first - 1).getString(), row(out, first - 1));
@@ -221,7 +221,7 @@ public final class ItemGuessListTest {
 
     private static Integer colourOf(Component line, String text) {
         Integer[] found = {null};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (s.contains(text)) {
                 TextColor c = style.getColor();
                 found[0] = c == null ? null : c.getValue();
@@ -234,7 +234,7 @@ public final class ItemGuessListTest {
 
     private static boolean underlined(Component line, String text) {
         boolean[] found = {false};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (s.contains(text)) {
                 found[0] = style.isUnderlined();
                 return java.util.Optional.of(Boolean.TRUE);

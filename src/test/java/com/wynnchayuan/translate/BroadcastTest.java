@@ -208,7 +208,7 @@ public final class BroadcastTest {
                 bell("I_Rexpz_I", "a", "Combat Experience", "NA1", 0), store);
         if (belled != null) {
             StringBuilder runs = new StringBuilder();
-            belled.visit((style, text) -> {
+            belled.visitUnbounded((style, text) -> {
                 runs.append("[").append(style.getColor() == null ? "-" : style.getColor().serialize())
                     .append(style.isUnderlined() ? "u" : "").append(" ").append(text).append("]");
                 return java.util.Optional.empty();
@@ -295,7 +295,7 @@ public final class BroadcastTest {
 
     private static int colourOf(Component whole, String piece) {
         int[] found = {-1};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             if (found[0] < 0 && text.contains(piece) && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

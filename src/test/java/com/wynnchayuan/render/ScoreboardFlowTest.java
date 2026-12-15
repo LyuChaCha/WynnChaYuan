@@ -210,7 +210,7 @@ public final class ScoreboardFlowTest {
         List<Component> two = ScoreboardFlow.split(styled, 2);
         int[] red = {0};
         for (Component part : two) {
-            part.visit((style, text) -> {
+            part.visitUnbounded((style, text) -> {
                 if (style.getColor() != null && style.getColor().getValue() == 0xFF5555) {
                     red[0] += text.length();
                 }

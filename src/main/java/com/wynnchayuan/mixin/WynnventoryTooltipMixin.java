@@ -3,7 +3,7 @@ package com.wynnchayuan.mixin;
 import com.wynnchayuan.render.WynnventoryBox;
 import com.wynnchayuan.render.WynnventoryLayout;
 import com.wynnchayuan.translate.WynnventoryBridge;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.network.chat.Component;
 import org.joml.Vector2i;
@@ -29,7 +29,7 @@ public abstract class WynnventoryTooltipMixin {
 
     @Inject(method = "drawTooltip", at = @At("HEAD"), cancellable = true, remap = false,
             require = 0)
-    private static void wynnchayuan$layout(GuiGraphics graphics,
+    private static void wynnchayuan$layout(GuiGraphicsExtractor graphics,
                                            int mouseX, int mouseY, List<Component> vanilla,
                                            List<Component> custom,
                                            CallbackInfo ci) {

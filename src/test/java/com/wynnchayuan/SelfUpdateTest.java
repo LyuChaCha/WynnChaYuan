@@ -1,5 +1,6 @@
 package com.wynnchayuan;
 
+import com.wynnchayuan.platform.GameLine;
 import com.wynnchayuan.platform.Loader;
 import com.wynnchayuan.platform.Platform;
 
@@ -32,8 +33,9 @@ public final class SelfUpdateTest {
         check("★ NeoForge 版下載自己那一顆（實際 " + neoUrl + "）",
                 neoUrl.equals("https://github.com/LyuChaCha/WynnChaYuan/releases/download/"
                         + "v1.0.1_1/wynnchayuan-neoforge-1.0.1_1.jar"));
-        check("沒指定載入器時照目前的載入器（" + Platform.get().loader() + "）",
-                SelfUpdate.assetUrl("1.0.1_1").equals(SelfUpdate.assetUrl(Platform.get().loader(), "1.0.1_1")));
+        check("沒指定載入器時照目前的載入器與版本線（" + Platform.get().loader() + "）",
+                java.util.Objects.equals(SelfUpdate.assetUrl("1.0.1_1"), GameLine.current()
+                        .map(line -> SelfUpdate.assetUrl(Platform.get().loader(), line, "1.0.1_1")).orElse(null)));
         check("一般的版本號過得了", SelfUpdate.plausibleVersion("1.0.1_1")
                 && SelfUpdate.plausibleVersion("1.2.0") && SelfUpdate.plausibleVersion("0.9.0-beta.2"));
         for (String bad : new String[] {null, "", "1.0/../../evil", "1.0?x=1", "1.0#a", "..",
@@ -97,7 +99,7 @@ public final class SelfUpdateTest {
 
         Path mods = Files.createDirectories(tmp.resolve("mods"));
         Path old = jar(mods.resolve("wynnchayuan-1.0.1_1.jar"), "wynnchayuan", "1.0.1_1", 9000);
-        Path fresh = SelfUpdate.holding(tmp, "1.2.0");
+        Path fresh = SelfUpdate.holding(tmp, "1.2.0", Loader.FABRIC);
         SelfUpdate.copy(good, fresh);
         check("套用成功", SelfUpdate.apply(fresh, old));
         check("★ 舊檔的位置現在是新版（比舊檔短也不留尾巴）",
@@ -111,17 +113,19 @@ public final class SelfUpdateTest {
         check("★ 舊檔不在就不套用，也不新建", !SelfUpdate.apply(fresh, gone) && !Files.exists(gone));
         check("套用不成時新檔留著", Files.exists(fresh));
 
-        Path found = SelfUpdate.leftover(tmp, "1.0.1_1");
+        Path found = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
         check("★ 沒套用成功的新版下次看得到（實際 " + found + "）", fresh.equals(found));
         check("已經在跑那一版的話，留下的檔清掉",
-                SelfUpdate.leftover(tmp, "1.2.0") == null && !Files.exists(fresh));
+                SelfUpdate.leftover(tmp, "1.2.0", Loader.FABRIC) == null && !Files.exists(fresh));
         Path dir = tmp.resolve("update");
         Files.write(dir.resolve("wynnchayuan-1.3.0.jar.part"), new byte[10]);
         Files.write(dir.resolve("wynnchayuan-1.3.0.jar"), Arrays.copyOf(whole, 100));
         SelfUpdate.copy(good, dir.resolve("wynnchayuan-9.9.9.jar"));
         check("半截的、壞的、名實不符的都清掉，不當成新版",
-                SelfUpdate.leftover(tmp, "1.0.1_1") == null && count(dir) == 0);
-        check("沒有 update 資料夾也沒事", SelfUpdate.leftover(tmp.resolve("nowhere"), "1.0.1_1") == null);
+                SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC) == null && count(dir) == 0);
+        check("沒有 update 資料夾也沒事", SelfUpdate.leftover(tmp.resolve("nowhere"), "1.0.1_1", Loader.FABRIC) == null);
+        check("★ 不知道 Minecraft 版本時不拿 update 裡的檔（headless 沒有版本）",
+                GameLine.current().isPresent() || SelfUpdate.leftover(tmp, "1.0.1_1") == null);
 
         Path neighbour = jar(mods.resolve("wynntils-4.2.8-fabric+MC-1.21.11.jar"), "wynntils", "4.2.8", 100);
         Path legacy = jar(dir.resolve("wynnchayuan-1.2.0.jar"), Loader.FABRIC, "wynnchayuan", "1.2.0", 100);
@@ -149,6 +153,8 @@ public final class SelfUpdateTest {
                 SelfUpdate.isRelease(renamed, "1.3.0", Loader.FABRIC) && count(mods) == 3
                         && Files.exists(neighbour) && !Files.exists(mods.resolve("wynnchayuan-fabric-1.3.0.jar")));
 
+        gameLines(tmp.resolve("lines"));
+
         SelfUpdate.reset();
         check("一開始是 IDLE、沒有進度、沒有目標", SelfUpdate.state() == SelfUpdate.State.IDLE
                 && SelfUpdate.percent() == -1 && SelfUpdate.target() == null);
@@ -163,6 +169,57 @@ public final class SelfUpdateTest {
             System.exit(1);
         }
         System.out.println("全部通過");
+    }
+
+    private static void gameLines(Path dir) throws Exception {
+        check("★ 版本線：1.21.11 照原樣、26.x 取前兩段",
+                GameLine.of("1.21.11").equals("1.21.11") && GameLine.of("26.4").equals("26.4")
+                        && GameLine.of("26.4.1").equals("26.4") && GameLine.of("26.4.1-rc-2").equals("26.4"));
+        String modern = SelfUpdate.assetUrl(Loader.FABRIC, "26.4", "1.0.10");
+        check("★ 26.4 下載帶 +mc26.4 的那一顆（實際 " + modern + "）",
+                modern.equals("https://github.com/LyuChaCha/WynnChaYuan/releases/download/"
+                        + "v1.0.10/wynnchayuan-fabric-1.0.10+mc26.4.jar"));
+        check("★ 1.21.11 的檔名不變", SelfUpdate.assetUrl(Loader.FABRIC, GameLine.LEGACY, "1.0.10")
+                .equals(SelfUpdate.assetUrl(Loader.FABRIC, "1.0.10"))
+                && SelfUpdate.assetUrl(Loader.FABRIC, "1.0.10").endsWith("/wynnchayuan-fabric-1.0.10.jar"));
+        check("★ 帶版本線的檔名也認得版本號",
+                Loader.versionOf("wynnchayuan-fabric-1.0.10+mc26.4.jar").orElse("").equals("1.0.10"));
+        check("26.4 的暫存檔名帶版本線",
+                SelfUpdate.holding(dir, "1.2.0", Loader.FABRIC, "26.4").getFileName().toString()
+                        .equals("wynnchayuan-fabric-1.2.0+mc26.4.jar"));
+
+        Path modernJar = lined(dir.resolve("modern.jar"), "1.2.0", "\"~26.4\"");
+        Path legacyJar = lined(dir.resolve("legacy.jar"), "1.2.0", "\"~1.21.11\"");
+        Path anyJar = lined(dir.resolve("any.jar"), "1.2.0", null);
+        check("★ 26.4 只收 26.4 的 jar", SelfUpdate.isRelease(modernJar, "1.2.0", Loader.FABRIC, "26.4")
+                && !SelfUpdate.isRelease(legacyJar, "1.2.0", Loader.FABRIC, "26.4"));
+        check("★ 1.21.11 只收 1.21.11 的 jar", SelfUpdate.isRelease(legacyJar, "1.2.0", Loader.FABRIC, GameLine.LEGACY)
+                && !SelfUpdate.isRelease(modernJar, "1.2.0", Loader.FABRIC, GameLine.LEGACY));
+        check("★ 沒寫 Minecraft 版本的 jar 不收", !SelfUpdate.isRelease(anyJar, "1.2.0", Loader.FABRIC, "26.4")
+                && !SelfUpdate.isRelease(anyJar, "1.2.0", Loader.FABRIC, GameLine.LEGACY));
+        check("★ 1.21.1 不會被當成 1.21.11", !GameLine.accepts("\"~1.21.11\"", "1.21.1")
+                && GameLine.accepts("[\">=26.4\", \"<26.5\"]", "26.4"));
+
+        Path update = dir.resolve("cfg").resolve("update");
+        Files.createDirectories(update);
+        lined(update.resolve("wynnchayuan-fabric-1.3.0.jar"), "1.3.0", "\"~1.21.11\"");
+        Path kept = lined(SelfUpdate.holding(dir.resolve("cfg"), "1.3.0", Loader.FABRIC, "26.4"), "1.3.0", "\"~26.4\"");
+        Path picked = SelfUpdate.leftover(dir.resolve("cfg"), "1.0.10", Loader.FABRIC, "26.4");
+        check("★ 26.4 啟動時，update 裡 1.21.11 的 jar 丟掉、不會拿去套用（實際 " + picked + "）",
+                kept.equals(picked) && count(update) == 1);
+    }
+
+    private static Path lined(Path path, String version, String minecraft) throws Exception {
+        Files.createDirectories(path.getParent());
+        try (OutputStream out = Files.newOutputStream(path);
+             ZipOutputStream zip = new ZipOutputStream(out)) {
+            zip.putNextEntry(new ZipEntry(Loader.FABRIC.descriptor()));
+            String depends = minecraft == null ? "" : ",\"depends\":{\"minecraft\":" + minecraft + "}";
+            zip.write(("{\"schemaVersion\":1,\"id\":\"wynnchayuan\",\"version\":\"" + version + "\"" + depends + "}")
+                    .getBytes(StandardCharsets.UTF_8));
+            zip.closeEntry();
+        }
+        return path;
     }
 
     private static Path jar(Path path, String id, String version, int padding) throws Exception {

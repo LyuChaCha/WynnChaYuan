@@ -5,11 +5,10 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.render.PanelShot;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -34,7 +33,7 @@ public final class ShotScreen extends Screen {
 
     private Identifier preview;
 
-    private DynamicTexture texture;
+    private ImageTexture texture;
 
     private Component note = Component.empty();
 
@@ -50,8 +49,7 @@ public final class ShotScreen extends Screen {
         if (preview == null) {
             preview = Identifier.fromNamespaceAndPath(
                     WynnChaYuan.MOD_ID, "shot/" + System.nanoTime());
-            texture = new DynamicTexture(() -> "wynnchayuan-shot", shot);
-            this.minecraft.getTextureManager().register(preview, texture);
+            texture = ImageTexture.register(preview, "wynnchayuan-shot", shot);
         }
         int w = 150;
         int x = leftColumn() - w / 2;
@@ -93,8 +91,8 @@ public final class ShotScreen extends Screen {
 
 
     @Override
-    public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
-        super.render(graphics, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
         int w = previewWidth();
         int h = previewHeight();
         int x = this.width - w - 12;
@@ -103,14 +101,14 @@ public final class ShotScreen extends Screen {
         int accent = WynnChaYuan.config().themeARGB();
         graphics.fill(x - 3, y - 3, x + w + 3, y + h + 3, accent);
         graphics.fill(x - 1, y - 1, x + w + 1, y + h + 1, 0xFF000000);
-        graphics.blit(RenderPipelines.GUI_TEXTURED, preview,
+        graphics.blit(GuiPipeline.TEXTURED, preview,
                 x, y, 0f, 0f, w, h, w, h);
 
         int mid = leftColumn();
-        graphics.drawCenteredString(this.font, this.title,
+        graphics.centeredText(this.font, this.title,
                 mid, this.height / 2 - 46, accent);
         if (!note.getString().isEmpty()) {
-            graphics.drawCenteredString(this.font, note,
+            graphics.centeredText(this.font, note,
                     mid, this.height / 2 + 34, 0xFFFFFF);
         }
     }
@@ -140,10 +138,10 @@ public final class ShotScreen extends Screen {
     @Override
     public void onClose() {
         if (texture != null) {
-            this.minecraft.getTextureManager().release(preview);
+            ImageTexture.release(preview);
             texture = null;
         }
-        this.minecraft.setScreen(parent);
+        this.minecraft.gui.setScreen(parent);
     }
 
     @Override

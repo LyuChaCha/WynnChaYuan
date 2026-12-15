@@ -186,7 +186,7 @@ public final class ChatBlock {
         Component whole = compose(rows, wasHeld, WynnChaYuan.translations());
         if (whole != null) {
             remember(whole);
-            sendOurs(whole, () -> mc.player.displayClientMessage(whole, false));
+            sendOurs(whole, () -> mc.gui.chatListener().handleSystemMessage(whole, false));
         }
     }
 

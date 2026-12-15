@@ -438,7 +438,7 @@ public final class NameRowTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             text.codePoints().forEach(c -> w[0] += advance(c));
             return Optional.empty();
         }, Style.EMPTY);

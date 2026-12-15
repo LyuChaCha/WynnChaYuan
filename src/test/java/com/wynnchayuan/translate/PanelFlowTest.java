@@ -203,7 +203,7 @@ public final class PanelFlowTest {
         List<int[]> chars = new ArrayList<>();
         int[] depth = {0};
         for (int i = first; i < out.length; i++) {
-            out[i].visit((style, text) -> {
+            out[i].visitUnbounded((style, text) -> {
                 if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                     return java.util.Optional.empty();
                 }
@@ -339,7 +339,7 @@ public final class PanelFlowTest {
 
     private static String textOf(Component line) {
         StringBuilder sb = new StringBuilder();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (!(SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text))) {
                 sb.append(text);
             }
@@ -351,7 +351,7 @@ public final class PanelFlowTest {
     private static int leadOf(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return java.util.Optional.empty();
             }

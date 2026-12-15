@@ -23,7 +23,7 @@ public final class DialogueProgress {
             return;
         }
         int[] found = {-1};
-        message.visit((style, part) -> {
+        message.visitUnbounded((style, part) -> {
             if (style != null && style.getFont() != null
                     && style.getFont().toString().contains(FONT)) {
                 part.codePoints().filter(cp -> cp >= 0xE000 && cp <= 0xE000 + FULL)

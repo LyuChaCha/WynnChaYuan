@@ -108,7 +108,7 @@ public final class SelectorRealignTest {
 
     private static int fake(Component piece) {
         int[] total = {0};
-        piece.visit((style, text) -> {
+        piece.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> {
                 int px = cp - 0xD0000;
                 total[0] += px >= -1024 && px <= 1024 ? px : 1;
@@ -126,7 +126,7 @@ public final class SelectorRealignTest {
         List<Integer> out = new ArrayList<>();
         int[] cursor = {0};
         boolean[] open = {false};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             boolean fixed = PairedFont.absolutelyPositioned(style);
             boolean ours = PairedFont.isOurs(style) || SpaceOffset.isSpaceFont(style);
             if (!open[0] && fixed) {
@@ -143,7 +143,7 @@ public final class SelectorRealignTest {
 
     private static int spaces(Component message) {
         int[] count = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style)) {
                 count[0]++;
             }

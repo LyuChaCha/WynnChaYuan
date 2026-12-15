@@ -45,7 +45,7 @@ public final class FpsLog {
         }
         nextSample = now + 1000;
         int fps = mc.getFps();
-        String where = describe(mc.screen);
+        String where = describe(mc.gui.screen());
         String key = where + " | 加速=" + (boostOn() ? "開" : "關");
         if (!key.equals(segment)) {
             flush();

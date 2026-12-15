@@ -441,7 +441,7 @@ public final class ActionBarListener {
         FontDescription ours = new FontDescription.Resource(Identifier.fromNamespaceAndPath(
                                 WynnChaYuan.MOD_ID, "actionbar/" + lang + "/" + name));
         MutableComponent out = Component.empty();
-        translated.visit((style, text) -> {
+        translated.visitUnbounded((style, text) -> {
             Style use = GlyphSplitter.isCustomFont(style.getFont())
                             ? style : style.withFont(ours);
             out.append(Component.literal(text).setStyle(use));

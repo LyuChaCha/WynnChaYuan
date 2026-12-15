@@ -276,7 +276,7 @@ public final class WynnventoryBridge {
 
     static List<Component> rows(TranslationStore store, Component line) {
         List<Piece> pieces = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             pieces.add(new Piece(style, text));
             return Optional.empty();
         }, Style.EMPTY);
@@ -322,7 +322,7 @@ public final class WynnventoryBridge {
 
     static Component line(TranslationStore store, Component line) {
         List<Piece> pieces = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             pieces.add(new Piece(style, text));
             return Optional.empty();
         }, Style.EMPTY);

@@ -33,7 +33,7 @@ public final class BossBarNameTest {
         check("名字後面的血量與狀態照原樣", shown.endsWith("113k❤ - Weak"));
         String[] colour = {null};
         if (out != null) {
-            out.visit((style, text) -> {
+            out.visitUnbounded((style, text) -> {
                 if (text.contains("支氣管體")) {
                     colour[0] = String.valueOf(style.getColor());
                 }
@@ -110,7 +110,7 @@ public final class BossBarNameTest {
 
     private static List<String> urlColours(Component c, String url) {
         List<String> perChar = new java.util.ArrayList<>();
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             for (int k = 0; k < text.length(); k++) {
                 perChar.add(String.valueOf(style.getColor()));
             }

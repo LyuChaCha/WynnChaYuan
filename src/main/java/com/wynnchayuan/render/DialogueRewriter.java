@@ -105,7 +105,7 @@ public final class DialogueRewriter {
 
         static Frame of(Component message) {
             Frame frame = new Frame();
-            message.visit((style, text) -> {
+            message.visitUnbounded((style, text) -> {
                 frame.styles.add(style);
                 frame.texts.add(text);
                 return Optional.empty();

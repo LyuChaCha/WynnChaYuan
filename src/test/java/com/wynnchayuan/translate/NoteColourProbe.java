@@ -42,7 +42,7 @@ public final class NoteColourProbe {
 
     private static void show(String what, Component c) {
         StringBuilder sb = new StringBuilder("  " + what + "：");
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             TextColor colour = style.getColor();
             sb.append("[")
               .append(colour == null ? "（無）" : colour.serialize())

@@ -115,7 +115,7 @@ public final class KeptStats {
     private static List<Component> rows(Component whole) {
         List<Component> out = new ArrayList<>();
         MutableComponent[] row = {Component.empty()};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             int from = 0;
             for (int nl = text.indexOf('\n'); nl >= 0; nl = text.indexOf('\n', from)) {
                 if (nl > from) {

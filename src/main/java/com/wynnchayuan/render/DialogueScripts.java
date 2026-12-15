@@ -112,7 +112,7 @@ final class DialogueScripts {
         }
         MutableComponent out = Component.empty();
         int[] pos = {0};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             int from = 0;
             for (int k = 1; k <= text.length(); k++) {
                 boolean cut = k == text.length()

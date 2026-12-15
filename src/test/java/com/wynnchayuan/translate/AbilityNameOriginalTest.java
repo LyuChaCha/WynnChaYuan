@@ -357,7 +357,7 @@ public final class AbilityNameOriginalTest {
             }
             int[] pos = {0};
             Integer[] found = {null};
-            line.visit((style, piece) -> {
+            line.visitUnbounded((style, piece) -> {
                 int start = pos[0];
                 pos[0] += piece.length();
                 if (found[0] == null && at >= start && at < pos[0]) {

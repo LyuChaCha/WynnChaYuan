@@ -124,7 +124,7 @@ public final class SealedCentreTest {
     private static int lead(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return java.util.Optional.empty();
             }

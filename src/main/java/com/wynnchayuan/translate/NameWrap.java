@@ -79,7 +79,7 @@ public final class NameWrap {
 
     private static List<Piece> pieces(Component line) {
         List<Piece> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 out.add(new Piece(text, style));
             }

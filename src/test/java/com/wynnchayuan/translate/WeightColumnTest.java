@@ -134,7 +134,7 @@ public final class WeightColumnTest {
     private static int valueX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> {
                 if (found[0] != Integer.MIN_VALUE) {
                     return;
@@ -169,7 +169,7 @@ public final class WeightColumnTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> w[0] += advance(cp));
             return java.util.Optional.empty();
         }, Style.EMPTY);

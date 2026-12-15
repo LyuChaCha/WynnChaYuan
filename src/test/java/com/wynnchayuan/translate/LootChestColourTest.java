@@ -219,7 +219,7 @@ public final class LootChestColourTest {
     private static List<Style> stylesOf(Component out, String text, int from) {
         StringBuilder plain = new StringBuilder();
         List<Style> at = new ArrayList<>();
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             for (int i = 0; i < piece.length(); i++) {
                 plain.append(piece.charAt(i));
                 at.add(style);
@@ -236,7 +236,7 @@ public final class LootChestColourTest {
 
     private static List<String> describe(Component text) {
         List<String> out = new ArrayList<>();
-        text.visit((style, piece) -> {
+        text.visitUnbounded((style, piece) -> {
             out.add(hex(colour(style)) + (style.isBold() ? " 粗" : "")
                     + "  「" + piece.replace("\n", "\\n") + "」");
             return java.util.Optional.empty();

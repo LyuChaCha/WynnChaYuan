@@ -198,7 +198,7 @@ public final class BlockProseColourTest {
     private static List<String> pieces(List<Component> built) {
         List<String> out = new ArrayList<>();
         for (Component c : built) {
-            c.visit((style, t) -> {
+            c.visitUnbounded((style, t) -> {
                 out.add(t);
                 return java.util.Optional.empty();
             }, Style.EMPTY);
@@ -209,7 +209,7 @@ public final class BlockProseColourTest {
     private static String flatText(List<Component> built) {
         StringBuilder out = new StringBuilder();
         for (Component c : built) {
-            c.visit((style, t) -> {
+            c.visitUnbounded((style, t) -> {
                 out.append(t);
                 return java.util.Optional.empty();
             }, Style.EMPTY);
@@ -221,7 +221,7 @@ public final class BlockProseColourTest {
         List<Integer> hit = new ArrayList<>();
         int[] seen = {0};
         for (Component c : built) {
-            c.visit((style, t) -> {
+            c.visitUnbounded((style, t) -> {
                 if (hit.isEmpty() && index < seen[0] + t.length()) {
                     hit.add(style.getColor() == null ? null : style.getColor().getValue() & 0xFFFFFF);
                 }
@@ -239,7 +239,7 @@ public final class BlockProseColourTest {
     private static void dump(String tag, List<Component> built) {
         for (Component c : built) {
             StringBuilder row = new StringBuilder(tag + "行：");
-            c.visit((style, s) -> {
+            c.visitUnbounded((style, s) -> {
                 row.append('[').append(s).append(' ')
                    .append(style.getColor() == null ? "null" : style.getColor().serialize())
                    .append(']');
@@ -252,7 +252,7 @@ public final class BlockProseColourTest {
     private static Integer colourOf(List<Component> built, String needle) {
         List<Integer> found = new ArrayList<>();
         for (Component c : built) {
-            c.visit((style, s) -> {
+            c.visitUnbounded((style, s) -> {
                 if (s.contains(needle) && style.getColor() != null) {
                     found.add(style.getColor().getValue() & 0xFFFFFF);
                 }

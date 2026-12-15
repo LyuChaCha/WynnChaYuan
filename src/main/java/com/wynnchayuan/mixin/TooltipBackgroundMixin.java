@@ -1,7 +1,7 @@
 package com.wynnchayuan.mixin;
 
 import com.wynnchayuan.render.OriginalTooltipBox;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.TooltipRenderUtil;
 import net.minecraft.resources.Identifier;
 import org.spongepowered.asm.mixin.Mixin;
@@ -12,8 +12,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(TooltipRenderUtil.class)
 public abstract class TooltipBackgroundMixin {
 
-    @Inject(method = "renderTooltipBackground", at = @At("HEAD"), require = 0)
-    private static void wynnchayuan$note(GuiGraphics graphics, int x, int y, int width, int height,
+    @Inject(method = "extractTooltipBackground", at = @At("HEAD"), require = 0)
+    private static void wynnchayuan$note(GuiGraphicsExtractor graphics, int x, int y, int width, int height,
                                          Identifier style, CallbackInfo ci) {
         OriginalTooltipBox.note(graphics, x, y, width, height);
     }

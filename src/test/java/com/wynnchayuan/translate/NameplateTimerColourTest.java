@@ -86,7 +86,7 @@ public final class NameplateTimerColourTest {
             return false;
         }
         List<int[]> chars = new ArrayList<>();
-        out.visit((style, text) -> {
+        out.visitUnbounded((style, text) -> {
             TextColor colour = style.getColor();
             text.codePoints().forEach(cp -> chars.add(
                     new int[] {cp, colour == null ? -1 : colour.getValue()}));
@@ -114,7 +114,7 @@ public final class NameplateTimerColourTest {
             return "null";
         }
         StringBuilder sb = new StringBuilder();
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             String visible = text.codePoints()
                     .filter(cp -> !com.wynnchayuan.capture.GlyphSplitter.isGlyphCodePoint(cp))
                     .collect(StringBuilder::new, StringBuilder::appendCodePoint,

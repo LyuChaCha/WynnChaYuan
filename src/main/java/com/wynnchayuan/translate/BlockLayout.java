@@ -212,7 +212,7 @@ public final class BlockLayout {
     private static int leadingOffset(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return Optional.empty();
             }

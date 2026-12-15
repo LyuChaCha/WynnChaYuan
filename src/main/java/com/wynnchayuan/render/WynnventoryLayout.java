@@ -10,7 +10,7 @@ import com.wynntils.core.components.Managers;
 import com.wynntils.features.tooltips.TooltipFittingFeature;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner;
 import net.minecraft.client.gui.screens.inventory.tooltip.DefaultTooltipPositioner;
@@ -44,7 +44,7 @@ public final class WynnventoryLayout {
         return drawing;
     }
 
-    public static boolean draw(GuiGraphics graphics, int mouseX, int mouseY,
+    public static boolean draw(GuiGraphicsExtractor graphics, int mouseX, int mouseY,
                                List<Component> vanilla, List<Component> custom) {
         try {
             if (graphics == null || custom == null || custom.isEmpty() || vanilla == null) {
@@ -87,8 +87,8 @@ public final class WynnventoryLayout {
             graphics.pose().scale(scale, scale);
             drawing = true;
             try {
-                graphics.renderTooltip(font, price, fx, fy,
-                        (sw, sh, mx, my, w, h) -> new Vector2i(fx, fy), null);
+                graphics.tooltip(font, price, fx, fy,
+                        (sw, sh, mx, my, w, h) -> new Vector2i(fx, fy), null, 1);
             } finally {
                 drawing = false;
                 graphics.pose().popMatrix();

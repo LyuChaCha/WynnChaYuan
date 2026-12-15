@@ -16,7 +16,7 @@ public final class TextSplit {
 
     private static List<Glyph> glyphs(Component text) {
         List<Glyph> out = new ArrayList<>();
-        text.visit((style, piece) -> {
+        text.visitUnbounded((style, piece) -> {
             piece.codePoints().forEach(cp -> out.add(new Glyph(cp, style)));
             return Optional.empty();
         }, Style.EMPTY);

@@ -12,10 +12,10 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
 public abstract class WynntilsBookTextMixin {
 
     @ModifyArg(
-            method = "doRender",
+            method = "doExtractRenderState",
             at = @At(value = "INVOKE",
                     target = "Lcom/wynntils/utils/render/FontRenderer;"
-                            + "renderAlignedTextInBox(Lnet/minecraft/client/gui/GuiGraphics;"
+                            + "renderAlignedTextInBox(Lnet/minecraft/client/gui/GuiGraphicsExtractor;"
                             + "Lcom/wynntils/core/text/StyledText;FFFFF"
                             + "Lcom/wynntils/utils/colors/CustomColor;"
                             + "Lcom/wynntils/utils/render/type/HorizontalAlignment;"

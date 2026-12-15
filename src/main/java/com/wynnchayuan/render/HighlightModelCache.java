@@ -36,7 +36,7 @@ public final class HighlightModelCache {
             return null;
         }
         try {
-            if (guideScreen != null && guideScreen.isInstance(Minecraft.getInstance().screen)) {
+            if (guideScreen != null && guideScreen.isInstance(Minecraft.getInstance().gui.screen())) {
                 return null;
             }
             boolean hide = hideStar(feature);

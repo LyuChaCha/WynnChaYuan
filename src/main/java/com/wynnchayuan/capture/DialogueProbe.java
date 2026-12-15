@@ -97,7 +97,7 @@ public final class DialogueProbe {
 
     private static boolean hasBodyText(Component message) {
         boolean[] found = {false};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             if (fontOf(style).contains("/body_") && readable(text)) {
                 found[0] = true;
             }
@@ -136,7 +136,7 @@ public final class DialogueProbe {
           .append(System.lineSeparator())
           .append("=== 逐片段 ===").append(System.lineSeparator());
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             sb.append(String.format("  [%02d] font=%-38s color=%-9s text=%s%n",
                     index[0]++, fontOf(style),
                     style.getColor() == null ? "-" : style.getColor().serialize(),
@@ -213,7 +213,7 @@ public final class DialogueProbe {
         int[] index = {0};
         int[] cursor = {start};
         List<String> offscreen = new ArrayList<>();
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             int at = cursor[0];
             int w = advance(Component.literal(text).setStyle(style));
             sb.append(String.format(
@@ -299,7 +299,7 @@ public final class DialogueProbe {
           .append(System.lineSeparator())
           .append("=== 逐片段 ===").append(System.lineSeparator());
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             sb.append(String.format("  [%02d] font=%-38s color=%-9s text=%s%n",
                     index[0]++, fontOf(style),
                     style.getColor() == null ? "-" : style.getColor().serialize(),
@@ -344,7 +344,7 @@ public final class DialogueProbe {
             return;
         }
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             sb.append(String.format("  [%02d] font=%-38s color=%-9s text=%s%n",
                     index[0]++, fontOf(style),
                     style.getColor() == null ? "-" : style.getColor().serialize(),
@@ -355,7 +355,7 @@ public final class DialogueProbe {
 
     private static String words(Component message) {
         StringBuilder sb = new StringBuilder();
-        message.visit(text -> {
+        message.visitUnbounded(text -> {
             if (readable(text)) {
                 sb.append(text);
             }
@@ -377,7 +377,7 @@ public final class DialogueProbe {
 
     private static String letters(Component message) {
         StringBuilder sb = new StringBuilder();
-        message.visit(text -> {
+        message.visitUnbounded(text -> {
             if (readable(text)) {
                 sb.append(text);
             }
@@ -434,7 +434,7 @@ public final class DialogueProbe {
         sb.append("=== 逐片段（看選項在哪一個分區）===")
           .append(System.lineSeparator());
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             sb.append("  [").append(String.format("%02d", index[0]++)).append("] ")
               .append("font=").append(fontOf(style))
               .append("  text=").append(describe(text))
@@ -476,7 +476,7 @@ public final class DialogueProbe {
 
         sb.append("=== 逐片段 ===").append(System.lineSeparator());
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             String font = fontOf(style);
             if (!fonts.contains(font)) {
                 fonts.add(font);
@@ -515,7 +515,7 @@ public final class DialogueProbe {
           .append(System.lineSeparator())
           .append("=== 取代後逐片段 ===").append(System.lineSeparator());
         int[] index = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             sb.append(String.format("  [%02d] font=%-38s color=%-9s text=%s%n",
                     index[0]++, fontOf(style),
                     style.getColor() == null ? "-" : style.getColor().serialize(),
@@ -533,7 +533,7 @@ public final class DialogueProbe {
 
     private static String bodyOf(Component message) {
         StringBuilder out = new StringBuilder();
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             if (fontOf(style).contains("/body_")) {
                 out.append(text);
             }
@@ -544,7 +544,7 @@ public final class DialogueProbe {
 
     private static int rowsOf(Component message) {
         int[] rows = {0};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             if (fontOf(style).contains("/body_") && readable(text)) {
                 rows[0]++;
             }

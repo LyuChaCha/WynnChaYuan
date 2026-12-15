@@ -17,7 +17,7 @@ final class GoldenFlatten {
             return "null";
         }
         StringBuilder out = new StringBuilder();
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!out.isEmpty()) {
                 out.append(" ¦ ");
             }

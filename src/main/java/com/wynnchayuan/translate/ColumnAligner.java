@@ -360,7 +360,7 @@ final class ColumnAligner {
             return "-";
         }
         String[] found = {"-"};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 String name = PairedFont.nameOf(style);
                 int open = name.indexOf('=');
@@ -378,7 +378,7 @@ final class ColumnAligner {
             return "-";
         }
         String[] found = {"繼承"};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!text.isEmpty() && style.getColor() != null) {
                 found[0] = style.getColor().serialize();
                 return Optional.of(true);

@@ -171,7 +171,7 @@ public final class LayoutDebug {
                               ToIntFunction<Component> width) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return Optional.empty();
             }

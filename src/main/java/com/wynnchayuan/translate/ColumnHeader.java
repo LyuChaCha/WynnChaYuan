@@ -53,7 +53,7 @@ public final class ColumnHeader {
         int[] lead = {0};
         boolean[] text = {false};
         boolean[] gapAfterText = {false};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             int i = 0;
             while (i < s.length()) {
                 int cp = s.codePointAt(i);
@@ -76,7 +76,7 @@ public final class ColumnHeader {
     private static int inkEnd(Component line, ToIntFunction<Component> width) {
         int[] x = {0};
         int[] end = {-1};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (s.isEmpty()) {
                 return Optional.empty();
             }
@@ -105,7 +105,7 @@ public final class ColumnHeader {
     private static Component shifted(Component line, int px) {
         MutableComponent out = Component.empty();
         out.append(Component.literal(SpaceOffset.encode(px)).withStyle(SpaceOffset.styleFor(Style.EMPTY)));
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 out.append(Component.literal(text).withStyle(style));
             }

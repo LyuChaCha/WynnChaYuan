@@ -49,7 +49,7 @@ public final class ChatPillTest {
 
     private static List<Glyph> glyphs(Component component) {
         List<Glyph> out = new ArrayList<>();
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> out.add(new Glyph(cp, style)));
             return Optional.empty();
         }, Style.EMPTY);

@@ -122,7 +122,7 @@ final class DisplayTabs {
                                 ModConfig.PanelAnchor.FOLLOW)));
         rows.add(Row.action("panel.place", SettingsScreen.t("panel.place"), SettingsScreen.t("panel.place.hint"))
                 .label(SettingsScreen.t("button.adjust"))
-                .run(() -> screen.client().setScreen(new PositionScreen(screen))));
+                .run(() -> screen.client().gui.setScreen(new PositionScreen(screen))));
         rows.add(modes(Row.segment("panel.side", SettingsScreen.t("panel.side"), SettingsScreen.t("panel.side.hint")),
                         PLAIN, "mode.auto", "mode.right", "mode.left")
                 .selected(() -> cfg().panelSide().ordinal())
@@ -161,7 +161,7 @@ final class DisplayTabs {
     }
 
     private void openKeyBinds() {
-        screen.client().setScreen(new KeyBindsScreen(screen, screen.client().options));
+        screen.client().gui.setScreen(new KeyBindsScreen(screen, screen.client().options));
     }
 
     private static final String DEFAULT_COLOUR = ModConfig.DEFAULT_COLOUR;
@@ -248,7 +248,7 @@ final class DisplayTabs {
                                 SettingsScreen.t("world.nametag.advanced"),
                                 SettingsScreen.t("world.nametag.advanced.hint"))
                         .label(SettingsScreen.t("button.adjust"))
-                        .run(() -> screen.client().setScreen(new NametagScreen(screen))))));
+                        .run(() -> screen.client().gui.setScreen(new NametagScreen(screen))))));
         rows.add(SettingsScreen.toggle("world.helditem", true, cfg()::translateHeldItem, cfg()::toggleHeldItem)
                 .tone(Row.Tone.REPLACE).spot(Preview.Spot.HELD));
         rows.add(SettingsScreen.toggle("world.titles", true, cfg()::translateTitles, cfg()::toggleTitles)
@@ -297,7 +297,7 @@ final class DisplayTabs {
                         Row.action("world.chatlog", SettingsScreen.t("world.chatlog"),
                                         SettingsScreen.t("world.chatlog.hint"))
                                 .label(SettingsScreen.t("world.chatlog.open"))
-                                .run(() -> screen.client().setScreen(new ChatLogScreen(screen))),
+                                .run(() -> screen.client().gui.setScreen(new ChatLogScreen(screen))),
                         SettingsScreen.toggle("world.chatlog.button", true, cfg()::chatLogButton,
                                 cfg()::toggleChatLogButton))));
     }

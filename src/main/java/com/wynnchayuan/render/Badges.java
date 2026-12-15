@@ -202,7 +202,7 @@ public final class Badges {
     }
 
     static boolean startsWithIcon(Component nameTag) {
-        Optional<Boolean> first = nameTag.visit((style, text) -> text.isEmpty()
+        Optional<Boolean> first = nameTag.visitUnbounded((style, text) -> text.isEmpty()
                 ? Optional.empty()
                 : Optional.of(text.startsWith(ICON) && FONT.equals(style.getFont())), Style.EMPTY);
         return first.orElse(false);

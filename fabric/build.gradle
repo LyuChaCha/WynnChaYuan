@@ -1,12 +1,16 @@
-apply plugin: 'fabric-loom'
+apply plugin: 'net.fabricmc.fabric-loom'
 
 base {
     archivesName = "${rootProject.archives_base_name}-fabric"
 }
 
-ext.shippedJar = 'remapJar'
+ext.shippedJar = 'jar'
 ext.offlineChecksInCheck = true
 apply from: rootProject.file('gradle/shared.gradle')
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    archiveVersion = "${project.version}+mc${rootProject.minecraft_version}"
+}
 
 loom {
     accessWidenerPath = file("src/main/resources/wynnchayuan.accessWidener")
@@ -21,9 +25,8 @@ repositories {
 dependencies {
     minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
     // Wynntils 用 Mojang 官方名稱編譯，我們跟著用，才不會出現對不上的型別
-    mappings loom.officialMojangMappings()
-    modImplementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_version}"
+    implementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_version}"
 
     // Wynntils 只發佈到 Modrinth / CurseForge，沒有任何 Maven 發佈設定，
     // 所以只能吃本機 jar。modCompileOnly 會讓 Loom 自動把 intermediary
@@ -33,11 +36,11 @@ dependencies {
     // Modrinth 的 fabric 與 neoforge 兩個版本共用同一個 version_number，
     // 該座標實際會抓到 NeoForge jar（已驗證：回傳的檔案含 neoforge.mods.toml
     // 而非 fabric.mod.json）。詳見 README。
-    modCompileOnly fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-fabric*.jar'])
+    compileOnly fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-fabric*.jar'])
 
     // Mod Menu：只拿它的介面來編譯 ModMenuEntry，不打包、也不要求玩家安裝。
     // 沒裝 Mod Menu 的人那個類別根本不會被載入（見該類別的說明）。
-    modCompileOnly "com.terraformersmc:modmenu:${rootProject.modmenu_version}"
+    compileOnly "com.terraformersmc:modmenu:${rootProject.modmenu_version}"
 
     implementation "org.tukaani:xz:${rootProject.xz_version}"
     include "org.tukaani:xz:${rootProject.xz_version}"

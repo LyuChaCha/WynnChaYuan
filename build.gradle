@@ -8,8 +8,7 @@ buildscript {
 }
 
 plugins {
-    id 'fabric-loom' version '1.13-SNAPSHOT' apply false
-    id 'net.neoforged.moddev' version '2.0.148' apply false
+    id 'net.fabricmc.fabric-loom' version '1.20.2' apply false
 }
 
 // 共用的程式與資源留在根目錄的 src/：RemoteSync、CI 與 tools/ 都照這條路徑讀語料。

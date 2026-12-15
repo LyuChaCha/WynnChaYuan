@@ -163,7 +163,7 @@ final class ChatLogHost implements ChatLogView.Host {
         int pw = (int) Math.ceil(rect[2] * scale);
         int ph = (int) Math.ceil(rect[3] * scale);
         try {
-            Screenshot.takeScreenshot(mc.getMainRenderTarget(), full -> {
+            Screenshot.takeScreenshot(mc.gameRenderer.mainRenderTarget(), full -> {
                 boolean ok;
                 try (NativeImage image = full; NativeImage card = PanelShot.crop(image, px, py, pw, ph)) {
                     ok = ImageClipboard.copy(card, "ChatLogHost#image");

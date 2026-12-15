@@ -37,7 +37,7 @@ public final class DpsRowTest {
         Style[] num = {null};
         Style[] word = {null};
         StringBuilder dump = new StringBuilder();
-        shown.visit((style, text) -> {
+        shown.visitUnbounded((style, text) -> {
             dump.append("[").append(text).append(" ").append(style.getColor())
                 .append(" ").append(style.getFont()).append("]");
             if (text.contains("370")) {
@@ -70,7 +70,7 @@ public final class DpsRowTest {
         Component shown = out.get(out.size() - 1);
         Style[] sign = {null};
         Style[] digits = {null};
-        shown.visit((style, text) -> {
+        shown.visitUnbounded((style, text) -> {
             if (text.contains("+")) {
                 sign[0] = style;
             }

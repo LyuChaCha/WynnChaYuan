@@ -118,7 +118,7 @@ public final class MarketAmountTooltipTest {
 
     private static String describe(Component built) {
         StringBuilder out = new StringBuilder();
-        built.visit((style, text) -> {
+        built.visitUnbounded((style, text) -> {
             out.append('[').append(text).append(' ')
                .append(style.getColor() == null ? "-" : style.getColor().toString())
                .append(']');

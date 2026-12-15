@@ -96,7 +96,7 @@ public final class LabelColourTest {
 
     private static int colourOf(Component component, String text) {
         int[] found = {-1};
-        component.visit((style, piece) -> {
+        component.visitUnbounded((style, piece) -> {
             if (found[0] < 0 && piece.contains(text)) {
                 found[0] = style.getColor() == null ? -2 : style.getColor().getValue();
             }
@@ -107,7 +107,7 @@ public final class LabelColourTest {
 
     private static List<String> describe(StyledText text) {
         List<String> out = new ArrayList<>();
-        text.getComponent().visit((style, piece) -> {
+        text.getComponent().visitUnbounded((style, piece) -> {
             out.add(hex(style.getColor() == null ? -2 : style.getColor().getValue())
                     + "  「" + piece.replace("\n", "\\n") + "」");
             return java.util.Optional.empty();

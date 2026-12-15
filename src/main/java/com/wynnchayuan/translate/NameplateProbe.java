@@ -92,7 +92,7 @@ public final class NameplateProbe {
 
     private static void dump(Component component) {
         int[] index = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 buffer.append(String.format("  [%2d] font=%-32s color=%-8s %s text=%s%n",
                         index[0]++,

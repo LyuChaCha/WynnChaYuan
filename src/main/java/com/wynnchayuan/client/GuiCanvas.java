@@ -9,9 +9,8 @@ import com.wynnchayuan.client.ui.Ui;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.Style;
@@ -27,15 +26,15 @@ final class GuiCanvas implements Canvas {
             Identifier.fromNamespaceAndPath(WynnChaYuan.MOD_ID, "textures/gui/icon.png");
 
     private static final Map<String, Identifier> MASKS = new HashMap<>();
-    private static final Map<String, DynamicTexture> LIVE = new HashMap<>();
+    private static final Map<String, ImageTexture> LIVE = new HashMap<>();
     private static int serial;
 
-    private final GuiGraphics g;
+    private final GuiGraphicsExtractor g;
     private final Font font;
     private final int scale;
     private String lang;
 
-    GuiCanvas(GuiGraphics g, Font font, int guiScale) {
+    GuiCanvas(GuiGraphicsExtractor g, Font font, int guiScale) {
         this.g = g;
         this.font = font;
         this.scale = Math.max(1, guiScale);
@@ -111,7 +110,7 @@ final class GuiCanvas implements Canvas {
                    (v + vh) / size[1]);
             return;
         }
-        g.blit(RenderPipelines.GUI_TEXTURED, at, ax, ay, u, v, pw, ph,
+        g.blit(GuiPipeline.TEXTURED, at, ax, ay, u, v, pw, ph,
                Math.round(uw), Math.round(vh), size[0], size[1], argb);
     }
 
@@ -185,7 +184,7 @@ final class GuiCanvas implements Canvas {
         g.pose().pushMatrix();
         g.pose().translate(p(x), p(y));
         g.pose().scale(scale, scale);
-        g.drawString(font, game.text(), 0, 0, Ui.fade(0xFFFFFFFF, alpha), true);
+        g.text(font, game.text(), 0, 0, Ui.fade(0xFFFFFFFF, alpha), true);
         g.pose().popMatrix();
     }
 
@@ -279,10 +278,10 @@ final class GuiCanvas implements Canvas {
 
     private void corners(Identifier tex, int ax, int ay, int bx, int by, int r, int argb) {
         int size = r * 2;
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, ax, ay, 0f, 0f, r, r, size, size, argb);
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, bx - r, ay, (float) r, 0f, r, r, size, size, argb);
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, ax, by - r, 0f, (float) r, r, r, size, size, argb);
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, bx - r, by - r, (float) r, (float) r, r, r,
+        g.blit(GuiPipeline.TEXTURED, tex, ax, ay, 0f, 0f, r, r, size, size, argb);
+        g.blit(GuiPipeline.TEXTURED, tex, bx - r, ay, (float) r, 0f, r, r, size, size, argb);
+        g.blit(GuiPipeline.TEXTURED, tex, ax, by - r, 0f, (float) r, r, r, size, size, argb);
+        g.blit(GuiPipeline.TEXTURED, tex, bx - r, by - r, (float) r, (float) r, r, r,
                size, size, argb);
     }
 
@@ -290,7 +289,7 @@ final class GuiCanvas implements Canvas {
     public void icon(Icons.Icon icon, float x, float y, float size, int argb) {
         int s = Math.max(4, p(size));
         Identifier tex = mask("i" + icon.name() + s, s, s, () -> Icons.mask(icon, s));
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, p(x), p(y), 0f, 0f, s, s, s, s, argb);
+        g.blit(GuiPipeline.TEXTURED, tex, p(x), p(y), 0f, 0f, s, s, s, s, argb);
     }
 
     @Override
@@ -315,7 +314,7 @@ final class GuiCanvas implements Canvas {
         g.pose().pushMatrix();
         g.pose().translate(p(x), p(y));
         g.pose().scale(dots, dots);
-        g.drawString(font, Component.literal(text).withStyle(style(dots)), 0, 0, argb, false);
+        g.text(font, Component.literal(text).withStyle(style(dots)), 0, 0, argb, false);
         g.pose().popMatrix();
     }
 
@@ -344,9 +343,9 @@ final class GuiCanvas implements Canvas {
             MASKS.put("logo" + s, tex);
         }
         if (tex == ICON) {
-            g.blit(RenderPipelines.GUI_TEXTURED, ICON, p(x), p(y), 0f, 0f, s, s, 256, 256, 256, 256);
+            g.blit(GuiPipeline.TEXTURED, ICON, p(x), p(y), 0f, 0f, s, s, 256, 256, 256, 256);
         } else {
-            g.blit(RenderPipelines.GUI_TEXTURED, tex, p(x), p(y), 0f, 0f, s, s, s, s);
+            g.blit(GuiPipeline.TEXTURED, tex, p(x), p(y), 0f, 0f, s, s, s, s);
         }
     }
 
@@ -415,7 +414,7 @@ final class GuiCanvas implements Canvas {
         g.pose().pushMatrix();
         g.pose().translate(p(x), p(y));
         g.pose().scale(dots, dots);
-        g.drawString(font, Component.literal(text).withStyle(sceneFont(dialogue)), 0, 0, argb,
+        g.text(font, Component.literal(text).withStyle(sceneFont(dialogue)), 0, 0, argb,
                      shadow);
         g.pose().popMatrix();
     }
@@ -475,7 +474,7 @@ final class GuiCanvas implements Canvas {
         String key = "f" + pw + "x" + ph + "r" + rr + "/" + a + "/" + b + "/" + bucket;
         Identifier tex = gradient(key, pw, ph,
                 () -> Ui.fadeMask(pw, ph, rr, a, b, Ui.DITHER * bucket));
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, ax, ay, 0f, 0f, pw, ph, pw, ph, argb);
+        g.blit(GuiPipeline.TEXTURED, tex, ax, ay, 0f, 0f, pw, ph, pw, ph, argb);
     }
 
     @Override
@@ -506,7 +505,7 @@ final class GuiCanvas implements Canvas {
         Identifier tex = gradient(key, pw, ph,
                 () -> Ui.glowMask(pw, ph, ox, oy, sx, sy, fx, fy, fw, fh, corner, peak,
                                   Ui.DITHER));
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, left, top, 0f, 0f, pw, ph, pw, ph,
+        g.blit(GuiPipeline.TEXTURED, tex, left, top, 0f, 0f, pw, ph, pw, ph,
                argb | 0xFF000000);
     }
 
@@ -523,7 +522,7 @@ final class GuiCanvas implements Canvas {
                 }
             }
         });
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, p(x), p(y), 0f, 0f, pw, ph, pw, ph);
+        g.blit(GuiPipeline.TEXTURED, tex, p(x), p(y), 0f, 0f, pw, ph, pw, ph);
     }
 
     @Override
@@ -538,7 +537,7 @@ final class GuiCanvas implements Canvas {
                 }
             }
         });
-        g.blit(RenderPipelines.GUI_TEXTURED, tex, p(x), p(y), 0f, 0f, pw, ph, pw, ph);
+        g.blit(GuiPipeline.TEXTURED, tex, p(x), p(y), 0f, 0f, pw, ph, pw, ph);
     }
 
     private interface MaskSource {
@@ -564,8 +563,7 @@ final class GuiCanvas implements Canvas {
 
     private static Identifier register(String key, NativeImage image) {
         Identifier id = Identifier.fromNamespaceAndPath(WynnChaYuan.MOD_ID, "ui/" + (serial++));
-        DynamicTexture texture = new DynamicTexture(() -> "wynnchayuan-ui-" + key, image);
-        Minecraft.getInstance().getTextureManager().register(id, texture);
+        ImageTexture.register(id, "wynnchayuan-ui-" + key, image);
         return id;
     }
 
@@ -577,24 +575,23 @@ final class GuiCanvas implements Canvas {
 
     private static Identifier live(String key, int w, int h, int version, Painter painter) {
         int[] state = LIVE_STATE.get(key);
-        DynamicTexture texture = LIVE.get(key);
+        ImageTexture texture = LIVE.get(key);
         Identifier id = MASKS.get("live:" + key);
         if (texture == null || state == null || state[0] != w || state[1] != h) {
             if (id != null) {
-                Minecraft.getInstance().getTextureManager().release(id);
+                ImageTexture.release(id);
             }
             NativeImage image = new NativeImage(w, h, false);
             painter.paint(image);
             id = Identifier.fromNamespaceAndPath(WynnChaYuan.MOD_ID, "ui/" + (serial++));
-            texture = new DynamicTexture(() -> "wynnchayuan-ui-" + key, image);
-            Minecraft.getInstance().getTextureManager().register(id, texture);
+            texture = ImageTexture.register(id, "wynnchayuan-ui-" + key, image);
             LIVE.put(key, texture);
             MASKS.put("live:" + key, id);
             LIVE_STATE.put(key, new int[] {w, h, version});
             return id;
         }
         if (state[2] != version) {
-            NativeImage image = texture.getPixels();
+            NativeImage image = texture.pixels();
             if (image != null) {
                 painter.paint(image);
                 texture.upload();

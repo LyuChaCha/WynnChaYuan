@@ -129,7 +129,7 @@ public final class ChatAlignTest {
 
     private static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

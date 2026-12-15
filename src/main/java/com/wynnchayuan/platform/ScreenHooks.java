@@ -1,6 +1,6 @@
 package com.wynnchayuan.platform;
 
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
 
@@ -10,7 +10,7 @@ public interface ScreenHooks {
 
     @FunctionalInterface
     interface Render {
-        void render(GuiGraphics graphics, int mouseX, int mouseY, float partial);
+        void render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partial);
     }
 
     @FunctionalInterface

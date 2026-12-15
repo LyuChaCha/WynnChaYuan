@@ -81,7 +81,7 @@ public final class ColumnRightEdge {
         MutableComponent out = Component.empty();
         boolean[] text = {false};
         boolean[] done = {false};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (s.isEmpty()) {
                 return Optional.empty();
             }

@@ -78,7 +78,7 @@ public final class LineDebug {
     private static void dump(String label, Component component) {
         buffer.append(label).append(": ").append(component.getString())
               .append(System.lineSeparator());
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 buffer.append(String.format("   font=%-28s px=%-6s %s text=%s%n",
                         style.getFont() == null ? "(null)" : style.getFont().toString(),

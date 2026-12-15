@@ -5,7 +5,7 @@ import com.wynnchayuan.PanelGap;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.translate.TranslationStore;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.network.chat.Component;
 
@@ -134,7 +134,7 @@ final class TooltipPlacement {
                 WynnChaYuan.config().panelSide()).overlaps();
     }
 
-    static void drawAt(GuiGraphics graphics, Minecraft mc,
+    static void drawAt(GuiGraphicsExtractor graphics, Minecraft mc,
                        List<Component> lines, int x, int y) {
         List<ClientTooltipComponent> parts = lines.stream()
                 .map(Component::getVisualOrderText)
@@ -142,7 +142,7 @@ final class TooltipPlacement {
                 .toList();
         OriginalTooltipBox.beginOwn();
         try {
-            graphics.renderTooltip(mc.font, parts, x, y, TooltipPanel.EXACT, null);
+            graphics.tooltip(mc.font, parts, x, y, TooltipPanel.EXACT, null, 1);
         } finally {
             OriginalTooltipBox.endOwn();
         }

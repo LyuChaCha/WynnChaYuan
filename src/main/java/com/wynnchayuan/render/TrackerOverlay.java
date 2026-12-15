@@ -9,7 +9,7 @@ import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.components.Models;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.FormattedCharSequence;
 
@@ -85,7 +85,7 @@ public final class TrackerOverlay {
         return config != null && !config.wynntilsUi();
     }
 
-    public static void render(GuiGraphics graphics) {
+    public static void render(GuiGraphicsExtractor graphics) {
         if (PanelsHidden.hidden()) {
             return;
         }
@@ -115,7 +115,7 @@ public final class TrackerOverlay {
         draw(graphics, lines, PanelPlace.saved(WynnChaYuan.config(), ModConfig.Overlay.TRACKER));
     }
 
-    static PanelBox draw(GuiGraphics graphics, List<Component> lines, PanelPlace place) {
+    static PanelBox draw(GuiGraphicsExtractor graphics, List<Component> lines, PanelPlace place) {
         Minecraft mc = Minecraft.getInstance();
         int lineHeight = mc.font.lineHeight + 1;
         int x = place.placed() ? place.x() : LEFT_MARGIN;
@@ -160,7 +160,7 @@ public final class TrackerOverlay {
         for (int i = 0; i < firstRows; i++) {
             graphics.pose().pushMatrix();
             graphics.pose().scale(NAME_SCALE, NAME_SCALE);
-            graphics.drawString(mc.font, wrapped.get(i),
+            graphics.text(mc.font, wrapped.get(i),
                     Math.round((x + PADDING) / NAME_SCALE),
                     Math.round(textY / NAME_SCALE),
                     NAME_COLOR);
@@ -168,7 +168,7 @@ public final class TrackerOverlay {
             textY += nameHeight;
         }
         for (int i = firstRows; i < wrapped.size(); i++) {
-            graphics.drawString(mc.font, wrapped.get(i), x + PADDING, textY,
+            graphics.text(mc.font, wrapped.get(i), x + PADDING, textY,
                     Colors.TEXT);
             textY += lineHeight;
         }

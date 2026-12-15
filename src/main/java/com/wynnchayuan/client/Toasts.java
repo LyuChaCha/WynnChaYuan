@@ -15,7 +15,7 @@ public final class Toasts {
             return;
         }
         try {
-            SystemToast.addOrUpdate(mc.getToastManager(),
+            SystemToast.addOrUpdate(mc.gui.toastManager(),
                     SystemToast.SystemToastId.PERIODIC_NOTIFICATION,
                     Component.literal(WynnChaYuan.MOD_NAME), message);
         } catch (Throwable t) {

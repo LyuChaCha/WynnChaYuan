@@ -149,7 +149,7 @@ final class WynntilsScreenText {
 
     private static boolean onContentScreen() {
         Minecraft client = Minecraft.getInstance();
-        Object screen = client == null ? null : client.screen;
+        Object screen = client == null ? null : client.gui.screen();
         if (screen == null) {
             return false;
         }

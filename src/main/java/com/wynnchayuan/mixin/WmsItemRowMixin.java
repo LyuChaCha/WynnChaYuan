@@ -1,7 +1,7 @@
 package com.wynnchayuan.mixin;
 
 import com.wynnchayuan.render.WmsRows;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class WmsItemRowMixin {
 
     @Inject(method = "draw", at = @At("TAIL"), remap = false, require = 0)
-    private void wynnchayuan$translatedName(GuiGraphics graphics, int mouseX, int mouseY,
+    private void wynnchayuan$translatedName(GuiGraphicsExtractor graphics, int mouseX, int mouseY,
                                             float delta, CallbackInfo ci) {
         WmsRows.draw(graphics, this);
     }

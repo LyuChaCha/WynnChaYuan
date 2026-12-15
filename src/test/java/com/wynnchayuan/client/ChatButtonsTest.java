@@ -28,7 +28,7 @@ public final class ChatButtonsTest {
 
     private static List<String> commands(Component row) {
         List<String> out = new ArrayList<>();
-        row.visit((style, text) -> {
+        row.visitUnbounded((style, text) -> {
             if (style.getClickEvent() instanceof ClickEvent.RunCommand run
                     && style.getHoverEvent() != null && !out.contains(run.command())) {
                 out.add(run.command());

@@ -11,7 +11,6 @@ import com.wynnchayuan.client.ui.Preview;
 import com.wynnchayuan.client.ui.Row;
 import com.wynnchayuan.client.ui.Surface;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.TitleScreen;
 
@@ -77,7 +76,7 @@ public final class FirstRunScreen extends CanvasScreen {
 
             @Override
             public void openPolicy() {
-                ConfirmLinkScreen.confirmLinkNow(FirstRunScreen.this, Presence.PRIVACY_URL);
+                Links.confirm(FirstRunScreen.this, Presence.PRIVACY_URL);
             }
 
             @Override
@@ -219,17 +218,17 @@ public final class FirstRunScreen extends CanvasScreen {
             return;
         }
         Minecraft mc = Minecraft.getInstance();
-        if (mc == null || mc.getOverlay() != null) {
+        if (mc == null || mc.gui.overlay() != null) {
             return;
         }
-        Screen screen = mc.screen;
+        Screen screen = mc.gui.screen();
         boolean title = screen instanceof TitleScreen;
         boolean world = screen == null && mc.level != null && mc.player != null;
         if (!title && !world) {
             return;
         }
         shownThisSession = true;
-        mc.setScreen(new FirstRunScreen(screen));
+        mc.gui.setScreen(new FirstRunScreen(screen));
     }
 
     @Override

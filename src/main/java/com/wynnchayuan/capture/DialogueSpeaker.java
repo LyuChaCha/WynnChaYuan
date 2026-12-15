@@ -67,7 +67,7 @@ public final class DialogueSpeaker {
 
     private static String of(Component component) {
         StringBuilder name = new StringBuilder();
-        component.visit((style, part) -> {
+        component.visitUnbounded((style, part) -> {
             if (isNameplate(style)) {
                 name.append(part);
             }

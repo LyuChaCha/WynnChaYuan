@@ -256,7 +256,7 @@ public final class WynnventoryBridgeTest {
 
     private static List<Integer> colours(Component line) {
         List<Integer> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             out.add(style.getColor() == null ? -1 : style.getColor().getValue());
             return Optional.empty();
         }, Style.EMPTY);

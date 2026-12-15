@@ -89,7 +89,7 @@ public final class DialogueStartLog {
         StringBuilder body = new StringBuilder();
         int[] progress = {-1};
         String[] look = {null, null};
-        message.visit((s, part) -> {
+        message.visitUnbounded((s, part) -> {
             String font = fontOf(s);
             if (font.contains(BODY)) {
                 body.append(part);

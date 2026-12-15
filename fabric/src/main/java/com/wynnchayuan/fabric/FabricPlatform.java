@@ -8,9 +8,10 @@ import com.wynnchayuan.platform.ScreenHooks;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.fabric.api.client.message.v1.ClientSendMessageEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
@@ -20,7 +21,7 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.InteractionResult;
@@ -86,12 +87,12 @@ public final class FabricPlatform implements Platform {
 
     @Override
     public KeyMapping registerKey(KeyMapping mapping) {
-        return KeyBindingHelper.registerKeyBinding(mapping);
+        return KeyMappingHelper.registerKeyMapping(mapping);
     }
 
     @Override
     public InputConstants.Key boundKey(KeyMapping mapping) {
-        return KeyBindingHelper.getBoundKeyOf(mapping);
+        return KeyMappingHelper.getBoundKeyOf(mapping);
     }
 
     @Override
@@ -150,15 +151,23 @@ public final class FabricPlatform implements Platform {
     }
 
     @Override
-    public void addHud(Identifier id, BiConsumer<GuiGraphics, DeltaTracker> layer) {
-        HudElementRegistry.addLast(id, layer::accept);
+    public void addHud(Identifier id, BiConsumer<GuiGraphicsExtractor, DeltaTracker> layer) {
+        HudElementRegistry.addLast(id, g -> layer.accept(g, g.deltaTracker()));
     }
 
     @Override
     public void hideChatWhen(BooleanSupplier hidden) {
-        HudElementRegistry.replaceElement(VanillaHudElements.CHAT, chat -> (g, tick) -> {
-            if (!hidden.getAsBoolean()) {
-                chat.render(g, tick);
+        HudElementRegistry.replaceElement(VanillaHudElements.CHAT, chat -> new HudElement() {
+            @Override
+            public void update(DeltaTracker tick) {
+                chat.update(tick);
+            }
+
+            @Override
+            public void extractRenderState(GuiGraphicsExtractor g) {
+                if (!hidden.getAsBoolean()) {
+                    chat.extractRenderState(g);
+                }
             }
         });
     }

@@ -141,7 +141,7 @@ public final class TranslateTest {
 
     private static boolean fontsPreserved(Component c, FontDescription want) {
         boolean[] found = {false};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (want.equals(style.getFont())) {
                 found[0] = true;
             }
@@ -281,7 +281,7 @@ public final class TranslateTest {
 
     private static boolean cjkUsesDefaultFont(Component c) {
         boolean[] ok = {true};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             boolean hasCjk = text.codePoints().anyMatch(cp -> cp >= 0x4E00 && cp <= 0x9FFF);
             if (hasCjk && !isDefaultFont(style.getFont())) {
                 ok[0] = false;
@@ -293,7 +293,7 @@ public final class TranslateTest {
 
     private static boolean glyphKeepsFont(Component c) {
         boolean[] ok = {false};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (text.contains(GLYPH) && COMMON.equals(style.getFont())) {
                 ok[0] = true;
             }

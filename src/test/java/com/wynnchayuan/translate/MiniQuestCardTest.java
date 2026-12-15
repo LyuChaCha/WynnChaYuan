@@ -89,7 +89,7 @@ public final class MiniQuestCardTest {
     private static Integer colourOf(List<Component> lines, String needle) {
         Integer[] found = {null};
         for (Component line : lines) {
-            line.visit((style, text) -> {
+            line.visitUnbounded((style, text) -> {
                 if (found[0] == null && text.contains(needle)) {
                     TextColor colour = style.getColor();
                     found[0] = colour == null ? -1 : (colour.getValue() & 0xFFFFFF);
@@ -102,7 +102,7 @@ public final class MiniQuestCardTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {
@@ -142,7 +142,7 @@ public final class MiniQuestCardTest {
 
     private static String describe(Component line) {
         StringBuilder sb = new StringBuilder();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             TextColor colour = style.getColor();
             sb.append('[')
               .append(colour == null ? "繼承" : String.format("#%06X", colour.getValue() & 0xFFFFFF))

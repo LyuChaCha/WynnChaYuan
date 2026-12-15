@@ -104,7 +104,7 @@ public final class PlayerTextRowTest {
         }
         StringBuilder flat = new StringBuilder();
         List<Integer> colours = new ArrayList<>();
-        c.visit((style, s) -> {
+        c.visitUnbounded((style, s) -> {
             TextColor colour = style.getColor();
             for (int i = 0; i < s.length(); i++) {
                 flat.append(s.charAt(i));

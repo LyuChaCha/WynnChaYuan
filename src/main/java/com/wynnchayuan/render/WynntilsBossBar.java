@@ -89,7 +89,7 @@ final class WynntilsBossBar {
         MutableComponent out = Component.empty();
         int[] at = {0};
         boolean[] headDone = {false};
-        bar.visit((style, text) -> {
+        bar.visitUnbounded((style, text) -> {
             int from = at[0];
             int to = from + text.length();
             at[0] = to;
@@ -129,7 +129,7 @@ final class WynntilsBossBar {
         String translated = dst;
         MutableComponent out = Component.empty();
         boolean[] done = {false};
-        bar.visit((style, text) -> {
+        bar.visitUnbounded((style, text) -> {
             int at = done[0] ? -1 : text.indexOf(head);
             if (at >= 0) {
                 out.append(Component.literal(text.substring(0, at) + translated
@@ -146,7 +146,7 @@ final class WynntilsBossBar {
     static Component bossBarWords(Component bar, TranslationStore store) {
         MutableComponent out = Component.empty();
         boolean[] changed = {false};
-        bar.visit((style, text) -> {
+        bar.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

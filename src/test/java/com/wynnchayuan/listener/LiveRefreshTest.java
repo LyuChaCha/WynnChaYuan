@@ -11,11 +11,15 @@ import com.wynntils.handlers.scoreboard.ScoreboardSegment;
 import com.wynntils.handlers.scoreboard.event.ScoreboardUpdatedEvent;
 import com.wynntils.utils.type.Pair;
 import net.minecraft.SharedConstants;
+import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.Bootstrap;
 import net.minecraft.world.entity.Display;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.level.Level;
+import sun.misc.Unsafe;
 
+import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -140,8 +144,19 @@ public final class LiveRefreshTest {
         return corpus;
     }
 
+    private static int nextEntityId;
+
     private static Display.TextDisplay display() {
-        return new Display.TextDisplay(EntityType.TEXT_DISPLAY, null);
+        try {
+            Field theUnsafe = Unsafe.class.getDeclaredField("theUnsafe");
+            theUnsafe.setAccessible(true);
+            Level level = (Level) ((Unsafe) theUnsafe.get(null)).allocateInstance(ClientLevel.class);
+            Display.TextDisplay display = new Display.TextDisplay(EntityTypes.TEXT_DISPLAY, level);
+            display.setId(++nextEntityId);
+            return display;
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     private static void arrive(CaptureListener listener, Display.TextDisplay display, String raw) {

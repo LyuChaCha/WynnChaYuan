@@ -242,7 +242,7 @@ public final class IngredientTooltipTest {
     private static int firstTextX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return java.util.Optional.empty();
             }
@@ -324,7 +324,7 @@ public final class IngredientTooltipTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

@@ -347,7 +347,7 @@ public final class TooltipWiden {
 
     static List<Seg> segments(Component line, ToIntFunction<Component> width) {
         List<Seg> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

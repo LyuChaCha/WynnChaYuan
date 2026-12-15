@@ -101,7 +101,7 @@ public final class ChatUnwrapTest {
         }
         java.util.List<String> text = new java.util.ArrayList<>();
         java.util.List<String> style = new java.util.ArrayList<>();
-        ((net.minecraft.network.chat.Component) hit).visit((s, t) -> {
+        ((net.minecraft.network.chat.Component) hit).visitUnbounded((s, t) -> {
             text.add(t);
             style.add((s.getColor() == null ? "-" : s.getColor().serialize())
                     + (s.isUnderlined() ? "+底線" : ""));

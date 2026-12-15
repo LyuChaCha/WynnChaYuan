@@ -208,7 +208,7 @@ public final class DamagedNameplateTest {
 
     private static List<String> chars(Component c) {
         List<String> out = new ArrayList<>();
-        c.visit((style, text) -> {
+        c.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> out.add(cp == '\n' ? "⏎"
                     : cp == ' ' ? "␠|" + style.getFont() + "|" + style.isBold()
                     : Integer.toHexString(cp) + "|" + style.getFont() + "|"

@@ -10,7 +10,7 @@ import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.SpaceOffset;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.TextColor;
 
@@ -463,7 +463,7 @@ public final class DialogueOverlay {
         lastUpdate = 0;
     }
 
-    public static void render(GuiGraphics graphics) {
+    public static void render(GuiGraphicsExtractor graphics) {
         DialoguePanelRenderer.render(graphics);
     }
 }

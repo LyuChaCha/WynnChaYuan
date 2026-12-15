@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(GameRenderer.class)
 public abstract class FrameStartMixin {
 
-    @Inject(method = "render", at = @At("HEAD"), require = 0)
+    @Inject(method = "extract(Lnet/minecraft/client/DeltaTracker;Z)V", at = @At("HEAD"), require = 0)
     private void wynnchayuan$frame(DeltaTracker tracker, boolean tick, CallbackInfo ci) {
         ComponentMemo.nextFrame();
         OriginalTooltipBox.nextFrame();

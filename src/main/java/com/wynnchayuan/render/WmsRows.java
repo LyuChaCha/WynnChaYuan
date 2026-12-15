@@ -5,7 +5,7 @@ import com.wynnchayuan.ThirdPartyField;
 import com.wynnchayuan.translate.WmsBridge;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 import java.lang.reflect.Method;
 
@@ -27,7 +27,7 @@ public final class WmsRows {
     private static final int STAR_ROOM = 20;
     private static final int NAME_X = 24;
 
-    public static void draw(GuiGraphics g, Object widget) {
+    public static void draw(GuiGraphicsExtractor g, Object widget) {
         if (broken || widget == null) {
             return;
         }
@@ -55,7 +55,7 @@ public final class WmsRows {
             if (font.width(shown) > room) {
                 shown = font.plainSubstrByWidth(shown, room - font.width("…")) + "…";
             }
-            g.drawString(font, shown, right - font.width(shown), y + (height - 8) / 2, INK, false);
+            g.text(font, shown, right - font.width(shown), y + (height - 8) / 2, INK, false);
         } catch (Throwable t) {
             broken = true;
             ModLog.info("WynnMarketSearch 的結果列畫不上譯名，停用這一項"

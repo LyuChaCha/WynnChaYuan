@@ -5,7 +5,7 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.client.T;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -20,7 +20,7 @@ final class DialoguePanelRenderer {
 
     private DialoguePanelRenderer() {}
 
-    static void render(GuiGraphics graphics) {
+    static void render(GuiGraphicsExtractor graphics) {
         if (PanelsHidden.hidden()) {
             return;
         }
@@ -57,7 +57,7 @@ final class DialoguePanelRenderer {
         }
     }
 
-    static PanelBox drawDialogue(GuiGraphics graphics, List<Component> lines, PanelPlace place,
+    static PanelBox drawDialogue(GuiGraphicsExtractor graphics, List<Component> lines, PanelPlace place,
                                  float alpha) {
         if (lines.isEmpty()) {
             return PanelBox.NONE;
@@ -94,7 +94,7 @@ final class DialoguePanelRenderer {
         return WynnChaYuan.config().choiceMode() == ModConfig.DialogueMode.PANEL;
     }
 
-    static PanelBox drawChoices(GuiGraphics graphics, List<List<Component>> options, int picked,
+    static PanelBox drawChoices(GuiGraphicsExtractor graphics, List<List<Component>> options, int picked,
                                 PanelPlace place, float alpha) {
         Minecraft mc = Minecraft.getInstance();
         int boxW = place.sized()
@@ -141,14 +141,14 @@ final class DialoguePanelRenderer {
                 graphics.fill(x + 1, textY - ROW_GAP + 1, x + boxW - 1,
                               textY + rowH + ROW_GAP - 1,
                               Colors.fade(SELECTED_BG, alpha));
-                graphics.drawString(mc.font, MARKER, x + DialogueOverlay.PADDING,
+                graphics.text(mc.font, MARKER, x + DialogueOverlay.PADDING,
                         textY + (rowH - mc.font.lineHeight) / 2,
                         Colors.fade(Colors.HIGHLIGHT, alpha));
             }
             int colour = here ? Colors.HIGHLIGHT : Colors.TEXT;
             int lineY = textY;
             for (FormattedCharSequence line : option) {
-                graphics.drawString(mc.font, line, x + DialogueOverlay.PADDING + MARKER_W, lineY,
+                graphics.text(mc.font, line, x + DialogueOverlay.PADDING + MARKER_W, lineY,
                         Colors.fade(colour, alpha));
                 lineY += lineHeight;
             }
@@ -201,7 +201,7 @@ final class DialoguePanelRenderer {
     static List<Component> fold(Component line, int width) {
         List<LineParts.Piece> pieces = new ArrayList<>();
         StringBuilder plain = new StringBuilder();
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             pieces.add(new LineParts.Piece(text, style));
             plain.append(text);
             return Optional.empty();
@@ -228,7 +228,7 @@ final class DialoguePanelRenderer {
 
     private static final int MAX_BOX_W = 420;
 
-    private static void draw(GuiGraphics graphics, Minecraft mc, List<Component> lines,
+    private static void draw(GuiGraphicsExtractor graphics, Minecraft mc, List<Component> lines,
                              int centerX, int y, float alpha, boolean withBox) {
         int lineHeight = mc.font.lineHeight + 1;
         int boxW = widthOf(mc, lines);
@@ -242,7 +242,7 @@ final class DialoguePanelRenderer {
             int lineX = withBox
                     ? x + DialogueOverlay.PADDING
                     : centerX - mc.font.width(line) / 2;
-            graphics.drawString(mc.font, line, lineX, textY,
+            graphics.text(mc.font, line, lineX, textY,
                     Colors.fade(Colors.TEXT, alpha));
             textY += lineHeight;
         }
@@ -260,7 +260,7 @@ final class DialoguePanelRenderer {
         return place.sized() ? Math.max(auto, place.h()) : auto;
     }
 
-    private static int drawSized(GuiGraphics graphics, Minecraft mc,
+    private static int drawSized(GuiGraphicsExtractor graphics, Minecraft mc,
                                  List<Component> lines, int x, int y,
                                  int boxW, float alpha, PanelPlace place) {
         int lineHeight = mc.font.lineHeight + 1;
@@ -269,7 +269,7 @@ final class DialoguePanelRenderer {
         Boxes.draw(graphics, x, y, boxW, boxH, alpha);
         int textY = y + DialogueOverlay.PADDING;
         for (FormattedCharSequence row : rows) {
-            graphics.drawString(mc.font, row, x + DialogueOverlay.PADDING, textY,
+            graphics.text(mc.font, row, x + DialogueOverlay.PADDING, textY,
                     Colors.fade(Colors.TEXT, alpha));
             textY += lineHeight;
         }

@@ -112,7 +112,7 @@ public final class ClassTypeRowTest {
 
     private static int[] spans(Component row) {
         int[] state = {0, -1, -1, 0};
-        row.visit((style, text) -> {
+        row.visitUnbounded((style, text) -> {
             int i = 0;
             while (i < text.length()) {
                 int cp = text.codePointAt(i);
@@ -139,7 +139,7 @@ public final class ClassTypeRowTest {
 
     private static int width(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             int i = 0;
             while (i < text.length()) {
                 int cp = text.codePointAt(i);

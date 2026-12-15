@@ -84,7 +84,7 @@ final class SpaceRuns {
 
     static List<Run> runs(Component component) {
         List<Run> out = new ArrayList<>();
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 out.add(isAdjustableSpace(style, text)
                         ? new Run(true, SpaceOffset.decode(text), style, text)

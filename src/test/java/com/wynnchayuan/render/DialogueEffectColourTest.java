@@ -211,7 +211,7 @@ public final class DialogueEffectColourTest {
 
     private static List<TextColor> kanaColours(Component out) {
         List<TextColor> seen = new ArrayList<>();
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             if (hasKana(piece)) {
                 seen.add(style.getColor());
             }
@@ -222,7 +222,7 @@ public final class DialogueEffectColourTest {
 
     private static String bodyText(Component out) {
         StringBuilder text = new StringBuilder();
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             text.append(piece);
             return Optional.empty();
         }, Style.EMPTY);

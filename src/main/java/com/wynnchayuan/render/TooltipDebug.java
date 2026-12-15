@@ -119,7 +119,7 @@ public final class TooltipDebug {
             o.addProperty("row", at);
             if (line.getString().contains("..")) {
                 JsonArray raw = new JsonArray();
-                line.visit((style, text) -> {
+                line.visitUnbounded((style, text) -> {
                     JsonObject each = new JsonObject();
                     each.addProperty("text", text);
                     each.addProperty("style", String.valueOf(style));

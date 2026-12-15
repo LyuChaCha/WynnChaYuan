@@ -1,5 +1,6 @@
 package com.wynnchayuan.client;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.listener.MarketListener;
 import com.wynnchayuan.platform.Platform;
@@ -11,12 +12,11 @@ import com.wynnchayuan.translate.TranslationStore;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.network.chat.Component;
 
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 
@@ -102,7 +102,7 @@ public final class MarketPicker {
             }
         }
 
-        void render(GuiGraphics g, int mouseX, int mouseY) {
+        void render(GuiGraphicsExtractor g, int mouseX, int mouseY) {
             refresh();
             if (rows.isEmpty()) {
                 return;
@@ -114,7 +114,7 @@ public final class MarketPicker {
             g.nextStratum();
             g.fill(at.left, at.top, at.left + at.width, at.bottom,
                     WynnChaYuan.config().backgroundARGB());
-            g.renderOutline(at.left, at.top, at.width, at.bottom - at.top, accent);
+            g.outline(at.left, at.top, at.width, at.bottom - at.top, accent);
 
             int hover = rowAt(mouseX, mouseY, at);
             for (int i = 0; i < rows.size(); i++) {
@@ -123,15 +123,15 @@ public final class MarketPicker {
                 if (i == selected || i == hover) {
                     g.fill(at.left + 1, y - 1, at.left + at.width - 1, y + ROW_H - 1, picked);
                 }
-                g.drawString(font, row.chinese(), at.left + PAD, y, Colors.TEXT, false);
-                g.drawString(font, row.english(), at.left + PAD + at.zhWidth + COLUMN_GAP, y,
+                g.text(font, row.chinese(), at.left + PAD, y, Colors.TEXT, false);
+                g.text(font, row.english(), at.left + PAD + at.zhWidth + COLUMN_GAP, y,
                         ENGLISH, false);
             }
             int hintY = at.top + PAD + rows.size() * ROW_H + 1;
             Component hint = all.size() > rows.size()
                     ? T.c("market.pick.more", all.size() - rows.size())
                     : T.c("market.pick.hint");
-            g.drawString(font, hint.copy().withStyle(ChatFormatting.DARK_GRAY),
+            g.text(font, hint.copy().withStyle(ChatFormatting.DARK_GRAY),
                     at.left + PAD, hintY, Colors.FAINT, false);
         }
 
@@ -154,9 +154,9 @@ public final class MarketPicker {
                 return false;
             }
             switch (key) {
-                case GLFW.GLFW_KEY_UP -> selected = (selected - 1 + rows.size()) % rows.size();
-                case GLFW.GLFW_KEY_DOWN -> selected = (selected + 1) % rows.size();
-                case GLFW.GLFW_KEY_TAB -> fill(selected);
+                case InputConstants.KEY_UP -> selected = (selected - 1 + rows.size()) % rows.size();
+                case InputConstants.KEY_DOWN -> selected = (selected + 1) % rows.size();
+                case InputConstants.KEY_TAB -> fill(selected);
                 default -> {
                     return false;
                 }

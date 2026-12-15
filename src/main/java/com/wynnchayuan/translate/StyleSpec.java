@@ -20,7 +20,7 @@ public final class StyleSpec {
                 }
                 continue;
             }
-            ChatFormatting named = ChatFormatting.getByName(one);
+            ChatFormatting named = LegacyFormat.byName(one);
             if (named == null || named == ChatFormatting.RESET) {
                 return null;
             }
@@ -50,6 +50,6 @@ public final class StyleSpec {
         if (!out.isEmpty()) {
             out.append('+');
         }
-        out.append(format.getName());
+        out.append(LegacyFormat.name(format));
     }
 }

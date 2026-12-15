@@ -111,7 +111,7 @@ public final class ChatLinkTest {
 
     private static Style styleOf(Component line, String needle) {
         Style[] found = {null};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (found[0] == null && text.contains(needle)) {
                 found[0] = style;
                 return Optional.of(Boolean.TRUE);

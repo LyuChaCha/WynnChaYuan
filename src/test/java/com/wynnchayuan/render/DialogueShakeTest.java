@@ -115,7 +115,7 @@ public final class DialogueShakeTest {
         }
         List<TextColor> bangs = new ArrayList<>();
         List<TextColor> kana = new ArrayList<>();
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             if (piece.contains("!!!!")) {
                 bangs.add(style.getColor());
             }
@@ -174,7 +174,7 @@ public final class DialogueShakeTest {
 
     private static String rawOnTtf(Component out) {
         String[] bad = {null};
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             if (bad[0] == null && ShaderColours.marker(style.getColor())
                     && !DialogueFonts.drawable(piece)) {
                 bad[0] = piece + " " + style.getColor();
@@ -272,7 +272,7 @@ public final class DialogueShakeTest {
 
     private static String text(Component out) {
         StringBuilder all = new StringBuilder();
-        out.visit((style, piece) -> {
+        out.visitUnbounded((style, piece) -> {
             all.append(piece);
             return Optional.empty();
         }, Style.EMPTY);

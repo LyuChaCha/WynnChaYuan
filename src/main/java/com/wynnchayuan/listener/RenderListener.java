@@ -17,11 +17,10 @@ import com.wynntils.core.text.StyledText;
 import com.wynntils.mc.event.ItemTooltipRenderEvent;
 import com.wynntils.mc.event.TooltipRenderEvent;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 import java.util.function.Supplier;
@@ -29,7 +28,7 @@ import java.util.function.Supplier;
 public final class RenderListener {
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
-    public void onTooltip(ItemTooltipRenderEvent.Pre event) {
+    public void onTooltip(ItemTooltipRenderEvent event) {
         try {
             GuiTextCapture.record(event.getTooltips(), event.getItemStack());
         } catch (Throwable t) {
@@ -47,7 +46,7 @@ public final class RenderListener {
         boolean push = false;
         try {
             push = TooltipPanel.wouldPush(event.getTooltips(),
-                    event.getMouseX(), event.getMouseY(), WynnChaYuan.translations());
+                    event.getGuiGraphics().mouseX(), event.getGuiGraphics().mouseY(), WynnChaYuan.translations());
         } catch (Throwable t) {
             ErrorDebug.note("RenderListener#onTooltip", null, t);
             push = false;
@@ -55,7 +54,7 @@ public final class RenderListener {
         if (push) {
             event.setCanceled(true);
         }
-        PendingTooltip.set(event.getTooltips(), event.getMouseX(), event.getMouseY(), push);
+        PendingTooltip.set(event.getTooltips(), event.getGuiGraphics().mouseX(), event.getGuiGraphics().mouseY(), push);
     }
 
 
@@ -65,8 +64,8 @@ public final class RenderListener {
         if (mc == null || mc.getWindow() == null) {
             return false;
         }
-        return InputConstants.isKeyDown(mc.getWindow(), GLFW.GLFW_KEY_LEFT_SHIFT)
-                || InputConstants.isKeyDown(mc.getWindow(), GLFW.GLFW_KEY_RIGHT_SHIFT);
+        return InputConstants.isKeyDown(InputConstants.KEY_LSHIFT)
+                || InputConstants.isKeyDown(InputConstants.KEY_RSHIFT);
     }
 
     private static ModConfig.ItemNames peeked(ModConfig config) {
@@ -105,7 +104,7 @@ public final class RenderListener {
         return withPeek(() -> TooltipPanel.translateInPlace(lines, WynnChaYuan.translations()));
     }
 
-    private void replaceInPlace(ItemTooltipRenderEvent.Pre event) {
+    private void replaceInPlace(ItemTooltipRenderEvent event) {
         try {
             List<Component> original = event.getTooltips();
             if (original == null || original.isEmpty()) {
@@ -116,7 +115,7 @@ public final class RenderListener {
             if (!out.isEmpty()) {
                 event.setTooltips(out);
                 WynnChaYuan.store().noteEvent("tooltip.replaced");
-                PendingTooltip.set(out, event.getMouseX(), event.getMouseY());
+                PendingTooltip.set(out, event.getGuiGraphics().mouseX(), event.getGuiGraphics().mouseY());
             }
         } catch (Throwable t) {
             WynnChaYuan.store().noteEvent("render.replaceError");
@@ -150,12 +149,12 @@ public final class RenderListener {
         }
     }
 
-    private static String firstLine(ItemTooltipRenderEvent.Pre event) {
+    private static String firstLine(ItemTooltipRenderEvent event) {
         List<Component> lines = event.getTooltips();
         return lines == null || lines.isEmpty() ? null : lines.get(0).getString();
     }
 
-    public static void renderAfterScreen(GuiGraphics graphics, int mouseX, int mouseY) {
+    public static void renderAfterScreen(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
         ModConfig.TooltipMode mode = WynnChaYuan.config().tooltipMode();
         if (mode == ModConfig.TooltipMode.REPLACE) {
             List<Component> replaced = PendingTooltip.take();
@@ -185,7 +184,7 @@ public final class RenderListener {
         }
     }
 
-    public static void renderHud(GuiGraphics graphics) {
+    public static void renderHud(GuiGraphicsExtractor graphics) {
         ChatBlock.tick();
         if (PanelPreview.editing()) {
             return;

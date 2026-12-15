@@ -13,7 +13,7 @@ record FabricScreenHooks(Screen screen) implements ScreenHooks {
 
     @Override
     public void afterRender(Render render) {
-        ScreenEvents.afterRender(screen).register((s, g, mouseX, mouseY, partial) -> render.render(g, mouseX, mouseY, partial));
+        ScreenEvents.afterExtract(screen).register((s, g) -> render.render(g, g.mouseX(), g.mouseY(), g.partialTicks()));
     }
 
     @Override

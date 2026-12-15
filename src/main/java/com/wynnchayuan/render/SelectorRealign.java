@@ -46,7 +46,7 @@ public final class SelectorRealign {
         }
         List<Frag> frags = new ArrayList<>();
         boolean[] any = {false};
-        message.visit((style, text) -> {
+        message.visitUnbounded((style, text) -> {
             frags.add(new Frag(style, text));
             any[0] |= PairedFont.absolutelyPositioned(style);
             return Optional.empty();

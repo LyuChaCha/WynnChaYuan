@@ -179,7 +179,7 @@ public final class WynntilsText {
 
     static Style styleOf(StyledText one) {
         Style[] found = {Style.EMPTY};
-        one.getComponent().visit((style, text) -> {
+        one.getComponent().visitUnbounded((style, text) -> {
             if (!text.isEmpty()) {
                 found[0] = style;
                 return Optional.of(Boolean.TRUE);

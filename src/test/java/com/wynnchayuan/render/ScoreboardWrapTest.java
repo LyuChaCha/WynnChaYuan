@@ -56,7 +56,7 @@ public final class ScoreboardWrapTest {
 
     private static int colour(StyledText row) {
         int[] found = {-1};
-        row.getComponent().visit((style, text) -> {
+        row.getComponent().visitUnbounded((style, text) -> {
             if (found[0] < 0 && !text.isBlank() && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

@@ -140,7 +140,7 @@ public final class PanelShot {
 
     private static void shoot(Minecraft mc, int px, int py, int pw, int ph,
                               String name) {
-        Screenshot.takeScreenshot(mc.getMainRenderTarget(), full -> {
+        Screenshot.takeScreenshot(mc.gameRenderer.mainRenderTarget(), full -> {
             NativeImage cropped;
             try (NativeImage image = full) {
                 cropped = crop(image, px, py, pw, ph);
@@ -151,7 +151,7 @@ public final class PanelShot {
             }
             mc.execute(() -> {
                 try {
-                    mc.setScreen(new ShotScreen(cropped, name, mc.screen));
+                    mc.gui.setScreen(new ShotScreen(cropped, name, mc.gui.screen()));
                 } catch (Throwable t) {
                     ErrorDebug.note("shot.screen", name, t);
                     tell(Component.literal(T.s("shot.panel_failed", t.getClass().getSimpleName()))

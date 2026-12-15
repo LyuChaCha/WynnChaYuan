@@ -41,7 +41,7 @@ public final class WynnModTooltip {
         List<Style> styles = new ArrayList<>();
         List<StringBuilder> texts = new ArrayList<>();
         boolean[] joined = {false};
-        line.visit((style, text) -> {
+        line.visitUnbounded((style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

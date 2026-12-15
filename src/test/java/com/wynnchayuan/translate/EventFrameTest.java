@@ -199,7 +199,7 @@ public final class EventFrameTest {
 
     private static int colourOf(Component whole, String piece) {
         int[] found = {-1};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             if (found[0] < 0 && text.contains(piece) && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }
@@ -210,7 +210,7 @@ public final class EventFrameTest {
 
     private static boolean underlined(Component whole, String piece) {
         boolean[] found = {false};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             if (text.contains(piece) && style.isUnderlined()) {
                 found[0] = true;
             }

@@ -170,7 +170,7 @@ public final class AbilityTooltipRenderTest {
     private static int xOf(Component line, String needle) {
         StringBuilder text = new StringBuilder();
         List<Style> styles = new ArrayList<>();
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             for (int i = 0; i < s.length(); i++) {
                 text.append(s.charAt(i));
                 styles.add(style);
@@ -210,7 +210,7 @@ public final class AbilityTooltipRenderTest {
 
     private static Integer colourAt(Component line, String needle) {
         Integer[] found = {null};
-        line.visit((style, s) -> {
+        line.visitUnbounded((style, s) -> {
             if (found[0] == null && s.contains(needle) && style.getColor() != null) {
                 found[0] = style.getColor().getValue() & 0xFFFFFF;
             }
@@ -226,7 +226,7 @@ public final class AbilityTooltipRenderTest {
     private static void dump(List<Component> in, List<Component> out) {
         for (int i = 0; i < out.size(); i++) {
             StringBuilder sb = new StringBuilder();
-            out.get(i).visit((style, s) -> {
+            out.get(i).visitUnbounded((style, s) -> {
                 sb.append('[').append(s.codePoints().mapToObj(cp -> SpaceOffset.isOffset(cp)
                         ? "<" + (cp - 0xD0000) + ">" : new String(Character.toChars(cp)))
                         .reduce("", String::concat));
@@ -259,7 +259,7 @@ public final class AbilityTooltipRenderTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             text.codePoints().forEach(cp -> {
                 if (SpaceOffset.isOffset(cp)) {
                     w[0] += SpaceOffset.decode(new String(Character.toChars(cp)));

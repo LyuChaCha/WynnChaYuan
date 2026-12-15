@@ -134,7 +134,7 @@ public final class ScoreboardWrap {
         for (int i = 0; i < parts.size(); i++) {
             MutableComponent line = Component.empty();
             boolean[] leading = {i > 0};
-            parts.get(i).visit((style, text) -> {
+            parts.get(i).visitUnbounded((style, text) -> {
                 String piece = text;
                 if (leading[0]) {
                     piece = piece.stripLeading();
@@ -155,7 +155,7 @@ public final class ScoreboardWrap {
     private static Component slice(Component whole, int from, int to) {
         MutableComponent out = Component.empty();
         int[] at = {0};
-        whole.visit((style, text) -> {
+        whole.visitUnbounded((style, text) -> {
             int start = at[0];
             int end = start + text.length();
             at[0] = end;

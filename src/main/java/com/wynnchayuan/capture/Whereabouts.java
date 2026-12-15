@@ -5,7 +5,7 @@ import com.wynntils.core.components.Models;
 import com.wynntils.models.lootrun.type.LootrunningState;
 import com.wynntils.models.raid.type.RaidInfo;
 import com.wynntils.models.raid.type.RaidRoomInfo;
-import com.wynntils.models.territories.profile.TerritoryProfile;
+import com.wynntils.models.territories.TerritoryInfo;
 
 import net.minecraft.client.Minecraft;
 
@@ -56,7 +56,7 @@ public final class Whereabouts {
         if (mc == null || mc.player == null) {
             return null;
         }
-        TerritoryProfile here = Models.Territory.getTerritoryProfileForPosition(mc.player.position());
+        TerritoryInfo here = Models.Territory.getApiTerritoryInfoForPosition(mc.player.position());
         return here == null ? null : here.getName();
     }
 }

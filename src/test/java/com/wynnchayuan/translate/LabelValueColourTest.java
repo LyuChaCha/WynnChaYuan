@@ -167,7 +167,7 @@ public final class LabelValueColourTest {
                              List<String> text, List<Integer> got) {
         for (Component c : com.wynnchayuan.render.TooltipPanel
                 .translateLines(lines, store)) {
-            c.visit((style, run) -> {
+            c.visitUnbounded((style, run) -> {
                 text.add(run);
                 got.add(style.getColor() == null ? -1 : style.getColor().getValue());
                 return java.util.Optional.empty();
