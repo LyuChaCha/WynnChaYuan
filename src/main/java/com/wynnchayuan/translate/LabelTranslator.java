@@ -84,6 +84,26 @@ final class LabelTranslator {
         return KeptStats.inLabel(label, label(label, store), store);
     }
 
+    static Component translateStacked(StyledText block, TranslationStore store) {
+        LineParts parts = LineParts.of(block);
+        String template = parts.template();
+        if (template.indexOf('\n') < 0 || !GlyphSplitter.hasLetter(template)) {
+            return null;
+        }
+        String translated = store.labelLookup(template);
+        if (translated == null || translated.isBlank()) {
+            translated = TemplateLookup.lookup(template, store);
+        }
+        if (translated == null || translated.isBlank()) {
+            translated = TemplateLookup.withoutSpacerRows(template, store);
+        }
+        if (translated == null || translated.isBlank()) {
+            return null;
+        }
+        Component rebuilt = rebuildLabel(block, boardColours(block, parts, translated, store), parts, store);
+        return rebuilt == null ? null : DisplayStyles.unslant(rebuilt);
+    }
+
     private static Component label(StyledText label, TranslationStore store) {
         LineParts parts = LineParts.of(label);
         if (parts.template().isBlank() || !GlyphSplitter.hasLetter(parts.template())) {

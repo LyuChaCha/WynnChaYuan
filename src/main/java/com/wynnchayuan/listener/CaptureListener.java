@@ -14,6 +14,7 @@ import com.wynnchayuan.capture.QuestGuess;
 import com.wynnchayuan.render.DialogueIcons;
 import com.wynnchayuan.render.DialogueOverlay;
 import com.wynnchayuan.render.LookAtTranslator;
+import com.wynnchayuan.render.StackedLabels;
 import com.wynnchayuan.render.TextDisplayLabels;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
@@ -283,9 +284,13 @@ public final class CaptureListener {
             if (!TextDisplayLabels.replaces(WynnChaYuan.config())) {
                 return;
             }
-            Component translated =
-                    LineTranslator.translateLabel(original, WynnChaYuan.translations());
-            NameplateProbe.check("TextDisplay", original, translated, WynnChaYuan.translations());
+            Component stacked = StackedLabels.lineFor(event.getTextDisplay(), original.getComponent());
+            StackedLabels.displayChanged(event.getTextDisplay(), stacked);
+            Component translated = stacked != null ? stacked
+                    : LineTranslator.translateLabel(original, WynnChaYuan.translations());
+            if (stacked == null) {
+                NameplateProbe.check("TextDisplay", original, translated, WynnChaYuan.translations());
+            }
             if (translated != null) {
                 event.setText(StyledText.fromComponent(translated));
             }

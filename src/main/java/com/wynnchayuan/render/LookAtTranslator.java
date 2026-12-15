@@ -21,6 +21,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
+import java.util.function.BiConsumer;
 
 public final class LookAtTranslator {
 
@@ -86,6 +87,10 @@ public final class LookAtTranslator {
         }
     }
 
+    static void forEachLabel(BiConsumer<Entity, StyledText> visit) {
+        LABELS.forEach(visit);
+    }
+
     public static void clear() {
         LABELS.clear();
         FLOATING.clear();
@@ -118,7 +123,8 @@ public final class LookAtTranslator {
         Entity aimed = findAimedLabel(mc);
         StyledText target = aimed == null ? null : LABELS.get(aimed);
         if (target != null) {
-            Component translated = floating(target);
+            Component stacked = StackedLabels.blockFor(aimed);
+            Component translated = stacked != null ? stacked : floating(target);
             if (translated == null) {
                 noteOnce("nametag.noMatch");
                 if (lastShown != null && (aimed == lastSource || sameContent(target))) {
@@ -139,12 +145,14 @@ public final class LookAtTranslator {
             List<Component> row = new ArrayList<>();
             row.add(translated);
             for (Entity other : nearbyLabels(mc, aimed)) {
-                if (other == aimed || row.size() >= MAX_NEARBY) {
+                if (other == aimed || row.size() >= MAX_NEARBY
+                        || StackedLabels.sameStack(aimed, other)) {
                     continue;
                 }
                 StyledText label = LABELS.get(other);
-                Component near = label == null ? null : floating(label);
-                if (near != null) {
+                Component block = StackedLabels.blockFor(other);
+                Component near = block != null ? block : label == null ? null : floating(label);
+                if (near != null && !row.contains(near)) {
                     row.add(near);
                 }
             }

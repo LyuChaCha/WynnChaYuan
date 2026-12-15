@@ -15,6 +15,7 @@ import com.wynnchayuan.render.Badges;
 import com.wynnchayuan.render.FpsLog;
 import com.wynnchayuan.render.PanelShot;
 import com.wynnchayuan.render.PanelsHidden;
+import com.wynnchayuan.render.StackedLabels;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynnchayuan.translate.TranslationUpdate;
 import com.wynnchayuan.translate.WynnventoryBridge;
@@ -69,6 +70,8 @@ final class ModKeys {
         platform.onClientTick(PlayerDataFilter::tick);
 
         platform.onClientTick(client -> LiveRefresh.tick());
+
+        platform.onClientTick(StackedLabels::tick);
 
         platform.onClientTick(
                 client -> FirstRunScreen.clientTick());

@@ -77,7 +77,8 @@ final class WynntilsNames {
         if (config.nametagMode() == ModConfig.NametagMode.LOOK_AT) {
             return name;
         }
-        return entry.shown();
+        Component stacked = StackedLabels.lineFor(entity, name);
+        return stacked != null ? stacked : entry.shown();
     }
 
     static void collectName(StyledText text, String ctx) {
