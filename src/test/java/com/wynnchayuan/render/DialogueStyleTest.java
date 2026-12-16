@@ -3,6 +3,7 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -409,7 +410,7 @@ public final class DialogueStyleTest {
             return "(沒有輸出)";
         }
         StringBuilder missed = new StringBuilder();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (!body(style)) {
                 return Optional.empty();
             }
@@ -423,7 +424,7 @@ public final class DialogueStyleTest {
 
     private static int countIn(Component out, String family) {
         int[] n = {0};
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (family(style).equals(family)) {
                 n[0] += (int) piece.codePoints().filter(Character::isLetter).count();
             }
@@ -445,7 +446,7 @@ public final class DialogueStyleTest {
 
     private static String bodyText(Component out) {
         StringBuilder text = new StringBuilder();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (body(style)) {
                 text.append(piece);
             }
@@ -459,7 +460,7 @@ public final class DialogueStyleTest {
             return null;
         }
         Style[] found = {null};
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (found[0] == null && piece.contains(needle)) {
                 found[0] = style;
             }
@@ -471,7 +472,7 @@ public final class DialogueStyleTest {
         List<Style> styles = new ArrayList<>();
         StringBuilder all = new StringBuilder();
         List<Integer> owner = new ArrayList<>();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             styles.add(style);
             for (int k = 0; k < piece.length(); k++) {
                 owner.add(styles.size() - 1);
@@ -528,7 +529,7 @@ public final class DialogueStyleTest {
 
     private static int advance(Component text) {
         int[] total = {0};
-        text.visit((style, piece) -> {
+        Game.get().visit(text, (style, piece) -> {
             boolean gavellian = family(style).equals("high_gavellian");
             piece.codePoints().forEach(cp -> {
                 if (cp >= 0xCF000 && cp <= 0xD1000) {

@@ -1,10 +1,10 @@
 package com.wynnchayuan.platform;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import com.wynnchayuan.game.Gfx;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
@@ -59,7 +59,7 @@ public interface Platform {
 
     ScreenHooks screen(Screen screen);
 
-    void addHud(Identifier id, BiConsumer<GuiGraphics, DeltaTracker> layer);
+    void addHud(Identifier id, BiConsumer<Gfx, DeltaTracker> layer);
 
     void hideChatWhen(BooleanSupplier hidden);
 

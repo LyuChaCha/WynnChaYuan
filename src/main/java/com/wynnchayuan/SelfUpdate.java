@@ -4,6 +4,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.wynnchayuan.client.T;
 import com.wynnchayuan.translate.ErrorDebug;
+import com.wynnchayuan.platform.GameLine;
 import com.wynnchayuan.platform.Loader;
 import com.wynnchayuan.platform.Platform;
 import net.minecraft.ChatFormatting;
@@ -63,11 +64,20 @@ public final class SelfUpdate {
     }
 
     static String assetUrl(String version) {
-        return assetUrl(Platform.get().loader(), version);
+        String line = runningLine();
+        return line == null ? null : assetUrl(Platform.get().loader(), line, version);
     }
 
     static String assetUrl(Loader loader, String version) {
-        return BASE + "v" + version + "/" + loader.assetName(version);
+        return assetUrl(loader, GameLine.LEGACY, version);
+    }
+
+    static String assetUrl(Loader loader, String line, String version) {
+        return BASE + "v" + version + "/" + loader.assetName(version, line);
+    }
+
+    private static String runningLine() {
+        return GameLine.current().orElse(null);
     }
 
     static boolean plausibleVersion(String version) {
@@ -75,7 +85,7 @@ public final class SelfUpdate {
     }
 
     public static boolean available() {
-        return NetworkGate.online() && ownJar() != null;
+        return NetworkGate.online() && ownJar() != null && runningLine() != null;
     }
 
     static void trace(String message) {
@@ -107,7 +117,9 @@ public final class SelfUpdate {
         }
         screenNoted = newer;
         trace("打開更新說明：有新版 " + newer + "，「直接更新」"
-                + (available() ? "會出現（jar 在 " + ownJar() + "）" : "不會出現：找不到自己的 jar（模組來源 " + originOf() + "）"));
+                + (available() ? "會出現（jar 在 " + ownJar() + "）"
+                        : runningLine() == null ? "不會出現：不知道正在跑的 Minecraft 版本"
+                        : "不會出現：找不到自己的 jar（模組來源 " + originOf() + "）"));
     }
 
     private static volatile String screenNoted;
@@ -136,11 +148,15 @@ public final class SelfUpdate {
     }
 
     static Path holding(Path configDir, String version) {
-        return holding(configDir, version, Platform.get().loader());
+        return holding(configDir, version, Platform.get().loader(), runningLine());
     }
 
     static Path holding(Path configDir, String version, Loader loader) {
-        return configDir.resolve("update").resolve(loader.assetName(version));
+        return holding(configDir, version, loader, GameLine.LEGACY);
+    }
+
+    static Path holding(Path configDir, String version, Loader loader, String line) {
+        return configDir.resolve("update").resolve(loader.assetName(version, line));
     }
 
     public static synchronized void start(String version) {
@@ -156,6 +172,12 @@ public final class SelfUpdate {
             trace("版本號不合理，不下載：" + version);
             return;
         }
+        String line = runningLine();
+        if (line == null) {
+            trace("不知道正在跑的 Minecraft 版本，不下載（怕裝到別的版本線的 jar）");
+            state = State.FAILED;
+            return;
+        }
         Path old = ownJar();
         Path configDir = WynnChaYuan.configDir();
         if (old == null || configDir == null) {
@@ -166,20 +188,21 @@ public final class SelfUpdate {
         state = State.DOWNLOADING;
         percent = -1;
         target = version;
-        Thread worker = new Thread(() -> run(version, old, holding(configDir, version)),
+        Thread worker = new Thread(() -> run(version, line, old, holding(configDir, version, Platform.get().loader(), line)),
                 "WynnChaYuan-update");
         worker.setDaemon(true);
         worker.start();
     }
 
-    private static void run(String version, Path old, Path fresh) {
+    private static void run(String version, String line, Path old, Path fresh) {
         Path part = fresh.resolveSibling(fresh.getFileName() + ".part");
         try {
             Files.createDirectories(fresh.getParent());
-            trace("開始下載 " + assetUrl(version));
-            download(assetUrl(version), part);
-            if (!isRelease(part, version)) {
-                throw new IOException("下載回來的不是 " + version + " 的 jar");
+            String url = assetUrl(Platform.get().loader(), line, version);
+            trace("開始下載 " + url);
+            download(url, part);
+            if (!isRelease(part, version, Platform.get().loader(), line)) {
+                throw new IOException("下載回來的不是 Minecraft " + line + " 用的 " + version + " jar");
             }
             SafeFiles.moveAtomically(part, fresh);
             pending = new Pending(fresh, old);
@@ -241,10 +264,14 @@ public final class SelfUpdate {
     }
 
     static boolean isRelease(Path jar, String version) {
-        return isRelease(jar, version, Platform.get().loader());
+        return isRelease(jar, version, Platform.get().loader(), runningLine());
     }
 
     static boolean isRelease(Path jar, String version, Loader loader) {
+        return isRelease(jar, version, loader, null);
+    }
+
+    static boolean isRelease(Path jar, String version, Loader loader, String line) {
         try (ZipFile zip = new ZipFile(jar.toFile())) {
             ZipEntry entry = zip.getEntry(loader.descriptor());
             if (entry == null) {
@@ -255,8 +282,8 @@ public final class SelfUpdate {
                 descriptor = new String(in.readAllBytes(), StandardCharsets.UTF_8);
             }
             return switch (loader) {
-                case FABRIC -> fabricRelease(descriptor, version);
-                case NEOFORGE -> neoForgeRelease(descriptor, version);
+                case FABRIC -> fabricRelease(descriptor, version, line);
+                case NEOFORGE -> neoForgeRelease(descriptor, version, line);
             };
         } catch (Throwable t) {
             ErrorDebug.note("SelfUpdate#isRelease", null, t);
@@ -264,16 +291,34 @@ public final class SelfUpdate {
         }
     }
 
-    private static boolean fabricRelease(String descriptor, String version) {
+    private static boolean fabricRelease(String descriptor, String version, String line) {
         JsonObject mod = JsonParser.parseString(descriptor).getAsJsonObject();
         return WynnChaYuan.MOD_ID.equals(mod.get("id").getAsString())
-                && version.equals(mod.get("version").getAsString());
+                && version.equals(mod.get("version").getAsString())
+                && (line == null || GameLine.accepts(fabricMinecraft(mod), line));
+    }
+
+    private static String fabricMinecraft(JsonObject mod) {
+        if (!mod.has("depends") || !mod.get("depends").isJsonObject()) {
+            return null;
+        }
+        JsonObject depends = mod.getAsJsonObject("depends");
+        return depends.has("minecraft") ? depends.get("minecraft").toString() : null;
     }
 
     private static final Pattern TOML_MOD_ID = Pattern.compile("(?m)^\\s*modId\\s*=\\s*\"([^\"]*)\"");
     private static final Pattern TOML_VERSION = Pattern.compile("(?m)^\\s*version\\s*=\\s*\"([^\"]*)\"");
 
-    private static boolean neoForgeRelease(String toml, String version) {
+    private static final Pattern TOML_MINECRAFT_RANGE = Pattern.compile(
+            "(?s)modId\\s*=\\s*\"minecraft\".*?versionRange\\s*=\\s*\"([^\"]*)\"");
+
+    private static boolean neoForgeRelease(String toml, String version, String line) {
+        if (line != null) {
+            Matcher range = TOML_MINECRAFT_RANGE.matcher(toml);
+            if (!range.find() || !GameLine.accepts(range.group(1), line)) {
+                return false;
+            }
+        }
         int start = toml.indexOf("[[mods]]");
         if (start < 0) {
             return false;
@@ -314,10 +359,15 @@ public final class SelfUpdate {
     }
 
     public static Path leftover(Path configDir, String running) {
-        return leftover(configDir, running, Platform.get().loader());
+        String line = runningLine();
+        return line == null ? null : leftover(configDir, running, Platform.get().loader(), line);
     }
 
     static Path leftover(Path configDir, String running, Loader loader) {
+        return leftover(configDir, running, loader, null);
+    }
+
+    static Path leftover(Path configDir, String running, Loader loader, String line) {
         try {
             Path dir = configDir.resolve("update");
             if (!Files.isDirectory(dir)) {
@@ -331,12 +381,13 @@ public final class SelfUpdate {
             }
             for (Path file : files) {
                 String version = Loader.versionOf(file.getFileName().toString()).orElse(null);
-                if (version == null || version.equals(running) || !isRelease(file, version, loader)) {
+                if (version == null || version.equals(running) || !isRelease(file, version, loader, line)) {
                     Files.deleteIfExists(file);
                     continue;
                 }
                 if (found == null || Releases.isNewer(version, foundVersion)
-                        || version.equals(foundVersion) && file.equals(holding(configDir, version, loader))) {
+                        || version.equals(foundVersion) && file.equals(holding(configDir, version, loader,
+                                line == null ? GameLine.LEGACY : line))) {
                     if (found != null) {
                         Files.deleteIfExists(found);
                     }

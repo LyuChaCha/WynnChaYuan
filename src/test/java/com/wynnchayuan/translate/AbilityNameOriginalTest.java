@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -357,7 +358,7 @@ public final class AbilityNameOriginalTest {
             }
             int[] pos = {0};
             Integer[] found = {null};
-            line.visit((style, piece) -> {
+            Game.get().visit(line, (style, piece) -> {
                 int start = pos[0];
                 pos[0] += piece.length();
                 if (found[0] == null && at >= start && at < pos[0]) {

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -167,7 +168,7 @@ public final class LabelValueColourTest {
                              List<String> text, List<Integer> got) {
         for (Component c : com.wynnchayuan.render.TooltipPanel
                 .translateLines(lines, store)) {
-            c.visit((style, run) -> {
+            Game.get().visit(c, (style, run) -> {
                 text.add(run);
                 got.add(style.getColor() == null ? -1 : style.getColor().getValue());
                 return java.util.Optional.empty();

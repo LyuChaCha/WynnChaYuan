@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.google.gson.JsonObject;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -186,7 +187,7 @@ public final class CountdownBoardTest {
 
     private static int colourOf(Component whole, String piece) {
         int[] found = {-1};
-        whole.visit((style, text) -> {
+        Game.get().visit(whole, (style, text) -> {
             if (found[0] < 0 && text.contains(piece) && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

@@ -3,6 +3,8 @@ package com.wynnchayuan.neoforge;
 import com.mojang.blaze3d.platform.InputConstants;
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
+import com.wynnchayuan.mc.McGfx;
 import com.wynnchayuan.platform.ClientCommands;
 import com.wynnchayuan.platform.Loader;
 import com.wynnchayuan.platform.Platform;
@@ -10,7 +12,6 @@ import com.wynnchayuan.platform.ScreenHooks;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
@@ -43,7 +44,7 @@ public final class NeoForgePlatform implements Platform {
 
     private static final List<KeyMapping.Category> CATEGORIES = new CopyOnWriteArrayList<>();
     private static final List<KeyMapping> KEYS = new CopyOnWriteArrayList<>();
-    private static final List<BiConsumer<GuiGraphics, DeltaTracker>> HUD = new CopyOnWriteArrayList<>();
+    private static final List<BiConsumer<Gfx, DeltaTracker>> HUD = new CopyOnWriteArrayList<>();
     private static final List<BooleanSupplier> CHAT_HIDDEN = new CopyOnWriteArrayList<>();
     private static volatile boolean keysRegistered;
 
@@ -55,7 +56,10 @@ public final class NeoForgePlatform implements Platform {
         });
         modBus.addListener(RegisterGuiLayersEvent.class, event -> {
             event.registerAboveAll(Identifier.fromNamespaceAndPath(WynnChaYuan.MOD_ID, "hud"),
-                    (graphics, delta) -> HUD.forEach(layer -> layer.accept(graphics, delta)));
+                    (graphics, delta) -> {
+                        Gfx gfx = new McGfx(graphics);
+                        HUD.forEach(layer -> layer.accept(gfx, delta));
+                    });
             event.wrapLayer(VanillaGuiLayers.CHAT, chat -> (graphics, delta) -> {
                 if (CHAT_HIDDEN.stream().noneMatch(BooleanSupplier::getAsBoolean)) {
                     chat.render(graphics, delta);
@@ -189,7 +193,7 @@ public final class NeoForgePlatform implements Platform {
     }
 
     @Override
-    public void addHud(Identifier id, BiConsumer<GuiGraphics, DeltaTracker> layer) {
+    public void addHud(Identifier id, BiConsumer<Gfx, DeltaTracker> layer) {
         HUD.add(layer);
     }
 

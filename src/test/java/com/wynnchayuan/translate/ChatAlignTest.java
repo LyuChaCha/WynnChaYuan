@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -129,7 +130,7 @@ public final class ChatAlignTest {
 
     private static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

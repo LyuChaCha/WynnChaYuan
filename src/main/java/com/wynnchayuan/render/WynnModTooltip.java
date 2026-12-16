@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
@@ -41,7 +42,7 @@ public final class WynnModTooltip {
         List<Style> styles = new ArrayList<>();
         List<StringBuilder> texts = new ArrayList<>();
         boolean[] joined = {false};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

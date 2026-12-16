@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
@@ -18,7 +19,7 @@ public final class NameWrapTest {
 
     private static final ToIntFunction<Component> WIDTH = c -> {
         int[] w = {0};
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             for (int i = 0; i < text.length(); i++) {
                 w[0] += text.charAt(i) > 0x2E80 ? 2 : 1;
             }
@@ -210,7 +211,7 @@ public final class NameWrapTest {
     private static int colourAt(Component line, int index) {
         int[] at = {0};
         int[] found = {-1};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (found[0] < 0 && at[0] + text.length() > index && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

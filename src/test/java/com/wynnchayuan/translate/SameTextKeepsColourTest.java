@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.SharedConstants;
 import net.minecraft.network.chat.Component;
@@ -59,7 +60,7 @@ public final class SameTextKeepsColourTest {
 
     private static String colours(Component c) {
         StringBuilder out = new StringBuilder();
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             out.append('[').append(text).append('|')
                .append(style.getColor() == null ? "-" : style.getColor().serialize())
                .append(']');

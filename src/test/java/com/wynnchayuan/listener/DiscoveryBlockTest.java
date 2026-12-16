@@ -6,6 +6,7 @@ import com.google.gson.JsonParser;
 import com.wynnchayuan.capture.CaptureStore;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.DiscoveryBlock;
 import com.wynnchayuan.translate.FlowedDebug;
 import com.wynnchayuan.translate.LineTranslator;
@@ -26,6 +27,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.function.ToIntFunction;
+import net.minecraft.network.chat.TextColor;
 
 import static com.wynnchayuan.Check.check;
 import static com.wynnchayuan.Check.failures;
@@ -64,7 +66,7 @@ public final class DiscoveryBlockTest {
 
     private static int measure(Component component) {
         int[] width = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 width[0] += SpaceOffset.decode(text);
             } else {
@@ -162,7 +164,7 @@ public final class DiscoveryBlockTest {
     private static List<Component> shown(Component whole) {
         List<Component> rows = new ArrayList<>();
         MutableComponent[] row = {Component.empty()};
-        whole.visit((style, text) -> {
+        Game.get().visit(whole, (style, text) -> {
             String[] parts = text.split("\n", -1);
             for (int i = 0; i < parts.length; i++) {
                 if (i > 0) {
@@ -182,7 +184,7 @@ public final class DiscoveryBlockTest {
     private static int lead(Component row) {
         int[] px = {0};
         boolean[] done = {false};
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             if (done[0]) {
                 return Optional.empty();
             }
@@ -209,7 +211,7 @@ public final class DiscoveryBlockTest {
 
     private static String visible(Component row) {
         StringBuilder out = new StringBuilder();
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             if (!SpaceOffset.isSpaceFont(style)) {
                 out.append(text);
             }
@@ -460,9 +462,9 @@ public final class DiscoveryBlockTest {
 
     private static boolean colourIs(Component row, ChatFormatting colour) {
         boolean[] ok = {true};
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             if (!text.isBlank() && !SpaceOffset.isSpaceFont(style)
-                    && (style.getColor() == null || style.getColor().getValue() != colour.getColor())) {
+                    && (style.getColor() == null || style.getColor().getValue() != TextColor.fromLegacyFormat(colour).getValue())) {
                 ok[0] = false;
             }
             return Optional.empty();

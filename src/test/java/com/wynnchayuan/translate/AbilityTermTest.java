@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 
 import net.minecraft.network.chat.Component;
@@ -92,7 +93,7 @@ public final class AbilityTermTest {
                all.contains("奧法尼姆") && !all.contains("Ophanim"));
         boolean[] coloured = {false};
         if (built != null) {
-            built.visit((style, text) -> {
+            Game.get().visit(built, (style, text) -> {
                 if (text.contains("結晶化") && style.getColor() != null
                         && style.getColor().getValue() == TERM_COLOUR) {
                     coloured[0] = true;
@@ -139,7 +140,7 @@ public final class AbilityTermTest {
         }
         for (int r = 0; r < out.size(); r++) {
             StringBuilder sb = new StringBuilder("    [" + r + "] ");
-            out.get(r).visit((style, text) -> {
+            Game.get().visit(out.get(r), (style, text) -> {
                 sb.append(style.isUnderlined() ? "_" + text + "_" : text);
                 return java.util.Optional.empty();
             }, Style.EMPTY);
@@ -155,7 +156,7 @@ public final class AbilityTermTest {
     private static Boolean underlined(List<Component> rows, String needle) {
         Boolean[] found = {null};
         for (Component row : rows) {
-            row.visit((style, text) -> {
+            Game.get().visit(row, (style, text) -> {
                 if (found[0] == null && text.contains(needle)) {
                     found[0] = style.isUnderlined();
                 }
@@ -232,7 +233,7 @@ public final class AbilityTermTest {
             return null;
         }
         Integer[] found = {null};
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             if (found[0] == null && text.contains(needle)) {
                 found[0] = style.getColor() == null ? 0 : style.getColor().getValue();
             }

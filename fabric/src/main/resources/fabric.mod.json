@@ -24,17 +24,18 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.18.4",
-    "minecraft": "~1.21.11",
-    "java": ">=21",
+    "fabricloader": "${fabricloader}",
+    "minecraft": "${minecraft}",
+    "java": "${java}",
     "fabric-api": "*",
-    "wynntils": ">=4.2.0 <5.0.0-"
+    "wynntils": "${wynntils}"
   },
   "suggests": {
     "modmenu": "*"
   },
   "mixins": [
-    "wynnchayuan.mixins.json"
+    "wynnchayuan.mixins.json",
+    "wynnchayuan.mc.mixins.json"
   ],
   "accessWidener": "wynnchayuan.accessWidener"
 }

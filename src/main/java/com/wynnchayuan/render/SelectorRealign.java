@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.SpaceOffset;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
@@ -46,7 +47,7 @@ public final class SelectorRealign {
         }
         List<Frag> frags = new ArrayList<>();
         boolean[] any = {false};
-        message.visit((style, text) -> {
+        Game.get().visit(message, (style, text) -> {
             frags.add(new Frag(style, text));
             any[0] |= PairedFont.absolutelyPositioned(style);
             return Optional.empty();

@@ -1,6 +1,7 @@
 package com.wynnchayuan.render;
 
 import com.wynnchayuan.ThirdPartyField;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.WmsBridge;
 
 import java.nio.charset.StandardCharsets;
@@ -80,11 +81,21 @@ public final class ThirdPartyFieldTest {
     }
 
     private static List<String> shadowUsers() throws Exception {
-        try (Stream<Path> files = Files.list(Path.of("src/main/java/com/wynnchayuan/mixin"))) {
+        try (Stream<Path> files = Stream.of(Path.of("src/main/java/com/wynnchayuan/mixin"),
+                        Path.of("src/mc" + Game.get().line() + "/java/com/wynnchayuan/mcmixin"))
+                .flatMap(ThirdPartyFieldTest::list)) {
             return files.filter(ThirdPartyFieldTest::usesShadow)
                     .map(p -> p.getFileName().toString())
                     .sorted()
                     .toList();
+        }
+    }
+
+    private static Stream<Path> list(Path dir) {
+        try {
+            return Files.list(dir);
+        } catch (java.io.IOException failure) {
+            throw new java.io.UncheckedIOException(failure);
         }
     }
 

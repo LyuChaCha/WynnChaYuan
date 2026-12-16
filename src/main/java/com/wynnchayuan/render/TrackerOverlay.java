@@ -3,13 +3,13 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.T;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.components.Models;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.FormattedCharSequence;
 
@@ -85,7 +85,7 @@ public final class TrackerOverlay {
         return config != null && !config.wynntilsUi();
     }
 
-    public static void render(GuiGraphics graphics) {
+    public static void render(Gfx graphics) {
         if (PanelsHidden.hidden()) {
             return;
         }
@@ -115,7 +115,7 @@ public final class TrackerOverlay {
         draw(graphics, lines, PanelPlace.saved(WynnChaYuan.config(), ModConfig.Overlay.TRACKER));
     }
 
-    static PanelBox draw(GuiGraphics graphics, List<Component> lines, PanelPlace place) {
+    static PanelBox draw(Gfx graphics, List<Component> lines, PanelPlace place) {
         Minecraft mc = Minecraft.getInstance();
         int lineHeight = mc.font.lineHeight + 1;
         int x = place.placed() ? place.x() : LEFT_MARGIN;

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -16,7 +17,7 @@ public final class TextSplit {
 
     private static List<Glyph> glyphs(Component text) {
         List<Glyph> out = new ArrayList<>();
-        text.visit((style, piece) -> {
+        Game.get().visit(text, (style, piece) -> {
             piece.codePoints().forEach(cp -> out.add(new Glyph(cp, style)));
             return Optional.empty();
         }, Style.EMPTY);

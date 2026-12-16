@@ -1,5 +1,6 @@
 package com.wynnchayuan.client;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.HoverEvent;
@@ -28,7 +29,7 @@ public final class ChatButtonsTest {
 
     private static List<String> commands(Component row) {
         List<String> out = new ArrayList<>();
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             if (style.getClickEvent() instanceof ClickEvent.RunCommand run
                     && style.getHoverEvent() != null && !out.contains(run.command())) {
                 out.add(run.command());

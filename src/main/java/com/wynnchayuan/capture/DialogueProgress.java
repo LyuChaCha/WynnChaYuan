@@ -1,5 +1,6 @@
 package com.wynnchayuan.capture;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 
@@ -23,7 +24,7 @@ public final class DialogueProgress {
             return;
         }
         int[] found = {-1};
-        message.visit((style, part) -> {
+        Game.get().visit(message, (style, part) -> {
             if (style != null && style.getFont() != null
                     && style.getFont().toString().contains(FONT)) {
                 part.codePoints().filter(cp -> cp >= 0xE000 && cp <= 0xE000 + FULL)

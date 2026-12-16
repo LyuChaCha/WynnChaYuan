@@ -2,6 +2,7 @@ package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.LineParts;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.SharedConstants;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -289,7 +290,7 @@ public final class ColumnCentreTest {
 
     private static java.util.List<Component> flatten(Component c) {
         java.util.List<Component> out = new java.util.ArrayList<>();
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             if (!text.isEmpty()) {
                 out.add(Component.literal(text).withStyle(style));
             }

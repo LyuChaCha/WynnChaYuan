@@ -2,14 +2,15 @@ package com.wynnchayuan.client;
 
 import com.mojang.blaze3d.platform.NativeImage;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.GameScreen;
+import com.wynnchayuan.game.GameTexture;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.render.PanelShot;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -21,7 +22,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Locale;
 
-public final class ShotScreen extends Screen {
+public final class ShotScreen extends GameScreen {
 
     private static final DateTimeFormatter STAMP =
             DateTimeFormatter.ofPattern("yyyy-MM-dd_HH.mm.ss", Locale.ROOT);
@@ -34,7 +35,7 @@ public final class ShotScreen extends Screen {
 
     private Identifier preview;
 
-    private DynamicTexture texture;
+    private GameTexture texture;
 
     private Component note = Component.empty();
 
@@ -50,8 +51,7 @@ public final class ShotScreen extends Screen {
         if (preview == null) {
             preview = Identifier.fromNamespaceAndPath(
                     WynnChaYuan.MOD_ID, "shot/" + System.nanoTime());
-            texture = new DynamicTexture(() -> "wynnchayuan-shot", shot);
-            this.minecraft.getTextureManager().register(preview, texture);
+            texture = Game.get().registerTexture(preview, "wynnchayuan-shot", shot);
         }
         int w = 150;
         int x = leftColumn() - w / 2;
@@ -93,8 +93,8 @@ public final class ShotScreen extends Screen {
 
 
     @Override
-    public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
-        super.render(graphics, mouseX, mouseY, delta);
+    protected void draw(Gfx graphics, int mouseX, int mouseY, float delta) {
+        super.draw(graphics, mouseX, mouseY, delta);
         int w = previewWidth();
         int h = previewHeight();
         int x = this.width - w - 12;
@@ -103,7 +103,7 @@ public final class ShotScreen extends Screen {
         int accent = WynnChaYuan.config().themeARGB();
         graphics.fill(x - 3, y - 3, x + w + 3, y + h + 3, accent);
         graphics.fill(x - 1, y - 1, x + w + 1, y + h + 1, 0xFF000000);
-        graphics.blit(RenderPipelines.GUI_TEXTURED, preview,
+        graphics.blit(preview,
                 x, y, 0f, 0f, w, h, w, h);
 
         int mid = leftColumn();
@@ -140,10 +140,10 @@ public final class ShotScreen extends Screen {
     @Override
     public void onClose() {
         if (texture != null) {
-            this.minecraft.getTextureManager().release(preview);
+            Game.get().releaseTexture(preview);
             texture = null;
         }
-        this.minecraft.setScreen(parent);
+        Game.get().setScreen(parent);
     }
 
     @Override

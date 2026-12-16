@@ -1,10 +1,10 @@
 package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModLog;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.WynnventoryBridge;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.network.chat.Component;
 
@@ -23,7 +23,7 @@ public final class WynnventoryLabels {
     private static Field scaleField;
     private static boolean broken;
 
-    public static boolean draw(GuiGraphics graphics, Object widget) {
+    public static boolean draw(Gfx graphics, Object widget) {
         if (broken || !WynnventoryBridge.active() || !(widget instanceof AbstractWidget placed)) {
             return false;
         }

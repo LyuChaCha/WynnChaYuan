@@ -2,6 +2,7 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.listener.RenderListener;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.TranslationStore;
@@ -10,7 +11,6 @@ import com.wynntils.core.components.Managers;
 import com.wynntils.features.tooltips.TooltipFittingFeature;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner;
 import net.minecraft.client.gui.screens.inventory.tooltip.DefaultTooltipPositioner;
@@ -44,7 +44,7 @@ public final class WynnventoryLayout {
         return drawing;
     }
 
-    public static boolean draw(GuiGraphics graphics, int mouseX, int mouseY,
+    public static boolean draw(Gfx graphics, int mouseX, int mouseY,
                                List<Component> vanilla, List<Component> custom) {
         try {
             if (graphics == null || custom == null || custom.isEmpty() || vanilla == null) {

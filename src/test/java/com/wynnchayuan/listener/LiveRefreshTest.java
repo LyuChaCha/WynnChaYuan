@@ -3,6 +3,7 @@ package com.wynnchayuan.listener;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.CaptureStore;
+import com.wynnchayuan.mc.TestEntities;
 import com.wynnchayuan.render.WynntilsText;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -14,7 +15,6 @@ import net.minecraft.SharedConstants;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.Bootstrap;
 import net.minecraft.world.entity.Display;
-import net.minecraft.world.entity.EntityType;
 
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
@@ -141,7 +141,7 @@ public final class LiveRefreshTest {
     }
 
     private static Display.TextDisplay display() {
-        return new Display.TextDisplay(EntityType.TEXT_DISPLAY, null);
+        return TestEntities.textDisplay();
     }
 
     private static void arrive(CaptureListener listener, Display.TextDisplay display, String raw) {

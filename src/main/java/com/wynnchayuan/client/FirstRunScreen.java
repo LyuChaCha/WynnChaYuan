@@ -10,8 +10,8 @@ import com.wynnchayuan.client.ui.Icons;
 import com.wynnchayuan.client.ui.Preview;
 import com.wynnchayuan.client.ui.Row;
 import com.wynnchayuan.client.ui.Surface;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.TitleScreen;
 
@@ -77,7 +77,7 @@ public final class FirstRunScreen extends CanvasScreen {
 
             @Override
             public void openPolicy() {
-                ConfirmLinkScreen.confirmLinkNow(FirstRunScreen.this, Presence.PRIVACY_URL);
+                Game.get().confirmLink(FirstRunScreen.this, Presence.PRIVACY_URL);
             }
 
             @Override
@@ -219,17 +219,17 @@ public final class FirstRunScreen extends CanvasScreen {
             return;
         }
         Minecraft mc = Minecraft.getInstance();
-        if (mc == null || mc.getOverlay() != null) {
+        if (mc == null || Game.get().overlayShowing()) {
             return;
         }
-        Screen screen = mc.screen;
+        Screen screen = Game.get().screen();
         boolean title = screen instanceof TitleScreen;
         boolean world = screen == null && mc.level != null && mc.player != null;
         if (!title && !world) {
             return;
         }
         shownThisSession = true;
-        mc.setScreen(new FirstRunScreen(screen));
+        Game.get().setScreen(new FirstRunScreen(screen));
     }
 
     @Override

@@ -5,12 +5,12 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.CurrentQuest;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.FlowedDebug;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.SpaceOffset;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.TextColor;
 
@@ -463,7 +463,7 @@ public final class DialogueOverlay {
         lastUpdate = 0;
     }
 
-    public static void render(GuiGraphics graphics) {
+    public static void render(Gfx graphics) {
         DialoguePanelRenderer.render(graphics);
     }
 }

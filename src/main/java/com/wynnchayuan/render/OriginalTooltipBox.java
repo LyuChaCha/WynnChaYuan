@@ -1,7 +1,7 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.minecraft.client.gui.GuiGraphics;
 import org.joml.Matrix3x2f;
 import org.joml.Vector2f;
 
@@ -44,7 +44,7 @@ public final class OriginalTooltipBox {
         return ownDepth > 0;
     }
 
-    public static void note(GuiGraphics graphics, int x, int y, int w, int h) {
+    public static void note(Gfx graphics, int x, int y, int w, int h) {
         try {
             if (ownDepth > 0 || WynnventoryLayout.drawing() || graphics == null || nowCount >= KEEP) {
                 return;

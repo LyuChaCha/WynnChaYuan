@@ -6,10 +6,10 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.ChatLog;
 import com.wynnchayuan.client.ui.ChatLogView;
 import com.wynnchayuan.client.ui.Styled;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.PanelShot;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.network.chat.Component;
@@ -163,7 +163,7 @@ final class ChatLogHost implements ChatLogView.Host {
         int pw = (int) Math.ceil(rect[2] * scale);
         int ph = (int) Math.ceil(rect[3] * scale);
         try {
-            Screenshot.takeScreenshot(mc.getMainRenderTarget(), full -> {
+            Game.get().screenshot(full -> {
                 boolean ok;
                 try (NativeImage image = full; NativeImage card = PanelShot.crop(image, px, py, pw, ph)) {
                     ok = ImageClipboard.copy(card, "ChatLogHost#image");

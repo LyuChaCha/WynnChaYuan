@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.google.gson.JsonObject;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -104,7 +105,7 @@ public final class PlayerTextRowTest {
         }
         StringBuilder flat = new StringBuilder();
         List<Integer> colours = new ArrayList<>();
-        c.visit((style, s) -> {
+        Game.get().visit(c, (style, s) -> {
             TextColor colour = style.getColor();
             for (int i = 0; i < s.length(); i++) {
                 flat.append(s.charAt(i));

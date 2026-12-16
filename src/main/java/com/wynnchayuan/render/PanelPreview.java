@@ -2,8 +2,8 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.PanelGap;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 
 import java.util.List;
@@ -36,7 +36,7 @@ public final class PanelPreview {
         editing = on;
     }
 
-    public static PanelBox draw(GuiGraphics graphics, ModConfig.Overlay which, Sample sample,
+    public static PanelBox draw(Gfx graphics, ModConfig.Overlay which, Sample sample,
                                 PanelPlace place) {
         if (graphics == null || which == null || sample == null) {
             return PanelBox.NONE;
@@ -63,7 +63,7 @@ public final class PanelPreview {
         public static final Following NONE = new Following(PanelBox.NONE, PanelBox.NONE);
     }
 
-    public static Following drawFollowing(GuiGraphics graphics, Sample original, Sample panel,
+    public static Following drawFollowing(Gfx graphics, Sample original, Sample panel,
                                           int mouseX, int mouseY, int gap,
                                           ModConfig.PanelSide side) {
         if (graphics == null || original == null || panel == null) {

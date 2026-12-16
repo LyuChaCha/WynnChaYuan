@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.MutableComponent;
@@ -37,7 +38,7 @@ public final class DpsRowTest {
         Style[] num = {null};
         Style[] word = {null};
         StringBuilder dump = new StringBuilder();
-        shown.visit((style, text) -> {
+        Game.get().visit(shown, (style, text) -> {
             dump.append("[").append(text).append(" ").append(style.getColor())
                 .append(" ").append(style.getFont()).append("]");
             if (text.contains("370")) {
@@ -70,7 +71,7 @@ public final class DpsRowTest {
         Component shown = out.get(out.size() - 1);
         Style[] sign = {null};
         Style[] digits = {null};
-        shown.visit((style, text) -> {
+        Game.get().visit(shown, (style, text) -> {
             if (text.contains("+")) {
                 sign[0] = style;
             }

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -42,7 +43,7 @@ public final class NoteColourProbe {
 
     private static void show(String what, Component c) {
         StringBuilder sb = new StringBuilder("  " + what + "：");
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             TextColor colour = style.getColor();
             sb.append("[")
               .append(colour == null ? "（無）" : colour.serialize())

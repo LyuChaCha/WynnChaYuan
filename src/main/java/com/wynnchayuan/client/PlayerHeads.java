@@ -1,9 +1,8 @@
 package com.wynnchayuan.client;
 
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.gui.components.PlayerFaceRenderer;
 import net.minecraft.client.resources.DefaultPlayerSkin;
 import net.minecraft.world.entity.player.PlayerSkin;
 import net.minecraft.world.item.component.ResolvableProfile;
@@ -20,11 +19,11 @@ public final class PlayerHeads {
 
     private PlayerHeads() {}
 
-    public static void draw(GuiGraphics g, String mcName, int x, int y, int size) {
+    public static void draw(Gfx g, String mcName, int x, int y, int size) {
         if (mcName == null || mcName.isBlank()) {
             return;
         }
-        PlayerFaceRenderer.draw(g, skinOf(mcName), x, y, size);
+        g.playerFace(skinOf(mcName), x, y, size);
     }
 
     private static PlayerSkin skinOf(String mcName) {

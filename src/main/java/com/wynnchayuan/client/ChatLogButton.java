@@ -4,11 +4,12 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.ChatLogView;
 import com.wynnchayuan.client.ui.Icons;
 import com.wynnchayuan.client.ui.Ui;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.platform.ScreenHooks;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.util.Util;
 
@@ -34,7 +35,7 @@ public final class ChatLogButton {
     }
 
     private static boolean coversChat() {
-        return active() && Minecraft.getInstance().screen instanceof ChatScreen;
+        return active() && Game.get().screen() instanceof ChatScreen;
     }
 
     private static void attach(ChatScreen chat) {
@@ -90,8 +91,7 @@ public final class ChatLogButton {
             return true;
         });
         hooks.allowKeyPress(event -> {
-            boolean ctrl = (event.modifiers() & (2 | 8)) != 0;
-            return !(active() && view.key(event.key(), ctrl));
+            return !(active() && view.key(Game.get().surfaceKey(event), Game.get().ctrlDown(event)));
         });
     }
 
@@ -171,7 +171,7 @@ public final class ChatLogButton {
         return b != null && Ui.in(x, y, b[0], b[1], b[2], b[3]) ? b : null;
     }
 
-    private static void render(ChatScreen chat, ChatLogView view, GuiGraphics g, int mouseX,
+    private static void render(ChatScreen chat, ChatLogView view, Gfx g, int mouseX,
                                int mouseY) {
         if (!shown()) {
             return;

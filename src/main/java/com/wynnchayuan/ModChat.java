@@ -2,6 +2,7 @@ package com.wynnchayuan;
 
 import com.wynnchayuan.capture.OwnOutputs;
 import com.wynnchayuan.client.ChatPill;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.ChatBlock;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
@@ -38,6 +39,6 @@ public final class ModChat {
             return;
         }
         OwnOutputs.note(bare);
-        ChatBlock.sendOurs(shown, () -> client.player.displayClientMessage(shown, false));
+        ChatBlock.sendOurs(shown, () -> Game.get().systemMessage(shown));
     }
 }

@@ -1,5 +1,6 @@
 package com.wynnchayuan.capture;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -67,7 +68,7 @@ public final class DialogueSpeaker {
 
     private static String of(Component component) {
         StringBuilder name = new StringBuilder();
-        component.visit((style, part) -> {
+        Game.get().visit(component, (style, part) -> {
             if (isNameplate(style)) {
                 name.append(part);
             }

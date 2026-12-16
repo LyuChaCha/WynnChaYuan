@@ -1,0 +1,32 @@
+# 1.21.11 與 26.4 不一樣的 API。共用程式（src/main、src/test、fabric/src/main）不能直接用，
+# 要經過 com.wynnchayuan.game 的 Game／Gfx／GameScreen；兩個版本各自的寫法放在 src/mc<版本>/。
+# 一行一條：正規表示式 <Tab> 改用什麼
+(?<!Game\.get\(\))\.visit\(	Game.get().visit(...)
+\.visitUnbounded\(	Game.get().visit(...)
+(?<!Game\.get\(\))\.setScreen\(	Game.get().setScreen(...)
+(?:(?<![\w.])(?:mc|client|minecraft)|getInstance\(\)|client\(\))\.screen\b	Game.get().screen()
+\.getOverlay\(\)	Game.get().overlayShowing()
+\.getToastManager\(\)	Game.get().toasts()
+\.displayClientMessage\(	Game.get().systemMessage(...)
+\bgui\.set(?:Title|Subtitle)\(	Game.get().title(...)／subtitle(...)
+\bmouseHandler\.[xy]pos\(	Game.get().mouseX()／mouseY()
+\bgetMainRenderTarget\(	Game.get().screenshot(...)
+\bUtil\.getPlatform\(\)	Game.get().openPath(...)
+\bSimpleSoundInstance\.forUI\(	Game.get().clickSound()
+\bPlayerFace(?:Renderer|Extractor)\b	Gfx.playerFace(...)
+\bChatFormatting\.getByName\(	LegacyFormat.byName(...)
+\bItemTooltipRenderEvent\b	Game.get().onItemTooltip(...)
+\bTerritory(?:Profile|Info)\b	Game.get().territoryAt(...)
+\.toFlatList\(	Game.get().visit(...)
+\bEntityTypes?\.TEXT_DISPLAY\b	src/mc<版本>/test 的 TestEntities
+\bProfileResult\b	var
+\borg\.lwjgl\.(?:glfw|sdl)\b	InputConstants.KEY_*、Game.get().held(...)
+\bInputConstants\.Type\.(?:KEYSYM|KEYBOARD)\b	Game.get().keyboard()
+\bInputConstants\.isKeyDown\(	Game.get().shiftDown()／held(...)
+\b(?:DynamicTexture|TextureResources|ExternalTextureProvider)\b	Game.get().registerTexture(...)
+\bConfirmLinkScreen\b	Game.get().confirmLink(...)
+\b(?:RenderPipelines|GuiPipeline)\b	Gfx.blit(...)
+\bGuiGraphics(?:Extractor)?\b	Gfx
+\bKey(?:Binding|Mapping)Helper\b	fabric/src/mc<版本>/ 的 FabricVersion
+\bScreenEvents\.after(?:Render|Extract)\b	fabric/src/mc<版本>/ 的 FabricVersion
+\bHudElementRegistry\b	fabric/src/mc<版本>/ 的 FabricVersion

@@ -4,6 +4,7 @@ import com.google.gson.JsonObject;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
 
@@ -115,7 +116,7 @@ public final class DialogueShakeTest {
         }
         List<TextColor> bangs = new ArrayList<>();
         List<TextColor> kana = new ArrayList<>();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (piece.contains("!!!!")) {
                 bangs.add(style.getColor());
             }
@@ -174,7 +175,7 @@ public final class DialogueShakeTest {
 
     private static String rawOnTtf(Component out) {
         String[] bad = {null};
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (bad[0] == null && ShaderColours.marker(style.getColor())
                     && !DialogueFonts.drawable(piece)) {
                 bad[0] = piece + " " + style.getColor();
@@ -272,7 +273,7 @@ public final class DialogueShakeTest {
 
     private static String text(Component out) {
         StringBuilder all = new StringBuilder();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             all.append(piece);
             return Optional.empty();
         }, Style.EMPTY);

@@ -7,15 +7,20 @@ repositories {
     mavenCentral()
 }
 
+def mcLine = project.ext.mcLine
+def javaRelease = mcLine == '1.21.11' ? 21 : 25
+
 sourceSets {
     main {
         java.srcDir rootProject.file('src/main/java')
+        java.srcDir rootProject.file("src/mc${mcLine}/java")
         resources.srcDir rootProject.file('src/main/resources')
+        resources.srcDir rootProject.file("src/mc${mcLine}/resources")
     }
     // 驗證程式直接沿用 main 的 classpath —— 那份已經被 Loom 重映射成 Mojang 名稱，
     // 若改用未重映射的原始 jar，跑起來會是 intermediary 名稱而對不上。
     test {
-        java.srcDirs = [rootProject.file('src/test/java')]
+        java.srcDirs = [rootProject.file('src/test/java'), rootProject.file("src/mc${mcLine}/test")]
         resources.srcDirs = [rootProject.file('src/test/resources')]
         compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
         runtimeClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
@@ -105,14 +110,13 @@ processResources {
 }
 
 tasks.withType(JavaCompile).configureEach {
-    it.options.release = 21
+    it.options.release = javaRelease
     it.options.encoding = 'UTF-8'
 }
 
 java {
     withSourcesJar()
-    sourceCompatibility = JavaVersion.VERSION_21
-    targetCompatibility = JavaVersion.VERSION_21
+    toolchain.languageVersion = JavaLanguageVersion.of(javaRelease)
 }
 
 jar {
@@ -317,29 +321,37 @@ tasks.withType(JavaExec).configureEach {
 tasks.register('checkMixinPackage') {
     group = 'verification'
     description = 'mixin 套件底下不能放被直接引用的一般類別'
-    def mixinsJson = rootProject.file('src/main/resources/wynnchayuan.mixins.json')
-    def mixinDir = rootProject.file('src/main/java/com/wynnchayuan/mixin')
+    def configs = [
+            [rootProject.file('src/main/resources/wynnchayuan.mixins.json'),
+             rootProject.file('src/main/java/com/wynnchayuan/mixin')],
+            [rootProject.file("src/mc${mcLine}/resources/wynnchayuan.mc.mixins.json"),
+             rootProject.file("src/mc${mcLine}/java/com/wynnchayuan/mcmixin")],
+    ]
     doLast {
-        def cfg = new groovy.json.JsonSlurper().parse(mixinsJson)
-        def allowed = [] as Set
-        ['client', 'server', 'mixins'].each { key ->
-            (cfg[key] ?: []).each { allowed << it.toString().tokenize('.').last() }
+        def stray = []
+        configs.each { mixinsJson, mixinDir ->
+            def cfg = new groovy.json.JsonSlurper().parse(mixinsJson)
+            def allowed = [] as Set
+            ['client', 'server', 'mixins'].each { key ->
+                (cfg[key] ?: []).each { allowed << it.toString().tokenize('.').last() }
+            }
+            if (cfg.plugin) {
+                allowed << cfg.plugin.toString().tokenize('.').last()
+            }
+            stray += mixinDir.listFiles()
+                    .findAll { it.name.endsWith('.java') }
+                    .collect { it.name - '.java' }
+                    .findAll { !allowed.contains(it) }
+                    .collect { "${mixinDir.name}/${it}" }
         }
-        if (cfg.plugin) {
-            allowed << cfg.plugin.toString().tokenize('.').last()
-        }
-        def stray = mixinDir.listFiles()
-                .findAll { it.name.endsWith('.java') }
-                .collect { it.name - '.java' }
-                .findAll { !allowed.contains(it) }
-                .sort()
         if (stray) {
             throw new GradleException(
                     "這幾個類別在 mixin 套件底下，但不是 mixins.json 列的 mixin：\n  "
-                    + stray.join('\n  ')
+                    + stray.sort().join('\n  ')
                     + "\n被 mixin 注入的程式碼引用到它們的話，實機載入時會丟"
                     + " IllegalClassLoadError。搬到別的套件（例如 render）。")
         }
     }
 }
 tasks.named('check') { dependsOn 'checkMixinPackage' }
+tasks.named('check') { dependsOn rootProject.tasks.named('checkSharedSources') }

@@ -3,8 +3,8 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.minecraft.client.Minecraft;
 import net.minecraft.world.item.component.CustomModelData;
 
 import java.lang.reflect.Field;
@@ -36,7 +36,7 @@ public final class HighlightModelCache {
             return null;
         }
         try {
-            if (guideScreen != null && guideScreen.isInstance(Minecraft.getInstance().screen)) {
+            if (guideScreen != null && guideScreen.isInstance(Game.get().screen())) {
                 return null;
             }
             boolean hide = hideStar(feature);

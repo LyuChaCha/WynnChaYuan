@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -112,7 +113,7 @@ final class DialogueScripts {
         }
         MutableComponent out = Component.empty();
         int[] pos = {0};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             int from = 0;
             for (int k = 1; k <= text.length(); k++) {
                 boolean cut = k == text.length()

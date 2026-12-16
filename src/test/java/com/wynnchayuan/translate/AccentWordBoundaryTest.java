@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 
 import net.minecraft.network.chat.Component;
@@ -115,7 +116,7 @@ public final class AccentWordBoundaryTest {
 
     private static List<String> pieces(Component built) {
         List<String> out = new ArrayList<>();
-        built.visit((style, s) -> {
+        Game.get().visit(built, (style, s) -> {
             out.add(s);
             return Optional.empty();
         }, Style.EMPTY);
@@ -124,7 +125,7 @@ public final class AccentWordBoundaryTest {
 
     private static Integer colourOf(Component built, String needle) {
         List<Integer> found = new ArrayList<>();
-        built.visit((style, s) -> {
+        Game.get().visit(built, (style, s) -> {
             if (s.contains(needle) && style.getColor() != null) {
                 found.add(style.getColor().getValue() & 0xFFFFFF);
             }

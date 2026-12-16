@@ -8,10 +8,10 @@ import com.wynnchayuan.PresenceAccount;
 import com.wynnchayuan.SafeFiles;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.Credits;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.entity.state.AvatarRenderState;
-import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.core.ClientAsset;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
@@ -374,7 +374,7 @@ public final class Capes {
                 Identifier id = Identifier.fromNamespaceAndPath(
                         WynnChaYuan.MOD_ID, "cape/" + safe + "/" + i);
                 String label = "wynnchayuan cape " + safe + " #" + i;
-                mc.getTextureManager().register(id, new DynamicTexture(() -> label, image));
+                Game.get().registerTexture(id, label, image);
                 textures[i] = id;
                 clock += Math.max(20, frame.delayMs());
                 ends[i] = clock;
@@ -390,7 +390,7 @@ public final class Capes {
     private static void release(Object state) {
         if (state instanceof Loaded loaded) {
             for (Identifier id : loaded.textures()) {
-                Minecraft.getInstance().getTextureManager().release(id);
+                Game.get().releaseTexture(id);
             }
         }
     }
