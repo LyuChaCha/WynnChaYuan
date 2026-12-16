@@ -19,10 +19,6 @@ public enum Loader {
         this.descriptor = descriptor;
     }
 
-    public String assetName(String version) {
-        return assetName(version, GameLine.LEGACY);
-    }
-
     public String assetName(String version, String line) {
         return assetPrefix + version + GameLine.assetSuffix(line) + JAR;
     }

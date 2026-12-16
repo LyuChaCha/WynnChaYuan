@@ -27,14 +27,14 @@ public final class SelfUpdateTest {
         check("★ 舊版或同版不算更新，不會降版", !Releases.isNewer("1.0.5", "1.0.6")
                 && !Releases.isNewer("1.0.6", "1.0.6") && !Releases.isNewer("1.0.5", "1.0.5_1"));
 
-        String url = SelfUpdate.assetUrl(Loader.FABRIC, "1.0.1_1");
-        check("★ Fabric 版下載帶 fabric 的那一顆（實際 " + url + "）",
+        String url = SelfUpdate.assetUrl(Loader.FABRIC, "1.0.12");
+        check("★ Fabric 版下載帶 fabric 與 +mc1.21.11 的那一顆（實際 " + url + "）",
                 url.equals("https://github.com/LyuChaCha/WynnChaYuan/releases/download/"
-                        + "v1.0.1_1/wynnchayuan-fabric-1.0.1_1.jar"));
-        String neoUrl = SelfUpdate.assetUrl(Loader.NEOFORGE, "1.0.1_1");
-        check("★ NeoForge 版下載自己那一顆（實際 " + neoUrl + "）",
+                        + "v1.0.12/wynnchayuan-fabric-1.0.12+mc1.21.11.jar"));
+        String neoUrl = SelfUpdate.assetUrl(Loader.NEOFORGE, "1.0.12");
+        check("★ NeoForge 版下載自己那一顆，也帶 +mc1.21.11（實際 " + neoUrl + "）",
                 neoUrl.equals("https://github.com/LyuChaCha/WynnChaYuan/releases/download/"
-                        + "v1.0.1_1/wynnchayuan-neoforge-1.0.1_1.jar"));
+                        + "v1.0.12/wynnchayuan-neoforge-1.0.12+mc1.21.11.jar"));
         check("沒指定載入器時照目前的載入器與版本線（" + Platform.get().loader() + "）",
                 java.util.Objects.equals(SelfUpdate.assetUrl("1.0.1_1"), GameLine.current()
                         .map(line -> SelfUpdate.assetUrl(Platform.get().loader(), line, "1.0.1_1")).orElse(null)));
@@ -46,13 +46,15 @@ public final class SelfUpdateTest {
         }
         check("下載放在設定資料夾底下的 update，不放 mods",
                 SelfUpdate.holding(tmp, "1.2.0", Loader.FABRIC)
-                        .equals(tmp.resolve("update").resolve("wynnchayuan-fabric-1.2.0.jar"))
+                        .equals(tmp.resolve("update").resolve("wynnchayuan-fabric-1.2.0+mc1.21.11.jar"))
                         && SelfUpdate.holding(tmp, "1.2.0", Loader.NEOFORGE)
-                        .equals(tmp.resolve("update").resolve("wynnchayuan-neoforge-1.2.0.jar")));
-        check("★ 三種檔名都認得出版本",
+                        .equals(tmp.resolve("update").resolve("wynnchayuan-neoforge-1.2.0+mc1.21.11.jar")));
+        check("★ 新舊檔名都認得出版本",
                 Loader.versionOf("wynnchayuan-1.0.9.jar").orElse("").equals("1.0.9")
                         && Loader.versionOf("wynnchayuan-fabric-1.0.9_1.jar").orElse("").equals("1.0.9_1")
-                        && Loader.versionOf("wynnchayuan-neoforge-1.1.0.jar").orElse("").equals("1.1.0"));
+                        && Loader.versionOf("wynnchayuan-neoforge-1.1.0.jar").orElse("").equals("1.1.0")
+                        && Loader.versionOf("wynnchayuan-fabric-1.0.12+mc1.21.11.jar").orElse("").equals("1.0.12")
+                        && Loader.versionOf("wynnchayuan-neoforge-1.0.12_1+mc1.21.11.jar").orElse("").equals("1.0.12_1"));
         for (String other : new String[] {"wynntils-4.2.8-fabric+MC-1.21.11.jar", "wynnchayuan-.jar",
                 "wynnchayuan-fabric-1.0.9.jar.part", "wynnchayuanplus-1.0.jar", "wynnchayuan-1.0.zip", null}) {
             check("★ 不是我們的檔名不認（" + other + "）", Loader.versionOf(other).isEmpty());
@@ -137,6 +139,16 @@ public final class SelfUpdateTest {
         Path picked = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
         check("★ 同一版兩種檔名只留一顆，留帶 fabric 的（實際 " + picked + "）",
                 named.equals(picked) && count(dir) == 1);
+        Path unlabelled = jar(dir.resolve("wynnchayuan-fabric-1.2.0.jar"), Loader.FABRIC, "wynnchayuan", "1.2.0", 100);
+        picked = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
+        check("★ 同一版沒標 MC 版本的舊檔名清掉，留帶 +mc 的（實際 " + picked + "）",
+                named.equals(picked) && !Files.exists(unlabelled) && count(dir) == 1);
+        Files.delete(named);
+        unlabelled = jar(dir.resolve("wynnchayuan-fabric-1.2.0.jar"), Loader.FABRIC, "wynnchayuan", "1.2.0", 100);
+        picked = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
+        check("★ 只剩沒標 MC 版本的舊檔名也認得（實際 " + picked + "）", unlabelled.equals(picked));
+        Files.delete(unlabelled);
+        named = jar(SelfUpdate.holding(tmp, "1.2.0", Loader.FABRIC), Loader.FABRIC, "wynnchayuan", "1.2.0", 100);
         Path newer = jar(dir.resolve("wynnchayuan-1.3.0.jar"), Loader.FABRIC, "wynnchayuan", "1.3.0", 100);
         picked = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
         check("★ 兩版都在的話留新的那一版（實際 " + picked + "）", newer.equals(picked) && count(dir) == 1);
@@ -180,14 +192,18 @@ public final class SelfUpdateTest {
         check("★ 26.4 下載帶 +mc26.4 的那一顆（實際 " + modern + "）",
                 modern.equals("https://github.com/LyuChaCha/WynnChaYuan/releases/download/"
                         + "v1.0.10/wynnchayuan-fabric-1.0.10+mc26.4.jar"));
-        check("★ 1.21.11 的檔名不變", SelfUpdate.assetUrl(Loader.FABRIC, GameLine.LEGACY, "1.0.10")
-                .equals(SelfUpdate.assetUrl(Loader.FABRIC, "1.0.10"))
-                && SelfUpdate.assetUrl(Loader.FABRIC, "1.0.10").endsWith("/wynnchayuan-fabric-1.0.10.jar"));
+        check("★ 1.21.11 也帶版本線", SelfUpdate.assetUrl(Loader.FABRIC, GameLine.LEGACY, "1.0.12")
+                .equals(SelfUpdate.assetUrl(Loader.FABRIC, "1.0.12"))
+                && SelfUpdate.assetUrl(Loader.FABRIC, "1.0.12").endsWith("/wynnchayuan-fabric-1.0.12+mc1.21.11.jar")
+                && SelfUpdate.assetUrl(Loader.NEOFORGE, GameLine.LEGACY, "1.0.12")
+                .endsWith("/wynnchayuan-neoforge-1.0.12+mc1.21.11.jar"));
         check("★ 帶版本線的檔名也認得版本號",
                 Loader.versionOf("wynnchayuan-fabric-1.0.10+mc26.4.jar").orElse("").equals("1.0.10"));
-        check("26.4 的暫存檔名帶版本線",
+        check("暫存檔名帶版本線",
                 SelfUpdate.holding(dir, "1.2.0", Loader.FABRIC, "26.4").getFileName().toString()
-                        .equals("wynnchayuan-fabric-1.2.0+mc26.4.jar"));
+                        .equals("wynnchayuan-fabric-1.2.0+mc26.4.jar")
+                        && SelfUpdate.holding(dir, "1.2.0", Loader.FABRIC, GameLine.LEGACY).getFileName().toString()
+                        .equals("wynnchayuan-fabric-1.2.0+mc1.21.11.jar"));
 
         Path modernJar = lined(dir.resolve("modern.jar"), "1.2.0", "\"~26.4\"");
         Path legacyJar = lined(dir.resolve("legacy.jar"), "1.2.0", "\"~1.21.11\"");
