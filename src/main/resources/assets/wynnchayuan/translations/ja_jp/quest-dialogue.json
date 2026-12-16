@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25336,
-  "translated": 25334,
+  "count": 25365,
+  "translated": 25363,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -16411,13 +16411,14 @@
   },
   "Acquiring Credentials#010": {
    "src": "Let's explore the airbase, then! We need to look for clues, lead the way.",
-   "dst": "じゃあ空軍基地を調べましょう！手がかりを探すので、先導をお願いします。",
+   "dst": "じゃあ{c2}空軍基地を調べましょう{/}！手がかりを探すので、先導をお願いします。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "",
    "speaker": "Doan",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}explore the airbase{/}"
   },
   "Acquiring Credentials#011": {
    "src": "Apparently they trade illegal products... There has to be a way of buying passports, I'm sure of it!",
@@ -16471,33 +16472,36 @@
   },
   "Acquiring Credentials#016": {
    "src": "I can't believe this place! They only have some rancid wheat stored here, what am I supposed to do with that? I'll take a carrot any day over... wheat.",
-   "dst": "信じられん場所だ！腐った小麦しか置いてない、こんなものどうしろと？小麦なんぞより…ニンジンの方がよっぽどいい。",
+   "dst": "信じられん場所だ！{c2}腐った小麦{/}しか置いてない、こんなものどうしろと？小麦なんぞより…ニンジンの方がよっぽどいい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "",
    "speaker": "Airship Commander",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}rancid wheat{/}"
   },
   "Acquiring Credentials#017": {
    "src": "All those other airship men carry around those vile face fruits, but I have to say, I've always had a soft spot for potatoes.",
-   "dst": "他の飛空艇乗りはみんなあの忌まわしい顔の実を持ち歩いてるが、正直、私は昔からジャガイモに目がなくてね。",
+   "dst": "他の飛空艇乗りはみんなあの{c2}忌まわしい顔の実{/}を持ち歩いてるが、正直、私は昔からジャガイモに目がなくてね。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "",
    "speaker": "Airship Commander",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}vile face fruits{/}"
   },
   "Acquiring Credentials#018": {
    "src": "I wish my airship was black, I can't say I'm a fan of that white palette...",
-   "dst": "飛空艇が黒ならよかったのに。あの白い配色はどうも好きになれん…",
+   "dst": "飛空艇が黒ならよかったのに。あの{c2}白い{/}配色はどうも好きになれん…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "",
    "speaker": "Airship Commander",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}white{/}"
   },
   "Acquiring Credentials#019": {
    "src": "[-{~} Quartz]",
@@ -16571,13 +16575,14 @@
   },
   "Acquiring Credentials#026": {
    "src": "The table's been set for the great feast, have stout or beer, what will it be?",
-   "dst": "宴の卓は整った。スタウトかビールか、どちらにする？",
+   "dst": "{c1}宴の卓は整った。スタウトかビールか、どちらにする？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 2",
    "speaker": "Barman",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}The table's been set for the great feast, have stout or beer, what will it be?{/}"
   },
   "Acquiring Credentials#027": {
    "src": "Is that a secret code...? Beer?",
@@ -16651,13 +16656,14 @@
   },
   "Acquiring Credentials#034": {
    "src": "The airship commanders love what they hate.",
-   "dst": "飛空艇の指揮官は、憎むものを愛する。",
+   "dst": "{c1}飛空艇の指揮官は、憎むものを愛する。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 3",
    "speaker": "Waiter",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}The airship commanders love what they hate.{/}"
   },
   "Acquiring Credentials#035": {
    "src": "I think we're getting onto something! Let's keep going.",
@@ -16681,23 +16687,25 @@
   },
   "Acquiring Credentials#037": {
    "src": "Hmmm... These crates are full of items. Maybe we could give some of them to the commanders?",
-   "dst": "うーん… この木箱、品物でいっぱいです。いくつか指揮官に渡してみましょうか？",
+   "dst": "うーん… この木箱、品物でいっぱいです。{c2}いくつか指揮官に渡してみましょうか？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 4",
    "speaker": "Doan",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}give some of them to the commanders?{/}"
   },
   "Acquiring Credentials#038": {
    "src": "Once torn, forever broken beyond repair.",
-   "dst": "一度裂ければ、二度と戻らぬ。",
+   "dst": "{c1}一度裂ければ、二度と戻らぬ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 4",
    "speaker": "Commander",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}Once torn, forever broken beyond repair.{/}"
   },
   "Acquiring Credentials#039": {
    "src": "Oh, let's keep going! Where can we go with that lead?",
@@ -16770,14 +16778,14 @@
    "source": "wiki"
   },
   "Acquiring Credentials#046": {
-   "src": "Exactly! Luckily for you, I'm in a good mood. There's an airship docked close by. We'll be able to take it and I can help you get an item.",
-   "dst": "その通り！運がいいな、今日の俺は機嫌がいい。近くに飛空艇が停まってる。そいつを拝借して、品物を手に入れる手伝いをしてやる。",
+   "src": "Exactly! Luckily for you, I'm in a good mood. There's an airship docked close by. We'll be able to take it and I can help you get an item!",
+   "dst": "その通り！運がいいな、今日の俺は機嫌がいい。近くに飛空艇が停まってる。そいつを拝借して、品物を手に入れる手伝いをしてやる！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 5",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "capture"
   },
   "Acquiring Credentials#047": {
    "src": "Uh... What do you think, {u}? I really need that passport, and well...you could get something out of this too, right?",
@@ -16847,13 +16855,14 @@
   },
   "Acquiring Credentials#053": {
    "src": "They're near the edge... Push them off.",
-   "dst": "端の近くにいる… 突き落とせ。",
+   "dst": "端の近くにいる… {c2}突き落とせ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 6",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}Push them off.{/}"
   },
   "Acquiring Credentials#054": {
    "src": "Uhh... I'm sure they're fine, I'm sure that fall wasn't too big...",
@@ -16987,23 +16996,25 @@
   },
   "Acquiring Credentials#067": {
    "src": "We can't get to the nest with so many pirates on the way, kill them!",
-   "dst": "こんなに海賊がいちゃ巣にたどり着けない、倒せ！",
+   "dst": "こんなに海賊がいちゃ巣にたどり着けない、{c2}倒せ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 7",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}kill them!{/}"
   },
   "Acquiring Credentials#068": {
    "src": "Alright, follow me! Let's go harvest that egg!",
-   "dst": "よし、ついて来い！卵を採りに行くぞ！",
+   "dst": "よし、{c2}ついて来い！{/}卵を採りに行くぞ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 7",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}follow me!{/}"
   },
   "Acquiring Credentials#069": {
    "src": "Protect me while I harvest the egg, human!",
@@ -17047,13 +17058,14 @@
   },
   "Acquiring Credentials#073": {
    "src": "Soldier, don't let them hit us! Attack the cannonballs using your weapon before they hit our airship to deflect them!",
-   "dst": "兵士、当てさせるな！飛空艇に当たる前に、武器で砲弾を攻撃して弾き返せ！",
+   "dst": "兵士、当てさせるな！飛空艇に当たる前に、{c2}武器で砲弾を攻撃{/}して弾き返せ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 7",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}Attack the cannonballs using your weapon{/}"
   },
   "Acquiring Credentials#074": {
    "src": "We can't take more cannon shots... We're wasting our time, let's get going! We got bigger fish to fry!",
@@ -17107,13 +17119,14 @@
   },
   "Acquiring Credentials#079": {
    "src": "Go back to the Barman at the Inn and tell him 'I'm not thirsty, I always carry a bottle.'",
-   "dst": "宿屋のバーテンのところへ戻って、こう言え。「喉は渇いてない、いつも瓶を持ち歩いてる」。",
+   "dst": "宿屋のバーテンのところへ戻って、こう言え。「{c2}喉は渇いてない、いつも瓶を持ち歩いてる{c:#FFFFFF}」。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 8",
    "speaker": "Mechanic",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}I'm not thirsty, I always carry a bottle{/}"
   },
   "Acquiring Credentials#080": {
    "src": "That might just give you the chance you need to get in. Good luck!",
@@ -17127,13 +17140,14 @@
   },
   "Acquiring Credentials#081": {
    "src": "Thank you for your help, sir... Let's go back to the bar, then.",
-   "dst": "助けてくれてありがとうございます… じゃあ、酒場に戻りましょう。",
+   "dst": "助けてくれてありがとうございます… {c2}じゃあ、酒場に戻りましょう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 8",
    "speaker": "Doan",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}Let's go back to the bar{/}"
   },
   "Acquiring Credentials#082": {
    "src": "Here we are again. Let's talk to the Barman.",
@@ -17347,13 +17361,14 @@
   },
   "Acquiring Credentials#103": {
    "src": "Talk only to the Black Market member in the end of the hallway and do not talk to anyone else.",
-   "dst": "廊下の突き当たりにいる闇市の者とだけ話せ。他の誰とも口をきくな。",
+   "dst": "廊下の突き当たりにいる闇市の者とだけ話せ。他の誰とも{c2}口をきくな{/}。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 8",
    "speaker": "Barman",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}do not{/} {c2}は太字"
   },
   "Acquiring Credentials#104": {
    "src": "Let's go, {u}.",
@@ -17436,14 +17451,14 @@
    "source": "wiki"
   },
   "Acquiring Credentials#112": {
-   "src": "Good luck, and do try not to get killed.",
-   "dst": "幸運を。死なないようにな。",
+   "src": "Good luck, and do try not to get killed...",
+   "dst": "幸運を。死なないようにな…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Acquiring Credentials",
    "stage": "Stage 9",
    "speaker": "Market Member",
-   "source": "wiki"
+   "source": "capture"
   },
   "Acquiring Credentials#113": {
    "src": "Talk to the Merchants and try to get {~} emeralds to buy a passport.",
@@ -17544,6 +17559,291 @@
    "stage": "Stage 11",
    "speaker": "Doan",
    "source": "wiki"
+  },
+  "Acquiring Credentials#123": {
+   "src": "This place is pretty big... I wonder where the Black Market could be hiding?",
+   "dst": "ここはかなり広いですね……闇市場はどこに隠れているんだろう？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 2",
+   "speaker": "Doan",
+   "source": "capture"
+  },
+  "Acquiring Credentials#124": {
+   "src": "Uh... {u}, I don't think we have time to shop. And these shirts... They're very expensive! I don't think I could afford one even if I wanted one...",
+   "dst": "えっと…{u}、買い物をする時間はないと思うよ。それに、このシャツ……すごく高いし！ たとえ欲しくても、私には買えないと思う……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 2",
+   "speaker": "Doan",
+   "source": "capture"
+  },
+  "Acquiring Credentials#125": {
+   "src": "The barman seems to be busy right now. It'd be best not to interrupt him.",
+   "dst": "バーテンダーは忙しそうだ。邪魔をしないほうがいいだろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Acquiring Credentials#126": {
+   "src": "It's weird that the third guy doesn't have anything to eat... What kind of a restaurant even is this?",
+   "dst": "3人目の人が食べるものが何もないなんて変だな……一体どんなレストランなんだろう？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "Doan",
+   "source": "capture"
+  },
+  "Acquiring Credentials#127": {
+   "src": "It's impolite to start eating until everyone's been served...",
+   "dst": "全員に料理が配られるまで食べちゃダメだ……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "Llevigar Citizen",
+   "source": "capture"
+  },
+  "Acquiring Credentials#128": {
+   "src": "Did they finish washing the dishes yet?",
+   "dst": "もうお皿を洗い終わったかな？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "Detlas Citizen",
+   "source": "capture"
+  },
+  "Acquiring Credentials#129": {
+   "src": "C'mon, hurry up! It doesn't take THAT long to get a plate clean for me!",
+   "dst": "さあ、早くしてよ！お皿をきれいに洗うのに、そんなに時間がかかるわけないでしょ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "Cinfras Citizen",
+   "source": "capture"
+  },
+  "Acquiring Credentials#130": {
+   "src": "This table simply won't do... A table set for two, but with three people at it? What are we to do?",
+   "dst": "このテーブルじゃどうにもならない……2人用のテーブルなのに、3人も座るなんて？　どうすればいいんだ？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "Waiter",
+   "source": "capture"
+  },
+  "Acquiring Credentials#131": {
+   "src": "This doesn't look like water...",
+   "dst": "これは水には見えない……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Acquiring Credentials#132": {
+   "src": "Why would you put your hand in the furnace...",
+   "dst": "なぜわざわざ手を炉の中に入れるんだろう……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Acquiring Credentials#133": {
+   "src": "The waiter seems busy at the moment. It'd be best to move on.",
+   "dst": "ウェイターは忙しそうだ。別の店に行ったほうがいいだろう。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Acquiring Credentials#134": {
+   "src": "The citizens appear to be chatting about various local topics.",
+   "dst": "市民たちは地元のさまざまな話題についておしゃべりしているようだ。",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Acquiring Credentials#135": {
+   "src": "Well, maybe I was wrong. How could anything with this friendly face be evil?",
+   "dst": "まあ、私が間違っていたのかもしれん。こんなに愛想のいい顔をしたものが、邪悪なわけがないだろう？",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "Airship Commander",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#136": {
+   "src": "These crates are full of items... Maybe we could give some of them to the commanders?",
+   "dst": "うーん… この木箱、品物でいっぱいです…{c2}いくつか指揮官に渡してみましょうか？{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "Doan",
+   "source": "wiki",
+   "note": "{c2}give some of them to the commanders?{/}"
+  },
+  "Acquiring Credentials#137": {
+   "src": "Wheat's not bad at all, is it? Better than I would have expected.",
+   "dst": "小麦も全然悪くないじゃないか？思っていたよりずっといい。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "Airship Commander",
+   "source": "wiki",
+   "note": ""
+  },
+  "Acquiring Credentials#138": {
+   "src": "Meet Doan at [-{~}, {~}, -{~}] to keep exploring the Airbase.",
+   "dst": "[-{~}, {~}, -{~}]で Doan と合流し、空軍基地の探索を続ける。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "wiki",
+   "note": ""
+  },
+  "Acquiring Credentials#139": {
+   "src": "Let's keep going {u}! We have to look for clues on how to enter the Black Market.",
+   "dst": "さあ、進もう {u}！闇市場に入るための手がかりを探さなきゃ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 4",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#140": {
+   "src": "So, something torn? Broken beyond repair? Well, whatever it is, it's probably further into this airbase...",
+   "dst": "じゃあ、何かが破れたのでしょうか？　それとも、もう修復不能なほど壊れてしまったのでしょうか？　まあ何であれ、おそらくこの空軍基地の奥の方にあるのかな……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 5",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#141": {
+   "src": "Talk to Doan and the Mechanic at [-{~}, {~}, -{~}].",
+   "dst": "[-{~}, {~}, -{~}]にいる Doan と整備士に話しかける。",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#142": {
+   "src": "{u}, we're almost done! All we have to do is get into that Black Market, get ourselves some passports, and get out!",
+   "dst": "{u}、もうすぐですよ！あとはあの闇市場に潜り込んで、パスポートを手に入れて、さっさと出航するだけですよ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 8",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#143": {
+   "src": "{u}, don't leave me now! We're almost done...",
+   "dst": "{u}、今ここで私を置いていかないで！もうすぐ終わるんだから……",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 8",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#144": {
+   "src": "Okay, this should be simple. Just get up to five bids, get {~} emeralds, buy some passports. Easy.",
+   "dst": "よし、簡単なはずです。値上げは五回まで、{~} エメラルド集めて、パスポートを買う。楽勝ですよね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "Stage 10",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#145": {
+   "src": "... I can't believe... I didn't actually have to do any of that...",
+   "dst": "…信じられない…僕、あんなこと全部しなくてよかったなんて…",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "",
+   "speaker": "Doan",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#146": {
+   "src": "Well, I've given you the passports. If that's all you needed, you may as well leave now.",
+   "dst": "さて、パスポートは渡した。用がそれだけなら、もう帰っていいぞ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "",
+   "speaker": "Market Member",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#147": {
+   "src": "Well, well well well! A new face here, eh?! So how many explosives can I do you for? Two tons?? Three tons?!",
+   "dst": "おや、おや、おや、おや！　ここに新しい顔ぶれがいたのかい？！　さて、爆発物をどれくらい用意しようか？　2トン？？　3トン？！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "",
+   "speaker": "Black Market Merchant",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#148": {
+   "src": "...Mushrooms.",
+   "dst": "…キノコ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "",
+   "speaker": "Black Market Merchant",
+   "source": "capture",
+   "note": ""
+  },
+  "Acquiring Credentials#149": {
+   "src": "You there. You look like you have a good eye for a deal, right? Anything I can get for you?",
+   "dst": "そこのあなた。お買い得品を見分ける目があるようですね？何かお探しですか？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Acquiring Credentials",
+   "stage": "",
+   "speaker": "Black Market Merchant",
+   "source": "capture",
+   "note": ""
   },
   "Aldorei's Secret Part I#000": {
    "src": "For the safety of the citizens, these doors shall remain shut until the criminal is captured.",
@@ -117441,13 +117741,14 @@
   },
   "Murder Mystery#000": {
    "src": "It's some kind of snake symbol, but it's probably not useful to you now.",
-   "dst": "何かの蛇の紋章だが、今の君にはおそらく役に立たないだろう。",
+   "dst": "{c1}何かの蛇の紋章だが、今の君にはおそらく役に立たないだろう。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}It's some kind of snake symbol, but it's probably not useful to you now.{/}"
   },
   "Murder Mystery#001": {
    "src": "If you find any more leads remember to come to me - and if you find the murder weapon, make sure to bring it to us immediately!",
@@ -117456,88 +117757,96 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#002": {
    "src": "Have you made any progress? There was a smashed window in there, it might be a good place to start.",
-   "dst": "進展はあったか？あそこに割れた窓があった。そこから始めるのがよいかもしれない。",
+   "dst": "進展はあったか？あそこに{c2}割れた窓{/}があった。そこから始めるのがよいかもしれない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
-   "source": "captured"
+   "speaker": "Detective Lorias",
+   "source": "captured",
+   "note": "{c2}a smashed window in there{/}"
   },
   "Murder Mystery#003": {
    "src": "It looks like the victim's head was somehow detatched from his body...",
-   "dst": "被害者の頭は、どうやってか胴体から切り離されたようだ……",
+   "dst": "{c1}被害者の頭は、何かしらの方法で胴体から切り離されたようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}It looks like the victim's head was somehow detatched from his body...{/}"
   },
   "Murder Mystery#004": {
    "src": "The victim's book collection seems to be exclusively made up of dimestore romance novels.",
-   "dst": "被害者の蔵書は、どうやら安物の恋愛小説ばかりのようだ。",
+   "dst": "{c1}被害者の蔵書は、どうやら安物の恋愛小説ばかりのようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}The victim's book collection seems to be exclusively made up of dimestore romance novels.{/}"
   },
   "Murder Mystery#005": {
    "src": "This painting doesn't seem to have anything to do with the murder, but its a nice landscape of {p}.",
-   "dst": "この絵は殺人とは関係がなさそうだが、なかなかよい {p} の風景画だ。",
+   "dst": "{c1}この絵は殺人とは関係がなさそうだが、なかなかよい {p} の風景画だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}This painting doesn't seem to have anything to do with the murder, but its a nice landscape of {p}.{/}"
   },
   "Murder Mystery#006": {
    "src": "This half-finished letter seems to be asking for a loan to pay off some kind of debt...",
-   "dst": "この書きかけの手紙は、何かの借金を返すために金を貸してほしいと頼んでいるようだ……",
+   "dst": "{c1}この書きかけの手紙は、何かの借金を返すために金を貸してほしいと頼んでいるようだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}This half-finished letter seems to be asking for a loan to pay off some kind of debt...{/}"
   },
   "Murder Mystery#007": {
    "src": "It looks like the attacker managed to break in through the window.",
-   "dst": "襲った者は窓から押し入ったようだ。",
+   "dst": "{c1}襲った者は窓から押し入ったようだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}It looks like the attacker managed to break in through the window.{/}"
   },
   "Murder Mystery#008": {
    "src": "It's a letter addressed to someone called Rohem in House No. {~} in {p}.",
-   "dst": "{p} の {~} 番の家に住む Rohem という者に宛てた手紙だ。",
+   "dst": "{c1}{p} の {~} 番の家に住む Rohem という者に宛てた手紙だ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "Tattered Letter",
-   "source": "captured"
+   "speaker": "",
+   "source": "captured",
+   "note": "{c1}It's a letter addressed to someone called Rohem in House No. {~} in {p}.{/}"
   },
   "Murder Mystery#009": {
    "src": "If you can find it, it will show you the way to get into the sewers. I'm sorry, I would tell you more if I knew more. But good luck with your investigation.",
-   "dst": "それを見つければ、下水道への道が分かるはずだ。すまないが、知っているのはここまでだ。捜査の幸運を祈るよ。",
+   "dst": "それを見つければ、{c2}下水道への道が分かるはずだ。{/}すまないが、知っているのはここまでだ。捜査の幸運を祈るよ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 2",
    "speaker": "Rohem",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}it will show you the way to get into the sewers.{/}"
   },
   "Murder Mystery#010": {
    "src": "Some of those gamblers had a symbol built into their homes, shaped like a snake. If you find it, it'll show you the way into the sewers. Good luck, officer.",
@@ -117551,23 +117860,25 @@
   },
   "Murder Mystery#011": {
    "src": "The barkeeper takes the snake symbol and examines it for a moment before nodding and giving it back to you.",
-   "dst": "酒場の主人は蛇の印を受け取り、しばらく眺めてからうなずいて、あなたに返した。",
+   "dst": "{c1}酒場の主人は蛇の印を受け取り、しばらく眺めてからうなずいて、あなたに返した。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}The barkeeper takes the snake symbol and examines it for a moment before nodding and giving it back to you.{/}"
   },
   "Murder Mystery#012": {
    "src": "The barkeeper gestures down to the open trapdoor.",
-   "dst": "酒場の主人は、開いた跳ね上げ戸のほうを身ぶりで示した。",
+   "dst": "{c1}酒場の主人は、開いた跳ね上げ戸のほうを身ぶりで示した。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}The barkeeper gestures down to the open trapdoor.{/}"
   },
   "Murder Mystery#013": {
    "src": "But the day he brought Eminar 'round, though, it got ugly fast. Kept borrowing Rohem's emeralds and losing, til neither of em had anythin' left.",
@@ -117601,33 +117912,36 @@
   },
   "Murder Mystery#016": {
    "src": "Ya can then hit and get another card as many times as ya want, or stand and end ya turn. The aim is to get the value of your hand as close to {~} as possible!",
-   "dst": "好きなだけヒットしてカードを引くか、スタンドで手番を終える。手札の合計をできるだけ {~} に近づけるのが目的だ！",
+   "dst": "好きなだけ{c2}ヒット{/}してカードを引くか、{c2}スタンド{/}で手番を終える。手札の合計をできるだけ {c2}{~}{/} に近づけるのが目的だ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}hit{/} , {c2}stand{/} , {c2}{~}{/}"
   },
   "Murder Mystery#017": {
    "src": "It seems like you better go have a chat with Rohem...",
-   "dst": "どうやら Rohem と話をしたほうがよさそうだ……",
+   "dst": "{c1}どうやら Rohem と話をしたほうがよさそうだ……{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}It seems like you better go have a chat with Rohem...{/}"
   },
   "Murder Mystery#018": {
    "src": "You should look around for clues that tie Rohem to the murder.",
-   "dst": "Rohem を殺人に結びつける手がかりを探し回るべきだ。",
+   "dst": "{c1}Rohem を殺人に結びつける手がかりを探し回るべきだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}You should look around for clues that tie Rohem to the murder.{/}"
   },
   "Murder Mystery#019": {
    "src": "Get out of my house, officer, and don't you dare go rooting around in my property!",
@@ -117641,23 +117955,25 @@
   },
   "Murder Mystery#020": {
    "src": "It's a dirty shovel - it must've been used recently to dig something up.",
-   "dst": "泥だらけのシャベルだ――最近、何かを掘り起こすのに使われたに違いない。",
+   "dst": "{c1}泥だらけのシャベルだ――最近、何かを掘り起こすのに使われたに違いない。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}It's a dirty shovel - it must've been used recently to dig something up.{/}"
   },
   "Murder Mystery#021": {
    "src": "There's a trail of muddy footprints leading back into the house.",
-   "dst": "泥の足跡が家の中へ続いている。",
+   "dst": "{c1}泥の足跡が家の中へ続いている。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}There's a trail of muddy footprints leading back into the house.{/}"
   },
   "Murder Mystery#022": {
    "src": "Whatever, you pale-faced walking cowlick. You're headed to {p} with a charge of first-class murder. Guards, take him away.",
@@ -117681,23 +117997,24 @@
   },
   "Murder Mystery#024": {
    "src": "Looks like the symbol has something carved in on the back...",
-   "dst": "紋章の裏に何か刻まれているようだ…",
+   "dst": "{c1}紋章の裏に何か刻まれているようだ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}Looks like the symbol has something carved in on the back...{/}"
   },
   "Murder Mystery#025": {
-   "src": "Talk to Detective Lorias at [-{~}, -{~}].",
-   "dst": "[-{~}, -{~}] にいる Lorias 探偵と話す。",
+   "src": "Talk to Detective Lorias in {p} suburbs at [-{~}, {~}, -{~}].",
+   "dst": "{p} 郊外の [-{~}, {~}, -{~}] で Lorias 刑事と話す。",
    "role": "desc",
    "kind": "objective",
    "quest": "Murder Mystery",
    "stage": "Stage 1",
    "speaker": "",
-   "source": "wiki"
+   "source": "capture"
   },
   "Murder Mystery#026": {
    "src": "Stand back, human! This is a crime scene, under my authority. I cannot let you inside.",
@@ -117751,13 +118068,14 @@
   },
   "Murder Mystery#031": {
    "src": "I'll make sure no one stops you inside the crime scene. Head inside the house and see if you can find anything helpful.",
-   "dst": "現場で誰にも止められないようにしておく。家に入って、役立つ物がないか調べてくれ。",
+   "dst": "{c:#FFFFFF}現場で誰にも止められないようにしておく。{c2}家に入って、役立つ物がないか調べてくれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 1",
    "speaker": "Detective Lorias",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c:#FFFFFF}I'll make sure no one stops you inside the crime scene.{c2}Head inside the house and see if you can find anything helpful.{/}"
   },
   "Murder Mystery#032": {
    "src": "My soldiers and I will keep watch outside the house, and make sure you're not disturbed. Be careful in there!",
@@ -117841,13 +118159,14 @@
   },
   "Murder Mystery#040": {
    "src": "Back to the point, many of them, including poor Eminar, had a symbol built into the sides of their homes, shaped like a snake. A proof of membership, you could say.",
-   "dst": "話を戻そう。気の毒な Eminar を含め、多くの会員は家の側面に蛇の形の紋章を組み込んでいた。会員の証、とでも言おうか。",
+   "dst": "話を戻そう。気の毒な Eminar を含め、多くの会員は{c2}家の側面に蛇の形の紋章を組み込んでいた。{/}会員の証、とでも言おうか。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 2",
    "speaker": "Rohem",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}had a symbol built into the sides of their homes, shaped like a snake.{/}"
   },
   "Murder Mystery#041": {
    "src": "Return to the victim's house at [-{~}, {~}, -{~}] to find a snake symbol.",
@@ -117911,23 +118230,25 @@
   },
   "Murder Mystery#047": {
    "src": "It was a good day for me, for obvious reasons, don'cha see! But Rohem was furious. Dead drunk, too, but what else is new!",
-   "dst": "俺にとっちゃいい日だったさ、言うまでもなくな！だが Rohem は激怒してた。泥酔もしてたが、いつものことだ！",
+   "dst": "俺にとっちゃいい日だったさ、言うまでもなくな！{c2}だが Rohem は激怒してた。{/}泥酔もしてたが、いつものことだ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 4",
    "speaker": "Valimare",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}But Rohem was furious.{/}"
   },
   "Murder Mystery#048": {
    "src": "Neither of 'em has been back since, though in Eminar's case, I can see why! And I hope that's enough for ya, 'cause that's all I got.",
-   "dst": "それ以来どっちも来てねえ。Eminar の方は理由が分かるがな！これで足りるといいが、知ってるのはこれだけだ。",
+   "dst": "{c1}それ以来どっちも来てねえ。Eminar の方は理由が分かるがな！これで足りるといいが、知ってるのはこれだけだ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 4",
    "speaker": "Valimare",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}Neither of 'em has been back since, though in Eminar's case, I can see why! And I hope that's enough for ya, 'cause that's all I got.{/}"
   },
   "Murder Mystery#049": {
    "src": "Confront Rohem about the murder at house #{~} in {p}.",
@@ -117991,13 +118312,14 @@
   },
   "Murder Mystery#055": {
    "src": "Besides, have you ever heard of a little thing called evidence? You don't have any proof!",
-   "dst": "それに「証拠」というちょっとしたものを聞いたことはあるかね？証拠などないだろう！",
+   "dst": "それに「証拠」というちょっとしたものを聞いたことはあるかね？{c2}証拠などないだろう！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 5",
    "speaker": "Rohem",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}You don't have any proof!{/}"
   },
   "Murder Mystery#056": {
    "src": "Now, officer, if you don't have a proper warrant, I expect you to vacate my property immediately!",
@@ -118101,13 +118423,14 @@
   },
   "Murder Mystery#066": {
    "src": "Heya there! Fancy a quick game of blackjack?",
-   "dst": "よう！ブラックジャックを一勝負どうだい？",
+   "dst": "よう！{c2}ブラック{c3}ジャック{/}を一勝負どうだい？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}black{c3}jack{c2}?{/} blackjack? は太字"
   },
   "Murder Mystery#067": {
    "src": "Alrighty, let's play some blackjack!",
@@ -118191,23 +118514,47 @@
   },
   "Murder Mystery#075": {
    "src": "And if ya get a blackjack - that's an ace and a picture card or a ten - ya automatically get double ya money back!",
-   "dst": "ブラックジャック、つまりエースと絵札か10が揃ったら、自動で賭け金が倍になって戻ってくる！",
+   "dst": "{c2}ブラック{c3}ジャック{c:#FFFFFF}、つまり{c2}エースと絵札か10が揃ったら、自動で賭け金が倍になって戻ってくるぜ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c:#FFFFFF}And if ya get a {c2}black{c3}jack{c2} - that's an ace and a picture card or a ten - ya automatically get double ya money back!"
   },
   "Murder Mystery#076": {
    "src": "Sound fair enough? Alrighty, just right-click me again to play!",
-   "dst": "公平だろ？よっしゃ、もう一回右クリックで始めるぜ！",
+   "dst": "公平だろ？よっしゃ、もう一回{c2}右クリック{/}で始めるぜ！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}right-click{/}"
+  },
+  "Murder Mystery#077": {
+   "src": "The barkeeper looks at you silently as she washes and dries some glasses...",
+   "dst": "{c1}酒場の主人は、グラスを洗って拭きながら、黙ってこちらを見つめている……{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Murder Mystery",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "capture",
+   "note": "{c1}The barkeeper looks at you silently as she washes and dries some glasses...{/}"
+  },
+  "Murder Mystery#078": {
+   "src": "Enter the number of emeralds you wish to bet (min {~}², max {~}²) or type 'cancel' to cancel:",
+   "dst": "賭けたいエメラルドの数を入力しよう(最小 {c2}{~}²{/}、最大 {c2}{~}²{/})。キャンセルする場合は「{c3}cancel{/}」と入力しよう：",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Murder Mystery",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "capture",
+   "note": "{c2}{~}²{/} , {c3}cancel{/}"
   },
   "Mushroom Man#000": {
    "src": "I'm sorry, recruit, but that passage is blocked. We used to use it, but not anymore...",
