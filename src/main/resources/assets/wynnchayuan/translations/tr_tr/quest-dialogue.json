@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "tr_tr",
-  "count": 25336,
-  "translated": 25334,
+  "count": 25339,
+  "translated": 25337,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -116728,7 +116728,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#002": {
@@ -116738,7 +116738,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#003": {
@@ -116798,7 +116798,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "Tattered Letter",
+   "speaker": "",
    "source": "captured"
   },
   "Murder Mystery#009": {
@@ -116842,6 +116842,16 @@
    "source": "captured"
   },
   "Murder Mystery#013": {
+   "src": "The barkeeper looks at you silently as she washes and dries some glasses...",
+   "dst": "Barmen birkaç bardağı yıkayıp kurularken sessizce sana bakıyor...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Murder Mystery",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#014": {
    "src": "But the day he brought Eminar 'round, though, it got ugly fast. Kept borrowing Rohem's emeralds and losing, til neither of em had anythin' left.",
    "dst": "Ama Eminar'ı buraya getirdiği gün işler çabucak çirkinleşti. Durmadan Rohem'den zümrüt alıp kaybetti, sonunda ikisinde de bi' şey kalmadı.",
    "role": "desc",
@@ -116851,7 +116861,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#014": {
+  "Murder Mystery#015": {
    "src": "Now get out of 'ere; there's a back exit in the wall over there. Though, if ya ever fancy a game of 'jack, come back 'n we'll be happy to serve ya!",
    "dst": "Hadi şimdi çık git buradan; şuradaki duvarda bi' arka çıkış var. Ama bi' gün canın bi' el blackjack çekerse gel, seve seve ağırlarız!",
    "role": "desc",
@@ -116861,7 +116871,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#015": {
+  "Murder Mystery#016": {
    "src": "What are ya lingerin' around 'ere for? I've told ya all I know. Now either take a seat or get out.",
    "dst": "Ne diye burada dolanıp duruyon? Bildiğim her şeyi anlattım. Ya otur ya da çık git.",
    "role": "desc",
@@ -116871,7 +116881,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#016": {
+  "Murder Mystery#017": {
    "src": "Ya can then hit and get another card as many times as ya want, or stand and end ya turn. The aim is to get the value of your hand as close to {~} as possible!",
    "dst": "Sonra istediğin kadar kart çekebilirsin ya da durup sıranı bitirebilirsin. Amaç elindeki kartların toplamını {~} sayısına olabildiğince yaklaştırmak!",
    "role": "desc",
@@ -116881,7 +116891,7 @@
    "speaker": "Blackjack Dealer",
    "source": "captured"
   },
-  "Murder Mystery#017": {
+  "Murder Mystery#018": {
    "src": "It seems like you better go have a chat with Rohem...",
    "dst": "Galiba Rohem ile bir konuşsan iyi olacak...",
    "role": "desc",
@@ -116891,7 +116901,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#018": {
+  "Murder Mystery#019": {
    "src": "You should look around for clues that tie Rohem to the murder.",
    "dst": "Rohem'i cinayete bağlayacak ipuçları için etrafa bakmalısın.",
    "role": "desc",
@@ -116901,7 +116911,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#019": {
+  "Murder Mystery#020": {
    "src": "Get out of my house, officer, and don't you dare go rooting around in my property!",
    "dst": "Evimden çık, memur bey, sakın eşyalarımı karıştırmaya kalkma!",
    "role": "desc",
@@ -116911,7 +116921,7 @@
    "speaker": "Rohem",
    "source": "captured"
   },
-  "Murder Mystery#020": {
+  "Murder Mystery#021": {
    "src": "It's a dirty shovel - it must've been used recently to dig something up.",
    "dst": "Çamurlu bir kürek. Yakın zamanda bir şey kazmak için kullanılmış olmalı.",
    "role": "desc",
@@ -116921,7 +116931,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#021": {
+  "Murder Mystery#022": {
    "src": "There's a trail of muddy footprints leading back into the house.",
    "dst": "Eve doğru giden çamurlu ayak izleri var.",
    "role": "desc",
@@ -116931,7 +116941,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#022": {
+  "Murder Mystery#023": {
    "src": "Whatever, you pale-faced walking cowlick. You're headed to {p} with a charge of first-class murder. Guards, take him away.",
    "dst": "Neyse ne, seni solgun suratlı ayaklı perçem. Birinci dereceden cinayet suçlamasıyla {p} yolundasın. Muhafızlar, götürün onu.",
    "role": "desc",
@@ -116941,7 +116951,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#023": {
+  "Murder Mystery#024": {
    "src": "Thank you for your help in catching the perpetrator!",
    "dst": "Faili yakalamamıza yardım ettiğin için teşekkürler!",
    "role": "desc",
@@ -116951,7 +116961,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#024": {
+  "Murder Mystery#025": {
    "src": "Looks like the symbol has something carved in on the back...",
    "dst": "Sembolün arkasına bir şey kazınmış gibi...",
    "role": "desc",
@@ -116961,7 +116971,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#025": {
+  "Murder Mystery#026": {
    "src": "Talk to Detective Lorias at [-{~}, -{~}].",
    "dst": "[-{~}, -{~}] konumundaki Dedektif Lorias ile konuş.",
    "role": "desc",
@@ -116971,7 +116981,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#026": {
+  "Murder Mystery#027": {
+   "src": "Talk to Detective Lorias in {p} suburbs at [-{~}, {~}, -{~}].",
+   "dst": "{p} banliyösündeki [-{~}, {~}, -{~}] konumunda Dedektif Lorias ile konuş.",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Murder Mystery",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#028": {
    "src": "Stand back, human! This is a crime scene, under my authority. I cannot let you inside.",
    "dst": "Geri çekil, insan! Burası olay yeri ve benim yetkimde. Seni içeri alamam.",
    "role": "desc",
@@ -116981,7 +117001,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#027": {
+  "Murder Mystery#029": {
    "src": "Although we are in need of some... assistance... and you are fairly experienced, are you not?",
    "dst": "Gerçi biraz... yardıma... ihtiyacımız var, sen de epey tecrübelisin, değil mi?",
    "role": "desc",
@@ -116991,7 +117011,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#028": {
+  "Murder Mystery#030": {
    "src": "Well, straight to the point... do you think I might be able to hire you as a private investigator?",
    "dst": "Peki, sadede geleyim... Seni özel dedektif olarak tutabilir miyim?",
    "role": "desc",
@@ -117001,7 +117021,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#029": {
+  "Murder Mystery#031": {
    "src": "To put it bluntly, the owner of this house, Eminar, was murdered a few days ago, and what few leads we had have all gone cold.",
    "dst": "Açık konuşayım, bu evin sahibi Eminar birkaç gün önce öldürüldü ve elimizdeki birkaç ipucu da çıkmaza girdi.",
    "role": "desc",
@@ -117011,7 +117031,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#030": {
+  "Murder Mystery#032": {
    "src": "This is acting outside protocol, of course... but if you manage to catch the killer, I'm sure I could pull some strings and pay you for your work!",
    "dst": "Bu elbette usule aykırı... ama katili yakalarsan birkaç torpil yapıp emeğinin karşılığını ödetebilirim!",
    "role": "desc",
@@ -117021,7 +117041,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#031": {
+  "Murder Mystery#033": {
    "src": "I'll make sure no one stops you inside the crime scene. Head inside the house and see if you can find anything helpful.",
    "dst": "Olay yerinde kimsenin seni durdurmamasını sağlarım. Eve gir ve işe yarar bir şey bulabilecek misin, bir bak.",
    "role": "desc",
@@ -117031,7 +117051,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#032": {
+  "Murder Mystery#034": {
    "src": "My soldiers and I will keep watch outside the house, and make sure you're not disturbed. Be careful in there!",
    "dst": "Askerlerimle birlikte evin dışında nöbet tutacağız, kimse seni rahatsız etmeyecek. İçeride dikkatli ol!",
    "role": "desc",
@@ -117041,7 +117061,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#033": {
+  "Murder Mystery#035": {
    "src": "Investigate the crime scene at [-{~}, {~}, -{~}] for clues.",
    "dst": "İpucu bulmak için [-{~}, {~}, -{~}] konumundaki olay yerini incele.",
    "role": "desc",
@@ -117051,7 +117071,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#034": {
+  "Murder Mystery#036": {
    "src": "Ah, a human! A refreshing sight these days. You've come to see me, I presume? What brings you here?",
    "dst": "Ah, bir insan! Bugünlerde görmek ne hoş. Beni görmeye geldin herhalde? Seni buraya ne getirdi?",
    "role": "desc",
@@ -117061,7 +117081,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#035": {
+  "Murder Mystery#037": {
    "src": "An investigation!? Eminar? That's... that's absurd. I've done nothing wrong.",
    "dst": "Soruşturma mı!? Eminar mı? Bu... bu saçmalık. Ben yanlış bir şey yapmadım.",
    "role": "desc",
@@ -117071,7 +117091,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#036": {
+  "Murder Mystery#038": {
    "src": "Still, the poor man. Eminar and I were good friends, you know. If it could help find his killer, I may have some information for you... strictly off-record, of course...",
    "dst": "Yine de zavallı adam. Eminar ile iyi dosttuk, biliyor musun? Katilini bulmaya yararsa sana bazı bilgiler verebilirim... tamamen kayıt dışı, elbette...",
    "role": "desc",
@@ -117081,7 +117101,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#037": {
+  "Murder Mystery#039": {
    "src": "Well. You see, there's an underground gambling den hidden in the city's sewers. Only the elite can get in, and Eminar happened to be a frequent visitor.",
    "dst": "Şöyle ki, şehrin lağımlarında gizli bir yeraltı kumarhanesi var. Oraya sadece seçkinler girebilir ve Eminar da sık sık giderdi.",
    "role": "desc",
@@ -117091,7 +117111,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#038": {
+  "Murder Mystery#040": {
    "src": "Once, he even brought me along with him.",
    "dst": "Bir keresinde beni bile yanında götürmüştü.",
    "role": "desc",
@@ -117101,7 +117121,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#039": {
+  "Murder Mystery#041": {
    "src": "Eminar, though, he often tried to cheat the other gamblers. I suppose it was only a matter of time before they had enough; most do not take cheating lightly.",
    "dst": "Ama Eminar diğer kumarbazları sık sık kandırmaya çalışırdı. Sanırım bıkmaları an meselesiydi; çoğu hileyi hafife almaz.",
    "role": "desc",
@@ -117111,7 +117131,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#040": {
+  "Murder Mystery#042": {
    "src": "Back to the point, many of them, including poor Eminar, had a symbol built into the sides of their homes, shaped like a snake. A proof of membership, you could say.",
    "dst": "Neyse, sadede dönelim. Zavallı Eminar dahil çoğunun evinin yan duvarına yılan şeklinde bir sembol işlenmişti. Üyelik kanıtı diyebilirsin.",
    "role": "desc",
@@ -117121,7 +117141,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#041": {
+  "Murder Mystery#043": {
    "src": "Return to the victim's house at [-{~}, {~}, -{~}] to find a snake symbol.",
    "dst": "Yılan sembolünü bulmak için [-{~}, {~}, -{~}] konumundaki kurbanın evine dön.",
    "role": "desc",
@@ -117131,7 +117151,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#042": {
+  "Murder Mystery#044": {
    "src": "Find the gamblers in the {p} sewers.",
    "dst": "{p} lağımlarındaki kumarbazları bul.",
    "role": "desc",
@@ -117141,7 +117161,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#043": {
+  "Murder Mystery#045": {
    "src": "How did ya find us down 'ere? I don't remember you... you're with the police, aren't ya? Here after Eminar, I suppose?",
    "dst": "Bizi burada nasıl buldun? Seni hatırlamıyorum... polistensin, di mi? Eminar meselesi için geldin herhalde?",
    "role": "desc",
@@ -117151,7 +117171,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#044": {
+  "Murder Mystery#046": {
    "src": "Yeah, we've 'eard about what happened to him. Murders don't happen every day up there, ya know. And as it happened, I saw Eminar down here, not too long ago...",
    "dst": "Evet, başına geleni duyduk. Yukarıda her gün cinayet olmuyo, bilirsin. Hem de ne tesadüf, Eminar'ı kısa süre önce burada görmüştüm...",
    "role": "desc",
@@ -117161,7 +117181,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#045": {
+  "Murder Mystery#047": {
    "src": "Well... as long as I get a guarantee I won't be shut down, I'll help ya. This is a very profitable place, as I'm sure ya might've guessed.",
    "dst": "Pekâlâ... burayı kapatmayacağınıza dair söz alırsam yardım ederim. Burası çok kârlı bi' yer, tahmin etmişsindir.",
    "role": "desc",
@@ -117171,7 +117191,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#046": {
+  "Murder Mystery#048": {
    "src": "He was brought down here by his friend one day. Rohem, it was. A fine customer, you understand. Never failed to pay his dues...",
    "dst": "Bi' gün arkadaşı getirdi onu buraya. Rohem'di o. İyi müşteridir, anlarsın. Borcunu hiç aksatmazdı...",
    "role": "desc",
@@ -117181,7 +117201,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#047": {
+  "Murder Mystery#049": {
    "src": "It was a good day for me, for obvious reasons, don'cha see! But Rohem was furious. Dead drunk, too, but what else is new!",
    "dst": "Benim için iyi bi' gündü, sebebi belli, di mi! Ama Rohem çıldırmıştı. Bi' de zil zurna sarhoştu, ama o zaten hep öyle!",
    "role": "desc",
@@ -117191,7 +117211,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#048": {
+  "Murder Mystery#050": {
    "src": "Neither of 'em has been back since, though in Eminar's case, I can see why! And I hope that's enough for ya, 'cause that's all I got.",
    "dst": "O günden beri ikisi de bi' daha gelmedi, gerçi Eminar'ın neden gelmediği belli! Umarım bu kadarı yeter, çünkü bildiğim bu.",
    "role": "desc",
@@ -117201,7 +117221,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#049": {
+  "Murder Mystery#051": {
    "src": "Confront Rohem about the murder at house #{~} in {p}.",
    "dst": "{p} şehrindeki {~} numaralı evde Rohem'in karşısına çık ve cinayeti sor.",
    "role": "desc",
@@ -117211,7 +117231,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#050": {
+  "Murder Mystery#052": {
    "src": "Ah... you again! You're back. I see that. I must admit, I did not expect you to return... so soon...",
    "dst": "Ah... yine sen! Geri döndün. Görüyorum. İtiraf etmeliyim, bu kadar... çabuk... döneceğini sanmıyordum...",
    "role": "desc",
@@ -117221,7 +117241,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#051": {
+  "Murder Mystery#053": {
    "src": "You really did find your way down there? Oh, that's... excellent... I hope the investigation is going well. Now if you'll just leave me be-",
    "dst": "Gerçekten oraya kadar yolu buldun mu? Ah, bu... harika... Umarım soruşturma iyi gidiyordur. Şimdi beni rahat bırakırsan-",
    "role": "desc",
@@ -117231,7 +117251,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#052": {
+  "Murder Mystery#054": {
    "src": "Valimare? Bah! Why would you trust anything he says? He's a criminal! A scam artist! I mean, I did direct you to him, but...",
    "dst": "Valimare mi? Hah! Onun söylediğine neden inanasın ki? O bir suçlu! Bir dolandırıcı! Yani, seni ona ben yönlendirdim ama...",
    "role": "desc",
@@ -117241,7 +117261,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#053": {
+  "Murder Mystery#055": {
    "src": "He- He's the one you should be arresting. Eminar was a danger to society, got what he deserved, the fool-",
    "dst": "Asıl- Asıl tutuklaman gereken o. Eminar topluma tehlikeydi, hak ettiğini buldu, aptal herif-",
    "role": "desc",
@@ -117251,7 +117271,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#054": {
+  "Murder Mystery#056": {
    "src": "Wait! No! Don't turn me in! Can't you let me finish my drink in peace? Get out, get out, you can't prove anything!",
    "dst": "Dur! Hayır! Beni ele verme! İçkimi huzur içinde bitirmeme izin veremez misin? Çık, çık dışarı, hiçbir şey kanıtlayamazsın!",
    "role": "desc",
@@ -117261,7 +117281,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#055": {
+  "Murder Mystery#057": {
    "src": "Besides, have you ever heard of a little thing called evidence? You don't have any proof!",
    "dst": "Hem, delil diye bir şey duydun mu hiç? Elinde hiçbir kanıt yok!",
    "role": "desc",
@@ -117271,7 +117291,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#056": {
+  "Murder Mystery#058": {
    "src": "Now, officer, if you don't have a proper warrant, I expect you to vacate my property immediately!",
    "dst": "Şimdi, memur bey, geçerli bir arama iznin yoksa mülkümü derhal terk etmeni bekliyorum!",
    "role": "desc",
@@ -117281,7 +117301,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#057": {
+  "Murder Mystery#059": {
    "src": "Find the murder weapon around Rohem's house at house #{~} in {p}.",
    "dst": "{p} şehrinde, Rohem'in {~} numaralı evinin etrafında cinayet silahını bul.",
    "role": "desc",
@@ -117291,7 +117311,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#058": {
+  "Murder Mystery#060": {
    "src": "Hi! I'm digging a hole in my garden, just like Mr. Rohem did last night!",
    "dst": "Selam! Bahçemde çukur kazıyorum, tıpkı Rohem amcanın dün gece yaptığı gibi!",
    "role": "desc",
@@ -117301,7 +117321,7 @@
    "speaker": "Child",
    "source": "wiki"
   },
-  "Murder Mystery#059": {
+  "Murder Mystery#061": {
    "src": "For the last time officer, would you either show me a warrant or get out of my- what are you doing in my garden?!",
    "dst": "Son kez söylüyorum, memur bey, ya bana arama iznini göster ya da defol git- bahçemde ne işin var?!",
    "role": "desc",
@@ -117311,7 +117331,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#060": {
+  "Murder Mystery#062": {
    "src": "A... a hatchet? I don't know what you mean, I- I've never seen that before in my life!",
    "dst": "B... balta mı? Ne dediğini anlamıyorum, b- bunu hayatımda hiç görmedim!",
    "role": "desc",
@@ -117321,7 +117341,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#061": {
+  "Murder Mystery#063": {
    "src": "Gah! Curse you, human! I might be headed to jail, but I can send you straight to hell!",
    "dst": "Ahh! Lanet olsun sana, insan! Belki hapse giriyorum ama seni doğruca cehenneme yollayabilirim!",
    "role": "desc",
@@ -117331,7 +117351,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#062": {
+  "Murder Mystery#064": {
    "src": "That's enough, Rohem! Stand down, or the guards will attack.",
    "dst": "Yeter, Rohem! Teslim ol, yoksa muhafızlar saldıracak.",
    "role": "desc",
@@ -117341,7 +117361,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#063": {
+  "Murder Mystery#065": {
    "src": "Augh! Fine, you've got me. But mark my words, this won't be the last you hear of me, human!",
    "dst": "Ahh! Peki, yakaladınız beni. Ama sözlerimi unutma, benden son kez haber almıyorsun, insan!",
    "role": "desc",
@@ -117351,7 +117371,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#064": {
+  "Murder Mystery#066": {
    "src": "As for you, human, please accept my immense gratitude. We probably wouldn't have caught that rat without you.",
    "dst": "Sana gelince, insan, lütfen sonsuz minnettarlığımı kabul et. Sen olmasan o sıçanı muhtemelen yakalayamazdık.",
    "role": "desc",
@@ -117361,7 +117381,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#065": {
+  "Murder Mystery#067": {
    "src": "On behalf of the city of {p}, please accept these emeralds as compensation for your services. You were a fine detective today!",
    "dst": "{p} şehri adına, hizmetlerinin karşılığı olarak bu zümrütleri lütfen kabul et. Bugün harika bir dedektiftin!",
    "role": "desc",
@@ -117371,7 +117391,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#066": {
+  "Murder Mystery#068": {
    "src": "Heya there! Fancy a quick game of blackjack?",
    "dst": "Selam selam! Hızlıca bi' el blackjack'e ne dersin?",
    "role": "desc",
@@ -117381,7 +117401,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#067": {
+  "Murder Mystery#069": {
    "src": "Alrighty, let's play some blackjack!",
    "dst": "Tamamdır, hadi blackjack oynayalım!",
    "role": "desc",
@@ -117391,7 +117411,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#068": {
+  "Murder Mystery#070": {
    "src": "Good stuff! Put ya money in the pot and I'll start the deal.",
    "dst": "Süper! Paranı ortaya koy, ben de kartları dağıtmaya başlayayım.",
    "role": "desc",
@@ -117401,7 +117421,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#069": {
+  "Murder Mystery#071": {
    "src": "Not feelin' up to playin' right now? No worries, just drop by later!",
    "dst": "Şu an oynayacak havada değil misin? Dert etme, sonra uğra!",
    "role": "desc",
@@ -117411,7 +117431,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#070": {
+  "Murder Mystery#072": {
    "src": "Not right now? No worries - come back another time!",
    "dst": "Şimdi olmaz mı? Dert etme, başka zaman gel!",
    "role": "desc",
@@ -117421,7 +117441,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#071": {
+  "Murder Mystery#073": {
    "src": "Ah, new to the game huh? No worries, lemme tell ya all about it!",
    "dst": "Ah, oyunda yenisin demek? Dert etme, sana her şeyi anlatayım!",
    "role": "desc",
@@ -117431,7 +117451,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#072": {
+  "Murder Mystery#074": {
    "src": "The rules are simple! I deal two cards face up to ya both face down, and two cards to me, one face up and one face down.",
    "dst": "Kurallar basit! Sana iki kart açık dağıtırım, kendime de iki kart: biri açık, biri kapalı.",
    "role": "desc",
@@ -117441,7 +117461,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#073": {
+  "Murder Mystery#075": {
    "src": "Number cards are worth what they say, all picture cards are worth {~}, and an ace can be worth either {~} or {~}, whichever works best for ya hand.",
    "dst": "Sayı kartları üstünde yazan kadar eder, resimli kartların hepsi {~} eder, as da eline hangisi uyarsa ya {~} ya {~} eder.",
    "role": "desc",
@@ -117451,7 +117471,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#074": {
+  "Murder Mystery#076": {
    "src": "Go over {~} and that's it - you're bust! Stand with your current hand and it's my turn to hit or stand to try and beat your hand.",
    "dst": "{~} sayısını geçersen biter, battın! Elindekiyle durursan senin elini geçmek için kart çekme ya da durma sırası bana gelir.",
    "role": "desc",
@@ -117461,7 +117481,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#075": {
+  "Murder Mystery#077": {
    "src": "And if ya get a blackjack - that's an ace and a picture card or a ten - ya automatically get double ya money back!",
    "dst": "Bi' de blackjack yaparsan, yani bi' as ile bi' resimli kart ya da onlu gelirse, otomatik olarak paranı iki katı geri alırsın!",
    "role": "desc",
@@ -117471,7 +117491,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#076": {
+  "Murder Mystery#078": {
    "src": "Sound fair enough? Alrighty, just right-click me again to play!",
    "dst": "Kulağa adil geliyor mu? Tamamdır, oynamak için bana tekrar sağ tıkla!",
    "role": "desc",
@@ -117480,6 +117500,16 @@
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
    "source": "wiki"
+  },
+  "Murder Mystery#079": {
+   "src": "Enter the number of emeralds you wish to bet (min {~}², max {~}²) or type 'cancel' to cancel:",
+   "dst": "Bahse girmek istediğin zümrüt sayısını yaz (en az {~}², en fazla {~}²) ya da iptal için 'cancel' yaz:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Murder Mystery",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
   },
   "Mushroom Man#000": {
    "src": "I'm sorry, recruit, but that passage is blocked. We used to use it, but not anymore...",

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Murder Mystery",
-  "count": 77,
-  "translated": 77,
+  "count": 80,
+  "translated": 80,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -23,7 +23,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#002": {
@@ -33,7 +33,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#003": {
@@ -93,7 +93,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "Tattered Letter",
+   "speaker": "",
    "source": "captured"
   },
   "Murder Mystery#009": {
@@ -137,6 +137,16 @@
    "source": "captured"
   },
   "Murder Mystery#013": {
+   "src": "The barkeeper looks at you silently as she washes and dries some glasses...",
+   "dst": "Die Wirtin sieht dich schweigend an, während sie ein paar Gläser spült und abtrocknet...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Murder Mystery",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#014": {
    "src": "But the day he brought Eminar 'round, though, it got ugly fast. Kept borrowing Rohem's emeralds and losing, til neither of em had anythin' left.",
    "dst": "Aber an dem Tag, als er Eminar mitbrachte, wurd's schnell hässlich. Der lieh sich ständig Rohems Smaragde und verlor, bis keiner von beiden mehr was hatte.",
    "role": "desc",
@@ -146,7 +156,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#014": {
+  "Murder Mystery#015": {
    "src": "Now get out of 'ere; there's a back exit in the wall over there. Though, if ya ever fancy a game of 'jack, come back 'n we'll be happy to serve ya!",
    "dst": "Und jetzt raus hier; da drüben in der Wand is' 'n Hinterausgang. Aber wenn du mal Lust auf 'ne Runde Black Jack hast, komm wieder, wir bedienen dich gern!",
    "role": "desc",
@@ -156,7 +166,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#015": {
+  "Murder Mystery#016": {
    "src": "What are ya lingerin' around 'ere for? I've told ya all I know. Now either take a seat or get out.",
    "dst": "Was lungerst du hier noch rum? Ich hab dir alles gesagt, was ich weiß. Setz dich hin oder verschwinde.",
    "role": "desc",
@@ -166,7 +176,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#016": {
+  "Murder Mystery#017": {
    "src": "Ya can then hit and get another card as many times as ya want, or stand and end ya turn. The aim is to get the value of your hand as close to {~} as possible!",
    "dst": "Dann kannst du beliebig oft eine Karte ziehen oder halten und deinen Zug beenden. Ziel ist, mit deinem Blatt so nah wie möglich an {~} zu kommen!",
    "role": "desc",
@@ -176,7 +186,7 @@
    "speaker": "Blackjack Dealer",
    "source": "captured"
   },
-  "Murder Mystery#017": {
+  "Murder Mystery#018": {
    "src": "It seems like you better go have a chat with Rohem...",
    "dst": "Es scheint, du solltest dich mal mit Rohem unterhalten...",
    "role": "desc",
@@ -186,7 +196,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#018": {
+  "Murder Mystery#019": {
    "src": "You should look around for clues that tie Rohem to the murder.",
    "dst": "Such nach Hinweisen, die Rohem mit dem Mord in Verbindung bringen.",
    "role": "desc",
@@ -196,7 +206,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#019": {
+  "Murder Mystery#020": {
    "src": "Get out of my house, officer, and don't you dare go rooting around in my property!",
    "dst": "Raus aus meinem Haus, Ermittler, und wag es ja nicht, in meinem Eigentum herumzuschnüffeln!",
    "role": "desc",
@@ -206,7 +216,7 @@
    "speaker": "Rohem",
    "source": "captured"
   },
-  "Murder Mystery#020": {
+  "Murder Mystery#021": {
    "src": "It's a dirty shovel - it must've been used recently to dig something up.",
    "dst": "Eine schmutzige Schaufel - damit wurde wohl kürzlich etwas ausgegraben.",
    "role": "desc",
@@ -216,7 +226,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#021": {
+  "Murder Mystery#022": {
    "src": "There's a trail of muddy footprints leading back into the house.",
    "dst": "Eine Spur schlammiger Fußabdrücke führt zurück ins Haus.",
    "role": "desc",
@@ -226,7 +236,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#022": {
+  "Murder Mystery#023": {
    "src": "Whatever, you pale-faced walking cowlick. You're headed to {p} with a charge of first-class murder. Guards, take him away.",
    "dst": "Was auch immer, du wandelnder Haarwirbel mit Käsegesicht. Du gehst nach {p}, angeklagt wegen Mordes ersten Grades. Wachen, führt ihn ab.",
    "role": "desc",
@@ -236,7 +246,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#023": {
+  "Murder Mystery#024": {
    "src": "Thank you for your help in catching the perpetrator!",
    "dst": "Danke für deine Hilfe bei der Ergreifung des Täters!",
    "role": "desc",
@@ -246,7 +256,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#024": {
+  "Murder Mystery#025": {
    "src": "Looks like the symbol has something carved in on the back...",
    "dst": "Anscheinend ist auf der Rückseite des Symbols etwas eingeritzt...",
    "role": "desc",
@@ -256,7 +266,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#025": {
+  "Murder Mystery#026": {
    "src": "Talk to Detective Lorias at [-{~}, -{~}].",
    "dst": "Sprich mit Detektiv Lorias bei [-{~}, -{~}].",
    "role": "desc",
@@ -266,7 +276,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#026": {
+  "Murder Mystery#027": {
+   "src": "Talk to Detective Lorias in {p} suburbs at [-{~}, {~}, -{~}].",
+   "dst": "Sprich mit Detektiv Lorias in der Vorstadt von {p} bei [-{~}, {~}, -{~}].",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Murder Mystery",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#028": {
    "src": "Stand back, human! This is a crime scene, under my authority. I cannot let you inside.",
    "dst": "Zurück, Mensch! Das ist ein Tatort, und ich habe hier das Sagen. Ich kann dich nicht hineinlassen.",
    "role": "desc",
@@ -276,7 +296,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#027": {
+  "Murder Mystery#029": {
    "src": "Although we are in need of some... assistance... and you are fairly experienced, are you not?",
    "dst": "Allerdings könnten wir etwas... Unterstützung... gebrauchen, und du bist recht erfahren, nicht wahr?",
    "role": "desc",
@@ -286,7 +306,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#028": {
+  "Murder Mystery#030": {
    "src": "Well, straight to the point... do you think I might be able to hire you as a private investigator?",
    "dst": "Nun, ohne Umschweife... Meinst du, ich könnte dich als Privatermittler anheuern?",
    "role": "desc",
@@ -296,7 +316,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#029": {
+  "Murder Mystery#031": {
    "src": "To put it bluntly, the owner of this house, Eminar, was murdered a few days ago, and what few leads we had have all gone cold.",
    "dst": "Kurz gesagt: Der Besitzer dieses Hauses, Eminar, wurde vor ein paar Tagen ermordet, und die wenigen Spuren, die wir hatten, sind alle kalt.",
    "role": "desc",
@@ -306,7 +326,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#030": {
+  "Murder Mystery#032": {
    "src": "This is acting outside protocol, of course... but if you manage to catch the killer, I'm sure I could pull some strings and pay you for your work!",
    "dst": "Das verstößt natürlich gegen das Protokoll... aber wenn du den Mörder fasst, kann ich sicher ein paar Fäden ziehen und dich für deine Arbeit bezahlen!",
    "role": "desc",
@@ -316,7 +336,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#031": {
+  "Murder Mystery#033": {
    "src": "I'll make sure no one stops you inside the crime scene. Head inside the house and see if you can find anything helpful.",
    "dst": "Ich sorge dafür, dass dich am Tatort niemand aufhält. Geh ins Haus und sieh nach, ob du etwas Hilfreiches findest.",
    "role": "desc",
@@ -326,7 +346,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#032": {
+  "Murder Mystery#034": {
    "src": "My soldiers and I will keep watch outside the house, and make sure you're not disturbed. Be careful in there!",
    "dst": "Meine Soldaten und ich halten draußen Wache, damit dich niemand stört. Sei vorsichtig da drin!",
    "role": "desc",
@@ -336,7 +356,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#033": {
+  "Murder Mystery#035": {
    "src": "Investigate the crime scene at [-{~}, {~}, -{~}] for clues.",
    "dst": "Untersuche den Tatort bei [-{~}, {~}, -{~}] nach Hinweisen.",
    "role": "desc",
@@ -346,7 +366,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#034": {
+  "Murder Mystery#036": {
    "src": "Ah, a human! A refreshing sight these days. You've come to see me, I presume? What brings you here?",
    "dst": "Ah, ein Mensch! Heutzutage ein erfrischender Anblick. Du kommst zu mir, nehme ich an? Was führt dich her?",
    "role": "desc",
@@ -356,7 +376,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#035": {
+  "Murder Mystery#037": {
    "src": "An investigation!? Eminar? That's... that's absurd. I've done nothing wrong.",
    "dst": "Eine Ermittlung!? Eminar? Das ist... das ist absurd. Ich habe nichts Falsches getan.",
    "role": "desc",
@@ -366,7 +386,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#036": {
+  "Murder Mystery#038": {
    "src": "Still, the poor man. Eminar and I were good friends, you know. If it could help find his killer, I may have some information for you... strictly off-record, of course...",
    "dst": "Trotzdem, der arme Mann. Eminar und ich waren gute Freunde, weißt du. Wenn es hilft, seinen Mörder zu finden, hätte ich vielleicht Informationen für dich... streng inoffiziell, versteht sich...",
    "role": "desc",
@@ -376,7 +396,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#037": {
+  "Murder Mystery#039": {
    "src": "Well. You see, there's an underground gambling den hidden in the city's sewers. Only the elite can get in, and Eminar happened to be a frequent visitor.",
    "dst": "Nun. Weißt du, in der Kanalisation der Stadt gibt es eine versteckte Spielhölle. Nur die Elite kommt hinein, und Eminar war dort Stammgast.",
    "role": "desc",
@@ -386,7 +406,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#038": {
+  "Murder Mystery#040": {
    "src": "Once, he even brought me along with him.",
    "dst": "Einmal hat er mich sogar mitgenommen.",
    "role": "desc",
@@ -396,7 +416,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#039": {
+  "Murder Mystery#041": {
    "src": "Eminar, though, he often tried to cheat the other gamblers. I suppose it was only a matter of time before they had enough; most do not take cheating lightly.",
    "dst": "Eminar allerdings versuchte oft, die anderen Spieler zu betrügen. Es war wohl nur eine Frage der Zeit, bis sie genug hatten; die meisten nehmen Betrug nicht auf die leichte Schulter.",
    "role": "desc",
@@ -406,7 +426,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#040": {
+  "Murder Mystery#042": {
    "src": "Back to the point, many of them, including poor Eminar, had a symbol built into the sides of their homes, shaped like a snake. A proof of membership, you could say.",
    "dst": "Zurück zum Thema: Viele von ihnen, auch der arme Eminar, hatten ein schlangenförmiges Symbol in die Hauswand eingebaut. Ein Mitgliedsnachweis, wenn man so will.",
    "role": "desc",
@@ -416,7 +436,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#041": {
+  "Murder Mystery#043": {
    "src": "Return to the victim's house at [-{~}, {~}, -{~}] to find a snake symbol.",
    "dst": "Kehre zum Haus des Opfers bei [-{~}, {~}, -{~}] zurück und finde ein Schlangensymbol.",
    "role": "desc",
@@ -426,7 +446,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#042": {
+  "Murder Mystery#044": {
    "src": "Find the gamblers in the {p} sewers.",
    "dst": "Finde die Spieler in der Kanalisation von {p}.",
    "role": "desc",
@@ -436,7 +456,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#043": {
+  "Murder Mystery#045": {
    "src": "How did ya find us down 'ere? I don't remember you... you're with the police, aren't ya? Here after Eminar, I suppose?",
    "dst": "Wie haste uns hier unten gefunden? Ich erinner mich nich' an dich... du bist von der Polizei, oder? Wegen Eminar hier, nehm ich an?",
    "role": "desc",
@@ -446,7 +466,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#044": {
+  "Murder Mystery#046": {
    "src": "Yeah, we've 'eard about what happened to him. Murders don't happen every day up there, ya know. And as it happened, I saw Eminar down here, not too long ago...",
    "dst": "Ja, wir ham gehört, was ihm passiert is'. Morde gibt's da oben nich' jeden Tag, weißte. Und zufällig hab ich Eminar vor nich' allzu langer Zeit hier unten gesehen...",
    "role": "desc",
@@ -456,7 +476,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#045": {
+  "Murder Mystery#047": {
    "src": "Well... as long as I get a guarantee I won't be shut down, I'll help ya. This is a very profitable place, as I'm sure ya might've guessed.",
    "dst": "Na ja... solang ich die Garantie krieg, dass ihr mich nich' dichtmacht, helf ich dir. Der Laden hier is' sehr profitabel, wie du dir sicher denken kannst.",
    "role": "desc",
@@ -466,7 +486,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#046": {
+  "Murder Mystery#048": {
    "src": "He was brought down here by his friend one day. Rohem, it was. A fine customer, you understand. Never failed to pay his dues...",
    "dst": "Eines Tages hat ihn sein Freund hier runtergebracht. Rohem war's. Ein feiner Kunde, verstehste. Hat seine Schulden immer bezahlt...",
    "role": "desc",
@@ -476,7 +496,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#047": {
+  "Murder Mystery#049": {
    "src": "It was a good day for me, for obvious reasons, don'cha see! But Rohem was furious. Dead drunk, too, but what else is new!",
    "dst": "Für mich war's 'n guter Tag, aus klaren Gründen, verstehste! Aber Rohem war stinksauer. Auch sturzbesoffen, aber was is' schon neu!",
    "role": "desc",
@@ -486,7 +506,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#048": {
+  "Murder Mystery#050": {
    "src": "Neither of 'em has been back since, though in Eminar's case, I can see why! And I hope that's enough for ya, 'cause that's all I got.",
    "dst": "Keiner von beiden war seitdem wieder hier, wobei's bei Eminar ja verständlich is'! Hoffe, das reicht dir, denn mehr hab ich nich'.",
    "role": "desc",
@@ -496,7 +516,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#049": {
+  "Murder Mystery#051": {
    "src": "Confront Rohem about the murder at house #{~} in {p}.",
    "dst": "Konfrontiere Rohem in Haus #{~} in {p} mit dem Mord.",
    "role": "desc",
@@ -506,7 +526,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#050": {
+  "Murder Mystery#052": {
    "src": "Ah... you again! You're back. I see that. I must admit, I did not expect you to return... so soon...",
    "dst": "Ah... du schon wieder! Zurück, wie ich sehe. Ich gestehe, ich hatte dich nicht so... bald... zurückerwartet...",
    "role": "desc",
@@ -516,7 +536,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#051": {
+  "Murder Mystery#053": {
    "src": "You really did find your way down there? Oh, that's... excellent... I hope the investigation is going well. Now if you'll just leave me be-",
    "dst": "Du hast wirklich den Weg dort hinunter gefunden? Oh, das ist... ausgezeichnet... Ich hoffe, die Ermittlungen laufen gut. Und wenn du mich jetzt in Ruhe lässt-",
    "role": "desc",
@@ -526,7 +546,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#052": {
+  "Murder Mystery#054": {
    "src": "Valimare? Bah! Why would you trust anything he says? He's a criminal! A scam artist! I mean, I did direct you to him, but...",
    "dst": "Valimare? Pah! Warum solltest du ihm irgendetwas glauben? Er ist ein Krimineller! Ein Betrüger! Gut, ich habe dich zu ihm geschickt, aber...",
    "role": "desc",
@@ -536,7 +556,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#053": {
+  "Murder Mystery#055": {
    "src": "He- He's the one you should be arresting. Eminar was a danger to society, got what he deserved, the fool-",
    "dst": "Er- Er ist es, den du verhaften solltest. Eminar war eine Gefahr für alle, er bekam, was er verdiente, der Narr-",
    "role": "desc",
@@ -546,7 +566,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#054": {
+  "Murder Mystery#056": {
    "src": "Wait! No! Don't turn me in! Can't you let me finish my drink in peace? Get out, get out, you can't prove anything!",
    "dst": "Warte! Nein! Liefer mich nicht aus! Kannst du mich nicht in Ruhe austrinken lassen? Raus, raus, du kannst nichts beweisen!",
    "role": "desc",
@@ -556,7 +576,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#055": {
+  "Murder Mystery#057": {
    "src": "Besides, have you ever heard of a little thing called evidence? You don't have any proof!",
    "dst": "Außerdem, hast du schon mal von so etwas wie Beweisen gehört? Du hast keine!",
    "role": "desc",
@@ -566,7 +586,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#056": {
+  "Murder Mystery#058": {
    "src": "Now, officer, if you don't have a proper warrant, I expect you to vacate my property immediately!",
    "dst": "Und jetzt, Ermittler: Ohne ordentlichen Durchsuchungsbefehl verlässt du sofort mein Grundstück!",
    "role": "desc",
@@ -576,7 +596,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#057": {
+  "Murder Mystery#059": {
    "src": "Find the murder weapon around Rohem's house at house #{~} in {p}.",
    "dst": "Finde die Tatwaffe rund um Rohems Haus, Haus #{~} in {p}.",
    "role": "desc",
@@ -586,7 +606,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#058": {
+  "Murder Mystery#060": {
    "src": "Hi! I'm digging a hole in my garden, just like Mr. Rohem did last night!",
    "dst": "Hallo! Ich grabe ein Loch in meinem Garten, genau wie Herr Rohem letzte Nacht!",
    "role": "desc",
@@ -596,7 +616,7 @@
    "speaker": "Child",
    "source": "wiki"
   },
-  "Murder Mystery#059": {
+  "Murder Mystery#061": {
    "src": "For the last time officer, would you either show me a warrant or get out of my- what are you doing in my garden?!",
    "dst": "Zum letzten Mal, Ermittler: Zeig mir einen Durchsuchungsbefehl oder verschwinde von meinem- was machst du in meinem Garten?!",
    "role": "desc",
@@ -606,7 +626,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#060": {
+  "Murder Mystery#062": {
    "src": "A... a hatchet? I don't know what you mean, I- I've never seen that before in my life!",
    "dst": "Ein... ein Beil? Ich weiß nicht, was du meinst, ich- ich habe das noch nie im Leben gesehen!",
    "role": "desc",
@@ -616,7 +636,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#061": {
+  "Murder Mystery#063": {
    "src": "Gah! Curse you, human! I might be headed to jail, but I can send you straight to hell!",
    "dst": "Gah! Verflucht, Mensch! Ich mag ins Gefängnis wandern, aber dich schicke ich zur Hölle!",
    "role": "desc",
@@ -626,7 +646,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#062": {
+  "Murder Mystery#064": {
    "src": "That's enough, Rohem! Stand down, or the guards will attack.",
    "dst": "Das reicht, Rohem! Ergib dich, oder die Wachen greifen an.",
    "role": "desc",
@@ -636,7 +656,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#063": {
+  "Murder Mystery#065": {
    "src": "Augh! Fine, you've got me. But mark my words, this won't be the last you hear of me, human!",
    "dst": "Augh! Schön, du hast mich. Aber merk dir meine Worte: Von mir wirst du noch hören, Mensch!",
    "role": "desc",
@@ -646,7 +666,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#064": {
+  "Murder Mystery#066": {
    "src": "As for you, human, please accept my immense gratitude. We probably wouldn't have caught that rat without you.",
    "dst": "Und du, Mensch, nimm bitte meinen tiefsten Dank an. Ohne dich hätten wir diese Ratte wohl nie geschnappt.",
    "role": "desc",
@@ -656,7 +676,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#065": {
+  "Murder Mystery#067": {
    "src": "On behalf of the city of {p}, please accept these emeralds as compensation for your services. You were a fine detective today!",
    "dst": "Im Namen der Stadt {p} nimm bitte diese Smaragde als Lohn für deine Dienste an. Du warst heute ein hervorragender Detektiv!",
    "role": "desc",
@@ -666,7 +686,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#066": {
+  "Murder Mystery#068": {
    "src": "Heya there! Fancy a quick game of blackjack?",
    "dst": "Hallo! Lust auf 'ne schnelle Runde Black Jack?",
    "role": "desc",
@@ -676,7 +696,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#067": {
+  "Murder Mystery#069": {
    "src": "Alrighty, let's play some blackjack!",
    "dst": "Alles klar, spielen wir Black Jack!",
    "role": "desc",
@@ -686,7 +706,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#068": {
+  "Murder Mystery#070": {
    "src": "Good stuff! Put ya money in the pot and I'll start the deal.",
    "dst": "Prima! Leg dein Geld in den Pott, dann teile ich aus.",
    "role": "desc",
@@ -696,7 +716,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#069": {
+  "Murder Mystery#071": {
    "src": "Not feelin' up to playin' right now? No worries, just drop by later!",
    "dst": "Gerade keine Lust zu spielen? Kein Problem, schau einfach später vorbei!",
    "role": "desc",
@@ -706,7 +726,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#070": {
+  "Murder Mystery#072": {
    "src": "Not right now? No worries - come back another time!",
    "dst": "Gerade nicht? Kein Problem - komm ein andermal wieder!",
    "role": "desc",
@@ -716,7 +736,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#071": {
+  "Murder Mystery#073": {
    "src": "Ah, new to the game huh? No worries, lemme tell ya all about it!",
    "dst": "Ah, neu im Spiel, was? Kein Problem, ich erklär dir alles!",
    "role": "desc",
@@ -726,7 +746,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#072": {
+  "Murder Mystery#074": {
    "src": "The rules are simple! I deal two cards face up to ya both face down, and two cards to me, one face up and one face down.",
    "dst": "Die Regeln sind einfach! Ich gebe dir zwei Karten, beide verdeckt, und mir zwei Karten, eine offen und eine verdeckt.",
    "role": "desc",
@@ -736,7 +756,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#073": {
+  "Murder Mystery#075": {
    "src": "Number cards are worth what they say, all picture cards are worth {~}, and an ace can be worth either {~} or {~}, whichever works best for ya hand.",
    "dst": "Zahlenkarten zählen ihren Wert, alle Bildkarten zählen {~}, und ein Ass zählt {~} oder {~}, je nachdem, was für dein Blatt besser ist.",
    "role": "desc",
@@ -746,7 +766,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#074": {
+  "Murder Mystery#076": {
    "src": "Go over {~} and that's it - you're bust! Stand with your current hand and it's my turn to hit or stand to try and beat your hand.",
    "dst": "Über {~}, und das war's - du hast dich überkauft! Hältst du dein Blatt, bin ich dran: Ich ziehe oder halte, um dein Blatt zu schlagen.",
    "role": "desc",
@@ -756,7 +776,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#075": {
+  "Murder Mystery#077": {
    "src": "And if ya get a blackjack - that's an ace and a picture card or a ten - ya automatically get double ya money back!",
    "dst": "Und wenn du einen Black Jack hast - also ein Ass und eine Bildkarte oder eine Zehn -, kriegst du automatisch das Doppelte zurück!",
    "role": "desc",
@@ -766,7 +786,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#076": {
+  "Murder Mystery#078": {
    "src": "Sound fair enough? Alrighty, just right-click me again to play!",
    "dst": "Klingt fair? Dann mach einfach noch mal Rechtsklick auf mich!",
    "role": "desc",
@@ -775,6 +795,16 @@
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
    "source": "wiki"
+  },
+  "Murder Mystery#079": {
+   "src": "Enter the number of emeralds you wish to bet (min {~}², max {~}²) or type 'cancel' to cancel:",
+   "dst": "Gib die Anzahl der Smaragde ein, die du setzen möchtest (min. {~}², max. {~}²), oder 'cancel' zum Abbrechen:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Murder Mystery",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
   }
  }
 }

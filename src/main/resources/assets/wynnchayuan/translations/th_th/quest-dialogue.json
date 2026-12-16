@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "th_th",
-  "count": 25336,
-  "translated": 25334,
+  "count": 25339,
+  "translated": 25337,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -116728,7 +116728,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#002": {
@@ -116738,7 +116738,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "",
+   "speaker": "Detective Lorias",
    "source": "captured"
   },
   "Murder Mystery#003": {
@@ -116798,7 +116798,7 @@
    "kind": "dialogue",
    "quest": "Murder Mystery",
    "stage": "",
-   "speaker": "Tattered Letter",
+   "speaker": "",
    "source": "captured"
   },
   "Murder Mystery#009": {
@@ -116842,6 +116842,16 @@
    "source": "captured"
   },
   "Murder Mystery#013": {
+   "src": "The barkeeper looks at you silently as she washes and dries some glasses...",
+   "dst": "บาร์เทนเดอร์สาวมองคุณเงียบๆ ขณะล้างและเช็ดแก้ว...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Murder Mystery",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#014": {
    "src": "But the day he brought Eminar 'round, though, it got ugly fast. Kept borrowing Rohem's emeralds and losing, til neither of em had anythin' left.",
    "dst": "แต่วันที่เขาพา Eminar มา เรื่องก็แย่ลงเร็วมาก ยืมมรกตของ Rohem ไปแล้วก็เสียเรื่อยๆ จนไม่เหลืออะไรทั้งคู่",
    "role": "desc",
@@ -116851,7 +116861,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#014": {
+  "Murder Mystery#015": {
    "src": "Now get out of 'ere; there's a back exit in the wall over there. Though, if ya ever fancy a game of 'jack, come back 'n we'll be happy to serve ya!",
    "dst": "ทีนี้ออกไปจากที่นี่ซะ มีทางออกด้านหลังในผนังตรงนั้น แต่ถ้าวันไหนอยากเล่นแบล็กแจ็ก ก็กลับมาได้ ยินดีต้อนรับเสมอ!",
    "role": "desc",
@@ -116861,7 +116871,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#015": {
+  "Murder Mystery#016": {
    "src": "What are ya lingerin' around 'ere for? I've told ya all I know. Now either take a seat or get out.",
    "dst": "ยังมาเตร็ดเตร่อยู่แถวนี้ทำไม? ฉันบอกทุกอย่างที่รู้ไปแล้ว จะนั่งเล่นก็นั่ง ไม่งั้นก็ออกไป",
    "role": "desc",
@@ -116871,7 +116881,7 @@
    "speaker": "Valimare",
    "source": "captured"
   },
-  "Murder Mystery#016": {
+  "Murder Mystery#017": {
    "src": "Ya can then hit and get another card as many times as ya want, or stand and end ya turn. The aim is to get the value of your hand as close to {~} as possible!",
    "dst": "จากนั้นคุณจะจั่วไพ่เพิ่มกี่ครั้งก็ได้ หรือหยุดเพื่อจบตา เป้าหมายคือทำแต้มในมือให้ใกล้ {~} ที่สุด!",
    "role": "desc",
@@ -116881,7 +116891,7 @@
    "speaker": "Blackjack Dealer",
    "source": "captured"
   },
-  "Murder Mystery#017": {
+  "Murder Mystery#018": {
    "src": "It seems like you better go have a chat with Rohem...",
    "dst": "ดูเหมือนคุณควรไปคุยกับ Rohem สักหน่อย...",
    "role": "desc",
@@ -116891,7 +116901,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#018": {
+  "Murder Mystery#019": {
    "src": "You should look around for clues that tie Rohem to the murder.",
    "dst": "คุณควรหาเบาะแสรอบๆ ที่เชื่อมโยง Rohem กับคดีฆาตกรรม",
    "role": "desc",
@@ -116901,7 +116911,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#019": {
+  "Murder Mystery#020": {
    "src": "Get out of my house, officer, and don't you dare go rooting around in my property!",
    "dst": "ออกไปจากบ้านผม คุณเจ้าหน้าที่ และอย่าบังอาจมาค้นทรัพย์สินของผม!",
    "role": "desc",
@@ -116911,7 +116921,7 @@
    "speaker": "Rohem",
    "source": "captured"
   },
-  "Murder Mystery#020": {
+  "Murder Mystery#021": {
    "src": "It's a dirty shovel - it must've been used recently to dig something up.",
    "dst": "พลั่วสกปรกอันหนึ่ง คงเพิ่งถูกใช้ขุดอะไรบางอย่างขึ้นมา",
    "role": "desc",
@@ -116921,7 +116931,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#021": {
+  "Murder Mystery#022": {
    "src": "There's a trail of muddy footprints leading back into the house.",
    "dst": "มีรอยเท้าเปื้อนโคลนเป็นทางย้อนกลับเข้าไปในบ้าน",
    "role": "desc",
@@ -116931,7 +116941,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#022": {
+  "Murder Mystery#023": {
    "src": "Whatever, you pale-faced walking cowlick. You're headed to {p} with a charge of first-class murder. Guards, take him away.",
    "dst": "ช่างเถอะ ไอ้ผมชี้หน้าซีด แกต้องไปเรือนจำ {p} ข้อหาฆาตกรรมโดยเจตนา ทหาร พาตัวมันไป",
    "role": "desc",
@@ -116941,7 +116951,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#023": {
+  "Murder Mystery#024": {
    "src": "Thank you for your help in catching the perpetrator!",
    "dst": "ขอบคุณที่ช่วยจับคนร้าย!",
    "role": "desc",
@@ -116951,7 +116961,7 @@
    "speaker": "Detective Lorias",
    "source": "captured"
   },
-  "Murder Mystery#024": {
+  "Murder Mystery#025": {
    "src": "Looks like the symbol has something carved in on the back...",
    "dst": "ดูเหมือนด้านหลังสัญลักษณ์จะมีอะไรสลักไว้...",
    "role": "desc",
@@ -116961,7 +116971,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Murder Mystery#025": {
+  "Murder Mystery#026": {
    "src": "Talk to Detective Lorias at [-{~}, -{~}].",
    "dst": "คุยกับนักสืบ Lorias ที่ [-{~}, -{~}]",
    "role": "desc",
@@ -116971,7 +116981,17 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#026": {
+  "Murder Mystery#027": {
+   "src": "Talk to Detective Lorias in {p} suburbs at [-{~}, {~}, -{~}].",
+   "dst": "คุยกับนักสืบ Lorias ในย่านชานเมือง {p} ที่ [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Murder Mystery",
+   "stage": "Stage 1",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Murder Mystery#028": {
    "src": "Stand back, human! This is a crime scene, under my authority. I cannot let you inside.",
    "dst": "ถอยไป มนุษย์! นี่คือที่เกิดเหตุภายใต้อำนาจของผม ผมให้คุณเข้าไปไม่ได้",
    "role": "desc",
@@ -116981,7 +117001,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#027": {
+  "Murder Mystery#029": {
    "src": "Although we are in need of some... assistance... and you are fairly experienced, are you not?",
    "dst": "แต่เราก็ต้องการ... ความช่วยเหลืออยู่บ้าง... และคุณก็ดูมีประสบการณ์พอตัว ใช่ไหม?",
    "role": "desc",
@@ -116991,7 +117011,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#028": {
+  "Murder Mystery#030": {
    "src": "Well, straight to the point... do you think I might be able to hire you as a private investigator?",
    "dst": "เข้าเรื่องเลยนะ... ผมขอจ้างคุณเป็นนักสืบเอกชนได้ไหม?",
    "role": "desc",
@@ -117001,7 +117021,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#029": {
+  "Murder Mystery#031": {
    "src": "To put it bluntly, the owner of this house, Eminar, was murdered a few days ago, and what few leads we had have all gone cold.",
    "dst": "พูดตรงๆ เจ้าของบ้านหลังนี้ Eminar ถูกฆาตกรรมเมื่อไม่กี่วันก่อน และเบาะแสน้อยนิดที่เรามีก็ตันหมดแล้ว",
    "role": "desc",
@@ -117011,7 +117031,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#030": {
+  "Murder Mystery#032": {
    "src": "This is acting outside protocol, of course... but if you manage to catch the killer, I'm sure I could pull some strings and pay you for your work!",
    "dst": "แน่นอนว่านี่นอกระเบียบ... แต่ถ้าคุณจับฆาตกรได้ ผมมั่นใจว่าพอจะใช้เส้นสายจ่ายค่าตอบแทนให้คุณได้!",
    "role": "desc",
@@ -117021,7 +117041,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#031": {
+  "Murder Mystery#033": {
    "src": "I'll make sure no one stops you inside the crime scene. Head inside the house and see if you can find anything helpful.",
    "dst": "ผมจะไม่ให้ใครขวางคุณในที่เกิดเหตุ เข้าไปในบ้านแล้วดูว่าเจออะไรที่มีประโยชน์ไหม",
    "role": "desc",
@@ -117031,7 +117051,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#032": {
+  "Murder Mystery#034": {
    "src": "My soldiers and I will keep watch outside the house, and make sure you're not disturbed. Be careful in there!",
    "dst": "ผมกับทหารจะเฝ้าอยู่นอกบ้าน ไม่ให้ใครรบกวนคุณ ระวังตัวในนั้นด้วยนะ!",
    "role": "desc",
@@ -117041,7 +117061,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#033": {
+  "Murder Mystery#035": {
    "src": "Investigate the crime scene at [-{~}, {~}, -{~}] for clues.",
    "dst": "สืบหาเบาะแสในที่เกิดเหตุที่ [-{~}, {~}, -{~}]",
    "role": "desc",
@@ -117051,7 +117071,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#034": {
+  "Murder Mystery#036": {
    "src": "Ah, a human! A refreshing sight these days. You've come to see me, I presume? What brings you here?",
    "dst": "อ้า มนุษย์! สมัยนี้เห็นแล้วชื่นใจ มาหาผมสินะ? มีธุระอะไรล่ะ?",
    "role": "desc",
@@ -117061,7 +117081,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#035": {
+  "Murder Mystery#037": {
    "src": "An investigation!? Eminar? That's... that's absurd. I've done nothing wrong.",
    "dst": "การสืบสวน!? Eminar? นั่น... นั่นมันไร้สาระ ผมไม่ได้ทำอะไรผิด",
    "role": "desc",
@@ -117071,7 +117091,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#036": {
+  "Murder Mystery#038": {
    "src": "Still, the poor man. Eminar and I were good friends, you know. If it could help find his killer, I may have some information for you... strictly off-record, of course...",
    "dst": "ถึงอย่างนั้น น่าสงสารเขา ผมกับ Eminar เป็นเพื่อนที่ดีต่อกันนะ ถ้าช่วยหาฆาตกรได้ ผมอาจมีข้อมูลให้... นอกบันทึกนะ แน่นอน...",
    "role": "desc",
@@ -117081,7 +117101,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#037": {
+  "Murder Mystery#039": {
    "src": "Well. You see, there's an underground gambling den hidden in the city's sewers. Only the elite can get in, and Eminar happened to be a frequent visitor.",
    "dst": "ก็นะ ในท่อระบายน้ำของเมืองมีบ่อนการพนันใต้ดินซ่อนอยู่ เฉพาะชนชั้นสูงเท่านั้นที่เข้าได้ และ Eminar ก็เป็นขาประจำ",
    "role": "desc",
@@ -117091,7 +117111,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#038": {
+  "Murder Mystery#040": {
    "src": "Once, he even brought me along with him.",
    "dst": "ครั้งหนึ่งเขาถึงกับพาผมไปด้วย",
    "role": "desc",
@@ -117101,7 +117121,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#039": {
+  "Murder Mystery#041": {
    "src": "Eminar, though, he often tried to cheat the other gamblers. I suppose it was only a matter of time before they had enough; most do not take cheating lightly.",
    "dst": "แต่ Eminar มักพยายามโกงนักพนันคนอื่น คงเป็นแค่เรื่องของเวลาก่อนพวกนั้นจะทนไม่ไหว ส่วนใหญ่ไม่ชอบให้ใครโกงหรอก",
    "role": "desc",
@@ -117111,7 +117131,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#040": {
+  "Murder Mystery#042": {
    "src": "Back to the point, many of them, including poor Eminar, had a symbol built into the sides of their homes, shaped like a snake. A proof of membership, you could say.",
    "dst": "กลับเข้าเรื่อง หลายคนในนั้น รวมถึง Eminar ผู้น่าสงสาร มีสัญลักษณ์รูปงูติดไว้ข้างบ้าน ถือเป็นหลักฐานการเป็นสมาชิกก็ว่าได้",
    "role": "desc",
@@ -117121,7 +117141,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#041": {
+  "Murder Mystery#043": {
    "src": "Return to the victim's house at [-{~}, {~}, -{~}] to find a snake symbol.",
    "dst": "กลับไปที่บ้านเหยื่อที่ [-{~}, {~}, -{~}] เพื่อหาสัญลักษณ์รูปงู",
    "role": "desc",
@@ -117131,7 +117151,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#042": {
+  "Murder Mystery#044": {
    "src": "Find the gamblers in the {p} sewers.",
    "dst": "ตามหานักพนันในท่อระบายน้ำของ {p}",
    "role": "desc",
@@ -117141,7 +117161,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#043": {
+  "Murder Mystery#045": {
    "src": "How did ya find us down 'ere? I don't remember you... you're with the police, aren't ya? Here after Eminar, I suppose?",
    "dst": "มาเจอพวกเราข้างล่างนี่ได้ยังไง? ฉันจำหน้าคุณไม่ได้... คุณเป็นตำรวจใช่ไหม? มาเรื่อง Eminar สินะ?",
    "role": "desc",
@@ -117151,7 +117171,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#044": {
+  "Murder Mystery#046": {
    "src": "Yeah, we've 'eard about what happened to him. Murders don't happen every day up there, ya know. And as it happened, I saw Eminar down here, not too long ago...",
    "dst": "ใช่ เราได้ยินเรื่องที่เกิดกับเขาแล้ว ข้างบนนั่นไม่ได้มีฆาตกรรมกันทุกวันหรอกนะ แล้วบังเอิญว่าฉันเพิ่งเห็น Eminar ข้างล่างนี่ไม่นานมานี้...",
    "role": "desc",
@@ -117161,7 +117181,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#045": {
+  "Murder Mystery#047": {
    "src": "Well... as long as I get a guarantee I won't be shut down, I'll help ya. This is a very profitable place, as I'm sure ya might've guessed.",
    "dst": "ก็นะ... ถ้ารับประกันว่าที่นี่จะไม่ถูกสั่งปิด ฉันจะช่วย ที่นี่ทำเงินดีมาก คุณคงเดาได้อยู่แล้ว",
    "role": "desc",
@@ -117171,7 +117191,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#046": {
+  "Murder Mystery#048": {
    "src": "He was brought down here by his friend one day. Rohem, it was. A fine customer, you understand. Never failed to pay his dues...",
    "dst": "วันหนึ่งเพื่อนของเขาพาเขาลงมา Rohem นั่นแหละ ลูกค้าชั้นดีเลยนะ ไม่เคยค้างหนี้สักครั้ง...",
    "role": "desc",
@@ -117181,7 +117201,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#047": {
+  "Murder Mystery#049": {
    "src": "It was a good day for me, for obvious reasons, don'cha see! But Rohem was furious. Dead drunk, too, but what else is new!",
    "dst": "วันนั้นเป็นวันดีของฉัน ด้วยเหตุผลที่เห็นๆ กันอยู่! แต่ Rohem โกรธจัด เมาหัวราน้ำด้วย แต่ก็เป็นแบบนั้นประจำแหละ!",
    "role": "desc",
@@ -117191,7 +117211,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#048": {
+  "Murder Mystery#050": {
    "src": "Neither of 'em has been back since, though in Eminar's case, I can see why! And I hope that's enough for ya, 'cause that's all I got.",
    "dst": "ตั้งแต่นั้นก็ไม่มีใครกลับมาอีก แต่กรณีของ Eminar ก็เข้าใจได้! หวังว่าแค่นี้จะพอนะ เพราะฉันรู้แค่นี้",
    "role": "desc",
@@ -117201,7 +117221,7 @@
    "speaker": "Valimare",
    "source": "wiki"
   },
-  "Murder Mystery#049": {
+  "Murder Mystery#051": {
    "src": "Confront Rohem about the murder at house #{~} in {p}.",
    "dst": "เผชิญหน้ากับ Rohem เรื่องคดีฆาตกรรมที่บ้านเลขที่ {~} ใน {p}",
    "role": "desc",
@@ -117211,7 +117231,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#050": {
+  "Murder Mystery#052": {
    "src": "Ah... you again! You're back. I see that. I must admit, I did not expect you to return... so soon...",
    "dst": "อ้า... คุณอีกแล้ว! กลับมาแล้ว ผมเห็นแล้ว ต้องยอมรับว่าผมไม่คิดว่าคุณจะกลับมา... เร็วขนาดนี้...",
    "role": "desc",
@@ -117221,7 +117241,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#051": {
+  "Murder Mystery#053": {
    "src": "You really did find your way down there? Oh, that's... excellent... I hope the investigation is going well. Now if you'll just leave me be-",
    "dst": "คุณหาทางลงไปข้างล่างได้จริงๆ เหรอ? โอ้ นั่น... ยอดเลย... หวังว่าการสืบสวนจะไปได้ดี ทีนี้ถ้าคุณจะปล่อยผมไว้คนเดียว-",
    "role": "desc",
@@ -117231,7 +117251,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#052": {
+  "Murder Mystery#054": {
    "src": "Valimare? Bah! Why would you trust anything he says? He's a criminal! A scam artist! I mean, I did direct you to him, but...",
    "dst": "Valimare เหรอ? ฮึ! จะไปเชื่ออะไรที่มันพูด? มันเป็นอาชญากร! นักต้มตุ๋น! ก็จริงที่ผมส่งคุณไปหามัน แต่...",
    "role": "desc",
@@ -117241,7 +117261,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#053": {
+  "Murder Mystery#055": {
    "src": "He- He's the one you should be arresting. Eminar was a danger to society, got what he deserved, the fool-",
    "dst": "มัน- มันต่างหากที่คุณควรจับ Eminar เป็นภัยต่อสังคม สมควรได้รับแล้ว เจ้าคนโง่นั่น-",
    "role": "desc",
@@ -117251,7 +117271,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#054": {
+  "Murder Mystery#056": {
    "src": "Wait! No! Don't turn me in! Can't you let me finish my drink in peace? Get out, get out, you can't prove anything!",
    "dst": "เดี๋ยว! ไม่! อย่าส่งตัวผม! ปล่อยให้ผมดื่มให้หมดแก้วอย่างสงบไม่ได้หรือไง? ออกไป ออกไป คุณพิสูจน์อะไรไม่ได้หรอก!",
    "role": "desc",
@@ -117261,7 +117281,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#055": {
+  "Murder Mystery#057": {
    "src": "Besides, have you ever heard of a little thing called evidence? You don't have any proof!",
    "dst": "อีกอย่าง เคยได้ยินสิ่งที่เรียกว่าหลักฐานไหม? คุณไม่มีหลักฐานเลย!",
    "role": "desc",
@@ -117271,7 +117291,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#056": {
+  "Murder Mystery#058": {
    "src": "Now, officer, if you don't have a proper warrant, I expect you to vacate my property immediately!",
    "dst": "ทีนี้ คุณเจ้าหน้าที่ ถ้าไม่มีหมายค้นที่ถูกต้อง ผมขอให้คุณออกไปจากทรัพย์สินของผมเดี๋ยวนี้!",
    "role": "desc",
@@ -117281,7 +117301,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#057": {
+  "Murder Mystery#059": {
    "src": "Find the murder weapon around Rohem's house at house #{~} in {p}.",
    "dst": "หาอาวุธสังหารรอบบ้านของ Rohem ที่บ้านเลขที่ {~} ใน {p}",
    "role": "desc",
@@ -117291,7 +117311,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Murder Mystery#058": {
+  "Murder Mystery#060": {
    "src": "Hi! I'm digging a hole in my garden, just like Mr. Rohem did last night!",
    "dst": "หวัดดี! หนูกำลังขุดหลุมในสวน เหมือนที่คุณ Rohem ทำเมื่อคืนเลย!",
    "role": "desc",
@@ -117301,7 +117321,7 @@
    "speaker": "Child",
    "source": "wiki"
   },
-  "Murder Mystery#059": {
+  "Murder Mystery#061": {
    "src": "For the last time officer, would you either show me a warrant or get out of my- what are you doing in my garden?!",
    "dst": "บอกเป็นครั้งสุดท้ายนะ คุณเจ้าหน้าที่ เอาหมายค้นมาให้ดู ไม่งั้นก็ออกไปจาก- คุณทำอะไรในสวนผมน่ะ?!",
    "role": "desc",
@@ -117311,7 +117331,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#060": {
+  "Murder Mystery#062": {
    "src": "A... a hatchet? I don't know what you mean, I- I've never seen that before in my life!",
    "dst": "ข-ขวานเหรอ? ผมไม่รู้ว่าคุณหมายถึงอะไร ผม- ผมไม่เคยเห็นมันมาก่อนในชีวิต!",
    "role": "desc",
@@ -117321,7 +117341,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#061": {
+  "Murder Mystery#063": {
    "src": "Gah! Curse you, human! I might be headed to jail, but I can send you straight to hell!",
    "dst": "อ๊าก! สาปแช่งแก มนุษย์! ฉันอาจต้องติดคุก แต่ฉันส่งแกลงนรกได้!",
    "role": "desc",
@@ -117331,7 +117351,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#062": {
+  "Murder Mystery#064": {
    "src": "That's enough, Rohem! Stand down, or the guards will attack.",
    "dst": "พอได้แล้ว Rohem! ยอมแพ้ซะ ไม่งั้นทหารจะโจมตี",
    "role": "desc",
@@ -117341,7 +117361,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#063": {
+  "Murder Mystery#065": {
    "src": "Augh! Fine, you've got me. But mark my words, this won't be the last you hear of me, human!",
    "dst": "อ๊าก! ก็ได้ แกจับฉันได้ แต่จำคำฉันไว้ นี่จะไม่ใช่ครั้งสุดท้ายที่แกได้ยินชื่อฉัน มนุษย์!",
    "role": "desc",
@@ -117351,7 +117371,7 @@
    "speaker": "Rohem",
    "source": "wiki"
   },
-  "Murder Mystery#064": {
+  "Murder Mystery#066": {
    "src": "As for you, human, please accept my immense gratitude. We probably wouldn't have caught that rat without you.",
    "dst": "ส่วนคุณ มนุษย์ ได้โปรดรับความขอบคุณอย่างสุดซึ้งจากผม ถ้าไม่มีคุณ เราคงจับไอ้หนูสกปรกนั่นไม่ได้",
    "role": "desc",
@@ -117361,7 +117381,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#065": {
+  "Murder Mystery#067": {
    "src": "On behalf of the city of {p}, please accept these emeralds as compensation for your services. You were a fine detective today!",
    "dst": "ในนามของเมือง {p} ขอให้รับมรกตเหล่านี้เป็นค่าตอบแทน วันนี้คุณเป็นนักสืบที่ยอดเยี่ยมมาก!",
    "role": "desc",
@@ -117371,7 +117391,7 @@
    "speaker": "Detective Lorias",
    "source": "wiki"
   },
-  "Murder Mystery#066": {
+  "Murder Mystery#068": {
    "src": "Heya there! Fancy a quick game of blackjack?",
    "dst": "หวัดดี! เล่นแบล็กแจ็กสักตาไหม?",
    "role": "desc",
@@ -117381,7 +117401,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#067": {
+  "Murder Mystery#069": {
    "src": "Alrighty, let's play some blackjack!",
    "dst": "เอาละ มาเล่นแบล็กแจ็กกัน!",
    "role": "desc",
@@ -117391,7 +117411,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#068": {
+  "Murder Mystery#070": {
    "src": "Good stuff! Put ya money in the pot and I'll start the deal.",
    "dst": "เยี่ยม! วางเงินลงกองกลาง แล้วฉันจะเริ่มแจกไพ่",
    "role": "desc",
@@ -117401,7 +117421,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#069": {
+  "Murder Mystery#071": {
    "src": "Not feelin' up to playin' right now? No worries, just drop by later!",
    "dst": "ตอนนี้ยังไม่อยากเล่นเหรอ? ไม่เป็นไร แวะมาทีหลังได้!",
    "role": "desc",
@@ -117411,7 +117431,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#070": {
+  "Murder Mystery#072": {
    "src": "Not right now? No worries - come back another time!",
    "dst": "ตอนนี้ไม่เล่นเหรอ? ไม่เป็นไร ไว้มาใหม่นะ!",
    "role": "desc",
@@ -117421,7 +117441,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#071": {
+  "Murder Mystery#073": {
    "src": "Ah, new to the game huh? No worries, lemme tell ya all about it!",
    "dst": "อ้อ มือใหม่สินะ? ไม่เป็นไร เดี๋ยวฉันอธิบายให้ฟังทั้งหมด!",
    "role": "desc",
@@ -117431,7 +117451,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#072": {
+  "Murder Mystery#074": {
    "src": "The rules are simple! I deal two cards face up to ya both face down, and two cards to me, one face up and one face down.",
    "dst": "กติกาง่ายๆ! ฉันแจกไพ่ให้คุณสองใบคว่ำหน้า และให้ตัวเองสองใบ หงายหนึ่งใบ คว่ำหนึ่งใบ",
    "role": "desc",
@@ -117441,7 +117461,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#073": {
+  "Murder Mystery#075": {
    "src": "Number cards are worth what they say, all picture cards are worth {~}, and an ace can be worth either {~} or {~}, whichever works best for ya hand.",
    "dst": "ไพ่ตัวเลขมีแต้มตามตัวเลข ไพ่หน้าคนทุกใบมีค่า {~} และเอซนับเป็น {~} หรือ {~} ก็ได้ แล้วแต่อย่างไหนดีกับมือคุณ",
    "role": "desc",
@@ -117451,7 +117471,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#074": {
+  "Murder Mystery#076": {
    "src": "Go over {~} and that's it - you're bust! Stand with your current hand and it's my turn to hit or stand to try and beat your hand.",
    "dst": "เกิน {~} เมื่อไรก็จบ คุณแพ้! ถ้าหยุดที่มือปัจจุบัน ก็ถึงตาฉันจั่วหรือหยุดเพื่อพยายามชนะคุณ",
    "role": "desc",
@@ -117461,7 +117481,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#075": {
+  "Murder Mystery#077": {
    "src": "And if ya get a blackjack - that's an ace and a picture card or a ten - ya automatically get double ya money back!",
    "dst": "และถ้าได้แบล็กแจ็ก คือเอซคู่กับไพ่หน้าคนหรือสิบ คุณจะได้เงินคืนสองเท่าทันที!",
    "role": "desc",
@@ -117471,7 +117491,7 @@
    "speaker": "Blackjack Dealer",
    "source": "wiki"
   },
-  "Murder Mystery#076": {
+  "Murder Mystery#078": {
    "src": "Sound fair enough? Alrighty, just right-click me again to play!",
    "dst": "ฟังดูยุติธรรมไหม? เอาละ คลิกขวาที่ฉันอีกครั้งเพื่อเล่น!",
    "role": "desc",
@@ -117480,6 +117500,16 @@
    "stage": "Stage 6",
    "speaker": "Blackjack Dealer",
    "source": "wiki"
+  },
+  "Murder Mystery#079": {
+   "src": "Enter the number of emeralds you wish to bet (min {~}², max {~}²) or type 'cancel' to cancel:",
+   "dst": "พิมพ์จำนวนมรกตที่ต้องการเดิมพัน (ต่ำสุด {~}², สูงสุด {~}²) หรือพิมพ์ 'cancel' เพื่อยกเลิก:",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Murder Mystery",
+   "stage": "Stage 4",
+   "speaker": "",
+   "source": "captured"
   },
   "Mushroom Man#000": {
    "src": "I'm sorry, recruit, but that passage is blocked. We used to use it, but not anymore...",
