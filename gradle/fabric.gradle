@@ -18,12 +18,6 @@ sourceSets {
     }
 }
 
-if (!remapped) {
-    tasks.withType(AbstractArchiveTask).configureEach {
-        archiveVersion = "${project.version}+mc${project.ext.mcLine}"
-    }
-}
-
 loom {
     accessWidenerPath = new File(fabricDir, "src/mc${project.ext.mcLine}/resources/wynnchayuan.accessWidener")
 }

@@ -22,7 +22,7 @@ public final class GameLine {
     }
 
     public static String assetSuffix(String line) {
-        return LEGACY.equals(line) ? "" : SUFFIX + line;
+        return SUFFIX + line;
     }
 
     public static String withoutSuffix(String version) {

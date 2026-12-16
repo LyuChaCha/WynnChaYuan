@@ -166,8 +166,8 @@ Traditional Chinese leads for now; the other languages are filled in after it.
 
 1. Download the jar: [GitHub Releases](https://github.com/LyuChaCha/WynnChaYuan/releases/latest) ·
    [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wynnchayuan).
-   On Fabric get `wynnchayuan-fabric-<version>.jar`, on NeoForge get `wynnchayuan-neoforge-<version>.jar`
-   (the `wynnchayuan-<version>.jar` on Releases without a loader name is there for the in-game update of older versions; it is the same file as the Fabric one).
+   On Fabric get `wynnchayuan-fabric-<version>+mc1.21.11.jar`, on NeoForge get `wynnchayuan-neoforge-<version>+mc1.21.11.jar`
+   (the `+mc…` at the end is the Minecraft version; it has to match your game).
 2. Put it in `mods/`. In game, type `/wcy` in chat or open the settings from Mod Menu.
 
 When a new version comes out, the game tells you and the Update button swaps it in; translations do not wait for a new version, see "Translations update themselves" above.

@@ -10,6 +10,10 @@ repositories {
 def mcLine = project.ext.mcLine
 def javaRelease = mcLine == '1.21.11' ? 21 : 25
 
+tasks.withType(AbstractArchiveTask).configureEach {
+    archiveVersion = "${project.version}+mc${mcLine}"
+}
+
 sourceSets {
     main {
         java.srcDir rootProject.file('src/main/java')
