@@ -50,10 +50,12 @@ public final class ChatLogButton {
         hooks.allowMouseClick(event -> {
             float[] b = pill(chat, event.x(), event.y());
             if (b != null) {
-                if (event.button() == 1) {
+                // 26.x 的 MouseButtonEvent 是 InputConstants 的編號（左 1、中 2、右 3），
+                // 不是 GLFW 的 0/1；直接用語意方法，不再碰數字。
+                if (event.isRightMouse()) {
                     WynnChaYuan.config().setChatLogButtonPos(-1, -1);
                     CanvasScreen.SHELL.click();
-                } else if (event.button() == 0) {
+                } else if (event.isLeftMouse()) {
                     press = new float[] {(float) event.x(), (float) event.y(),
                             (float) event.x() - b[0], (float) event.y() - b[1]};
                     dragged = null;

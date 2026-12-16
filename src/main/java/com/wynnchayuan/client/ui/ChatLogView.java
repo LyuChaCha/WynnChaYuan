@@ -1,5 +1,6 @@
 package com.wynnchayuan.client.ui;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.IdentityHashMap;
@@ -427,14 +428,15 @@ public final class ChatLogView extends Surface {
         if (!host.multi()) {
             flashKey = m.key();
             flashAt = now;
-            if (button == 1) {
+            // 26.x 的按鈕編號是 InputConstants（左 1、右 3），不是 GLFW 的 0/1
+            if (button == InputConstants.MOUSE_BUTTON_RIGHT) {
                 copyText(List.of(m.key()));
-            } else if (button == 0) {
+            } else if (button == InputConstants.MOUSE_BUTTON_LEFT) {
                 copyImage(List.of(m));
             }
             return;
         }
-        if (button != 0) {
+        if (button != InputConstants.MOUSE_BUTTON_LEFT) {
             return;
         }
         anchor = m.key();
