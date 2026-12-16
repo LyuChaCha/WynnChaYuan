@@ -1,11 +1,38 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latest 必須跟 gradle.properties 的 mod_version 一致，validate 會檢查。",
- "latest": "1.0.10",
+ "latest": "1.0.11",
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.11": {
+   "headline": "1.0.11: dialogue styles and stacked floating text",
+   "items": [
+    "Fixed: dialogue keeps bold, italic and scrambled text, and Gavellian, Wynnic and Old Fruman lines stay in their own script.",
+    "Fixed: floating text stacked one line per entity is now translated as a whole block; collecting untranslated strings also records the whole block.",
+    "Changed: WynnMod's raid timer summary is no longer partly translated.",
+    "Translations: new lines and unified terms in every language, Japanese contributions from yool141, and new lines collected in game. These are already live without updating."
+   ],
+   "zh_tw": {
+    "headline": "1.0.11：對話樣式與多行漂浮字",
+    "items": [
+     "修正：對話保留粗體、斜體與亂碼字，Gavellian、Wynnic、Old Fruman 的文字維持原本的字型。",
+     "修正：一行一個實體疊起來的多行漂浮字，現在能整塊翻譯；收集未翻譯字串時也會整塊記錄。",
+     "調整：WynnMod 的討伐戰計時總結不再被部分翻譯。",
+     "譯文：各語言補譯與統一用詞、日文社群貢獻（感謝 yool141）、遊戲中收集到的新句子。譯文不必更新模組就已生效。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.11：对话样式与多行漂浮文字",
+    "items": [
+     "修正：对话保留粗体、斜体与乱码字，Gavellian、Wynnic、Old Fruman 的文字维持原本的字体。",
+     "修正：一行一个实体叠起来的多行漂浮文字，现在能整块翻译；收集未翻译字符串时也会整块记录。",
+     "调整：WynnMod 的副本计时总结不再被部分翻译。",
+     "译文：各语言补译与统一用词、日文社区贡献（感谢 yool141）、游戏中收集到的新句子。译文不必更新模组就已生效。"
+    ]
+   }
+  },
   "1.0.10": {
    "headline": "1.0.10: keep stats in English, hold to hide panels",
    "items": [
