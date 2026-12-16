@@ -7,6 +7,7 @@ import com.wynnchayuan.render.ComponentMemo;
 import com.wynnchayuan.render.DialogueOverlay;
 import com.wynnchayuan.render.DialogueRewriter;
 import com.wynnchayuan.render.LookAtTranslator;
+import com.wynnchayuan.render.StackedLabels;
 import com.wynnchayuan.render.TextDisplayLabels;
 import com.wynnchayuan.render.TrackerOverlay;
 import com.wynnchayuan.render.WynnventoryPriceCache;
@@ -21,6 +22,7 @@ public final class WorldReset {
         DialogueRewriter.forget();
         LookAtTranslator.clear();
         TextDisplayLabels.clear();
+        StackedLabels.clear();
         ComponentMemo.forget();
         WynnventoryPriceCache.forget();
         ChatBlock.flushPending();
