@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.SpaceRuns.Run;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
@@ -81,7 +82,7 @@ public final class ColumnRightEdge {
         MutableComponent out = Component.empty();
         boolean[] text = {false};
         boolean[] done = {false};
-        line.visit((style, s) -> {
+        Game.get().visit(line, (style, s) -> {
             if (s.isEmpty()) {
                 return Optional.empty();
             }

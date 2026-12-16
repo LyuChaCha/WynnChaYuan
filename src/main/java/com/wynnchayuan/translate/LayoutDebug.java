@@ -2,6 +2,7 @@ package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.PartStyle;
 import com.wynntils.core.text.StyledText;
 import com.wynntils.core.text.StyledTextPart;
@@ -171,7 +172,7 @@ public final class LayoutDebug {
                               ToIntFunction<Component> width) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return Optional.empty();
             }

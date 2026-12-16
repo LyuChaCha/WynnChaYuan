@@ -3,6 +3,7 @@ package com.wynnchayuan.translate;
 import com.wynnchayuan.capture.Broadcasts;
 import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.capture.PlayerDataFilter;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -208,7 +209,7 @@ public final class BroadcastTest {
                 bell("I_Rexpz_I", "a", "Combat Experience", "NA1", 0), store);
         if (belled != null) {
             StringBuilder runs = new StringBuilder();
-            belled.visit((style, text) -> {
+            Game.get().visit(belled, (style, text) -> {
                 runs.append("[").append(style.getColor() == null ? "-" : style.getColor().serialize())
                     .append(style.isUnderlined() ? "u" : "").append(" ").append(text).append("]");
                 return java.util.Optional.empty();
@@ -295,7 +296,7 @@ public final class BroadcastTest {
 
     private static int colourOf(Component whole, String piece) {
         int[] found = {-1};
-        whole.visit((style, text) -> {
+        Game.get().visit(whole, (style, text) -> {
             if (found[0] < 0 && text.contains(piece) && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

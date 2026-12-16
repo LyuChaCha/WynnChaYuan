@@ -20,7 +20,11 @@ public enum Loader {
     }
 
     public String assetName(String version) {
-        return assetPrefix + version + JAR;
+        return assetName(version, GameLine.LEGACY);
+    }
+
+    public String assetName(String version, String line) {
+        return assetPrefix + version + GameLine.assetSuffix(line) + JAR;
     }
 
     public String descriptor() {
@@ -34,7 +38,7 @@ public enum Loader {
         return Stream.concat(Stream.of(values()).map(loader -> loader.assetPrefix), Stream.of(LEGACY_PREFIX))
                 .filter(fileName::startsWith)
                 .findFirst()
-                .map(prefix -> fileName.substring(prefix.length(), fileName.length() - JAR.length()))
+                .map(prefix -> GameLine.withoutSuffix(fileName.substring(prefix.length(), fileName.length() - JAR.length())))
                 .filter(version -> !version.isEmpty());
     }
 }

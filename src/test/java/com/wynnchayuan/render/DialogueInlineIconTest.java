@@ -5,6 +5,7 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.DialogueBuffer;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
 
@@ -205,7 +206,7 @@ public final class DialogueInlineIconTest {
         check("★ 五個圖示照原文的順序擺在對的詞前面（實際 " + visible(text) + "）",
                 order(text, "火", "風", "水", "土", "雷"));
         List<String> problems = new ArrayList<>();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             piece.codePoints().filter(DialogueIcons::isIcon).forEach(cp -> {
                 String path = path(style);
                 if (path == null || !path.contains("/common/body_")) {
@@ -250,7 +251,7 @@ public final class DialogueInlineIconTest {
             }
             if (out != null) {
                 boolean[] bad = {false};
-                out.visit((style, piece) -> {
+                Game.get().visit(out, (style, piece) -> {
                     if (DialogueIcons.hasIcon(piece) && piece.codePoints().anyMatch(
                             cp -> cp >= 0xE000 && cp <= 0xE00A)) {
                         String path = path(style);
@@ -575,7 +576,7 @@ public final class DialogueInlineIconTest {
 
     private static String bodyText(Component out) {
         StringBuilder text = new StringBuilder();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             String path = path(style);
             if (path != null && path.contains("/body_") || path != null
                     && path.startsWith("dialogue/")) {
@@ -605,7 +606,7 @@ public final class DialogueInlineIconTest {
 
     private static Style styleAt(Component out, String needle) {
         Style[] found = {null};
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (found[0] == null && piece.contains(needle)) {
                 found[0] = style;
             }

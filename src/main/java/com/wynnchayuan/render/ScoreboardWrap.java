@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.client.Minecraft;
@@ -134,7 +135,7 @@ public final class ScoreboardWrap {
         for (int i = 0; i < parts.size(); i++) {
             MutableComponent line = Component.empty();
             boolean[] leading = {i > 0};
-            parts.get(i).visit((style, text) -> {
+            Game.get().visit(parts.get(i), (style, text) -> {
                 String piece = text;
                 if (leading[0]) {
                     piece = piece.stripLeading();
@@ -155,7 +156,7 @@ public final class ScoreboardWrap {
     private static Component slice(Component whole, int from, int to) {
         MutableComponent out = Component.empty();
         int[] at = {0};
-        whole.visit((style, text) -> {
+        Game.get().visit(whole, (style, text) -> {
             int start = at[0];
             int end = start + text.length();
             at[0] = end;

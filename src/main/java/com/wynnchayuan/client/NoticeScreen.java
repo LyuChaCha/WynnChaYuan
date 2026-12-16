@@ -3,6 +3,7 @@ package com.wynnchayuan.client;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.NoticeView;
 import com.wynnchayuan.client.ui.Surface;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 
@@ -40,12 +41,12 @@ public final class NoticeScreen extends CanvasScreen {
             return;
         }
         var mc = Minecraft.getInstance();
-        if (mc == null || mc.player == null || mc.level == null || mc.screen != null) {
+        if (mc == null || mc.player == null || mc.level == null || Game.get().screen() != null) {
             return;
         }
         pending = false;
         shownThisSession = true;
-        mc.setScreen(new NoticeScreen(null));
+        Game.get().setScreen(new NoticeScreen(null));
     }
 
     @Override

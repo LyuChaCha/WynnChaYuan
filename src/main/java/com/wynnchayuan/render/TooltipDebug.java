@@ -7,6 +7,7 @@ import com.google.gson.JsonObject;
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.SpaceOffset;
 import com.wynntils.core.text.PartStyle;
 import com.wynntils.core.text.StyledText;
@@ -119,7 +120,7 @@ public final class TooltipDebug {
             o.addProperty("row", at);
             if (line.getString().contains("..")) {
                 JsonArray raw = new JsonArray();
-                line.visit((style, text) -> {
+                Game.get().visit(line, (style, text) -> {
                     JsonObject each = new JsonObject();
                     each.addProperty("text", text);
                     each.addProperty("style", String.valueOf(style));

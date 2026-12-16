@@ -1,6 +1,7 @@
 package com.wynnchayuan.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.KeyMapping;
@@ -12,7 +13,6 @@ import net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen;
 import net.minecraft.client.gui.screens.inventory.BookEditScreen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.network.chat.Component;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -61,7 +61,7 @@ public final class HotKeys {
             }
             key.latch().settle(held(client, key.mapping()));
         }
-        Screen screen = client == null ? null : client.screen;
+        Screen screen = client == null ? null : Game.get().screen();
         boolean typing = screen != null && typing(screen);
         boolean focused = client != null && client.isWindowActive();
         for (Holdkey key : HOLDS) {
@@ -141,21 +141,13 @@ public final class HotKeys {
     }
 
     private static boolean printable(KeyEvent event) {
-        return event.key() >= 0 && event.key() < GLFW.GLFW_KEY_ESCAPE;
+        return Game.get().printable(event);
     }
 
     private static boolean held(Minecraft client, KeyMapping mapping) {
         try {
             InputConstants.Key bound = Platform.get().boundKey(mapping);
-            if (client == null || client.getWindow() == null || bound == null || bound.getValue() < 0) {
-                return false;
-            }
-            return switch (bound.getType()) {
-                case KEYSYM -> InputConstants.isKeyDown(client.getWindow(), bound.getValue());
-                case MOUSE -> GLFW.glfwGetMouseButton(client.getWindow().handle(), bound.getValue())
-                        == GLFW.GLFW_PRESS;
-                default -> false;
-            };
+            return client != null && Game.get().held(bound);
         } catch (Throwable t) {
             return false;
         }

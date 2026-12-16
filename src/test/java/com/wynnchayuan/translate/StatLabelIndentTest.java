@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -71,7 +72,7 @@ public final class StatLabelIndentTest {
             int orig = firstTextX(lines.get(i));
             int made = firstTextX(out.get(i));
             StringBuilder fonts = new StringBuilder();
-            out.get(i).visit((st, tx) -> {
+            Game.get().visit(out.get(i), (st, tx) -> {
                 fonts.append("[").append(tx.replaceAll("[\\x{D0000}-\\x{DFFFF}\\x{CF000}-\\x{CFFFF}]", "·"))
                      .append("@").append(st.getFont()).append("]");
                 return java.util.Optional.empty();
@@ -194,7 +195,7 @@ public final class StatLabelIndentTest {
     private static int firstTextX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return java.util.Optional.empty();
             }
@@ -232,7 +233,7 @@ public final class StatLabelIndentTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

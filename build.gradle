@@ -8,12 +8,12 @@ buildscript {
 }
 
 plugins {
-    id 'fabric-loom' version '1.13-SNAPSHOT' apply false
     id 'net.neoforged.moddev' version '2.0.148' apply false
 }
 
 // 共用的程式與資源留在根目錄的 src/：RemoteSync、CI 與 tools/ 都照這條路徑讀語料。
 // fabric/ 與 neoforge/ 只放各自載入器的入口與描述檔，建置設定在 gradle/shared.gradle。
+// 兩條 Minecraft 版本線各自的程式在 src/mc<版本>/；fabric-26.4/ 跟 fabric/ 共用同一份 Fabric 入口。
 
 // 打包語料用的 xz 只在這份腳本的 classpath 上，gradle/shared.gradle 透過這個呼叫
 ext.packXz = { File source, File dest ->
@@ -24,6 +24,44 @@ ext.packXz = { File source, File dest ->
     dest.withOutputStream { os ->
         new org.tukaani.xz.XZOutputStream(new BufferedOutputStream(os, 1 << 16), options).withCloseable { xz ->
             source.withInputStream { xz << it }
+        }
+    }
+}
+
+// 共用程式不能直接碰兩條版本線不一樣的 API（清單在 gradle/version-apis.txt）。
+// 真正的關卡是兩邊都要編譯得過；這一道是讓錯誤在還沒建 26.4 之前就講清楚該改用什麼。
+tasks.register('checkSharedSources') {
+    group = 'verification'
+    description = '共用程式裡不能出現版本線專屬的 API'
+    def rules = file('gradle/version-apis.txt')
+    def roots = [file('src/main/java'), file('src/test/java'), file('fabric/src/main/java')]
+    inputs.file(rules)
+    inputs.files(roots)
+    doLast {
+        def patterns = rules.readLines('UTF-8')
+                .findAll { it.trim() && !it.startsWith('#') }
+                .collect { it.split('\t', 2) }
+                .collect { [java.util.regex.Pattern.compile(it[0]), it[1]] }
+        def found = []
+        roots.each { root ->
+            root.eachFileRecurse(groovy.io.FileType.FILES) { f ->
+                if (!f.name.endsWith('.java')) {
+                    return
+                }
+                f.readLines('UTF-8').eachWithIndex { line, i ->
+                    def code = line.replaceFirst('//.*$', '')
+                    patterns.each { pattern, instead ->
+                        if (pattern.matcher(code).find()) {
+                            def rel = rootDir.toPath().relativize(f.toPath()).toString().replace(File.separator, '/')
+                            found << "${rel}:${i + 1}　${line.trim()}\n      → 改用 ${instead}"
+                        }
+                    }
+                }
+            }
+        }
+        if (found) {
+            throw new GradleException("共用程式用到了版本線專屬的 API（1.21.11 與 26.4 寫法不同）：\n  "
+                    + found.join('\n  '))
         }
     }
 }

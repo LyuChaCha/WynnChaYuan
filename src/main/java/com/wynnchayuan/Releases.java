@@ -1,10 +1,13 @@
 package com.wynnchayuan;
 
 import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.google.gson.JsonPrimitive;
 import com.wynnchayuan.client.ChatButtons;
 import com.wynnchayuan.client.T;
+import com.wynnchayuan.platform.GameLine;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
@@ -21,6 +24,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public final class Releases {
 
@@ -103,11 +107,31 @@ public final class Releases {
 
     public static String newer() {
         JsonObject o = data;
-        if (o == null || !fromNetwork || !o.has("latest")) {
+        if (o == null || !fromNetwork) {
             return null;
         }
-        String latest = o.get("latest").getAsString();
-        return isNewer(latest, WynnChaYuan.version()) ? latest : null;
+        String running = WynnChaYuan.version();
+        return GameLine.current()
+                .flatMap(line -> latestFor(o, line))
+                .filter(latest -> isNewer(latest, running))
+                .orElse(null);
+    }
+
+    static Optional<String> latestFor(JsonObject release, String line) {
+        if (release == null || line == null || line.isEmpty()) {
+            return Optional.empty();
+        }
+        Optional<String> own = text(release.get("latestByMc") instanceof JsonObject byMc ? byMc.get(line) : null);
+        if (own.isPresent() || !GameLine.LEGACY.equals(line)) {
+            return own;
+        }
+        return text(release.get("latest"));
+    }
+
+    private static Optional<String> text(JsonElement value) {
+        return value instanceof JsonPrimitive primitive && primitive.isString()
+                ? Optional.of(primitive.getAsString().strip()).filter(version -> !version.isEmpty())
+                : Optional.empty();
     }
 
     static boolean isNewer(String latest, String current) {

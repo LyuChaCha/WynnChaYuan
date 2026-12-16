@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.MutableComponent;
@@ -242,7 +243,7 @@ public final class IngredientTooltipTest {
     private static int firstTextX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             if (found[0] != Integer.MIN_VALUE) {
                 return java.util.Optional.empty();
             }
@@ -324,7 +325,7 @@ public final class IngredientTooltipTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 w[0] += SpaceOffset.decode(text);
             } else {

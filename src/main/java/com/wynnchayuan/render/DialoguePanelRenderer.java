@@ -4,8 +4,9 @@ import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.client.T;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.Gfx;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -20,7 +21,7 @@ final class DialoguePanelRenderer {
 
     private DialoguePanelRenderer() {}
 
-    static void render(GuiGraphics graphics) {
+    static void render(Gfx graphics) {
         if (PanelsHidden.hidden()) {
             return;
         }
@@ -57,7 +58,7 @@ final class DialoguePanelRenderer {
         }
     }
 
-    static PanelBox drawDialogue(GuiGraphics graphics, List<Component> lines, PanelPlace place,
+    static PanelBox drawDialogue(Gfx graphics, List<Component> lines, PanelPlace place,
                                  float alpha) {
         if (lines.isEmpty()) {
             return PanelBox.NONE;
@@ -94,7 +95,7 @@ final class DialoguePanelRenderer {
         return WynnChaYuan.config().choiceMode() == ModConfig.DialogueMode.PANEL;
     }
 
-    static PanelBox drawChoices(GuiGraphics graphics, List<List<Component>> options, int picked,
+    static PanelBox drawChoices(Gfx graphics, List<List<Component>> options, int picked,
                                 PanelPlace place, float alpha) {
         Minecraft mc = Minecraft.getInstance();
         int boxW = place.sized()
@@ -201,7 +202,7 @@ final class DialoguePanelRenderer {
     static List<Component> fold(Component line, int width) {
         List<LineParts.Piece> pieces = new ArrayList<>();
         StringBuilder plain = new StringBuilder();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             pieces.add(new LineParts.Piece(text, style));
             plain.append(text);
             return Optional.empty();
@@ -228,7 +229,7 @@ final class DialoguePanelRenderer {
 
     private static final int MAX_BOX_W = 420;
 
-    private static void draw(GuiGraphics graphics, Minecraft mc, List<Component> lines,
+    private static void draw(Gfx graphics, Minecraft mc, List<Component> lines,
                              int centerX, int y, float alpha, boolean withBox) {
         int lineHeight = mc.font.lineHeight + 1;
         int boxW = widthOf(mc, lines);
@@ -260,7 +261,7 @@ final class DialoguePanelRenderer {
         return place.sized() ? Math.max(auto, place.h()) : auto;
     }
 
-    private static int drawSized(GuiGraphics graphics, Minecraft mc,
+    private static int drawSized(Gfx graphics, Minecraft mc,
                                  List<Component> lines, int x, int y,
                                  int boxW, float alpha, PanelPlace place) {
         int lineHeight = mc.font.lineHeight + 1;

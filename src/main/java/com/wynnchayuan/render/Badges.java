@@ -4,6 +4,7 @@ import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.Presence;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.Credits;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -202,7 +203,7 @@ public final class Badges {
     }
 
     static boolean startsWithIcon(Component nameTag) {
-        Optional<Boolean> first = nameTag.visit((style, text) -> text.isEmpty()
+        Optional<Boolean> first = Game.get().visit(nameTag, (style, text) -> text.isEmpty()
                 ? Optional.empty()
                 : Optional.of(text.startsWith(ICON) && FONT.equals(style.getFont())), Style.EMPTY);
         return first.orElse(false);

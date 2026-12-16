@@ -2,6 +2,7 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.LookupScope;
@@ -149,7 +150,7 @@ final class WynntilsScreenText {
 
     private static boolean onContentScreen() {
         Minecraft client = Minecraft.getInstance();
-        Object screen = client == null ? null : client.screen;
+        Object screen = client == null ? null : Game.get().screen();
         if (screen == null) {
             return false;
         }

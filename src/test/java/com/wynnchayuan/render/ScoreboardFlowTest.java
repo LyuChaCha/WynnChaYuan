@@ -1,6 +1,7 @@
 package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.Languages;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -210,7 +211,7 @@ public final class ScoreboardFlowTest {
         List<Component> two = ScoreboardFlow.split(styled, 2);
         int[] red = {0};
         for (Component part : two) {
-            part.visit((style, text) -> {
+            Game.get().visit(part, (style, text) -> {
                 if (style.getColor() != null && style.getColor().getValue() == 0xFF5555) {
                     red[0] += text.length();
                 }

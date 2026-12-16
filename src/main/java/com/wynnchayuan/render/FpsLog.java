@@ -2,6 +2,7 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 
@@ -45,7 +46,7 @@ public final class FpsLog {
         }
         nextSample = now + 1000;
         int fps = mc.getFps();
-        String where = describe(mc.screen);
+        String where = describe(Game.get().screen());
         String key = where + " | 加速=" + (boostOn() ? "開" : "關");
         if (!key.equals(segment)) {
             flush();

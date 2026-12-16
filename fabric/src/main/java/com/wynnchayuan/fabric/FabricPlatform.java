@@ -1,6 +1,7 @@
 package com.wynnchayuan.fabric;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.platform.ClientCommands;
 import com.wynnchayuan.platform.Loader;
 import com.wynnchayuan.platform.Platform;
@@ -8,11 +9,8 @@ import com.wynnchayuan.platform.ScreenHooks;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.fabricmc.fabric.api.client.message.v1.ClientSendMessageEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
@@ -20,7 +18,6 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.InteractionResult;
@@ -86,12 +83,12 @@ public final class FabricPlatform implements Platform {
 
     @Override
     public KeyMapping registerKey(KeyMapping mapping) {
-        return KeyBindingHelper.registerKeyBinding(mapping);
+        return FabricVersion.registerKey(mapping);
     }
 
     @Override
     public InputConstants.Key boundKey(KeyMapping mapping) {
-        return KeyBindingHelper.getBoundKeyOf(mapping);
+        return FabricVersion.boundKey(mapping);
     }
 
     @Override
@@ -150,16 +147,12 @@ public final class FabricPlatform implements Platform {
     }
 
     @Override
-    public void addHud(Identifier id, BiConsumer<GuiGraphics, DeltaTracker> layer) {
-        HudElementRegistry.addLast(id, layer::accept);
+    public void addHud(Identifier id, BiConsumer<Gfx, DeltaTracker> layer) {
+        FabricVersion.addHud(id, layer);
     }
 
     @Override
     public void hideChatWhen(BooleanSupplier hidden) {
-        HudElementRegistry.replaceElement(VanillaHudElements.CHAT, chat -> (g, tick) -> {
-            if (!hidden.getAsBoolean()) {
-                chat.render(g, tick);
-            }
-        });
+        FabricVersion.hideChatWhen(hidden);
     }
 }

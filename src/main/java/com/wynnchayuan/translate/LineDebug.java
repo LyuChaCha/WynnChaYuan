@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -78,7 +79,7 @@ public final class LineDebug {
     private static void dump(String label, Component component) {
         buffer.append(label).append(": ").append(component.getString())
               .append(System.lineSeparator());
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!text.isEmpty()) {
                 buffer.append(String.format("   font=%-28s px=%-6s %s text=%s%n",
                         style.getFont() == null ? "(null)" : style.getFont().toString(),

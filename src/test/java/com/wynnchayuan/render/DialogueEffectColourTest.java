@@ -5,6 +5,7 @@ import com.google.gson.JsonParser;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
 
@@ -211,7 +212,7 @@ public final class DialogueEffectColourTest {
 
     private static List<TextColor> kanaColours(Component out) {
         List<TextColor> seen = new ArrayList<>();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             if (hasKana(piece)) {
                 seen.add(style.getColor());
             }
@@ -222,7 +223,7 @@ public final class DialogueEffectColourTest {
 
     private static String bodyText(Component out) {
         StringBuilder text = new StringBuilder();
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             text.append(piece);
             return Optional.empty();
         }, Style.EMPTY);

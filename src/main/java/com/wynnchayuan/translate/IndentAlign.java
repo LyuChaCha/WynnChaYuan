@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -62,7 +63,7 @@ public final class IndentAlign {
 
     private static List<Bit> bits(Component line) {
         List<Bit> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             for (int i = 0; i < text.length(); ) {
                 int cp = text.codePointAt(i);
                 int len = Character.charCount(cp);
@@ -149,7 +150,7 @@ public final class IndentAlign {
         Style first = bits.isEmpty() ? Style.EMPTY : bits.get(0).style();
         MutableComponent out = Component.empty();
         out.append(Component.literal(SpaceOffset.encode(px)).withStyle(SpaceOffset.styleFor(first)));
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (!text.isEmpty()) {
                 out.append(Component.literal(text).withStyle(style));
             }

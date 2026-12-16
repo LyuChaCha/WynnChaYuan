@@ -1,6 +1,7 @@
 package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.Languages;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -18,6 +19,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
+import java.util.Set;
 
 import static com.wynnchayuan.Check.check;
 import static com.wynnchayuan.Check.failures;
@@ -99,7 +101,7 @@ public final class WynntilsTextTest {
                 tracker, new StyledText[] {fonted}, config, store);
         String[] font = {null};
         Integer[] colour = {null};
-        withFont[0].getComponent().visit((style, text) -> {
+        Game.get().visit(withFont[0].getComponent(), (style, text) -> {
             if (text.contains("音容宛在")) {
                 font[0] = String.valueOf(style.getFont());
                 colour[0] = style.getColor() == null ? null : style.getColor().getValue();
@@ -369,6 +371,8 @@ public final class WynntilsTextTest {
         check("狀態列查完之後旗標有還原", !TranslationStore.itemNamesBarred());
     }
 
+    private static final Set<String> BOOK_RENDER = Set.of("doRender", "doExtractRenderState");
+
     private static final String BOOK_HINT =
             "Filter and sort using the buttons at the top and select content to track from the list!";
 
@@ -377,7 +381,7 @@ public final class WynntilsTextTest {
         String drawn = null;
         boolean seen = false;
         for (MethodNode method : book.methods) {
-            if (!method.name.equals("doRender")) {
+            if (!BOOK_RENDER.contains(method.name)) {
                 continue;
             }
             for (AbstractInsnNode insn : method.instructions) {
@@ -392,7 +396,7 @@ public final class WynntilsTextTest {
         }
         check("內容書的提示還是整句交給 renderAlignedTextInBox（" + drawn + "）", drawn != null);
 
-        ClassNode mixin = classNode("com/wynnchayuan/mixin/WynntilsBookTextMixin");
+        ClassNode mixin = classNode("com/wynnchayuan/mcmixin/WynntilsBookTextMixin");
         boolean hooked = false;
         for (MethodNode method : mixin.methods) {
             if (method.visibleAnnotations == null) {
@@ -419,7 +423,8 @@ public final class WynntilsTextTest {
     private static String targetOf(AnnotationNode modifyArg) {
         for (int i = 0; i + 1 < modifyArg.values.size(); i += 2) {
             if ("at".equals(modifyArg.values.get(i))) {
-                AnnotationNode at = (AnnotationNode) modifyArg.values.get(i + 1);
+                Object value = modifyArg.values.get(i + 1);
+                AnnotationNode at = (AnnotationNode) (value instanceof List<?> list ? list.get(0) : value);
                 for (int j = 0; j + 1 < at.values.size(); j += 2) {
                     if ("target".equals(at.values.get(j))) {
                         return String.valueOf(at.values.get(j + 1));

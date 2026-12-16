@@ -1,9 +1,9 @@
 package com.wynnchayuan.client;
 
 import com.wynnchayuan.client.ui.Row;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.Badges;
 import com.wynnchayuan.render.Colors;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -27,10 +27,10 @@ final class BadgeTab {
                     .labelColour(() -> Colors.opaque(Badges.INSTALLED)));
             rows.add(Row.action("badge.contribute", SettingsScreen.t("badge.contribute"), SettingsScreen.t("badge.contribute.hint"))
                     .label(SettingsScreen.t("badge.contribute.button"))
-                    .run(() -> ConfirmLinkScreen.confirmLinkNow(screen, ModsTab.CONTRIBUTE_URL)));
+                    .run(() -> Game.get().confirmLink(screen, ModsTab.CONTRIBUTE_URL)));
             rows.add(Row.action("badge.sponsor", SettingsScreen.t("badge.sponsor"), SettingsScreen.t("badge.sponsor.hint"))
                     .label(SettingsScreen.t("badge.sponsor.button"))
-                    .run(() -> ConfirmLinkScreen.confirmLinkNow(screen, ModsTab.SPONSOR_URL)));
+                    .run(() -> Game.get().confirmLink(screen, ModsTab.SPONSOR_URL)));
             return rows;
         }
         for (Badges.Role role : mine) {

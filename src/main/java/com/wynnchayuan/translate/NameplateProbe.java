@@ -2,6 +2,7 @@ package com.wynnchayuan.translate;
 
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -92,7 +93,7 @@ public final class NameplateProbe {
 
     private static void dump(Component component) {
         int[] index = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!text.isEmpty()) {
                 buffer.append(String.format("  [%2d] font=%-32s color=%-8s %s text=%s%n",
                         index[0]++,

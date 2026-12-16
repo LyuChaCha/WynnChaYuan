@@ -1,6 +1,7 @@
 package com.wynnchayuan.listener;
 
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.DiscoveryBlock;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
@@ -186,7 +187,7 @@ public final class ChatBlock {
         Component whole = compose(rows, wasHeld, WynnChaYuan.translations());
         if (whole != null) {
             remember(whole);
-            sendOurs(whole, () -> mc.player.displayClientMessage(whole, false));
+            sendOurs(whole, () -> Game.get().systemMessage(whole));
         }
     }
 

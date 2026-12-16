@@ -10,6 +10,7 @@ import com.wynnchayuan.capture.DialogueProgress;
 import com.wynnchayuan.capture.DialogueSpeaker;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.PlayerDataFilter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.DialogueIcons;
 import com.wynnchayuan.render.DialogueOverlay;
 import com.wynnchayuan.render.DialogueRewriter;
@@ -441,7 +442,7 @@ public final class ActionBarListener {
         FontDescription ours = new FontDescription.Resource(Identifier.fromNamespaceAndPath(
                                 WynnChaYuan.MOD_ID, "actionbar/" + lang + "/" + name));
         MutableComponent out = Component.empty();
-        translated.visit((style, text) -> {
+        Game.get().visit(translated, (style, text) -> {
             Style use = GlyphSplitter.isCustomFont(style.getFont())
                             ? style : style.withFont(ours);
             out.append(Component.literal(text).setStyle(use));

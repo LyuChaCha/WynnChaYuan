@@ -2,6 +2,8 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.translate.LegacyFormat;
 import com.wynnchayuan.translate.StyleSpec;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -56,7 +58,7 @@ public final class DialogueIcons {
         List<List<Style>> wordSegs = new ArrayList<>();
         DialogueScripts.Reader scripts = new DialogueScripts.Reader();
         boolean[] body = {false};
-        message.visit((style, text) -> {
+        Game.get().visit(message, (style, text) -> {
             if (!bodyFont(style)) {
                 return Optional.empty();
             }
@@ -215,8 +217,8 @@ public final class DialogueIcons {
                 return null;
             }
         }
-        ChatFormatting named = ChatFormatting.getByName(spec);
-        return named == null || named.getColor() == null ? null : TextColor.fromLegacyFormat(named);
+        ChatFormatting named = LegacyFormat.byName(spec);
+        return named == null ? null : TextColor.fromLegacyFormat(named);
     }
 
     public static String prepare(String dst, List<LineParts.Piece> glyphs) {
@@ -448,7 +450,7 @@ public final class DialogueIcons {
         }
         boolean[] touched = {false};
         MutableComponent out = Component.empty();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (!hasIcon(text) || !ours(style)) {
                 out.append(Component.literal(text).withStyle(style));
                 return Optional.empty();

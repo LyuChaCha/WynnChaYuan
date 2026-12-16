@@ -2,6 +2,7 @@ package com.wynnchayuan.translate;
 
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.wynnchayuan.game.Game;
 import net.minecraft.ChatFormatting;
 import net.minecraft.locale.Language;
 import net.minecraft.network.chat.Component;
@@ -256,7 +257,7 @@ public final class WynnventoryBridgeTest {
 
     private static List<Integer> colours(Component line) {
         List<Integer> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             out.add(style.getColor() == null ? -1 : style.getColor().getValue());
             return Optional.empty();
         }, Style.EMPTY);

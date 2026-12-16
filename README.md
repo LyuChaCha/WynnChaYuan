@@ -244,8 +244,8 @@ WynnChaYuan 是一個專門做 Wynncraft 多語言翻譯的開源公益專案（
 gradle build
 ```
 
-需要 JDK 21。Wynntils 沒有 Maven 座標，要先從 [Modrinth](https://modrinth.com/mod/wynntils/versions)
-下載 **Fabric 版與 NeoForge 版** jar 放進 `libs/`（缺了建置會停下並說明；只建 Fabric 用 `gradle :fabric:build`，只要 Fabric 版那份）。語料檢查：`python tools/validate.py`。
+需要 Gradle 9.9 以上，用 JDK 25 跑 Gradle（1.21.11 的子專案另外會用到 JDK 21，兩個都要裝）。Wynntils 沒有 Maven 座標，要先從 [Modrinth](https://modrinth.com/mod/wynntils/versions)
+下載 **1.21.11 的 Fabric 版與 NeoForge 版、26.4 的 Fabric 版** jar 放進 `libs/`（缺了建置會停下並說明；只建 1.21.11 的 Fabric 用 `gradle :fabric:build`、只建 26.4 用 `gradle :fabric-26.4:build`，各自只要那一份）。語料檢查：`python tools/validate.py`。
 
 ## 贊助
 

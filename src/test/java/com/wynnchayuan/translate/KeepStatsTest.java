@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.TooltipPanel;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
@@ -400,7 +401,7 @@ public final class KeepStatsTest {
     private static Integer colourOf(Component line, String needle) {
         StringBuilder text = new StringBuilder();
         List<Style> styles = new ArrayList<>();
-        line.visit((style, s) -> {
+        Game.get().visit(line, (style, s) -> {
             for (int i = 0; i < s.length(); i++) {
                 text.append(s.charAt(i));
                 styles.add(style);
@@ -469,7 +470,7 @@ public final class KeepStatsTest {
     private static int valueX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             text.codePoints().forEach(cp -> {
                 if (found[0] != Integer.MIN_VALUE) {
                     return;
@@ -504,7 +505,7 @@ public final class KeepStatsTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             text.codePoints().forEach(cp -> w[0] += advance(cp));
             return Optional.empty();
         }, Style.EMPTY);

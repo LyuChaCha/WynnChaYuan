@@ -10,11 +10,11 @@ import com.wynnchayuan.client.ui.PositionView.Shown;
 import com.wynnchayuan.client.ui.PositionView.Size;
 import com.wynnchayuan.client.ui.PositionView.Spot;
 import com.wynnchayuan.client.ui.Surface;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.render.PanelBox;
 import com.wynnchayuan.render.PanelPlace;
 import com.wynnchayuan.render.PanelPreview;
 import com.wynnchayuan.translate.ErrorDebug;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 
 import java.util.List;
@@ -55,20 +55,20 @@ public final class PositionScreen extends CanvasScreen {
     }
 
     @Override
-    public void renderBackground(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    protected void drawBackground(Gfx g, int mouseX, int mouseY, float delta) {
         if (this.minecraft == null || this.minecraft.level == null) {
-            super.renderBackground(g, mouseX, mouseY, delta);
+            super.drawBackground(g, mouseX, mouseY, delta);
         }
     }
 
     @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    protected void draw(Gfx g, int mouseX, int mouseY, float delta) {
         preview = drawPreview(g);
         g.nextStratum();
-        super.render(g, mouseX, mouseY, delta);
+        super.draw(g, mouseX, mouseY, delta);
     }
 
-    private Shown drawPreview(GuiGraphics g) {
+    private Shown drawPreview(Gfx g) {
         try {
             Overlay which = Overlay.valueOf(view.showing());
             if (which == Overlay.TOOLTIP && view.follows()) {

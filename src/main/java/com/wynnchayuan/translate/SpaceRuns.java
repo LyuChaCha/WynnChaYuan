@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -84,7 +85,7 @@ final class SpaceRuns {
 
     static List<Run> runs(Component component) {
         List<Run> out = new ArrayList<>();
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!text.isEmpty()) {
                 out.add(isAdjustableSpace(style, text)
                         ? new Run(true, SpaceOffset.decode(text), style, text)

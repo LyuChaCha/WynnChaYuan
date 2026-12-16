@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -86,7 +87,7 @@ public final class PageNames {
             TextColor colour = nameColour(original, name.length());
             int[] at = {0};
             boolean[] same = {true};
-            translated.visit((style, part) -> {
+            Game.get().visit(translated, (style, part) -> {
                 int end = Math.min(at[0] + part.length(), cut);
                 if (end > at[0]) {
                     Style painted = colour == null ? style : style.withColor(colour);
@@ -107,7 +108,7 @@ public final class PageNames {
     private static TextColor nameColour(Component line, int length) {
         Map<TextColor, Integer> votes = new LinkedHashMap<>();
         int[] at = {0};
-        line.visit((style, part) -> {
+        Game.get().visit(line, (style, part) -> {
             for (int i = 0; i < part.length() && at[0] + i < length; i++) {
                 char c = part.charAt(i);
                 if (Character.isLetterOrDigit(c) && !(c >= 0xE000 && c <= 0xF8FF)
@@ -131,7 +132,7 @@ public final class PageNames {
 
     private static void copy(MutableComponent out, Component line, int from, int to) {
         int[] at = {0};
-        line.visit((style, part) -> {
+        Game.get().visit(line, (style, part) -> {
             int end = at[0] + part.length();
             int a = Math.max(at[0], from);
             int b = Math.min(end, to);
@@ -162,7 +163,7 @@ public final class PageNames {
     static Component splice(Component line, int from, int to, String text) {
         List<Style> styles = new ArrayList<>();
         List<String> texts = new ArrayList<>();
-        line.visit((style, part) -> {
+        Game.get().visit(line, (style, part) -> {
             if (!part.isEmpty()) {
                 styles.add(style);
                 texts.add(part);

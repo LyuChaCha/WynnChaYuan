@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 
 import java.nio.charset.StandardCharsets;
@@ -101,7 +102,7 @@ public final class ChatUnwrapTest {
         }
         java.util.List<String> text = new java.util.ArrayList<>();
         java.util.List<String> style = new java.util.ArrayList<>();
-        ((net.minecraft.network.chat.Component) hit).visit((s, t) -> {
+        Game.get().visit(((net.minecraft.network.chat.Component) hit), (s, t) -> {
             text.add(t);
             style.add((s.getColor() == null ? "-" : s.getColor().serialize())
                     + (s.isUnderlined() ? "+底線" : ""));

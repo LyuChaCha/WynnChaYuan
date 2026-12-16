@@ -4,7 +4,6 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.mojang.authlib.GameProfile;
 import com.mojang.authlib.properties.Property;
-import com.mojang.authlib.yggdrasil.ProfileResult;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.player.ProfileKeyPair;
@@ -131,7 +130,7 @@ final class PresenceLogin {
     private static Property signedTextures(Minecraft mc, UUID id) {
         Property found = signedTextures(mc.getGameProfile());
         if (found == null) {
-            ProfileResult fetched = mc.services().sessionService().fetchProfile(id, true);
+            var fetched = mc.services().sessionService().fetchProfile(id, true);
             found = fetched == null ? null : signedTextures(fetched.profile());
         }
         return found;

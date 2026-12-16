@@ -1,5 +1,6 @@
 package com.wynnchayuan.neoforge;
 
+import com.wynnchayuan.mc.McGfx;
 import com.wynnchayuan.platform.ScreenHooks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
@@ -27,7 +28,7 @@ final class NeoForgeScreens {
         bus.addListener(ScreenEvent.Render.Post.class, event -> {
             Hooks hooks = existing(event.getScreen());
             if (hooks != null) {
-                hooks.render.forEach(r -> r.render(event.getGuiGraphics(), event.getMouseX(), event.getMouseY(),
+                hooks.render.forEach(r -> r.render(new McGfx(event.getGuiGraphics()), event.getMouseX(), event.getMouseY(),
                         event.getPartialTick()));
             }
         });

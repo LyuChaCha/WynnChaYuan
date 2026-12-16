@@ -3,18 +3,18 @@ package com.wynnchayuan.client;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.Shell;
 import com.wynnchayuan.client.ui.Surface;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.GameScreen;
+import com.wynnchayuan.game.Gfx;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Util;
 
-abstract class CanvasScreen extends Screen {
+abstract class CanvasScreen extends GameScreen {
 
     protected final Screen parent;
 
@@ -26,15 +26,13 @@ abstract class CanvasScreen extends Screen {
     protected abstract Surface view();
 
     @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    protected void draw(Gfx g, int mouseX, int mouseY, float delta) {
         Minecraft mc = Minecraft.getInstance();
         GuiCanvas canvas = new GuiCanvas(g, this.font, mc.getWindow().getGuiScale());
         canvas.begin();
         try {
-            double mx = mc.mouseHandler.xpos() * mc.getWindow().getGuiScaledWidth()
-                    / Math.max(1, mc.getWindow().getScreenWidth());
-            double my = mc.mouseHandler.ypos() * mc.getWindow().getGuiScaledHeight()
-                    / Math.max(1, mc.getWindow().getScreenHeight());
+            double mx = Game.get().mouseX();
+            double my = Game.get().mouseY();
             view().render(canvas, this.width, this.height, mx, my, Util.getMillis());
         } finally {
             canvas.end();
@@ -63,9 +61,7 @@ abstract class CanvasScreen extends Screen {
 
     @Override
     public boolean keyPressed(KeyEvent event) {
-        // GLFW 修飾鍵位元：2 是 Ctrl、8 是 Super（mac 的 Cmd）
-        boolean ctrl = (event.modifiers() & (2 | 8)) != 0;
-        if (view().key(event.key(), ctrl)) {
+        if (view().key(Game.get().surfaceKey(event), Game.get().ctrlDown(event))) {
             return true;
         }
         return super.keyPressed(event);
@@ -78,7 +74,7 @@ abstract class CanvasScreen extends Screen {
 
     @Override
     public void onClose() {
-        this.minecraft.setScreen(parent);
+        Game.get().setScreen(parent);
     }
 
     @Override
@@ -116,8 +112,7 @@ abstract class CanvasScreen extends Screen {
 
         @Override
         public void click() {
-            Minecraft.getInstance().getSoundManager()
-                    .play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0f));
+            Game.get().clickSound();
         }
     };
 }
