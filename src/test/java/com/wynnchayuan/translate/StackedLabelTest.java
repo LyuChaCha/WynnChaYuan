@@ -135,7 +135,7 @@ public final class StackedLabelTest {
     }
 
     private static TextColor colour(Component line) {
-        return line.visit((style, text) -> text.isBlank() ? Optional.<TextColor>empty()
+        return line.visitUnbounded((style, text) -> text.isBlank() ? Optional.<TextColor>empty()
                 : Optional.ofNullable(style.getColor()), Style.EMPTY).orElse(null);
     }
 }

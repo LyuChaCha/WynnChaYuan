@@ -169,7 +169,7 @@ public final class LabelStacks {
     static List<Component> lines(Component block) {
         List<MutableComponent> lines = new ArrayList<>();
         lines.add(Component.empty());
-        block.visit((style, text) -> {
+        block.visitUnbounded((style, text) -> {
             String[] chunks = text.split("\n", -1);
             for (int i = 0; i < chunks.length; i++) {
                 if (i > 0) {
