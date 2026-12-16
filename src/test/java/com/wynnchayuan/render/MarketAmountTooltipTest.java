@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
@@ -118,7 +119,7 @@ public final class MarketAmountTooltipTest {
 
     private static String describe(Component built) {
         StringBuilder out = new StringBuilder();
-        built.visit((style, text) -> {
+        Game.get().visit(built, (style, text) -> {
             out.append('[').append(text).append(' ')
                .append(style.getColor() == null ? "-" : style.getColor().toString())
                .append(']');

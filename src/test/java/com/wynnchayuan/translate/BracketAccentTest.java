@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -407,7 +408,7 @@ public final class BracketAccentTest {
     private static String flat(List<Component> built) {
         StringBuilder out = new StringBuilder();
         for (Component c : built) {
-            c.visit((style, t) -> {
+            Game.get().visit(c, (style, t) -> {
                 out.append(t);
                 return java.util.Optional.empty();
             }, Style.EMPTY);
@@ -419,7 +420,7 @@ public final class BracketAccentTest {
         List<Integer> hit = new ArrayList<>();
         int[] seen = {0};
         for (Component c : built) {
-            c.visit((style, t) -> {
+            Game.get().visit(c, (style, t) -> {
                 if (hit.isEmpty() && index < seen[0] + t.length()) {
                     hit.add(style.getColor() == null
                             ? null : style.getColor().getValue() & 0xFFFFFF);
@@ -434,7 +435,7 @@ public final class BracketAccentTest {
     private static void dump(List<Component> built) {
         for (Component c : built) {
             StringBuilder row = new StringBuilder("  行：");
-            c.visit((style, s) -> {
+            Game.get().visit(c, (style, s) -> {
                 row.append('[').append(s).append(' ')
                    .append(style.getColor() == null ? "null" : style.getColor().serialize())
                    .append(']');
@@ -447,7 +448,7 @@ public final class BracketAccentTest {
     private static List<String> pieces(List<Component> built) {
         List<String> out = new ArrayList<>();
         for (Component c : built) {
-            c.visit((style, s) -> {
+            Game.get().visit(c, (style, s) -> {
                 out.add(s);
                 return java.util.Optional.empty();
             }, Style.EMPTY);
@@ -458,7 +459,7 @@ public final class BracketAccentTest {
     private static Integer colourOf(List<Component> built, String needle) {
         List<Integer> found = new ArrayList<>();
         for (Component c : built) {
-            c.visit((style, s) -> {
+            Game.get().visit(c, (style, s) -> {
                 if (s.contains(needle) && style.getColor() != null) {
                     found.add(style.getColor().getValue() & 0xFFFFFF);
                 }

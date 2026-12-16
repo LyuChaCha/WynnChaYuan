@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -151,7 +152,7 @@ public final class TradeFeederColourTest {
 
     private static int colourOf(Component component, String text) {
         int[] found = {-1};
-        component.visit((style, piece) -> {
+        Game.get().visit(component, (style, piece) -> {
             if (found[0] < 0 && piece.contains(text)) {
                 found[0] = style.getColor() == null ? -2 : style.getColor().getValue();
             }
@@ -162,7 +163,7 @@ public final class TradeFeederColourTest {
 
     private static List<String> describe(Component component) {
         List<String> out = new ArrayList<>();
-        component.visit((style, piece) -> {
+        Game.get().visit(component, (style, piece) -> {
             out.add(hex(style.getColor() == null ? -2 : style.getColor().getValue())
                     + (Boolean.TRUE.equals(style.isBold()) ? " 粗" : "   ")
                     + "  「" + piece.replace("\n", "\\n") + "」");

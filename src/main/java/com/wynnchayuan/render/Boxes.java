@@ -2,9 +2,10 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.SpaceOffset;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -20,7 +21,7 @@ public final class Boxes {
 
     private Boxes() {}
 
-    public static void draw(GuiGraphics g, int x, int y, int w, int h) {
+    public static void draw(Gfx g, int x, int y, int w, int h) {
         draw(g, x, y, w, h, 1.0f);
     }
 
@@ -32,7 +33,7 @@ public final class Boxes {
         return new int[] {Math.max(EDGE, Math.min(maxX, x)), Math.max(EDGE, Math.min(maxY, y))};
     }
 
-    public static void draw(GuiGraphics g, int x, int y, int w, int h, float alpha) {
+    public static void draw(Gfx g, int x, int y, int w, int h, float alpha) {
         int bg = Colors.fade(WynnChaYuan.config().backgroundARGB(), alpha);
         int border = Colors.fade(WynnChaYuan.config().accentARGB(), alpha);
         g.fill(x, y, x + w, y + h, bg);
@@ -48,7 +49,7 @@ public final class Boxes {
         }
         List<Style> styles = new ArrayList<>();
         List<String> texts = new ArrayList<>();
-        source.visit((style, text) -> {
+        Game.get().visit(source, (style, text) -> {
             styles.add(style);
             texts.add(text);
             return Optional.empty();

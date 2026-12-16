@@ -4,6 +4,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.client.Credits;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
@@ -249,7 +250,7 @@ public final class BadgesTest {
         if (line == null) {
             return out;
         }
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (Badges.FONT.equals(style.getFont())) {
                 for (int i = 0; i < text.length(); i++) {
                     out.add(style.getColor() == null ? -1 : style.getColor().getValue());
@@ -265,7 +266,7 @@ public final class BadgesTest {
         if (line == null) {
             return out;
         }
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (style.getColor() != null && !text.isEmpty()) {
                 out.add(style.getColor().getValue());
             }

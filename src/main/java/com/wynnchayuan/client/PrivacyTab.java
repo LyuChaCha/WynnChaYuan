@@ -6,8 +6,8 @@ import com.wynnchayuan.Presence;
 import com.wynnchayuan.PresenceAccount;
 import com.wynnchayuan.client.ui.Row;
 import com.wynnchayuan.client.ui.Ui;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -50,7 +50,7 @@ final class PrivacyTab {
                 }));
         rows.add(Row.action("privacy.policy", SettingsScreen.t("privacy.policy"), SettingsScreen.t("privacy.policy.hint"))
                 .label(SettingsScreen.t("fun.gallery.button"))
-                .run(() -> ConfirmLinkScreen.confirmLinkNow(screen,
+                .run(() -> Game.get().confirmLink(screen,
                         Presence.PRIVACY_URL)));
         if (!SettingsScreen.cfg().dataOptOut()) {
             rows.add(Row.action("privacy.delete", SettingsScreen.t("privacy.delete"), SettingsScreen.t("privacy.delete.hint"))

@@ -2,6 +2,7 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.TranslationStore;
 
 import net.minecraft.network.chat.Component;
@@ -121,7 +122,7 @@ public final class DialogueWrapTest {
             return false;
         }
         boolean[] bold = {false};
-        out.visit((style, text) -> {
+        Game.get().visit(out, (style, text) -> {
             if (text.codePoints().anyMatch(c -> c >= 0x4E00 && c <= 0x9FFF) && style.isBold()) {
                 bold[0] = true;
             }
@@ -211,7 +212,7 @@ public final class DialogueWrapTest {
         boolean ok = true;
         StringBuilder name = new StringBuilder();
         for (Component row : rows) {
-            Optional<Boolean> bad = row.visit((style, text) -> {
+            Optional<Boolean> bad = Game.get().visit(row, (style, text) -> {
                 boolean inName = text.contains("Abysso") || text.contains("Galoshes");
                 if (inName) {
                     name.append(text);

@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -134,7 +135,7 @@ public final class WeightColumnTest {
     private static int valueX(Component c) {
         int[] x = {0};
         int[] found = {Integer.MIN_VALUE};
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             text.codePoints().forEach(cp -> {
                 if (found[0] != Integer.MIN_VALUE) {
                     return;
@@ -169,7 +170,7 @@ public final class WeightColumnTest {
 
     static int measure(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             text.codePoints().forEach(cp -> w[0] += advance(cp));
             return java.util.Optional.empty();
         }, Style.EMPTY);

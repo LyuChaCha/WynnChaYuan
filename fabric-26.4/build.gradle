@@ -1,0 +1,28 @@
+// Loom 各子專案自己宣告，見 fabric/build.gradle
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
+}
+
+ext.mcLine = '26.4'
+ext.fabricDepends = [
+        fabricloader: '>=0.20.1',
+        minecraft   : '~26.4',
+        java        : '>=25',
+        wynntils    : '>=5.0.0-beta.3',
+]
+apply from: rootProject.file('gradle/fabric.gradle')
+
+// 開發用的冒煙測試：gradle :fabric-26.4:runClientGameTest（主選單、F6、單人世界、背包；不登入、不連伺服器）
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'wynnchayuan-gametest'
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = true
+    }
+}
+
+dependencies {
+    gametestRuntimeOnly fileTree(dir: rootProject.file('libs'), include: ["wynntils-*-fabric+MC-${project.minecraft_version}.jar"])
+}

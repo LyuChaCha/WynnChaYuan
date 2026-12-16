@@ -9,10 +9,12 @@ import com.wynnchayuan.client.ui.Preview;
 import com.wynnchayuan.client.ui.Row;
 import com.wynnchayuan.client.ui.SettingsView;
 import com.wynnchayuan.client.ui.Ui;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.GameScreen;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.Languages;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
@@ -20,9 +22,7 @@ import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.renderer.entity.state.AvatarRenderState;
 import net.minecraft.client.renderer.entity.state.EntityRenderState;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
-import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Util;
 import net.minecraft.world.entity.LivingEntity;
 import org.joml.Quaternionf;
@@ -33,7 +33,7 @@ import java.util.List;
 import java.util.function.BooleanSupplier;
 import java.util.function.Supplier;
 
-public final class SettingsScreen extends Screen {
+public final class SettingsScreen extends GameScreen {
 
     static int lastTab = 0;
 
@@ -247,17 +247,17 @@ public final class SettingsScreen extends Screen {
 
         @Override
         public void openNotice() {
-            SettingsScreen.this.minecraft.setScreen(new NoticeScreen(SettingsScreen.this));
+            Game.get().setScreen(new NoticeScreen(SettingsScreen.this));
         }
 
         @Override
         public void openUpdates() {
-            SettingsScreen.this.minecraft.setScreen(new ReleaseNotesScreen(SettingsScreen.this));
+            Game.get().setScreen(new ReleaseNotesScreen(SettingsScreen.this));
         }
 
         @Override
         public void openCredits() {
-            SettingsScreen.this.minecraft.setScreen(new CreditsScreen(SettingsScreen.this));
+            Game.get().setScreen(new CreditsScreen(SettingsScreen.this));
         }
 
         @Override
@@ -282,8 +282,7 @@ public final class SettingsScreen extends Screen {
 
         @Override
         public void click() {
-            Minecraft.getInstance().getSoundManager()
-                    .play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0f));
+            Game.get().clickSound();
         }
 
         @Override
@@ -356,7 +355,7 @@ public final class SettingsScreen extends Screen {
     }
 
     @Override
-    public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
+    protected void draw(Gfx g, int mouseX, int mouseY, float delta) {
         Minecraft mc = Minecraft.getInstance();
         int guiScale = (int) mc.getWindow().getGuiScale();
         GuiCanvas canvas = new GuiCanvas(g, this.font, guiScale);
@@ -374,17 +373,15 @@ public final class SettingsScreen extends Screen {
         });
         canvas.begin();
         try {
-            double mx = mc.mouseHandler.xpos() * mc.getWindow().getGuiScaledWidth()
-                    / Math.max(1, mc.getWindow().getScreenWidth());
-            double my = mc.mouseHandler.ypos() * mc.getWindow().getGuiScaledHeight()
-                    / Math.max(1, mc.getWindow().getScreenHeight());
+            double mx = Game.get().mouseX();
+            double my = Game.get().mouseY();
             view.render(canvas, this.width, this.height, mx, my, Util.getMillis());
         } finally {
             canvas.end();
         }
     }
 
-    private static void drawPlayer(GuiGraphics g, Minecraft mc, float[] box, float yaw,
+    private static void drawPlayer(Gfx g, Minecraft mc, float[] box, float yaw,
                                    float pitch) {
         LivingEntity player = mc.player;
         int x1 = Math.round(box[0]);
@@ -444,9 +441,7 @@ public final class SettingsScreen extends Screen {
 
     @Override
     public boolean keyPressed(KeyEvent event) {
-        // GLFW 修飾鍵位元：2 是 Ctrl、8 是 Super（mac 的 Cmd）
-        boolean ctrl = (event.modifiers() & (2 | 8)) != 0;
-        if (view.key(event.key(), ctrl)) {
+        if (view.key(Game.get().surfaceKey(event), Game.get().ctrlDown(event))) {
             return true;
         }
         return super.keyPressed(event);
@@ -461,7 +456,7 @@ public final class SettingsScreen extends Screen {
     public void onClose() {
         cfg().saveIfDirty();
         lastTab = view == null ? lastTab : view.tab();
-        this.minecraft.setScreen(parent);
+        Game.get().setScreen(parent);
     }
 
     @Override

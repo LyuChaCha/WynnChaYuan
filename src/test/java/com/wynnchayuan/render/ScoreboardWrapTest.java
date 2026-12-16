@@ -1,5 +1,6 @@
 package com.wynnchayuan.render;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.client.StringSplitter;
 import net.minecraft.network.chat.Component;
@@ -56,7 +57,7 @@ public final class ScoreboardWrapTest {
 
     private static int colour(StyledText row) {
         int[] found = {-1};
-        row.getComponent().visit((style, text) -> {
+        Game.get().visit(row.getComponent(), (style, text) -> {
             if (found[0] < 0 && !text.isBlank() && style.getColor() != null) {
                 found[0] = style.getColor().getValue();
             }

@@ -2,10 +2,10 @@ package com.wynnchayuan.render;
 
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.ThirdPartyField;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.WmsBridge;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
 
 import java.lang.reflect.Method;
 
@@ -27,7 +27,7 @@ public final class WmsRows {
     private static final int STAR_ROOM = 20;
     private static final int NAME_X = 24;
 
-    public static void draw(GuiGraphics g, Object widget) {
+    public static void draw(Gfx g, Object widget) {
         if (broken || widget == null) {
             return;
         }

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
@@ -111,7 +112,7 @@ public final class ChatLinkTest {
 
     private static Style styleOf(Component line, String needle) {
         Style[] found = {null};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (found[0] == null && text.contains(needle)) {
                 found[0] = style;
                 return Optional.of(Boolean.TRUE);

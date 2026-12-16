@@ -3,9 +3,9 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.PanelGap;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.TranslationStore;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner;
 import net.minecraft.network.chat.Component;
@@ -21,7 +21,7 @@ public final class TooltipPanel {
 
     private TooltipPanel() {}
 
-    public static void render(GuiGraphics graphics, List<Component> tooltip,
+    public static void render(Gfx graphics, List<Component> tooltip,
                               int mouseX, int mouseY, TranslationStore store) {
         if (PanelsHidden.hidden() || tooltip == null || tooltip.isEmpty()) {
             return;
@@ -53,7 +53,7 @@ public final class TooltipPanel {
         static final Beside NONE = new Beside(PanelBox.NONE, PanelBox.NONE);
     }
 
-    static Beside drawBeside(GuiGraphics graphics, List<Component> tooltip, List<Component> lines,
+    static Beside drawBeside(Gfx graphics, List<Component> tooltip, List<Component> lines,
                              int mouseX, int mouseY, int gap, ModConfig.PanelSide side,
                              boolean withOriginal) {
         if (tooltip == null || tooltip.isEmpty() || lines == null || lines.isEmpty()) {
@@ -78,7 +78,7 @@ public final class TooltipPanel {
         return new Beside(paint(graphics, mc, lines, x, at[1], panelBox), original);
     }
 
-    static PanelBox drawPinned(GuiGraphics graphics, List<Component> lines, int x, int y) {
+    static PanelBox drawPinned(Gfx graphics, List<Component> lines, int x, int y) {
         if (lines == null || lines.isEmpty()) {
             return PanelBox.NONE;
         }
@@ -95,7 +95,7 @@ public final class TooltipPanel {
                 Math.max(0, Math.min(y, Math.max(0, screenH - panelH)))};
     }
 
-    private static PanelBox paint(GuiGraphics graphics, Minecraft mc, List<Component> lines,
+    private static PanelBox paint(Gfx graphics, Minecraft mc, List<Component> lines,
                                   int x, int y, int[] panelBox) {
         List<ClientTooltipComponent> components = new ArrayList<>(lines.size());
         for (Component line : lines) {
@@ -116,7 +116,7 @@ public final class TooltipPanel {
     static final ClientTooltipPositioner EXACT =
             (screenWidth, screenHeight, x, y, tooltipWidth, tooltipHeight) -> new Vector2i(x, y);
 
-    public static void noteShot(GuiGraphics graphics, List<Component> tooltip,
+    public static void noteShot(Gfx graphics, List<Component> tooltip,
                                 int mouseX, int mouseY) {
         Minecraft mc = Minecraft.getInstance();
         if (mc == null || mc.font == null || tooltip == null || tooltip.isEmpty()) {

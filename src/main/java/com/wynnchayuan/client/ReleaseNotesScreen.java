@@ -5,7 +5,7 @@ import com.wynnchayuan.SelfUpdate;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.NotesView;
 import com.wynnchayuan.client.ui.Surface;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
+import com.wynnchayuan.game.Game;
 import net.minecraft.client.gui.screens.Screen;
 
 import java.util.List;
@@ -60,7 +60,7 @@ public final class ReleaseNotesScreen extends CanvasScreen {
 
             @Override
             public void download() {
-                ConfirmLinkScreen.confirmLinkNow(ReleaseNotesScreen.this, Releases.downloadUrl());
+                Game.get().confirmLink(ReleaseNotesScreen.this, Releases.downloadUrl());
             }
 
             @Override

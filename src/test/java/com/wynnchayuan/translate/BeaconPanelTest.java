@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -72,7 +73,7 @@ public final class BeaconPanelTest {
         }
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return java.util.Optional.empty();
             }

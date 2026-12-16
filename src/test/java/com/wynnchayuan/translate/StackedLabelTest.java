@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
@@ -135,7 +136,7 @@ public final class StackedLabelTest {
     }
 
     private static TextColor colour(Component line) {
-        return line.visit((style, text) -> text.isBlank() ? Optional.<TextColor>empty()
+        return Game.get().visit(line, (style, text) -> text.isBlank() ? Optional.<TextColor>empty()
                 : Optional.ofNullable(style.getColor()), Style.EMPTY).orElse(null);
     }
 }

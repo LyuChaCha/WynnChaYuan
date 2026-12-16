@@ -4,6 +4,7 @@ import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.DialogueProbe;
 import com.wynnchayuan.capture.LineParts;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.TranslationStore;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -105,7 +106,7 @@ public final class DialogueRewriter {
 
         static Frame of(Component message) {
             Frame frame = new Frame();
-            message.visit((style, text) -> {
+            Game.get().visit(message, (style, text) -> {
                 frame.styles.add(style);
                 frame.texts.add(text);
                 return Optional.empty();

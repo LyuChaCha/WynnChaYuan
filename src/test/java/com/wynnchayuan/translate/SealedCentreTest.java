@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -124,7 +125,7 @@ public final class SealedCentreTest {
     private static int lead(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return java.util.Optional.empty();
             }

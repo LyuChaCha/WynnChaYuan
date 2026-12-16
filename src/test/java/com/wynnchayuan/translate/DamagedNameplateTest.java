@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -208,7 +209,7 @@ public final class DamagedNameplateTest {
 
     private static List<String> chars(Component c) {
         List<String> out = new ArrayList<>();
-        c.visit((style, text) -> {
+        Game.get().visit(c, (style, text) -> {
             text.codePoints().forEach(cp -> out.add(cp == '\n' ? "⏎"
                     : cp == ' ' ? "␠|" + style.getFont() + "|" + style.isBold()
                     : Integer.toHexString(cp) + "|" + style.getFont() + "|"

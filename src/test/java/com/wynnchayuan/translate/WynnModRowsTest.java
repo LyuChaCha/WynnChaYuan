@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.TooltipPanel;
 import com.wynnchayuan.render.WynnModTooltip;
 import net.minecraft.SharedConstants;
@@ -137,7 +138,7 @@ public final class WynnModRowsTest {
         for (Component line : lines) {
             StringBuilder label = new StringBuilder();
             boolean[] done = {false};
-            line.visit((style, text) -> {
+            Game.get().visit(line, (style, text) -> {
                 text.codePoints().forEach(cp -> {
                     if (SpaceOffset.isOffset(cp)) {
                         done[0] = true;
@@ -155,7 +156,7 @@ public final class WynnModRowsTest {
     private static int valueStart(Component line) {
         int[] at = {0};
         int[] start = {0};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             text.codePoints().forEach(cp -> {
                 at[0] += width(cp);
                 if (SpaceOffset.isOffset(cp)) {
@@ -217,7 +218,7 @@ public final class WynnModRowsTest {
 
     private static int width(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             text.codePoints().forEach(cp -> w[0] += width(cp));
             return java.util.Optional.empty();
         }, Style.EMPTY);

@@ -1,6 +1,7 @@
 package com.wynnchayuan.client;
 
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.CaptureProbe;
 import com.wynnchayuan.listener.ChatBlock;
 import com.wynnchayuan.listener.ChatListener;
@@ -49,7 +50,7 @@ public final class ChatPillTest {
 
     private static List<Glyph> glyphs(Component component) {
         List<Glyph> out = new ArrayList<>();
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             text.codePoints().forEach(cp -> out.add(new Glyph(cp, style)));
             return Optional.empty();
         }, Style.EMPTY);

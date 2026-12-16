@@ -4,6 +4,7 @@ import com.wynnchayuan.capture.CurrentQuest;
 import com.wynnchayuan.capture.DialogueSpeaker;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.SelfNames;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.SpaceOffset;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -89,7 +90,7 @@ public final class DialogueStartLog {
         StringBuilder body = new StringBuilder();
         int[] progress = {-1};
         String[] look = {null, null};
-        message.visit((s, part) -> {
+        Game.get().visit(message, (s, part) -> {
             String font = fontOf(s);
             if (font.contains(BODY)) {
                 body.append(part);

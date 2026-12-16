@@ -1,5 +1,6 @@
 package com.wynnchayuan.golden;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.Style;
@@ -17,7 +18,7 @@ final class GoldenFlatten {
             return "null";
         }
         StringBuilder out = new StringBuilder();
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!out.isEmpty()) {
                 out.append(" ¦ ");
             }

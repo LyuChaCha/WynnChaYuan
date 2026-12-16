@@ -4,6 +4,7 @@ base {
     archivesName = "${rootProject.archives_base_name}-neoforge"
 }
 
+ext.mcLine = '1.21.11'
 ext.shippedJar = 'jar'
 ext.offlineChecksInCheck = false
 apply from: rootProject.file('gradle/shared.gradle')

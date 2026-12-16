@@ -6,12 +6,12 @@ import com.wynnchayuan.PresenceAccount;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.cape.Capes;
 import com.wynnchayuan.client.ui.Row;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.Badges;
 import com.wynnchayuan.render.WynnModTooltip;
 import com.wynnchayuan.translate.WmsBridge;
 import com.wynnchayuan.translate.WynnventoryBridge;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -64,7 +64,7 @@ final class ModsTab {
                     .label(SettingsScreen.t("fun.offline.label")));
             rows.add(Row.action("fun.gallery", SettingsScreen.t("fun.gallery"), SettingsScreen.t("fun.gallery.hint"))
                     .label(SettingsScreen.t("fun.gallery.button"))
-                    .run(() -> ConfirmLinkScreen.confirmLinkNow(screen,
+                    .run(() -> Game.get().confirmLink(screen,
                             Presence.GALLERY_URL)));
             return rows;
         }
@@ -72,14 +72,14 @@ final class ModsTab {
                 .label(SettingsScreen.t("fun.upload.button"))
                 .run(() -> PresenceAccount.site("/account", true,
                         url -> Minecraft.getInstance().execute(
-                                () -> ConfirmLinkScreen.confirmLinkNow(screen, url)))));
+                                () -> Game.get().confirmLink(screen, url)))));
         rows.add(Row.action("fun.remove", SettingsScreen.t("fun.remove"), SettingsScreen.t("fun.remove.hint"))
                 .label(SettingsScreen.t("fun.remove.button"))
                 .run(() -> PresenceAccount.remove(screen.privacyTab::removed)));
         rows.add(Row.action("fun.gallery", SettingsScreen.t("fun.gallery"), SettingsScreen.t("fun.gallery.hint"))
                 .label(SettingsScreen.t("fun.gallery.button"))
                 .run(() -> PresenceAccount.gallery(true, url -> Minecraft.getInstance().execute(
-                                () -> ConfirmLinkScreen.confirmLinkNow(screen, url)))));
+                                () -> Game.get().confirmLink(screen, url)))));
         return rows;
     }
 }

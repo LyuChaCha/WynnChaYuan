@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.PairedFont;
 import com.wynnchayuan.translate.SpaceRuns.Run;
 import com.wynntils.core.text.StyledText;
@@ -360,7 +361,7 @@ final class ColumnAligner {
             return "-";
         }
         String[] found = {"-"};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!text.isEmpty()) {
                 String name = PairedFont.nameOf(style);
                 int open = name.indexOf('=');
@@ -378,7 +379,7 @@ final class ColumnAligner {
             return "-";
         }
         String[] found = {"繼承"};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (!text.isEmpty() && style.getColor() != null) {
                 found[0] = style.getColor().serialize();
                 return Optional.of(true);

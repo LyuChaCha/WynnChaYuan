@@ -3,9 +3,9 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.PanelGap;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.TranslationStore;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.network.chat.Component;
 
@@ -134,7 +134,7 @@ final class TooltipPlacement {
                 WynnChaYuan.config().panelSide()).overlaps();
     }
 
-    static void drawAt(GuiGraphics graphics, Minecraft mc,
+    static void drawAt(Gfx graphics, Minecraft mc,
                        List<Component> lines, int x, int y) {
         List<ClientTooltipComponent> parts = lines.stream()
                 .map(Component::getVisualOrderText)

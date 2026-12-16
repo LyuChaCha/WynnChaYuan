@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 
@@ -212,7 +213,7 @@ public final class BlockLayout {
     private static int leadingOffset(Component line) {
         int[] px = {0};
         boolean[] done = {false};
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (done[0] || text.isEmpty()) {
                 return Optional.empty();
             }

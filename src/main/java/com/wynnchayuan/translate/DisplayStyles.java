@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.PairedFont;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
@@ -121,7 +122,7 @@ final class DisplayStyles {
 
     private static Component rebuilt(Component line, boolean upright) {
         MutableComponent out = Component.empty();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (!text.isEmpty()) {
                 Style plain = withoutShaderSlant(style);
                 out.append(Component.literal(text).withStyle(
@@ -133,7 +134,7 @@ final class DisplayStyles {
     }
 
     private static boolean hasShaderSlant(Component line) {
-        return line.visit((style, text) -> plainOfShaderSlant(style.getColor()) == NO_SHADER_SLANT
+        return Game.get().visit(line, (style, text) -> plainOfShaderSlant(style.getColor()) == NO_SHADER_SLANT
                 ? Optional.<Boolean>empty() : Optional.of(true), Style.EMPTY).isPresent();
     }
 

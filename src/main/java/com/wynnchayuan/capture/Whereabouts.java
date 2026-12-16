@@ -1,11 +1,11 @@
 package com.wynnchayuan.capture;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.lootrun.type.LootrunningState;
 import com.wynntils.models.raid.type.RaidInfo;
 import com.wynntils.models.raid.type.RaidRoomInfo;
-import com.wynntils.models.territories.profile.TerritoryProfile;
 
 import net.minecraft.client.Minecraft;
 
@@ -56,7 +56,6 @@ public final class Whereabouts {
         if (mc == null || mc.player == null) {
             return null;
         }
-        TerritoryProfile here = Models.Territory.getTerritoryProfileForPosition(mc.player.position());
-        return here == null ? null : here.getName();
+        return Game.get().territoryAt(mc.player.position());
     }
 }

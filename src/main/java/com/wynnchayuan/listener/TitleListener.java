@@ -4,12 +4,12 @@ import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.capture.PlayerDataFilter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.ThirdPartyLiterals;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynntils.core.text.StyledText;
 import com.wynntils.mc.event.SubtitleSetTextEvent;
 import com.wynntils.mc.event.TitleSetTextEvent;
-import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -26,7 +26,7 @@ public final class TitleListener {
             return;
         }
         event.setCanceled(true);
-        send(() -> Minecraft.getInstance().gui.setTitle(hit));
+        send(() -> Game.get().title(hit));
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -36,7 +36,7 @@ public final class TitleListener {
             return;
         }
         event.setCanceled(true);
-        send(() -> Minecraft.getInstance().gui.setSubtitle(hit));
+        send(() -> Game.get().subtitle(hit));
     }
 
     private static void send(Runnable action) {

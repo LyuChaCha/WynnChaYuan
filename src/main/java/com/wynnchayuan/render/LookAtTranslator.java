@@ -3,11 +3,11 @@ package com.wynnchayuan.render;
 import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.TranslationStore;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.ClipContext;
@@ -105,7 +105,7 @@ public final class LookAtTranslator {
                 && lastTemplate.equals(GlyphSplitter.toTemplate(text));
     }
 
-    public static void render(GuiGraphics graphics) {
+    public static void render(Gfx graphics) {
         if (PanelsHidden.hidden() || WynnChaYuan.config() == null
                 || WynnChaYuan.config().nametagMode()
                         != ModConfig.NametagMode.LOOK_AT) {
@@ -351,7 +351,7 @@ public final class LookAtTranslator {
         }
     }
 
-    static PanelBox drawRow(GuiGraphics graphics, List<Component> boxes, float alpha,
+    static PanelBox drawRow(Gfx graphics, List<Component> boxes, float alpha,
                             PanelPlace place) {
         if (boxes.isEmpty()) {
             return PanelBox.NONE;
@@ -425,7 +425,7 @@ public final class LookAtTranslator {
 
     private static final int GAP = 4;
 
-    private static int defaultY(GuiGraphics graphics) {
+    private static int defaultY(Gfx graphics) {
         return TOP_MARGIN;
     }
 

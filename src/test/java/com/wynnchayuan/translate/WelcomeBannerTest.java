@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FontDescription;
@@ -173,7 +174,7 @@ public final class WelcomeBannerTest {
         }
         List<List<Object[]>> rows = new java.util.ArrayList<>();
         rows.add(new java.util.ArrayList<>());
-        out.visit((style, piece) -> {
+        Game.get().visit(out, (style, piece) -> {
             for (int k = 0; k < piece.length(); ) {
                 int cp = piece.codePointAt(k);
                 if (cp == '\n') {
@@ -336,7 +337,7 @@ public final class WelcomeBannerTest {
 
     private static int colourOf(Component component, String text) {
         int[] found = {-1};
-        component.visit((style, piece) -> {
+        Game.get().visit(component, (style, piece) -> {
             if (found[0] < 0 && piece.contains(text)) {
                 found[0] = style.getColor() == null ? -2 : style.getColor().getValue();
             }

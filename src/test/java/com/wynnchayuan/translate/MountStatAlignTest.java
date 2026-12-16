@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.SharedConstants;
 import net.minecraft.network.chat.Component;
@@ -103,7 +104,7 @@ public final class MountStatAlignTest {
         int[] x = {0};
         int[] labelEnd = {-1};
         int[] valueStart = {-1};
-        component.visit((style, s) -> {
+        Game.get().visit(component, (style, s) -> {
             int i = 0;
             while (i < s.length()) {
                 int cp = s.codePointAt(i);
@@ -196,7 +197,7 @@ public final class MountStatAlignTest {
 
     private static int width(Component component) {
         int[] w = {0};
-        component.visit((style, s) -> {
+        Game.get().visit(component, (style, s) -> {
             w[0] += text(s);
             return Optional.empty();
         }, Style.EMPTY);

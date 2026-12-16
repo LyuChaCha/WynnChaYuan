@@ -1,5 +1,6 @@
 package com.wynnchayuan.golden;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynnchayuan.translate.SpaceOffset;
 import net.minecraft.network.chat.Component;
@@ -21,7 +22,7 @@ final class GoldenWidth {
 
     static int of(Component component) {
         int[] width = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             if (SpaceOffset.isSpaceFont(style) && SpaceOffset.isOffsetRun(text)) {
                 width[0] += SpaceOffset.decode(text);
                 return Optional.empty();

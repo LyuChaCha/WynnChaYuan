@@ -5,6 +5,7 @@ import com.wynnchayuan.ThirdPartyField;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.capture.GlyphSplitter;
 import com.wynnchayuan.capture.PlayerDataFilter;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.GuiTextCapture;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
@@ -179,7 +180,7 @@ public final class WynntilsText {
 
     static Style styleOf(StyledText one) {
         Style[] found = {Style.EMPTY};
-        one.getComponent().visit((style, text) -> {
+        Game.get().visit(one.getComponent(), (style, text) -> {
             if (!text.isEmpty()) {
                 found[0] = style;
                 return Optional.of(Boolean.TRUE);

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -112,7 +113,7 @@ public final class ObjectiveTailColourTest {
     private static void dump(List<Component> built) {
         for (Component c : built) {
             StringBuilder row = new StringBuilder("  行：");
-            c.visit((style, s) -> {
+            Game.get().visit(c, (style, s) -> {
                 row.append('[').append(s).append(' ')
                    .append(style.getColor() == null ? "null" : style.getColor().serialize())
                    .append(']');
@@ -125,7 +126,7 @@ public final class ObjectiveTailColourTest {
     private static Integer colourOf(List<Component> built, String needle) {
         List<Integer> found = new ArrayList<>();
         for (Component c : built) {
-            c.visit((style, s) -> {
+            Game.get().visit(c, (style, s) -> {
                 if (s.contains(needle) && style.getColor() != null) {
                     found.add(style.getColor().getValue() & 0xFFFFFF);
                 }

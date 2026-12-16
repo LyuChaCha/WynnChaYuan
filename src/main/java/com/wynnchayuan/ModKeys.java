@@ -8,6 +8,7 @@ import com.wynnchayuan.client.NoticeScreen;
 import com.wynnchayuan.client.PositionScreen;
 import com.wynnchayuan.client.SettingsScreen;
 import com.wynnchayuan.client.T;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.LiveRefresh;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.listener.RenderListener;
@@ -23,7 +24,6 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.Locale;
 
@@ -39,16 +39,16 @@ final class ModKeys {
         Platform platform = Platform.get();
         WynnChaYuan.openSettingsKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.openSettings",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
+                Game.get().keyboard(),
+                InputConstants.UNKNOWN.getValue(), KEY_CATEGORY));
         WynnChaYuan.screenshotKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.screenshot",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
+                Game.get().keyboard(),
+                InputConstants.UNKNOWN.getValue(), KEY_CATEGORY));
         WynnChaYuan.hidePanelsKey = platform.registerKey(new KeyMapping(
                 "key.wynnchayuan.hidePanels",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_UNKNOWN, KEY_CATEGORY));
+                Game.get().keyboard(),
+                InputConstants.UNKNOWN.getValue(), KEY_CATEGORY));
         PanelShot.bind(WynnChaYuan.screenshotKey);
         HotKeys.add(WynnChaYuan.screenshotKey, PanelShot::request);
         HotKeys.hold(WynnChaYuan.hidePanelsKey, PanelsHidden::hide, PanelsHidden::show);
@@ -79,7 +79,7 @@ final class ModKeys {
                 client -> NoticeScreen.clientTick());
         platform.onClientTick(client -> {
             while (WynnChaYuan.openSettingsKey.consumeClick()) {
-                client.setScreen(new SettingsScreen());
+                Game.get().setScreen(new SettingsScreen());
             }
             if (tellKeysReleased && client.player != null) {
                 tellKeysReleased = false;
@@ -87,11 +87,11 @@ final class ModKeys {
             }
             if (ModCommands.openSettingsNextTick) {
                 ModCommands.openSettingsNextTick = false;
-                client.setScreen(new SettingsScreen());
+                Game.get().setScreen(new SettingsScreen());
             }
             if (ModCommands.openPositionsNextTick) {
                 ModCommands.openPositionsNextTick = false;
-                client.setScreen(new PositionScreen(null));
+                Game.get().setScreen(new PositionScreen(null));
             }
             HotKeys.tick(client);
             PanelShot.tick();
@@ -116,9 +116,9 @@ final class ModKeys {
                     || WynnChaYuan.screenshotKey == null) {
                 return;
             }
-            boolean cleared = unbindIf(WynnChaYuan.openSettingsKey, GLFW.GLFW_KEY_F6);
-            cleared |= unbindIf(WynnChaYuan.screenshotKey, GLFW.GLFW_KEY_F9);
-            cleared |= unbindIf(WynnChaYuan.screenshotKey, GLFW.GLFW_KEY_F8);
+            boolean cleared = unbindIf(WynnChaYuan.openSettingsKey, InputConstants.KEY_F6);
+            cleared |= unbindIf(WynnChaYuan.screenshotKey, InputConstants.KEY_F9);
+            cleared |= unbindIf(WynnChaYuan.screenshotKey, InputConstants.KEY_F8);
             if (cleared) {
                 KeyMapping.resetMapping();
                 client.options.save();
@@ -132,7 +132,7 @@ final class ModKeys {
 
     private static boolean unbindIf(KeyMapping mapping, int key) {
         InputConstants.Key bound = Platform.get().boundKey(mapping);
-        if (bound == null || bound.getType() != InputConstants.Type.KEYSYM
+        if (bound == null || bound.getType() != Game.get().keyboard()
                 || bound.getValue() != key) {
             return false;
         }

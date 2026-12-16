@@ -1,8 +1,10 @@
 package com.wynnchayuan.listener;
 
-import com.mojang.blaze3d.platform.InputConstants;
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.game.Game;
+import com.wynnchayuan.game.TooltipEvent;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.render.DialogueOverlay;
 import com.wynnchayuan.render.LookAtTranslator;
 import com.wynnchayuan.render.PanelPreview;
@@ -14,24 +16,19 @@ import com.wynnchayuan.render.WynnventoryLayout;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynntils.core.text.StyledText;
-import com.wynntils.mc.event.ItemTooltipRenderEvent;
 import com.wynntils.mc.event.TooltipRenderEvent;
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 import java.util.function.Supplier;
 
 public final class RenderListener {
 
-    @SubscribeEvent(priority = EventPriority.LOWEST)
-    public void onTooltip(ItemTooltipRenderEvent.Pre event) {
+    public void onTooltip(TooltipEvent event) {
         try {
-            GuiTextCapture.record(event.getTooltips(), event.getItemStack());
+            GuiTextCapture.record(event.tooltips(), event.itemStack());
         } catch (Throwable t) {
             ErrorDebug.note("RenderListener#onTooltip", null, t);
             WynnChaYuan.store().noteEvent("capture.guiError");
@@ -46,27 +43,22 @@ public final class RenderListener {
         }
         boolean push = false;
         try {
-            push = TooltipPanel.wouldPush(event.getTooltips(),
-                    event.getMouseX(), event.getMouseY(), WynnChaYuan.translations());
+            push = TooltipPanel.wouldPush(event.tooltips(),
+                    event.mouseX(), event.mouseY(), WynnChaYuan.translations());
         } catch (Throwable t) {
             ErrorDebug.note("RenderListener#onTooltip", null, t);
             push = false;
         }
         if (push) {
-            event.setCanceled(true);
+            event.cancel();
         }
-        PendingTooltip.set(event.getTooltips(), event.getMouseX(), event.getMouseY(), push);
+        PendingTooltip.set(event.tooltips(), event.mouseX(), event.mouseY(), push);
     }
 
 
 
     public static boolean shiftHeld() {
-        Minecraft mc = Minecraft.getInstance();
-        if (mc == null || mc.getWindow() == null) {
-            return false;
-        }
-        return InputConstants.isKeyDown(mc.getWindow(), GLFW.GLFW_KEY_LEFT_SHIFT)
-                || InputConstants.isKeyDown(mc.getWindow(), GLFW.GLFW_KEY_RIGHT_SHIFT);
+        return Game.get().shiftDown();
     }
 
     private static ModConfig.ItemNames peeked(ModConfig config) {
@@ -105,9 +97,9 @@ public final class RenderListener {
         return withPeek(() -> TooltipPanel.translateInPlace(lines, WynnChaYuan.translations()));
     }
 
-    private void replaceInPlace(ItemTooltipRenderEvent.Pre event) {
+    private void replaceInPlace(TooltipEvent event) {
         try {
-            List<Component> original = event.getTooltips();
+            List<Component> original = event.tooltips();
             if (original == null || original.isEmpty()) {
                 return;
             }
@@ -116,7 +108,7 @@ public final class RenderListener {
             if (!out.isEmpty()) {
                 event.setTooltips(out);
                 WynnChaYuan.store().noteEvent("tooltip.replaced");
-                PendingTooltip.set(out, event.getMouseX(), event.getMouseY());
+                PendingTooltip.set(out, event.mouseX(), event.mouseY());
             }
         } catch (Throwable t) {
             WynnChaYuan.store().noteEvent("render.replaceError");
@@ -150,12 +142,12 @@ public final class RenderListener {
         }
     }
 
-    private static String firstLine(ItemTooltipRenderEvent.Pre event) {
-        List<Component> lines = event.getTooltips();
+    private static String firstLine(TooltipEvent event) {
+        List<Component> lines = event.tooltips();
         return lines == null || lines.isEmpty() ? null : lines.get(0).getString();
     }
 
-    public static void renderAfterScreen(GuiGraphics graphics, int mouseX, int mouseY) {
+    public static void renderAfterScreen(Gfx graphics, int mouseX, int mouseY) {
         ModConfig.TooltipMode mode = WynnChaYuan.config().tooltipMode();
         if (mode == ModConfig.TooltipMode.REPLACE) {
             List<Component> replaced = PendingTooltip.take();
@@ -185,7 +177,7 @@ public final class RenderListener {
         }
     }
 
-    public static void renderHud(GuiGraphics graphics) {
+    public static void renderHud(Gfx graphics) {
         ChatBlock.tick();
         if (PanelPreview.editing()) {
             return;

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.SharedConstants;
 import net.minecraft.network.chat.Component;
@@ -112,7 +113,7 @@ public final class ClassTypeRowTest {
 
     private static int[] spans(Component row) {
         int[] state = {0, -1, -1, 0};
-        row.visit((style, text) -> {
+        Game.get().visit(row, (style, text) -> {
             int i = 0;
             while (i < text.length()) {
                 int cp = text.codePointAt(i);
@@ -139,7 +140,7 @@ public final class ClassTypeRowTest {
 
     private static int width(Component component) {
         int[] w = {0};
-        component.visit((style, text) -> {
+        Game.get().visit(component, (style, text) -> {
             int i = 0;
             while (i < text.length()) {
                 int cp = text.codePointAt(i);

@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.WynnChaYuan;
 import net.minecraft.locale.Language;
@@ -276,7 +277,7 @@ public final class WynnventoryBridge {
 
     static List<Component> rows(TranslationStore store, Component line) {
         List<Piece> pieces = new ArrayList<>();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             pieces.add(new Piece(style, text));
             return Optional.empty();
         }, Style.EMPTY);
@@ -322,7 +323,7 @@ public final class WynnventoryBridge {
 
     static Component line(TranslationStore store, Component line) {
         List<Piece> pieces = new ArrayList<>();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             pieces.add(new Piece(style, text));
             return Optional.empty();
         }, Style.EMPTY);

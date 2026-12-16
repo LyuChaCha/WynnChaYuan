@@ -1,6 +1,7 @@
 package com.wynnchayuan.client;
 
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.toasts.SystemToast;
@@ -15,7 +16,7 @@ public final class Toasts {
             return;
         }
         try {
-            SystemToast.addOrUpdate(mc.getToastManager(),
+            SystemToast.addOrUpdate(Game.get().toasts(),
                     SystemToast.SystemToastId.PERIODIC_NOTIFICATION,
                     Component.literal(WynnChaYuan.MOD_NAME), message);
         } catch (Throwable t) {

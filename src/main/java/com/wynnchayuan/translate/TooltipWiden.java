@@ -1,6 +1,7 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.capture.GlyphSplitter;
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -347,7 +348,7 @@ public final class TooltipWiden {
 
     static List<Seg> segments(Component line, ToIntFunction<Component> width) {
         List<Seg> out = new ArrayList<>();
-        line.visit((style, text) -> {
+        Game.get().visit(line, (style, text) -> {
             if (text.isEmpty()) {
                 return Optional.empty();
             }

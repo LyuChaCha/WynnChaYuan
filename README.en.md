@@ -251,9 +251,9 @@ To try your own translations in game: set Settings → Translation source to **L
 gradle build
 ```
 
-Requires JDK 21. Wynntils has no Maven coordinates: download the **Fabric and NeoForge** jars from
+Requires Gradle 9.9+ running on JDK 25 (the 1.21.11 subprojects also need JDK 21 installed). Wynntils has no Maven coordinates: download the **1.21.11 Fabric and NeoForge** jars and the **26.4 Fabric** jar from
 [Modrinth](https://modrinth.com/mod/wynntils/versions) into `libs/` first (the build stops and tells
-you if one is missing; `gradle :fabric:build` builds Fabric alone and needs only the Fabric jar). Corpus checks: `python tools/validate.py`.
+you if one is missing; `gradle :fabric:build` builds 1.21.11 Fabric alone and `gradle :fabric-26.4:build` builds 26.4 alone, each needing only its own jar). Corpus checks: `python tools/validate.py`.
 
 ## Sponsoring
 

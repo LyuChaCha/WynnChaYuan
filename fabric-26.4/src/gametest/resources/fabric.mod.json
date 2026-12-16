@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "wynnchayuan-gametest",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "com.wynnchayuan.gametest.SmokeGameTest"
+    ]
+  },
+  "depends": {
+    "wynnchayuan": "*"
+  }
+}

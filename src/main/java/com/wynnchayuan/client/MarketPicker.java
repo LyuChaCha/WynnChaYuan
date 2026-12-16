@@ -1,6 +1,8 @@
 package com.wynnchayuan.client;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Gfx;
 import com.wynnchayuan.listener.MarketListener;
 import com.wynnchayuan.platform.Platform;
 import com.wynnchayuan.platform.ScreenHooks;
@@ -11,12 +13,10 @@ import com.wynnchayuan.translate.TranslationStore;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ChatScreen;
 import net.minecraft.network.chat.Component;
 
-import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 
@@ -102,7 +102,7 @@ public final class MarketPicker {
             }
         }
 
-        void render(GuiGraphics g, int mouseX, int mouseY) {
+        void render(Gfx g, int mouseX, int mouseY) {
             refresh();
             if (rows.isEmpty()) {
                 return;
@@ -154,9 +154,9 @@ public final class MarketPicker {
                 return false;
             }
             switch (key) {
-                case GLFW.GLFW_KEY_UP -> selected = (selected - 1 + rows.size()) % rows.size();
-                case GLFW.GLFW_KEY_DOWN -> selected = (selected + 1) % rows.size();
-                case GLFW.GLFW_KEY_TAB -> fill(selected);
+                case InputConstants.KEY_UP -> selected = (selected - 1 + rows.size()) % rows.size();
+                case InputConstants.KEY_DOWN -> selected = (selected + 1) % rows.size();
+                case InputConstants.KEY_TAB -> fill(selected);
                 default -> {
                     return false;
                 }

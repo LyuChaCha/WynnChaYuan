@@ -11,6 +11,7 @@ import com.wynnchayuan.capture.Whereabouts;
 import com.wynnchayuan.client.ChatLogButton;
 import com.wynnchayuan.client.MarketPicker;
 import com.wynnchayuan.client.SettingsScreen;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.ActionBarListener;
 import com.wynnchayuan.listener.BadgeListener;
 import com.wynnchayuan.listener.CaptureListener;
@@ -256,7 +257,9 @@ public final class WynnChaYuan {
         try {
             listener = new CaptureListener();
             WynntilsMod.registerEventListener(listener);
-            WynntilsMod.registerEventListener(new RenderListener());
+            RenderListener render = new RenderListener();
+            WynntilsMod.registerEventListener(render);
+            Game.get().onItemTooltip(render::onTooltip);
             WynntilsMod.registerEventListener(new ActionBarListener());
             WynntilsMod.registerEventListener(new TrackerListener());
             WynntilsMod.registerEventListener(new ScoreboardListener());

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.wynnchayuan.mcmixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.wynnchayuan.mcmixin.McGate",
+  "client": [
+    "HeldItemNameMixin",
+    "BossBarNameMixin",
+    "WynntilsFontMixin",
+    "FrameStartMixin",
+    "TooltipBackgroundMixin",
+    "WynntilsBookTextMixin",
+    "WynntilsTextBoxMixin",
+    "WynntilsSearchBoxMixin",
+    "WmsItemRowMixin",
+    "WynnventoryTooltipMixin",
+    "WynnventoryTextWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

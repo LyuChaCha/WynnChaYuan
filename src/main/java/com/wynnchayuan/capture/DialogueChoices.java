@@ -1,5 +1,6 @@
 package com.wynnchayuan.capture;
 
+import com.wynnchayuan.game.Game;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 
@@ -21,7 +22,7 @@ public final class DialogueChoices {
             return List.of();
         }
         Map<Integer, StringBuilder> byIndex = new TreeMap<>();
-        message.visit((style, text) -> {
+        Game.get().visit(message, (style, text) -> {
             String font = fontOf(style);
             int at = font.indexOf(CHOICE);
             if (at < 0 || !readable(text)) {
@@ -57,7 +58,7 @@ public final class DialogueChoices {
             return 0;
         }
         int[] state = {0, 0};
-        message.visit((style, text) -> {
+        Game.get().visit(message, (style, text) -> {
             if (!fontOf(style).contains(CHOICE_STYLE) || text == null) {
                 return Optional.empty();
             }
