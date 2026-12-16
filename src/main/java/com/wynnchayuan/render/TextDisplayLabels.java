@@ -40,11 +40,21 @@ public final class TextDisplayLabels {
             if (label == null || label.isRemoved()) {
                 continue;
             }
-            Component translated = replaces
-                    ? LineTranslator.translateLabel(entry.getValue(), store) : null;
-            StyledText shown = translated == null
-                    ? entry.getValue() : StyledText.fromComponent(translated);
-            label.setText(shown.getComponent());
+            show(label, entry.getValue(), replaces, store);
         }
+    }
+
+    static void restore(Display.TextDisplay label, ModConfig config, TranslationStore store) {
+        StyledText original = ORIGINALS.get(label);
+        if (original != null) {
+            show(label, original, replaces(config), store);
+        }
+    }
+
+    private static void show(Display.TextDisplay label, StyledText original, boolean replaces,
+                             TranslationStore store) {
+        Component translated = replaces ? LineTranslator.translateLabel(original, store) : null;
+        StyledText shown = translated == null ? original : StyledText.fromComponent(translated);
+        label.setText(shown.getComponent());
     }
 }
