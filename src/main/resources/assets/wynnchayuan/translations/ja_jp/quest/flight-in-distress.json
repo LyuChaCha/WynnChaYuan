@@ -37,24 +37,25 @@
    "source": "wiki"
   },
   "Flight in Distress#003": {
-   "src": "It's a bit dusty! It looks very old, but the picture looks like you.",
-   "dst": "ちょっと埃っぽいですね！かなり古そうですが、写真はあなたですね。",
+   "src": "Huh, it's a bit dusty! It looks very old, but this picture definitely looks like you...",
+   "dst": "ふむ、ちょっと埃っぽいですね！かなり古そうですが、写真はあなたですね…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 1",
    "speaker": "Airship Clerk",
-   "source": "wiki"
+   "source": "capture"
   },
   "Flight in Distress#004": {
-   "src": "Well everything seems to be in order, climb aboard and I hope you have a pleasant journey.",
-   "dst": "はい、問題ありません。ご搭乗ください、快適な旅をお祈りします。",
+   "src": "Well! Everything seems to be in order. Climb aboard and I hope you have a pleasant journey!",
+   "dst": "はい！問題ありません。{c2}ご搭乗ください{/}、快適な旅をお祈りします。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 1",
    "speaker": "Airship Clerk",
-   "source": "wiki"
+   "source": "capture",
+   "note":"{c2}Climb aboard{/}"
   },
   "Flight in Distress#005": {
    "src": "Enter the airship.",
@@ -88,43 +89,47 @@
   },
   "Flight in Distress#008": {
    "src": "Attention passengers. There has been a missing person reported aboard. If there are any volunteers to help search for them, please report to the bridge and speak to the captain.",
-   "dst": "乗客の皆様にお知らせします。船内で行方不明者の届けがありました。捜索にご協力いただける方は、操舵室で船長にお申し出ください。",
+   "dst": "乗客の皆様にお知らせします。船内で行方不明者の届けがありました。捜索にご協力いただける方は、{c2}操舵室{/}で船長に{c2}お申し出ください。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 3",
    "speaker": "Broadcast",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}report to the bridge{/}"
   },
   "Flight in Distress#009": {
    "src": "This area is off limits to passengers during take off. Climb up to the passenger decks, there will be an attendee at your cabin.",
-   "dst": "離陸中、この区域は乗客立入禁止です。客室デッキへお上がりください。お部屋で係員がお待ちしています。",
+   "dst": "離陸中、この区域は乗客立入禁止です。{c2}客室デッキへお上がりください。{/}お部屋で係員がお待ちしています。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 3",
    "speaker": "Ship Crew",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}Climb up to the passenger decks,{/}"
   },
   "Flight in Distress#010": {
    "src": "The bear seems hungry...",
-   "dst": "熊は腹を空かせているようだ…",
+   "dst": "{c1}熊は腹を空かせているようだ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The bear seems hungry...{/}"
   },
   "Flight in Distress#011": {
    "src": "The bear really liked the cod!",
-   "dst": "クマはタラをすごく気に入ったみたい！",
+   "dst": "{c1}クマはタラをすごく気に入ったみたい！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "",
    "speaker": "",
-   "source": "captured"
+   "source": "captured",
+   "note":"{c1}The bear really liked the cod!{/}"
   },
   "Flight in Distress#012": {
    "src": "I hope I don't get nauseous...",
@@ -314,7 +319,7 @@
   },
   "Flight in Distress#030": {
    "src": "I know I shouldn't be down here but...",
-   "dst": "ここにいちゃダメなのは分かってるよ…でも",
+   "dst": "ここにいちゃダメなのは分かってるよ…でも…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
@@ -363,14 +368,14 @@
    "source": "wiki"
   },
   "Flight in Distress#035": {
-   "src": "Thank you so much for finding my child! He will not be leaving my side for the rest of the trip.",
+   "src": "Thank you so much for finding my boy! He won't be leaving my side for the rest of the trip.",
    "dst": "うちの子を見つけてくれて本当にありがとう！目的地に着くまで、この子はもう絶対に私の側から離しません。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 5",
    "speaker": "Passenger Nancy",
-   "source": "wiki"
+   "source": "capture"
   },
   "Flight in Distress#036": {
    "src": "I'm sorry I caused such a worry earlier...",
@@ -464,13 +469,14 @@
   },
   "Flight in Distress#045": {
    "src": "Soldier, go report to the Engineer in the engine room and see if there is anything you can do to help us get moving once again.",
-   "dst": "兵士さん、機関室の機関士のところへ行ってくれ。飛行船を動かすために何か手伝ってやってくれ。",
+   "dst": "兵士さん、{c2}機関室の機関士のところへ行ってくれ。{c:#FFFFFF}飛行船を動かすために何か手伝ってやってくれ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 5",
    "speaker": "Captain Ackbar",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}report to the Engineer in the engine room{c:#FFFFFF}and see if there is anything you can do to help us get moving once again."
   },
   "Flight in Distress#046": {
    "src": "Look if the engineer has something for you to do in order to help.",
@@ -514,13 +520,14 @@
   },
   "Flight in Distress#050": {
    "src": "If ye wanna help 'uman, go on up the riggin' and take a gander at the props.",
-   "dst": "手伝う気があんなら、バルーンを登ってプロペラを見てきてくれ。",
+   "dst": "{c:#FFFFFF}手伝う気があんなら、{c2}バルーンを登ってプロペラを見てきてくれ。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 6",
    "speaker": "Engineer Eric",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c:#FFFFFF}If ye wanna help 'uman,{c2}go on up the riggin' and take a gander at the props.{/}"
   },
   "Flight in Distress#051": {
    "src": "Ye can get to 'em through the access 'atches in the bridge.",
@@ -564,13 +571,14 @@
   },
   "Flight in Distress#055": {
    "src": "In event of shut-down, maintenance must be performed.",
-   "dst": "停止時は、整備を行うこと。",
+   "dst": "{c1}停止時は、整備を行うこと。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
-   "source": "wiki"
+   "speaker": "",
+   "source": "wiki",
+   "note":"{c1}In event of shut-down, maintenance must be performed.{/}"
   },
   "Flight in Distress#056": {
    "src": "That fixed the engine, better get back to the Engineer now.",
@@ -584,23 +592,25 @@
   },
   "Flight in Distress#057": {
    "src": "Worker must restart all wooden switches before the engine overheats.",
-   "dst": "作業員はエンジンがオーバーヒートする前に全ての木製スイッチを再起動すること。",
+   "dst": "{c1}作業員はエンジンがオーバーヒートする前に全ての{c2}木製スイッチ{c1}を再起動すること。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
-   "source": "wiki"
+   "speaker": "",
+   "source": "wiki",
+   "note":"{c1}Worker must restart all {c2}wooden switches{/} before the engine overheats.{/}"
   },
   "Flight in Distress#058": {
-   "src": "DO NOT PRESS THE STONE SWITCHES",
-   "dst": "石製スイッチは押さないこと",
+   "src": "DO NOT PRESS THE STONE SWITCHES!",
+   "dst": "{c2}石製スイッチ{c1}は押すな！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
-   "source": "wiki"
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}DO NOT PRESS THE {c2}STONE SWITCHES{c1}!{/}"
   },
   "Flight in Distress#059": {
    "src": "Report to Engineer Eric that you fixed the engines.",
@@ -634,13 +644,14 @@
   },
   "Flight in Distress#062": {
    "src": "You go back to yer quarters and get some rest. A passen'er like yerself shouldn' have to help the crew.",
-   "dst": "部屋へ戻って休んでくれ。おめえみてえな乗客が船員の手伝いなんぞするもんじゃねえ。",
+   "dst": "{c2}部屋へ戻って{/}休んでくれ。おめえみてえな乗客が船員の手伝いなんぞするもんじゃねえ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 8",
    "speaker": "Engineer Eric",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}go back to yer quarters{/}"
   },
   "Flight in Distress#063": {
    "src": "I hope the rest of yer journey is good. I'll let the good cap'n know so he can turn her up ta max and get us movin' again.",
@@ -854,23 +865,25 @@
   },
   "Flight in Distress#084": {
    "src": "My key making gear is stored down the hall, behind the staircase. You can use them to craft a way inside the Queen's quarters.",
-   "dst": "わしの鍵作りの道具は、廊下の先の階段の裏にしまってある。それで女王の部屋に入る鍵を作れるはずだ。",
+   "dst": "わしの鍵作りの道具は、廊下の先の{c2}階段の裏{c:#FFFFFF}にしまってある。それで女王の部屋に入る鍵を作れるはずだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 13",
    "speaker": "Captured Prisoner",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c2}behind the staircase.{c:#FFFFFF}You can use them to craft a way inside the Queen's quarters."
   },
   "Flight in Distress#085": {
    "src": "Just look into the keyhole to see how to make them. Good luck!",
-   "dst": "鍵穴を覗けば作り方が分かるはずだ。幸運を祈る！",
+   "dst": "{c2}鍵穴を覗けば作り方が分かるはずだ。{c:#FFFFFF}幸運を祈る！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 13",
    "speaker": "Captured Prisoner",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c:#FFFFFF}Just{c2}look into the keyhole to see how to make them.{c:#FFFFFF}Good luck!"
   },
   "Flight in Distress#086": {
    "src": "Make the key to reach the Skyraider Queen.",
@@ -1034,13 +1047,14 @@
   },
   "Flight in Distress#102": {
    "src": "Just head down to the entrance deck, and we are about to arrive at {p} Airbase now.",
-   "dst": "入口デッキへ下りてくれ。まもなく {p} 空軍基地に到着する。",
+   "dst": "{c2}入口デッキへ下りてくれ。{c:#FFFFFF}まもなく {p} 空軍基地に到着する。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 16",
    "speaker": "Captain Ackbar",
-   "source": "wiki"
+   "source": "wiki",
+   "note":"{c:#FFFFFF}Just{c2}head down to the entrance deck,{c:#FFFFFF}and we are about to arrive at {p} Airbase now.{/}"
   },
   "Flight in Distress#103": {
    "src": "Thanks for helping us, really!",
@@ -1111,6 +1125,257 @@
    "stage": "Stage 18",
    "speaker": "Calo",
    "source": "wiki"
+  },
+  "Flight in Distress#110": {
+   "src": "Wonderful! May I see your passport please?",
+   "dst": "素晴らしいですね！パスポートを拝見しますね。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "capture"
+  },
+  "Flight in Distress#111": {
+   "src": "You may now board the airship! Enjoy your flight!",
+   "dst": "飛行船にご搭乗いただけます！快適な空の旅を！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "capture"
+  },
+  "Flight in Distress#112": {
+   "src": "{#} Be careful not to fall off of the ship!",
+   "dst": "{#} 船から落ちないように気をつけて！",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "capture"
+  },
+  "Flight in Distress#113": {
+   "src": "Do you see that ship in the distance? I don't recognize it.",
+   "dst": "あの遠くに見える船が見える？　僕は見たことがないよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Missing Child",
+   "source": "capture"
+  },
+  "Flight in Distress#114": {
+   "src": "There is still much to do before going to bed.",
+   "dst": "{c1}寝る前に、まだやることがたくさんある。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "wiki",
+   "note":"{c1}There is still much to do before going to bed.{/}"
+  },
+  "Flight in Distress#115": {
+   "src": "I need ta take care of the 'ngines, stay clear!",
+   "dst": "おらはエンジンの面倒を見なきゃなんねえ、離れててくれ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#116": {
+   "src": "If'n you are lost, take a gander at ya content book.!",
+   "dst": "迷ったんなら、コンテンツブックを見てみな！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "wikicapture",
+   "note":""
+  },
+  "Flight in Distress#117": {
+   "src": "I am busy at the moment. Look in your content book if you are lost.",
+   "dst": "今は手が離せません。迷ったらコンテンツブックを見てください。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Captain Ackbar",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#118": {
+   "src": "Apologies, I haven't seen the kid you're looking for.",
+   "dst": "すみません、お探しの子は見ていません。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Casula",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#119": {
+   "src": "Ah, yes...I saw a little child run past me. He was shouting about an airship outside or something.",
+   "dst": "ああ、そうだ…小さな子が走っていくのを見たよ。外に飛行船がどうとか叫んでいた。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#120": {
+   "src": "He swiftly made his way down the stairs to the bottom deck, nobody seems to have seen him since.",
+   "dst": "あっという間に階段を下りて、最下層のデッキへ行ったよ。それきり誰も見ていないらしい。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#121": {
+   "src": "The missing kid? He was here a while ago, running circles around the place before heading down.",
+   "dst": "行方不明の子？少し前までここにいて、あたりを走り回ってから下へ行ったよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#122": {
+   "src": "It was not helping my motion sickness at all!",
+   "dst": "おかげで乗り物酔いがひどくなる一方だった！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#123": {
+   "src": "It was not helping my motion sickness at all!",
+   "dst": "おかげで乗り物酔いがひどくなる一方だった！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "wiki",
+   "note":""
+  },
+  "Flight in Distress#124": {
+   "src": "You find some hastily-written notes on the side of the lever that read:",
+   "dst": "レバーの脇に急いで書きなぐられたようなメモが貼ってあり、そこにはこう書かれている：",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "capture",
+   "note":""
+  },
+  "Flight in Distress#125": {
+   "src": "That fixed the engine! You should probably get back to the Engineer now.",
+   "dst": "これでエンジンが直った！　{c2}機関士のところに戻ろう{/}。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c2}get back to the Engineer{/}"
+  },
+  "Flight in Distress#126": {
+   "src": "You hear the muffled sounds of... screaming?",
+   "dst": "かすかに何かが聞こえてくる……悲鳴？",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "capture",
+   "note":""
+  },
+  "Flight in Distress#127": {
+   "src": "Maybe you can see what is going on in the loading bay...",
+   "dst": "{c2}貨物室で{c1}何が起きてるか確認しよう…",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}Maybe you can see what is going on {c2}in the loading bay{c1}...{/}"
+  },
+  "Flight in Distress#128": {
+   "src": "There doesn't seem to be any more of them. The way to the lower deck is open!",
+   "dst": "全員片付いたようだ。下層デッキへの道が開けている！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "capture",
+   "note":"{c1}There doesn't seem to be any more of them. The way to the lower deck is open!{/}"
+  },
+  "Flight in Distress#129": {
+   "src": "Did I just hear fighting? Is someone there?! I am in the jail cell!",
+   "dst": "今さっき戦う音がしたが？誰かいるのか？わしは牢屋の中だ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "capture",
+   "note":""
+  },
+  "Flight in Distress#130": {
+   "src": "Hey! Don't leave before talking to me!",
+   "dst": "おい！わしの話を聞いてくれ！",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "capture",
+   "note":"",
+   "similar":""
+  },
+  "Flight in Distress#131": {
+   "src": "My key making gear is down the hall. Use it to make a key to the Queen's quarters.",
+   "dst": "わしの鍵作りの道具は廊下の先にある。それで女王の部屋に入る鍵を作ってくれ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "capture",
+   "note":"",
+   "similar":""
+  },
+  "Flight in Distress#132": {
+   "src": "It looks like the way out is open!",
+   "dst": "{c1}出口への道が開いたようだ！{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "",
+   "speaker": "",
+   "source": "captured",
+   "note":"{c1}It looks like the way out is open!{/}"
   }
  }
 }
