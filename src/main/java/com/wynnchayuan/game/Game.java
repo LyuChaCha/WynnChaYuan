@@ -5,6 +5,7 @@ import com.mojang.blaze3d.platform.NativeImage;
 import net.minecraft.client.gui.components.toasts.ToastManager;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
 import net.minecraft.network.chat.Style;
@@ -57,6 +58,8 @@ public interface Game {
     int surfaceKey(KeyEvent event);
 
     boolean ctrlDown(KeyEvent event);
+
+    int surfaceButton(MouseButtonEvent event);
 
     boolean printable(KeyEvent event);
 

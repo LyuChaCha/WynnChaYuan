@@ -427,14 +427,14 @@ public final class ChatLogView extends Surface {
         if (!host.multi()) {
             flashKey = m.key();
             flashAt = now;
-            if (button == 1) {
+            if (button == MOUSE_RIGHT) {
                 copyText(List.of(m.key()));
-            } else if (button == 0) {
+            } else if (button == MOUSE_LEFT) {
                 copyImage(List.of(m));
             }
             return;
         }
-        if (button != 0) {
+        if (button != MOUSE_LEFT) {
             return;
         }
         anchor = m.key();

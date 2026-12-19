@@ -7,6 +7,7 @@ import com.wynnchayuan.client.ui.Icons;
 import com.wynnchayuan.client.ui.Preview;
 import com.wynnchayuan.client.ui.Row;
 import com.wynnchayuan.client.ui.SettingsView;
+import com.wynnchayuan.client.ui.Surface;
 import com.wynnchayuan.client.ui.Ui;
 
 import javax.imageio.ImageIO;
@@ -452,12 +453,12 @@ public final class SettingsViewTest {
 
         SettingsView.Placed market = find(view, "items.market");
         boolean before = zh.flag("items.market");
-        view.mouseDown(market.ctrlRight() - 8, market.y() + market.h() / 2, 0);
+        view.mouseDown(market.ctrlRight() - 8, market.y() + market.h() / 2, Surface.MOUSE_LEFT);
         must("點開關會翻過去", zh.flag("items.market") != before);
 
         SettingsView.Placed tooltip = find(view, "items.tooltip");
         must("三個選項以上的列收起來時沒有選項可點", view.spot("c:items.tooltip:1") == null);
-        view.mouseDown(tooltip.ctrlLeft() - 20, tooltip.y() + tooltip.h() / 2, 0);
+        view.mouseDown(tooltip.ctrlLeft() - 20, tooltip.y() + tooltip.h() / 2, Surface.MOUSE_LEFT);
         render(view, 640, 360, 1);
         float[] replace = view.spot("c:items.tooltip:0");
         must("點那一列會展開，選項一個一列", replace != null);
@@ -465,7 +466,7 @@ public final class SettingsViewTest {
                 .anyMatch(p -> p.id().equals("items.shiftpeek")));
         AwtCanvas open = render(view, 640, 360, 3);
         ImageIO.write(open.image, "png", new File(out, "zh_tw-overview-open.png"));
-        view.mouseDown(replace[0] + 10, replace[1] + replace[3] / 2, 0);
+        view.mouseDown(replace[0] + 10, replace[1] + replace[3] / 2, Surface.MOUSE_LEFT);
         must("點展開後的選項會選到它", zh.index("items.tooltip") == 0);
         render(view, 640, 360, 1);
         must("改過之後這一頁可以重置（有東西不是預設值）", zh.dirty("items.tooltip"));
@@ -476,7 +477,7 @@ public final class SettingsViewTest {
             talk = view.spot("f:dialogue.mode");
         }
         must("對話那一列在畫面上", talk != null);
-        view.mouseDown(talk[0] + 10, talk[1] + talk[3] / 2, 0);
+        view.mouseDown(talk[0] + 10, talk[1] + talk[3] / 2, Surface.MOUSE_LEFT);
         render(view, 640, 360, 1);
         must("一次只開一列：開了對話，物品說明框那一列收起來", view.spot("c:items.tooltip:1") == null);
         view.key(SettingsView.KEY_HOME, false);
@@ -485,7 +486,7 @@ public final class SettingsViewTest {
         view.showTab(1);
         render(view, 640, 360, 1);
         SettingsView.Placed gap = find(view, "panel.gap");
-        view.mouseDown(gap.ctrlLeft() + 12, gap.y() + gap.h() / 2, 0);
+        view.mouseDown(gap.ctrlLeft() + 12, gap.y() + gap.h() / 2, Surface.MOUSE_LEFT);
         view.mouseDrag(gap.ctrlLeft() + 60, gap.y() + gap.h() / 2);
         must("拖滑桿的時候值跟著變", zh.number("panel.gap") != 12);
         must("還沒放手不存檔", zh.commits == 0);
@@ -493,7 +494,7 @@ public final class SettingsViewTest {
         must("放手才存檔", zh.commits == 1);
 
         SettingsView.Placed theme = find(view, "panel.theme");
-        view.mouseDown(theme.ctrlRight() - 40, theme.y() + theme.h() / 2, 0);
+        view.mouseDown(theme.ctrlRight() - 40, theme.y() + theme.h() / 2, Surface.MOUSE_LEFT);
         must("點色塊會打開色盤", view.popoverOpen());
         AwtCanvas c = render(view, 640, 360, 3);
         ImageIO.write(c.image, "png", new File(out, "zh_tw-picker.png"));
@@ -503,7 +504,7 @@ public final class SettingsViewTest {
         view.showTab(2);
         render(view, 640, 360, 1);
         SettingsView.Placed language = find(view, "data.language");
-        view.mouseDown(language.ctrlLeft() + 20, language.y() + language.h() / 2, 0);
+        view.mouseDown(language.ctrlLeft() + 20, language.y() + language.h() / 2, Surface.MOUSE_LEFT);
         must("點下拉會打開選單", view.popoverOpen());
         c = render(view, 640, 360, 3);
         ImageIO.write(c.image, "png", new File(out, "zh_tw-dropdown.png"));
@@ -551,20 +552,20 @@ public final class SettingsViewTest {
             if (chat == null) {
                 continue;
             }
-            view.mouseDown(chat[0] + chat[2] / 2, chat[1] + chat[3] / 2, 0);
+            view.mouseDown(chat[0] + chat[2] / 2, chat[1] + chat[3] / 2, Surface.MOUSE_LEFT);
             AwtCanvas c = render(view, 960, 540, 2);
             must(lang + "：點畫面上的聊天，聊天那一列展開", view.spot("c:world.chat:0") != null);
             ImageIO.write(c.image, "png", new File(out, lang + "-map-world.png"));
             float[] off = view.spot("c:world.chat:2");
             if (off != null) {
-                view.mouseDown(off[0] + 10, off[1] + off[3] / 2, 0);
+                view.mouseDown(off[0] + 10, off[1] + off[3] / 2, Surface.MOUSE_LEFT);
             }
             must(lang + "：從展開的那一列改成關閉", fake.index("world.chat") == 2);
             for (String scene : new String[] {"DIALOGUE", "TOOLTIP"}) {
                 float[] tab = view.spot("scene:" + scene);
                 must(lang + "：預覽上方有 " + scene + " 分頁", tab != null);
                 if (tab != null) {
-                    view.mouseDown(tab[0] + 3, tab[1] + 3, 0);
+                    view.mouseDown(tab[0] + 3, tab[1] + 3, Surface.MOUSE_LEFT);
                     c = render(view, 960, 540, 2);
                     ImageIO.write(c.image, "png", new File(out, lang + "-map-"
                             + scene.toLowerCase(java.util.Locale.ROOT) + ".png"));
@@ -580,7 +581,7 @@ public final class SettingsViewTest {
         must("表格與預覽之間有可以拖的分隔線", bar != null);
         if (bar != null) {
             float before = bar[0];
-            view.mouseDown(bar[0] + 3, bar[1] + 40, 0);
+            view.mouseDown(bar[0] + 3, bar[1] + 40, Surface.MOUSE_LEFT);
             view.mouseDrag(bar[0] + 120, bar[1] + 40);
             view.mouseUp();
             render(view, 960, 540, 2);
@@ -591,11 +592,11 @@ public final class SettingsViewTest {
             float[] again = view.spot("divider");
             CLOCK += 2000;
             view.render(new AwtCanvas(960, 540, 1, "zh_tw"), 960, 540, -100, -100, CLOCK);
-            view.mouseDown(again[0] + 3, again[1] + 40, 0);
+            view.mouseDown(again[0] + 3, again[1] + 40, Surface.MOUSE_LEFT);
             view.mouseUp();
             CLOCK += 100;
             view.render(new AwtCanvas(960, 540, 1, "zh_tw"), 960, 540, -100, -100, CLOCK);
-            view.mouseDown(again[0] + 3, again[1] + 40, 0);
+            view.mouseDown(again[0] + 3, again[1] + 40, Surface.MOUSE_LEFT);
             view.mouseUp();
             must("按兩下回到預設寬度", fake.previewWidth == 0);
         }
@@ -614,7 +615,7 @@ public final class SettingsViewTest {
             render(sv, 640, 360, 3);
             float[] tab = sv.spot("scene:DIALOGUE");
             if (tab != null) {
-                sv.mouseDown(tab[0] + 3, tab[1] + 3, 0);
+                sv.mouseDown(tab[0] + 3, tab[1] + 3, Surface.MOUSE_LEFT);
             }
             if (narrow == 1) {
                 dlg.previewWidth = 150;
@@ -629,7 +630,7 @@ public final class SettingsViewTest {
             render(sv, 960, 540, 2);
             float[] tab = sv.spot("scene:DIALOGUE");
             if (tab != null) {
-                sv.mouseDown(tab[0] + 3, tab[1] + 3, 0);
+                sv.mouseDown(tab[0] + 3, tab[1] + 3, Surface.MOUSE_LEFT);
             }
             dlg.previewWidth = wide;
             ImageIO.write(render(sv, 960, 540, 2).image, "png",
@@ -642,7 +643,7 @@ public final class SettingsViewTest {
             render(sv, size[0], size[1], size[2]);
             SettingsView.Placed row = find(sv, "dialogue.mode");
             if (row != null) {
-                sv.mouseDown(row.x() + 12, row.y() + row.h() / 2, 0);
+                sv.mouseDown(row.x() + 12, row.y() + row.h() / 2, Surface.MOUSE_LEFT);
             }
             ImageIO.write(render(sv, size[0], size[1], size[2]).image, "png",
                     new File(out, "zh_tw-dialogue-selected-" + size[0] + ".png"));
@@ -676,7 +677,7 @@ public final class SettingsViewTest {
             if (fold == null) {
                 continue;
             }
-            sv.mouseDown(fold[0] + 10, fold[1] + fold[3] / 2, 0);
+            sv.mouseDown(fold[0] + 10, fold[1] + fold[3] / 2, Surface.MOUSE_LEFT);
             render(sv, 640, 360, 1);
             for (int k = 0; k < 12; k++) {
                 float[] tail = sv.spot("c:" + id + ":2");
@@ -692,7 +693,7 @@ public final class SettingsViewTest {
                 if (opt == null) {
                     break;
                 }
-                sv.mouseDown(opt[0] + 10, opt[1] + opt[3] / 2, 0);
+                sv.mouseDown(opt[0] + 10, opt[1] + opt[3] / 2, Surface.MOUSE_LEFT);
                 AwtCanvas shot = render(sv, 640, 360, 3);
                 float[] first = sv.spot("c:" + id + ":0");
                 float[] last = opt;
