@@ -30,3 +30,5 @@
 \bKey(?:Binding|Mapping)Helper\b	fabric/src/mc<版本>/ 的 FabricVersion
 \bScreenEvents\.after(?:Render|Extract)\b	fabric/src/mc<版本>/ 的 FabricVersion
 \bHudElementRegistry\b	fabric/src/mc<版本>/ 的 FabricVersion
+\b(?:\w*[eE]vent|buttonInfo\(\))\.button\(\)	Game.get().surfaceButton(event)
+\bis(?:Left|Right|Middle)Mouse\(	Game.get().surfaceButton(event)

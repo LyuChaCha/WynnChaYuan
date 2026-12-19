@@ -3,6 +3,7 @@ package com.wynnchayuan.client;
 import com.wynnchayuan.WynnChaYuan;
 import com.wynnchayuan.client.ui.ChatLogView;
 import com.wynnchayuan.client.ui.Icons;
+import com.wynnchayuan.client.ui.Surface;
 import com.wynnchayuan.client.ui.Ui;
 import com.wynnchayuan.game.Game;
 import com.wynnchayuan.game.Gfx;
@@ -49,19 +50,20 @@ public final class ChatLogButton {
             }
         });
         hooks.allowMouseClick(event -> {
+            int button = Game.get().surfaceButton(event);
             float[] b = pill(chat, event.x(), event.y());
             if (b != null) {
-                if (event.button() == 1) {
+                if (button == Surface.MOUSE_RIGHT) {
                     WynnChaYuan.config().setChatLogButtonPos(-1, -1);
                     CanvasScreen.SHELL.click();
-                } else if (event.button() == 0) {
+                } else if (button == Surface.MOUSE_LEFT) {
                     press = new float[] {(float) event.x(), (float) event.y(),
                             (float) event.x() - b[0], (float) event.y() - b[1]};
                     dragged = null;
                 }
                 return false;
             }
-            return !(active() && view.mouseDown(event.x(), event.y(), event.button()));
+            return !(active() && view.mouseDown(event.x(), event.y(), button));
         });
         hooks.allowMouseDrag((event, dx, dy) -> {
             if (press != null) {
