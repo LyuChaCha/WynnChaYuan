@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pocha.chat import Wake, guess_intent, skip_reason
 from pocha.config import DEFAULT_CASUAL_WAKE, DEFAULT_WAKE, _list
-from pocha.core import Message, Pocha
+from pocha.core import CRASHES, DODGES, Message, Pocha
 from pocha.gemini import GeminiError
 from pocha.lore import Lore
 from pocha.names import NameBook
@@ -52,6 +52,7 @@ class FakeGemini:
         self.quota = False
         self.forget_glossary_once = False
         self.chat_replies = []
+        self.chat_error = None
 
     async def intent(self, text):
         self.calls.append(("intent", text))
@@ -84,6 +85,8 @@ class FakeGemini:
 
     async def chat(self, history, text, facts, avoid=None, fresh=False):
         self.calls.append(("chat", history, text, facts, avoid, fresh))
+        if self.chat_error:
+            raise self.chat_error
         if self.chat_replies:
             return self.chat_replies.pop(0)
         return "可以 扁的就是綠茶"
@@ -366,6 +369,24 @@ class ChatContext(unittest.TestCase):
         bot, brain, _ = make(rng=Always())
         _, replies = Chat(bot).say("破茶 晚餐吃什麼")
         self.assertIsNone(replies[0].reaction)
+
+
+class ChatFailures(unittest.TestCase):
+    def test_blocked_gets_a_dodge_and_logs_reason(self):
+        bot, brain, _ = make(rng=random.Random(3))
+        brain.chat_error = GeminiError("blocked", "finishReason=SAFETY blocked=HARASSMENT", model="gemini-x")
+        chat = Chat(bot)
+        with self.assertLogs("pocha", "WARNING") as logs:
+            seen = [chat.say("破茶 槍斃芋圓")[1][0].text for _ in range(6)]
+        self.assertTrue(all(line in DODGES["zh"] for line in seen))
+        self.assertTrue(all(a != b for a, b in zip(seen, seen[1:])))
+        self.assertTrue(any("finishReason=SAFETY" in line and "model=gemini-x" in line for line in logs.output))
+
+    def test_api_failure_gets_a_crash_line(self):
+        bot, brain, _ = make()
+        brain.chat_error = GeminiError("timeout", "40s", model="gemini-x")
+        _, replies = Chat(bot).say("破茶 在嗎")
+        self.assertIn(replies[0].text, CRASHES["zh"])
 
 
 class Rules(unittest.TestCase):

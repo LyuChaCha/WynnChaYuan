@@ -23,6 +23,16 @@ RECENT_REPLIES = 10
 SIMILAR = 0.6
 REACTION_CHANCE = 0.08
 REACTIONS = ("😏", "🙄", "🫠", "😎", "🍵", "👀")
+DODGES = {
+    "zh": ("這題我先裝沒看到", "我拒絕，理由是我懶", "這我不予置評", "你這樣問我很難做茶", "下一題",
+           "我剛剛去泡水了，沒聽到", "這個我要先問我律師", "我選擇保持沉默，然後繼續躺"),
+    "en": ("I'm pretending I didn't see that", "No. Reason: lazy", "No comment", "Next question",
+           "I was steeping, didn't hear you", "Ask my lawyer", "I choose silence. And napping.", "Pass"),
+}
+CRASHES = {
+    "zh": ("現在腦袋當機，等一下", "茶葉泡太久，腦袋糊掉了，晚點再叫我", "我卡住了，給我一點時間重開機"),
+    "en": ("Brain's frozen, give me a minute", "Over-steeped. Try again later", "Stuck. Rebooting, hold on"),
+}
 REACT_BAIT = re.compile(r"可愛|好棒|好強|厲害|讚|喜歡你|愛你|好廢|廢物|好爛|笨|蠢|很吵|閉嘴|cute|love you|useless|dumb", re.I)
 QUOTA_PAUSE_SECONDS = 120
 MEANINGS = 4
@@ -44,7 +54,6 @@ TEXT = {
         "more_head": "其他同名或相近的",
         "not_found": "語料跟劇情資料裡都查不到「{term}」，我不亂猜。",
         "unsure": "劇情資料裡沒寫到，我不確定，不亂講。",
-        "chat_down": "我腦袋卡住了，等一下再聊。",
         "footer": "破茶翻譯 · {lang} → {target}",
         "ask_footer": "照 WynnChaYuan 語料與劇情摘要回答",
     },
@@ -63,7 +72,6 @@ TEXT = {
         "more_head": "Other matches",
         "not_found": "\"{term}\" isn't in the corpus or the lore notes, and I won't guess.",
         "unsure": "The lore notes don't cover that, so I'm not sure.",
-        "chat_down": "My brain is stuck right now, talk later.",
         "footer": "Pocha · {lang} → {target}",
         "ask_footer": "Answered from the WynnChaYuan corpus and lore notes",
     },
@@ -129,6 +137,7 @@ class Pocha:
         self.quota_until = 0.0
         self.rng = rng or random.Random()
         self.recent: deque[str] = deque(maxlen=RECENT_REPLIES)
+        self.last_excuse = ""
 
     def allowed_here(self, msg: Message) -> bool:
         return msg.guild_id is not None and msg.guild_id in self.allowed
@@ -168,7 +177,7 @@ class Pocha:
         try:
             intent, term = await self.brain.intent(said or msg.content)
         except GeminiError as error:
-            log.warning("判斷意圖失敗（%s），改用關鍵字", error.kind)
+            log.warning("判斷意圖失敗，改用關鍵字：%s", error.describe())
             intent, term = guess_intent(said)
         if intent == "leave":
             was = self.sessions.pop(msg.channel_id, None)
@@ -218,7 +227,7 @@ class Pocha:
             try:
                 body = await self.brain.answer(question, [f"［{p.trail}］\n{p.text}" for p in passages], facts)
             except GeminiError as error:
-                log.warning("查資料回答失敗（%s）", error.kind)
+                log.warning("查資料回答失敗：%s", error.describe())
                 if error.kind == "quota":
                     self.quota_until = self._pause(error)
         if not body:
@@ -243,6 +252,11 @@ class Pocha:
             line += f"\n  英文說明：{english}" + (f"\n  譯文說明：{local}" if local else "")
         return line
 
+    def _excuse(self, ui: str, pool: dict[str, tuple[str, ...]]) -> str:
+        choices = [line for line in pool[ui] if line != self.last_excuse] or list(pool[ui])
+        self.last_excuse = self.rng.choice(choices)
+        return self.last_excuse
+
     def _echo(self, reply: str) -> float:
         return max((SequenceMatcher(None, reply, old).ratio() for old in self.recent), default=0.0)
 
@@ -252,7 +266,7 @@ class Pocha:
         hits = self.names().find(said)
         facts = [f"{hit.zh_tw or hit.local} = {hit.en}" for hit in hits]
         if self.clock() < self.quota_until:
-            return Reply(msg.id, text=self._say(ui, "chat_down"))
+            return Reply(msg.id, text=self._excuse(ui, CRASHES))
         text = f"{msg.author_name}：{msg.content}"
         avoid = list(self.recent)
         try:
@@ -263,15 +277,16 @@ class Pocha:
                     if again and self._echo(again) < self._echo(reply):
                         reply = again
                 except GeminiError as error:
-                    log.warning("重抽失敗（%s），用第一次的", error.kind)
+                    log.warning("重抽失敗，用第一次的：%s", error.describe())
         except GeminiError as error:
-            log.warning("閒聊失敗（%s）", error.kind)
+            log.warning("閒聊失敗：%s", error.describe())
             if error.kind == "quota":
                 self.quota_until = self._pause(error)
-            return Reply(msg.id, text=self._say(ui, "chat_down"))
+            dodge = error.kind in ("blocked", "empty")
+            return Reply(msg.id, text=self._excuse(ui, DODGES if dodge else CRASHES))
         reply = reply[:1800]
         if not reply:
-            return Reply(msg.id, text=self._say(ui, "chat_down"))
+            return Reply(msg.id, text=self._excuse(ui, DODGES))
         self.history[msg.channel_id].append((SELF_NAME, reply))
         self.recent.append(reply)
         return Reply(msg.id, text=reply)
@@ -287,7 +302,7 @@ class Pocha:
             try:
                 result = await self._gemini_translate(msg.content, hits)
             except GeminiError as error:
-                log.warning("翻譯失敗（%s）", error.kind)
+                log.warning("翻譯失敗：%s", error.describe())
                 if error.kind != "quota":
                     return []
                 session.paused_until = self._pause(error)

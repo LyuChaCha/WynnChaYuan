@@ -32,7 +32,9 @@
 2. 金鑰貼進 `.env` 的 `GEMINI_API_KEY`。
 3. 模型分兩個，都有免費額度：
    - `GEMINI_MODEL`：翻譯、判斷意圖、查資料，預設 `gemini-3.5-flash-lite`（快、便宜、穩定）。
-   - `GEMINI_CHAT_MODEL`：閒聊，預設 `gemini-3.8-flash`（比較聰明，講話比較像人）。它的免費額度用完時，閒聊會自動改用 `GEMINI_MODEL`。
+   - `GEMINI_CHAT_MODEL`：閒聊，預設 `gemini-3.8-flash`，較聰明但可能較慢。想要穩、快就改成 `gemini-3.5-flash-lite`。
+   - 閒聊模型額度用完（429）時改用 `GEMINI_MODEL`，照 Google 給的等待時間暫停（沒給就 1 小時；每日額度用完就停到太平洋時間午夜重置後，約台灣時間下午 4 點），時間到自動切回來。
+   - 逾時（約 25 秒）或模型代碼不能用（400／404）時，那一句改用 `GEMINI_MODEL` 再送一次；連續逾時 3 次或模型不能用，這次執行就一直用 `GEMINI_MODEL`。切換與恢復主控台都會寫一行。
    - 要換就在 `.env` 填模型代碼，例如 `gemini-3.1-flash-lite`、`gemini-3.6-flash`；可用的代碼與哪些有免費額度看 https://aistudio.google.com/docs/pricing 。改完重開機器人。
    - Google 文件寫 3.5 以後的模型會忽略 temperature，所以閒聊的「隨機程度」只在 `gemini-3.1-flash-lite` 這類舊一點的模型有作用；新模型靠人設與防重複提示。
    機器人呼叫的是 `https://generativelanguage.googleapis.com/v1beta/models/<模型>:generateContent`，金鑰放在 `x-goog-api-key` 標頭。
@@ -53,6 +55,20 @@ Discord 使用者設定 → 進階 → 打開 **開發者模式**；在伺服器
 4. 按 Start。主控台出現「登入為 …」就成功了。
 
 第一次啟動會從 GitHub 抓名稱表（`translate-index` 分支的 `names-*.json`）與劇情摘要，存在 `data/` 裡，之後每天更新一次；抓不到時沿用 `data/` 裡現有的那份（打包好的 zip 已附一份名稱表）。
+
+## 自我檢查
+
+機器人回「腦袋當機」或一直沒反應時，在主機的主控台（或面板把啟動檔暫時改成 `main.py --selftest`）執行：
+
+```
+python main.py --selftest
+```
+
+它會用 `.env` 的金鑰，對 `GEMINI_MODEL` 和 `GEMINI_CHAT_MODEL` 各送一次最小請求和一次閒聊設定的請求，印出 HTTP 狀態、耗時與錯誤訊息前 200 字，然後結束。不會印出金鑰，結果可以直接貼給我們。
+
+主控台裡「閒聊 … 花了 N ms」是每次閒聊的耗時；「閒聊失敗：…」那行會寫模型、HTTP 狀態、擋下的原因（blockReason／finishReason／被擋的類別）。
+
+頻道沒權限時主控台會寫一次「頻道 X 沒有權限：需要檢視頻道／傳送訊息／讀取訊息歷史」，到 Discord 把那個頻道的這三個權限開給機器人就好。
 
 ## 五、`.env` 可以設的東西
 
