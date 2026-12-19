@@ -5,12 +5,14 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.wynnchayuan.font.FontTuning;
 import com.wynnchayuan.translate.ErrorDebug;
 
 import java.util.EnumMap;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.TreeMap;
 
 final class ConfigFile {
 
@@ -162,6 +164,21 @@ final class ConfigFile {
                     }
                 } catch (Exception failure) {
                     ErrorDebug.note("ConfigFile#load", null, failure);
+                }
+            }
+        }
+        config.textFont = str(o, "textFont", config.textFont).strip();
+        config.textFontPaired = bool(o, "textFontPaired", config.textFontPaired);
+        config.fontTuning.clear();
+        if (o.has("fontTuning") && o.get("fontTuning").isJsonObject()) {
+            for (Map.Entry<String, JsonElement> e : o.getAsJsonObject("fontTuning").entrySet()) {
+                if (!e.getValue().isJsonObject()) {
+                    continue;
+                }
+                JsonObject t = e.getValue().getAsJsonObject();
+                FontTuning tuning = new FontTuning(number(t, "size", 0), number(t, "offset", 0));
+                if (!tuning.isAuto()) {
+                    config.fontTuning.put(e.getKey(), tuning);
                 }
             }
         }
@@ -363,6 +380,18 @@ final class ConfigFile {
                 JsonObject colours = new JsonObject();
                 config.badgeColours.forEach(colours::addProperty);
                 o.add("badgeColours", colours);
+            }
+            o.addProperty("textFont", config.textFont);
+            o.addProperty("textFontPaired", config.textFontPaired);
+            if (!config.fontTuning.isEmpty()) {
+                JsonObject tunings = new JsonObject();
+                new TreeMap<>(config.fontTuning).forEach((id, t) -> {
+                    JsonObject one = new JsonObject();
+                    one.addProperty("size", t.size());
+                    one.addProperty("offset", t.offset());
+                    tunings.add(id, one);
+                });
+                o.add("fontTuning", tunings);
             }
             o.addProperty("nametagRange", config.nametagRange);
             o.addProperty("nametagAngle", config.nametagAngle);
