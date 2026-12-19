@@ -6,7 +6,7 @@ base {
 
 ext.mcLine = '1.21.11'
 ext.shippedJar = 'jar'
-ext.offlineChecksInCheck = false
+ext.offlineCheckMain = 'com.wynnchayuan.neoforge.OfflineCheck'
 apply from: rootProject.file('gradle/shared.gradle')
 
 neoForge {
@@ -28,6 +28,7 @@ neoForge {
 
 // 原版的語言檔與資源在 MDG 另一個只在執行期的 jar 裡，離線測試要讀
 sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+sourceSets.test.java.srcDirs = [rootProject.file('src/test/java'), file('src/test/java')]
 
 dependencies {
     compileOnly fileTree(dir: rootProject.file('libs'), include: ['wynntils-*-neoforge*.jar'])

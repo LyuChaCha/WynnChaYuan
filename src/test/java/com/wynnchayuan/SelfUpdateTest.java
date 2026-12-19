@@ -101,9 +101,10 @@ public final class SelfUpdateTest {
         }
         check("★ 版本只認 [[mods]] 那一段，依賴裡的不算", !SelfUpdate.isRelease(depOnly, "1.2.0", Loader.NEOFORGE));
 
+        Loader running = Platform.get().loader();
         Path mods = Files.createDirectories(tmp.resolve("mods"));
         Path old = jar(mods.resolve("wynnchayuan-1.0.1_1.jar"), "wynnchayuan", "1.0.1_1", 9000);
-        Path fresh = SelfUpdate.holding(tmp, "1.2.0", Loader.FABRIC);
+        Path fresh = SelfUpdate.holding(tmp, "1.2.0", running);
         SelfUpdate.copy(good, fresh);
         check("套用成功", SelfUpdate.apply(fresh, old));
         check("★ 舊檔的位置現在是新版（比舊檔短也不留尾巴）",
@@ -117,17 +118,17 @@ public final class SelfUpdateTest {
         check("★ 舊檔不在就不套用，也不新建", !SelfUpdate.apply(fresh, gone) && !Files.exists(gone));
         check("套用不成時新檔留著", Files.exists(fresh));
 
-        Path found = SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC);
+        Path found = SelfUpdate.leftover(tmp, "1.0.1_1", running);
         check("★ 沒套用成功的新版下次看得到（實際 " + found + "）", fresh.equals(found));
         check("已經在跑那一版的話，留下的檔清掉",
-                SelfUpdate.leftover(tmp, "1.2.0", Loader.FABRIC) == null && !Files.exists(fresh));
+                SelfUpdate.leftover(tmp, "1.2.0", running) == null && !Files.exists(fresh));
         Path dir = tmp.resolve("update");
         Files.write(dir.resolve("wynnchayuan-1.3.0.jar.part"), new byte[10]);
         Files.write(dir.resolve("wynnchayuan-1.3.0.jar"), Arrays.copyOf(whole, 100));
         SelfUpdate.copy(good, dir.resolve("wynnchayuan-9.9.9.jar"));
         check("半截的、壞的、名實不符的都清掉，不當成新版",
-                SelfUpdate.leftover(tmp, "1.0.1_1", Loader.FABRIC) == null && count(dir) == 0);
-        check("沒有 update 資料夾也沒事", SelfUpdate.leftover(tmp.resolve("nowhere"), "1.0.1_1", Loader.FABRIC) == null);
+                SelfUpdate.leftover(tmp, "1.0.1_1", running) == null && count(dir) == 0);
+        check("沒有 update 資料夾也沒事", SelfUpdate.leftover(tmp.resolve("nowhere"), "1.0.1_1", running) == null);
         check("★ 不知道 Minecraft 版本時不拿 update 裡的檔（headless 沒有版本）",
                 GameLine.current().isPresent() || SelfUpdate.leftover(tmp, "1.0.1_1") == null);
 
