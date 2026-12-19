@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "th_th",
-  "count": 25339,
-  "translated": 25337,
+  "count": 25365,
+  "translated": 25363,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -87033,6 +87033,16 @@
    "source": "wiki"
   },
   "Flight in Distress#002": {
+   "src": "Wonderful! May I see your passport please?",
+   "dst": "ยอดเลยครับ! ขอดูหนังสือเดินทางหน่อยครับ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#003": {
    "src": "May I see your passport please?",
    "dst": "ขอดูหนังสือเดินทางหน่อยครับ",
    "role": "desc",
@@ -87042,7 +87052,7 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#003": {
+  "Flight in Distress#004": {
    "src": "It's a bit dusty! It looks very old, but the picture looks like you.",
    "dst": "ฝุ่นเกาะนิดหน่อยนะครับ! ดูเก่ามาก แต่รูปก็เหมือนคุณ",
    "role": "desc",
@@ -87052,7 +87062,17 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#004": {
+  "Flight in Distress#005": {
+   "src": "Huh, it's a bit dusty! It looks very old, but this picture definitely looks like you...",
+   "dst": "อ้าว ฝุ่นเกาะนิดหน่อยนะครับ! ดูเก่ามาก แต่รูปนี้เป็นคุณแน่ๆ ครับ...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#006": {
    "src": "Well everything seems to be in order, climb aboard and I hope you have a pleasant journey.",
    "dst": "ทุกอย่างเรียบร้อยดีครับ เชิญขึ้นเรือ ขอให้เดินทางอย่างราบรื่นครับ",
    "role": "desc",
@@ -87062,7 +87082,27 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#005": {
+  "Flight in Distress#007": {
+   "src": "Well! Everything seems to be in order. Climb aboard and I hope you have a pleasant journey!",
+   "dst": "เอาล่ะครับ! ทุกอย่างเรียบร้อยดี เชิญขึ้นเรือ ขอให้เดินทางอย่างราบรื่นนะครับ!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#008": {
+   "src": "You may now board the airship! Enjoy your flight!",
+   "dst": "ตอนนี้คุณขึ้นเรือเหาะได้แล้ว! ขอให้สนุกกับเที่ยวบิน!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#009": {
    "src": "Enter the airship.",
    "dst": "ขึ้นเรือเหาะ",
    "role": "desc",
@@ -87072,7 +87112,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#006": {
+  "Flight in Distress#010": {
    "src": "Please remain seated, passengers. We'll be taking off in a moment!",
    "dst": "ผู้โดยสารโปรดนั่งประจำที่ เรากำลังจะขึ้นบินในอีกครู่!",
    "role": "desc",
@@ -87082,7 +87122,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#007": {
+  "Flight in Distress#011": {
    "src": "Speak to Captain Ackbar regarding the missing child.",
    "dst": "คุยกับกัปตัน Ackbar เรื่องเด็กที่หายตัวไป",
    "role": "desc",
@@ -87092,7 +87132,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#008": {
+  "Flight in Distress#012": {
    "src": "Attention passengers. There has been a missing person reported aboard. If there are any volunteers to help search for them, please report to the bridge and speak to the captain.",
    "dst": "ผู้โดยสารโปรดทราบ มีรายงานคนหายบนเรือ หากมีผู้อาสาช่วยค้นหา โปรดไปที่สะพานเดินเรือและคุยกับกัปตัน",
    "role": "desc",
@@ -87102,7 +87142,7 @@
    "speaker": "Broadcast",
    "source": "wiki"
   },
-  "Flight in Distress#009": {
+  "Flight in Distress#013": {
    "src": "This area is off limits to passengers during take off. Climb up to the passenger decks, there will be an attendee at your cabin.",
    "dst": "บริเวณนี้ห้ามผู้โดยสารเข้าระหว่างขึ้นบิน ขึ้นไปที่ดาดฟ้าผู้โดยสารนะครับ จะมีพนักงานรออยู่ที่ห้องพัก",
    "role": "desc",
@@ -87112,7 +87152,7 @@
    "speaker": "Ship Crew",
    "source": "wiki"
   },
-  "Flight in Distress#010": {
+  "Flight in Distress#014": {
    "src": "The bear seems hungry...",
    "dst": "หมีดูหิวนะ...",
    "role": "desc",
@@ -87122,7 +87162,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#011": {
+  "Flight in Distress#015": {
    "src": "The bear really liked the cod!",
    "dst": "หมีชอบปลาคอดมาก!",
    "role": "desc",
@@ -87132,7 +87172,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#012": {
+  "Flight in Distress#016": {
    "src": "I hope I don't get nauseous...",
    "dst": "หวังว่าจะไม่เมานะ...",
    "role": "desc",
@@ -87142,7 +87182,7 @@
    "speaker": "Passenger Jeremy",
    "source": "wiki"
   },
-  "Flight in Distress#013": {
+  "Flight in Distress#017": {
    "src": "Greetings, young adventurer. You haven't seen my glasses, have you?",
    "dst": "สวัสดี นักผจญภัยหนุ่ม เห็นแว่นตาของข้าบ้างไหม?",
    "role": "desc",
@@ -87152,7 +87192,7 @@
    "speaker": "Baron Axol",
    "source": "wiki"
   },
-  "Flight in Distress#014": {
+  "Flight in Distress#018": {
    "src": "The interior of this ship is beautiful!",
    "dst": "ภายในเรือลำนี้สวยจัง!",
    "role": "desc",
@@ -87162,7 +87202,7 @@
    "speaker": "Passenger John",
    "source": "wiki"
   },
-  "Flight in Distress#015": {
+  "Flight in Distress#019": {
    "src": "Good day to you, soldier! This will be your quarters for the flight. I wish you a pleasant trip with us!",
    "dst": "สวัสดีค่ะ ท่านทหาร! นี่คือห้องพักของท่านระหว่างเที่ยวบิน ขอให้เดินทางกับเราอย่างมีความสุขนะคะ!",
    "role": "desc",
@@ -87172,7 +87212,7 @@
    "speaker": "Attendant",
    "source": "wiki"
   },
-  "Flight in Distress#016": {
+  "Flight in Distress#020": {
    "src": "You can sleep through your journey here if you have nothing else to do!",
    "dst": "ถ้าไม่มีอะไรทำ จะนอนตลอดทางที่นี่ก็ได้นะคะ!",
    "role": "desc",
@@ -87182,7 +87222,17 @@
    "speaker": "Attendant",
    "source": "wiki"
   },
-  "Flight in Distress#017": {
+  "Flight in Distress#021": {
+   "src": "There is still much to do before going to bed.",
+   "dst": "ยังมีอะไรต้องทำอีกเยอะก่อนเข้านอน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#022": {
    "src": "The food they're serving here is dreadful! As if it was meant for the beasts they transport below deck.",
    "dst": "อาหารที่นี่แย่มาก! ราวกับทำไว้ให้สัตว์ที่ขนอยู่ใต้ท้องเรือกิน",
    "role": "desc",
@@ -87192,7 +87242,7 @@
    "speaker": "Passenger Casula",
    "source": "wiki"
   },
-  "Flight in Distress#018": {
+  "Flight in Distress#023": {
    "src": "*Sniff*... Have you seen my child? We were in our cabin, and then he just disappeared!",
    "dst": "*ฮึก*... เห็นลูกฉันไหมคะ? เราอยู่ในห้องพัก แล้วเขาก็หายไปเฉยๆ!",
    "role": "desc",
@@ -87202,7 +87252,7 @@
    "speaker": "Passenger Nancy",
    "source": "wiki"
   },
-  "Flight in Distress#019": {
+  "Flight in Distress#024": {
    "src": "I heard that a big ship was approaching from north. I saw it from the entrance deck. I wonder what they are doing.",
    "dst": "ได้ยินว่ามีเรือลำใหญ่เข้ามาจากทางเหนือ ผมเห็นจากดาดฟ้าทางเข้า สงสัยว่าเขาจะทำอะไร",
    "role": "desc",
@@ -87212,7 +87262,27 @@
    "speaker": "Sub-engineer Akot",
    "source": "wiki"
   },
-  "Flight in Distress#020": {
+  "Flight in Distress#025": {
+   "src": "I need ta take care of the 'ngines, stay clear!",
+   "dst": "ต้องไปดูแลเครื่องยนต์ ถอยไปห่างๆ!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "captured"
+  },
+  "Flight in Distress#026": {
+   "src": "If'n you are lost, take a gander at ya content book.!",
+   "dst": "ถ้าหลงทางละก็ ลองเปิดดูสมุดเนื้อหาของเอ็งสิ!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "captured"
+  },
+  "Flight in Distress#027": {
    "src": "Are you here to volunteer to search for the missing child?",
    "dst": "คุณมาอาสาช่วยตามหาเด็กที่หายไปใช่ไหม?",
    "role": "desc",
@@ -87222,7 +87292,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#021": {
+  "Flight in Distress#028": {
    "src": "We only just set off and there is already an incident.",
    "dst": "เราเพิ่งออกเดินทางก็มีเรื่องแล้ว",
    "role": "desc",
@@ -87232,7 +87302,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#022": {
+  "Flight in Distress#029": {
    "src": "Hey! Look at that ship over in the distance. It's been following us since we lifted off.",
    "dst": "เฮ้! ดูเรือลำนั้นไกลๆ สิ มันตามเรามาตั้งแต่ขึ้นบินแล้ว",
    "role": "desc",
@@ -87248,7 +87318,27 @@
     "reason": "candidate"
    }
   },
-  "Flight in Distress#023": {
+  "Flight in Distress#030": {
+   "src": "{#} Be careful not to fall off of the ship!",
+   "dst": "{#} ระวังอย่าตกจากเรือนะ!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#031": {
+   "src": "Do you see that ship in the distance? I don't recognize it.",
+   "dst": "เห็นเรือลำนั้นไกลๆ ไหม? ผมไม่รู้จักเลย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Missing Child",
+   "source": "captured"
+  },
+  "Flight in Distress#032": {
    "src": "His mother informed us that her son disappeared soon after boarding.",
    "dst": "แม่ของเขาแจ้งว่าลูกชายหายไปไม่นานหลังขึ้นเรือ",
    "role": "desc",
@@ -87258,7 +87348,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#024": {
+  "Flight in Distress#033": {
    "src": "Poor parenting, if you ask me. Alas, we must find the lad.",
    "dst": "ถ้าให้ผมว่า ก็เลี้ยงลูกไม่ดี เอาเถอะ เราต้องหาเด็กให้เจอ",
    "role": "desc",
@@ -87268,7 +87358,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#025": {
+  "Flight in Distress#034": {
    "src": "Since we don't have any leads, it might be best to ask some of the passengers for information.",
    "dst": "เราไม่มีเบาะแสเลย ถามผู้โดยสารบางคนดูน่าจะดีที่สุด",
    "role": "desc",
@@ -87278,7 +87368,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#026": {
+  "Flight in Distress#035": {
    "src": "Most of them will be in the dining area or in the lounge.",
    "dst": "ส่วนใหญ่จะอยู่ที่ห้องอาหารหรือห้องรับรอง",
    "role": "desc",
@@ -87288,7 +87378,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#027": {
+  "Flight in Distress#036": {
    "src": "Thank you so much for your help; I hope you find the lad soon.",
    "dst": "ขอบคุณมากที่ช่วย หวังว่าคุณจะหาเด็กเจอเร็วๆ นะ",
    "role": "desc",
@@ -87298,7 +87388,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#028": {
+  "Flight in Distress#037": {
    "src": "Try and find out where the missing child is located by speaking to the passengers.",
    "dst": "คุยกับผู้โดยสารเพื่อหาว่าเด็กที่หายไปอยู่ที่ไหน",
    "role": "desc",
@@ -87308,7 +87398,67 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#029": {
+  "Flight in Distress#038": {
+   "src": "I am busy at the moment. Look in your content book if you are lost.",
+   "dst": "ตอนนี้ผมยุ่งอยู่ ถ้าหลงทางก็ดูในสมุดเนื้อหาของคุณ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Captain Ackbar",
+   "source": "captured"
+  },
+  "Flight in Distress#039": {
+   "src": "Apologies, I haven't seen the kid you're looking for.",
+   "dst": "ขออภัย ผมไม่เห็นเด็กที่คุณตามหาเลย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Casula",
+   "source": "captured"
+  },
+  "Flight in Distress#040": {
+   "src": "Ah, yes...I saw a little child run past me. He was shouting about an airship outside or something.",
+   "dst": "อ้อ ใช่... ฉันเห็นเด็กตัวเล็กๆ วิ่งผ่านไป เขาตะโกนเรื่องเรือเหาะข้างนอกหรืออะไรสักอย่าง",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "captured"
+  },
+  "Flight in Distress#041": {
+   "src": "He swiftly made his way down the stairs to the bottom deck, nobody seems to have seen him since.",
+   "dst": "เขารีบลงบันไดไปยังดาดฟ้าชั้นล่างสุด หลังจากนั้นก็ดูเหมือนไม่มีใครเห็นเขาอีกเลย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "captured"
+  },
+  "Flight in Distress#042": {
+   "src": "The missing kid? He was here a while ago, running circles around the place before heading down.",
+   "dst": "เด็กที่หายไปเหรอ? เมื่อกี้เขาอยู่ที่นี่ วิ่งวนไปทั่วก่อนจะลงไปข้างล่าง",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "captured"
+  },
+  "Flight in Distress#043": {
+   "src": "It was not helping my motion sickness at all!",
+   "dst": "มันไม่ช่วยให้อาการเมาของฉันดีขึ้นเลย!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "captured"
+  },
+  "Flight in Distress#044": {
    "src": "Hey! Look at that ship over in the distance. It has been following the ship almost since we left off.",
    "dst": "เฮ้! ดูเรือลำนั้นไกลๆ สิ มันตามเรือเรามาเกือบตั้งแต่ออกเดินทาง",
    "role": "desc",
@@ -87318,7 +87468,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#030": {
+  "Flight in Distress#045": {
    "src": "I know I shouldn't be down here but...",
    "dst": "ผมรู้ว่าไม่ควรลงมาที่นี่ แต่...",
    "role": "desc",
@@ -87328,7 +87478,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#031": {
+  "Flight in Distress#046": {
    "src": "I love airships, and I've never seen one like that.",
    "dst": "ผมชอบเรือเหาะ แล้วไม่เคยเห็นลำไหนแบบนั้นเลย",
    "role": "desc",
@@ -87338,7 +87488,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#032": {
+  "Flight in Distress#047": {
    "src": "Oh, my mummy wants me?",
    "dst": "อ้าว แม่ตามหาผมเหรอ?",
    "role": "desc",
@@ -87348,7 +87498,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#033": {
+  "Flight in Distress#048": {
    "src": "Okay then, I'll head back right now!",
    "dst": "โอเค งั้นผมกลับเดี๋ยวนี้เลย!",
    "role": "desc",
@@ -87358,7 +87508,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#034": {
+  "Flight in Distress#049": {
    "src": "Return back to the Captain.",
    "dst": "กลับไปหากัปตัน",
    "role": "desc",
@@ -87368,7 +87518,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#035": {
+  "Flight in Distress#050": {
    "src": "Thank you so much for finding my child! He will not be leaving my side for the rest of the trip.",
    "dst": "ขอบคุณมากที่หาลูกฉันเจอ! ตลอดทางที่เหลือ ฉันจะไม่ให้เขาห่างตัวเลยค่ะ",
    "role": "desc",
@@ -87378,7 +87528,17 @@
    "speaker": "Passenger Nancy",
    "source": "wiki"
   },
-  "Flight in Distress#036": {
+  "Flight in Distress#051": {
+   "src": "Thank you so much for finding my boy! He won't be leaving my side for the rest of the trip.",
+   "dst": "ขอบคุณมากที่หาลูกชายฉันเจอ! ตลอดทางที่เหลือ ฉันจะไม่ให้เขาห่างตัวเลยค่ะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 5",
+   "speaker": "Passenger Nancy",
+   "source": "captured"
+  },
+  "Flight in Distress#052": {
    "src": "I'm sorry I caused such a worry earlier...",
    "dst": "ขอโทษที่ทำให้ทุกคนเป็นห่วงนะครับ...",
    "role": "desc",
@@ -87388,7 +87548,7 @@
    "speaker": "Found Child",
    "source": "wiki"
   },
-  "Flight in Distress#037": {
+  "Flight in Distress#053": {
    "src": "Hello again, did you find him?",
    "dst": "อ้าว เจอเขาไหม?",
    "role": "desc",
@@ -87398,7 +87558,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#038": {
+  "Flight in Distress#054": {
    "src": "How did he get down there?! There is supposed to be someone on duty!",
    "dst": "เขาลงไปที่นั่นได้ยังไง?! ควรมีคนเฝ้าอยู่นี่!",
    "role": "desc",
@@ -87408,7 +87568,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#039": {
+  "Flight in Distress#055": {
    "src": "Thank you so much for finding him. You were the only volunteer.",
    "dst": "ขอบคุณมากที่หาเขาเจอ คุณเป็นอาสาสมัครคนเดียวเลย",
    "role": "desc",
@@ -87418,7 +87578,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#040": {
+  "Flight in Distress#056": {
    "src": "Hopefully that is the only hiccup in the journey.",
    "dst": "หวังว่านั่นจะเป็นปัญหาเดียวของการเดินทาง",
    "role": "desc",
@@ -87428,7 +87588,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#041": {
+  "Flight in Distress#057": {
    "src": "What in good heavens was that? Crew, report!",
    "dst": "นั่นมันอะไรกันเนี่ย? ลูกเรือ รายงาน!",
    "role": "desc",
@@ -87438,7 +87598,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#042": {
+  "Flight in Distress#058": {
    "src": "Sir! One of our engines blew out! We've lost all thrust on that side.",
    "dst": "กัปตัน! เครื่องยนต์ลูกหนึ่งระเบิด! ฝั่งนั้นไม่มีแรงขับเลยครับ",
    "role": "desc",
@@ -87448,7 +87608,7 @@
    "speaker": "Airship Crewmember",
    "source": "wiki"
   },
-  "Flight in Distress#043": {
+  "Flight in Distress#059": {
    "src": "Blast it all! We are sitting dead in the water without both engines.",
    "dst": "ให้ตายสิ! ไม่มีเครื่องยนต์ครบสองลูก เราก็ลอยค้างอยู่กับที่",
    "role": "desc",
@@ -87458,7 +87618,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#044": {
+  "Flight in Distress#060": {
    "src": "Go check on the condition of the passengers.",
    "dst": "ไปดูอาการผู้โดยสารหน่อย",
    "role": "desc",
@@ -87468,7 +87628,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#045": {
+  "Flight in Distress#061": {
    "src": "Soldier, go report to the Engineer in the engine room and see if there is anything you can do to help us get moving once again.",
    "dst": "ท่านทหาร ไปรายงานตัวกับช่างเครื่องในห้องเครื่อง ดูว่ามีอะไรช่วยให้เราเคลื่อนที่ได้อีกไหม",
    "role": "desc",
@@ -87478,7 +87638,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#046": {
+  "Flight in Distress#062": {
    "src": "Look if the engineer has something for you to do in order to help.",
    "dst": "ดูว่าช่างเครื่องมีอะไรให้คุณช่วยไหม",
    "role": "desc",
@@ -87488,7 +87648,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#047": {
+  "Flight in Distress#063": {
    "src": "Ye must be the 'uman the captain done told me about.",
    "dst": "เอ็งคงเป็นมนุษย์ที่กัปตันเล่าให้ข้าฟังสินะ",
    "role": "desc",
@@ -87498,7 +87658,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#048": {
+  "Flight in Distress#064": {
    "src": "We sure are havin' quite the situation down 'ere.",
    "dst": "ข้างล่างนี่เจอเรื่องใหญ่เข้าแล้วล่ะ",
    "role": "desc",
@@ -87508,7 +87668,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#049": {
+  "Flight in Distress#065": {
    "src": "I hafta stay here and man the 'ngines, else she might damage 'erself.",
    "dst": "ข้าต้องอยู่เฝ้าเครื่องตรงนี้ ไม่งั้นแม่นางจะพังเอา",
    "role": "desc",
@@ -87518,7 +87678,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#050": {
+  "Flight in Distress#066": {
    "src": "If ye wanna help 'uman, go on up the riggin' and take a gander at the props.",
    "dst": "ถ้าอยากช่วยนะมนุษย์ ปีนเชือกขึ้นไปดูใบพัดหน่อย",
    "role": "desc",
@@ -87528,7 +87688,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#051": {
+  "Flight in Distress#067": {
    "src": "Ye can get to 'em through the access 'atches in the bridge.",
    "dst": "ไปทางช่องทางเข้าบนสะพานเดินเรือได้",
    "role": "desc",
@@ -87538,7 +87698,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#052": {
+  "Flight in Distress#068": {
    "src": "If'n they are stopped, just hit the breakers that are off.",
    "dst": "ถ้ามันหยุด ก็สับเบรกเกอร์ที่ปิดอยู่ซะ",
    "role": "desc",
@@ -87548,7 +87708,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#053": {
+  "Flight in Distress#069": {
    "src": "Come back here when ye done. I need ta stay here and keep her cool.",
    "dst": "เสร็จแล้วกลับมานะ ข้าต้องอยู่ตรงนี้คอยให้แม่นางเย็นไว้",
    "role": "desc",
@@ -87558,7 +87718,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#054": {
+  "Flight in Distress#070": {
    "src": "Go find and fix the issue with the airship's engines. They are located on top of the balloon through the bridge.",
    "dst": "หาและซ่อมปัญหาเครื่องยนต์ของเรือเหาะ อยู่บนบอลลูน ไปทางสะพานเดินเรือ",
    "role": "desc",
@@ -87568,17 +87728,27 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#055": {
+  "Flight in Distress#071": {
+   "src": "You find some hastily-written notes on the side of the lever that read:",
+   "dst": "คุณพบบันทึกที่เขียนไว้อย่างรีบร้อนอยู่ข้างคันโยก เขียนว่า:",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#072": {
    "src": "In event of shut-down, maintenance must be performed.",
    "dst": "หากเครื่องดับ ต้องดำเนินการบำรุงรักษา",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#056": {
+  "Flight in Distress#073": {
    "src": "That fixed the engine, better get back to the Engineer now.",
    "dst": "เครื่องยนต์ซ่อมเสร็จแล้ว กลับไปหาช่างเครื่องดีกว่า",
    "role": "desc",
@@ -87588,27 +87758,47 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#057": {
+  "Flight in Distress#074": {
    "src": "Worker must restart all wooden switches before the engine overheats.",
    "dst": "ผู้ปฏิบัติงานต้องรีสตาร์ทสวิตช์ไม้ทั้งหมดก่อนเครื่องร้อนเกิน",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#058": {
+  "Flight in Distress#075": {
    "src": "DO NOT PRESS THE STONE SWITCHES",
    "dst": "ห้ามกดสวิตช์หิน",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#059": {
+  "Flight in Distress#076": {
+   "src": "DO NOT PRESS THE STONE SWITCHES!",
+   "dst": "ห้ามกดสวิตช์หิน!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#077": {
+   "src": "That fixed the engine! You should probably get back to the Engineer now.",
+   "dst": "เครื่องยนต์ซ่อมเสร็จแล้ว! ตอนนี้ควรกลับไปหาช่างเครื่องได้แล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#078": {
    "src": "Report to Engineer Eric that you fixed the engines.",
    "dst": "รายงานช่างเครื่อง Eric ว่าคุณซ่อมเครื่องยนต์แล้ว",
    "role": "desc",
@@ -87618,7 +87808,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#060": {
+  "Flight in Distress#079": {
    "src": "Thank ye! The 'ngines are back up and running!",
    "dst": "ขอบใจ! เครื่องกลับมาทำงานแล้ว!",
    "role": "desc",
@@ -87628,7 +87818,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#061": {
+  "Flight in Distress#080": {
    "src": "I couldn't have dun it without ye.",
    "dst": "ไม่มีเอ็งข้าคงทำไม่ได้",
    "role": "desc",
@@ -87638,7 +87828,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#062": {
+  "Flight in Distress#081": {
    "src": "You go back to yer quarters and get some rest. A passen'er like yerself shouldn' have to help the crew.",
    "dst": "เอ็งกลับไปห้องพักแล้วพักผ่อนเถอะ ผู้โดยสารอย่างเอ็งไม่น่าต้องมาช่วยลูกเรือ",
    "role": "desc",
@@ -87648,7 +87838,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#063": {
+  "Flight in Distress#082": {
    "src": "I hope the rest of yer journey is good. I'll let the good cap'n know so he can turn her up ta max and get us movin' again.",
    "dst": "ขอให้เดินทางที่เหลือดีๆ ข้าจะบอกกัปตันให้เร่งเครื่องเต็มที่จะได้ไปต่อ",
    "role": "desc",
@@ -87658,7 +87848,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#064": {
+  "Flight in Distress#083": {
    "src": "Thanks 'uman.",
    "dst": "ขอบใจนะมนุษย์",
    "role": "desc",
@@ -87668,7 +87858,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#065": {
+  "Flight in Distress#084": {
    "src": "Return back to your cabin.",
    "dst": "กลับไปที่ห้องพักของคุณ",
    "role": "desc",
@@ -87678,7 +87868,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#066": {
+  "Flight in Distress#085": {
    "src": "muffled yelling",
    "dst": "ตะโกนอู้อี้",
    "role": "desc",
@@ -87688,7 +87878,27 @@
    "speaker": "Airship Crew",
    "source": "wiki"
   },
-  "Flight in Distress#067": {
+  "Flight in Distress#086": {
+   "src": "You hear the muffled sounds of... screaming?",
+   "dst": "คุณได้ยินเสียงอู้อี้ของ... เสียงกรีดร้องเหรอ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#087": {
+   "src": "Maybe you can see what is going on in the loading bay...",
+   "dst": "บางทีคุณอาจลองไปดูว่าเกิดอะไรขึ้นที่ห้องขนสินค้า...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#088": {
    "src": "All staff report to stations! This is not a drill! All staff, report to stations!",
    "dst": "เจ้าหน้าที่ทุกคนประจำตำแหน่ง! นี่ไม่ใช่การซ้อม! เจ้าหน้าที่ทุกคนประจำตำแหน่ง!",
    "role": "desc",
@@ -87698,7 +87908,7 @@
    "speaker": "Broadcast",
    "source": "wiki"
   },
-  "Flight in Distress#068": {
+  "Flight in Distress#089": {
    "src": "That should be enough of them gone. The way to the lower deck is open",
    "dst": "กำจัดไปเท่านี้น่าจะพอ ทางไปดาดฟ้าชั้นล่างเปิดแล้ว",
    "role": "desc",
@@ -87708,7 +87918,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#069": {
+  "Flight in Distress#090": {
+   "src": "There doesn't seem to be any more of them. The way to the lower deck is open!",
+   "dst": "ดูเหมือนจะไม่เหลือพวกมันแล้ว ทางไปดาดฟ้าชั้นล่างเปิดแล้ว!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#091": {
    "src": "Explore the lower deck and find out what caused the explosion.",
    "dst": "สำรวจดาดฟ้าชั้นล่างและหาว่าอะไรทำให้เกิดระเบิด",
    "role": "desc",
@@ -87718,7 +87938,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#070": {
+  "Flight in Distress#092": {
    "src": "Hol' togetha old girl, ye got this!",
    "dst": "ทนไว้แม่นาง เอ็งไหวน่า!",
    "role": "desc",
@@ -87728,7 +87948,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#071": {
+  "Flight in Distress#093": {
    "src": "Men, hold her steady. We can still survive this! We just need to stop them following us.",
    "dst": "ทุกคน ประคองเรือไว้ เรายังรอดได้! แค่ต้องหยุดไม่ให้พวกมันตามมา",
    "role": "desc",
@@ -87738,7 +87958,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#072": {
+  "Flight in Distress#094": {
    "src": "Get to the other ship.",
    "dst": "ไปให้ถึงเรืออีกลำ",
    "role": "desc",
@@ -87748,7 +87968,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#073": {
+  "Flight in Distress#095": {
    "src": "Look here girls, the meat has come to us!",
    "dst": "ดูนี่สาวๆ เนื้อมาส่งถึงที่!",
    "role": "desc",
@@ -87758,7 +87978,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#074": {
+  "Flight in Distress#096": {
    "src": "Send more in! They can't get all of us!",
    "dst": "ส่งคนเข้าไปอีก! มันสู้เราทุกคนไม่ไหว!",
    "role": "desc",
@@ -87768,7 +87988,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#075": {
+  "Flight in Distress#097": {
    "src": "The rest of you all, get in here!",
    "dst": "ที่เหลือ เข้ามานี่!",
    "role": "desc",
@@ -87778,7 +87998,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#076": {
+  "Flight in Distress#098": {
    "src": "Head below deck.",
    "dst": "ลงไปใต้ท้องเรือ",
    "role": "desc",
@@ -87788,7 +88008,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#077": {
+  "Flight in Distress#099": {
    "src": "I heard fighting? Is someone there? I am in the jail cell!",
    "dst": "ได้ยินเสียงสู้กันเหรอ? มีใครอยู่ไหม? ผมอยู่ในห้องขัง!",
    "role": "desc",
@@ -87798,7 +88018,27 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#078": {
+  "Flight in Distress#100": {
+   "src": "Did I just hear fighting? Is someone there?! I am in the jail cell!",
+   "dst": "เมื่อกี้ได้ยินเสียงสู้กันเหรอ? มีใครอยู่ไหม?! ผมอยู่ในห้องขัง!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#101": {
+   "src": "Hey! Don't leave before talking to me!",
+   "dst": "เฮ้! อย่าเพิ่งไปก่อนคุยกับฉันสิ!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#102": {
    "src": "Speak to the prisoner.",
    "dst": "คุยกับนักโทษ",
    "role": "desc",
@@ -87808,7 +88048,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#079": {
+  "Flight in Distress#103": {
    "src": "I heard the fighting above, well done! Any chance to see those raiders get what's coming warms my old heart.",
    "dst": "ได้ยินเสียงสู้ข้างบน เยี่ยมมาก! ได้เห็นพวกโจรนั่นได้รับกรรมทำให้หัวใจคนแก่อย่างผมชุ่มชื่น",
    "role": "desc",
@@ -87818,7 +88058,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#080": {
+  "Flight in Distress#104": {
    "src": "It looks like the way out is open.",
    "dst": "ดูเหมือนทางออกจะเปิดแล้ว",
    "role": "desc",
@@ -87828,7 +88068,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#081": {
+  "Flight in Distress#105": {
+   "src": "It looks like the way out is open!",
+   "dst": "ดูเหมือนทางออกจะเปิดแล้ว!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#106": {
    "src": "I used to be the greatest locksmith in all of Gavel! I was known all over, unfortunately.",
    "dst": "ผมเคยเป็นช่างกุญแจที่เก่งที่สุดใน Gavel! โชคร้ายที่ใครๆ ก็รู้จัก",
    "role": "desc",
@@ -87838,7 +88088,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#082": {
+  "Flight in Distress#107": {
    "src": "These fiends captured me, years ago, and made me create hundreds of keys for their raids.",
    "dst": "พวกปีศาจนี่จับผมมาหลายปีแล้ว บังคับให้ทำกุญแจเป็นร้อยดอกไว้ปล้น",
    "role": "desc",
@@ -87848,7 +88098,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#083": {
+  "Flight in Distress#108": {
    "src": "I am much too old now, but I would love to see them taken down before I leave this world.",
    "dst": "ตอนนี้ผมแก่เกินไปแล้ว แต่อยากเห็นพวกมันพังก่อนจากโลกนี้ไป",
    "role": "desc",
@@ -87858,7 +88108,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#084": {
+  "Flight in Distress#109": {
    "src": "My key making gear is stored down the hall, behind the staircase. You can use them to craft a way inside the Queen's quarters.",
    "dst": "อุปกรณ์ทำกุญแจของผมเก็บอยู่สุดทางเดิน หลังบันได ใช้มันทำทางเข้าห้องของราชินีได้",
    "role": "desc",
@@ -87868,7 +88118,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#085": {
+  "Flight in Distress#110": {
    "src": "Just look into the keyhole to see how to make them. Good luck!",
    "dst": "แค่มองเข้าไปในรูกุญแจก็รู้วิธีทำ โชคดีนะ!",
    "role": "desc",
@@ -87878,7 +88128,17 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#086": {
+  "Flight in Distress#111": {
+   "src": "My key making gear is down the hall. Use it to make a key to the Queen's quarters.",
+   "dst": "เครื่องมือทำกุญแจของฉันอยู่สุดทางเดิน ใช้มันทำกุญแจเข้าห้องประทับของราชินี",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 13",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#112": {
    "src": "Make the key to reach the Skyraider Queen.",
    "dst": "ทำกุญแจเพื่อไปหาราชินี Skyraider",
    "role": "desc",
@@ -87888,7 +88148,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#087": {
+  "Flight in Distress#113": {
    "src": "So you think you can just come on my ship, huh?",
    "dst": "คิดว่าจะขึ้นเรือข้าได้ง่ายๆ งั้นรึ?",
    "role": "desc",
@@ -87898,7 +88158,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#088": {
+  "Flight in Distress#114": {
    "src": "Kill my crew? Interrupt my plunder?",
    "dst": "ฆ่าลูกเรือข้า? ขัดการปล้นของข้า?",
    "role": "desc",
@@ -87908,7 +88168,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#089": {
+  "Flight in Distress#115": {
    "src": "I know how to deal with 'problems' like you!",
    "dst": "ข้ารู้วิธีจัดการ 'ปัญหา' อย่างเจ้า!",
    "role": "desc",
@@ -87918,7 +88178,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#090": {
+  "Flight in Distress#116": {
    "src": "Fight the Skyraider Queen and take one of her personal treasures with you.",
    "dst": "สู้กับราชินี Skyraider และนำสมบัติส่วนตัวของนางมาหนึ่งชิ้น",
    "role": "desc",
@@ -87928,7 +88188,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#091": {
+  "Flight in Distress#117": {
    "src": "Escape the ship and speak to Captain Ackbar.",
    "dst": "หนีออกจากเรือและคุยกับกัปตัน Ackbar",
    "role": "desc",
@@ -87938,7 +88198,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#092": {
+  "Flight in Distress#118": {
    "src": "Wow... You single handedly took out a skyraider invasion.",
    "dst": "ว้าว... คุณจัดการการบุกของ Skyraider ได้คนเดียว",
    "role": "desc",
@@ -87948,7 +88208,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#093": {
+  "Flight in Distress#119": {
    "src": "And you're a passenger! It's a good job you did...",
    "dst": "แถมเป็นผู้โดยสารด้วย! ทำได้ดีมาก...",
    "role": "desc",
@@ -87958,7 +88218,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#094": {
+  "Flight in Distress#120": {
    "src": "We have no defense on this ship. We are a civilian carrier.",
    "dst": "เรือเราไม่มีระบบป้องกันเลย เราเป็นเรือขนส่งพลเรือน",
    "role": "desc",
@@ -87968,7 +88228,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#095": {
+  "Flight in Distress#121": {
    "src": "What is this? A ring from the Queen?! It looks valuable. You should keep it.",
    "dst": "นี่อะไร? แหวนจากราชินี?! ดูมีค่านะ คุณเก็บไว้เถอะ",
    "role": "desc",
@@ -87978,7 +88238,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#096": {
+  "Flight in Distress#122": {
    "src": "I still do not know how to thank you... We owe you so much.",
    "dst": "ผมยังไม่รู้จะขอบคุณยังไงดี... เราติดหนี้คุณมาก",
    "role": "desc",
@@ -87988,7 +88248,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#097": {
+  "Flight in Distress#123": {
    "src": "Wait! I know! You can have free travel from {p} to {p}!",
    "dst": "เดี๋ยว! นึกออกแล้ว! คุณเดินทางจาก {p} ไป {p} ได้ฟรี!",
    "role": "desc",
@@ -87998,7 +88258,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#098": {
+  "Flight in Distress#124": {
    "src": "Wait! I know! You can have free travel between {p} and {p}!",
    "dst": "เดี๋ยว! นึกออกแล้ว! คุณเดินทางระหว่าง {p} กับ {p} ได้ฟรี!",
    "role": "desc",
@@ -88008,7 +88268,7 @@
    "speaker": "Captain Ackbar",
    "source": "captured"
   },
-  "Flight in Distress#099": {
+  "Flight in Distress#125": {
    "src": "A private airship owner called Calo owes me big.",
    "dst": "เจ้าของเรือเหาะส่วนตัวชื่อ Calo ติดหนี้ผมก้อนโต",
    "role": "desc",
@@ -88018,7 +88278,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#100": {
+  "Flight in Distress#126": {
    "src": "I will tell him the deal. All you have to do is enter his ship and he'll take you back and forth!",
    "dst": "ผมจะบอกข้อตกลงให้เขา แค่ขึ้นเรือเขา เขาจะพาคุณไปกลับเอง!",
    "role": "desc",
@@ -88028,7 +88288,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#101": {
+  "Flight in Distress#127": {
    "src": "Oh, and you will also be rewarded kindly monetarily. I will also personally send him the ring, so that it doesn't get damaged on the way, and you will receive it there.",
    "dst": "อ้อ คุณจะได้รางวัลเป็นเงินอย่างงามด้วย ผมจะส่งแหวนไปให้เขาเอง จะได้ไม่เสียหายระหว่างทาง แล้วคุณไปรับที่นั่น",
    "role": "desc",
@@ -88038,7 +88298,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#102": {
+  "Flight in Distress#128": {
    "src": "Just head down to the entrance deck, and we are about to arrive at {p} Airbase now.",
    "dst": "ลงไปที่ดาดฟ้าทางเข้าเลย เรากำลังจะถึงฐานบิน {p} แล้ว",
    "role": "desc",
@@ -88048,7 +88308,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#103": {
+  "Flight in Distress#129": {
    "src": "Thanks for helping us, really!",
    "dst": "ขอบคุณที่ช่วยพวกเรานะ จริงๆ!",
    "role": "desc",
@@ -88058,7 +88318,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#104": {
+  "Flight in Distress#130": {
    "src": "Head down to the entrance deck, and get off.",
    "dst": "ลงไปที่ดาดฟ้าทางเข้าแล้วลงจากเรือ",
    "role": "desc",
@@ -88068,7 +88328,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#105": {
+  "Flight in Distress#131": {
    "src": "Speak to Calo next to the little ship at the {p} docks.",
    "dst": "คุยกับ Calo ข้างเรือลำเล็กที่ท่าเรือ {p}",
    "role": "desc",
@@ -88078,7 +88338,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#106": {
+  "Flight in Distress#132": {
    "src": "Hey there. You must be the Human Ackbar told me about.",
    "dst": "ว่าไง คุณคงเป็นมนุษย์ที่ Ackbar เล่าให้ฟัง",
    "role": "desc",
@@ -88088,7 +88348,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#107": {
+  "Flight in Distress#133": {
    "src": "I heard what you did on the ship, very admirable. Fortunately for you, I owe Ackbar.",
    "dst": "ได้ยินเรื่องที่คุณทำบนเรือแล้ว น่านับถือมาก โชคดีของคุณที่ผมติดหนี้ Ackbar",
    "role": "desc",
@@ -88098,7 +88358,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#108": {
+  "Flight in Distress#134": {
    "src": "I'll take you from {p} to {p} or vice versa whenever you want.",
    "dst": "ผมจะพาคุณจาก {p} ไป {p} หรือกลับกันเมื่อไรก็ได้",
    "role": "desc",
@@ -88108,7 +88368,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#109": {
+  "Flight in Distress#135": {
    "src": "All you have to do is board my ship. Oh, this was also from Ackbar.",
    "dst": "แค่ขึ้นเรือผม อ้อ นี่ก็ของจาก Ackbar",
    "role": "desc",
