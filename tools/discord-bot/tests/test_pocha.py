@@ -1,0 +1,287 @@
+import asyncio
+import tempfile
+import unittest
+from pathlib import Path
+
+from pocha.chat import Wake, guess_intent, skip_reason
+from pocha.config import DEFAULT_CASUAL_WAKE, DEFAULT_WAKE, _list
+from pocha.core import Message, Pocha
+from pocha.gemini import GeminiError
+from pocha.lore import Lore
+from pocha.names import NameBook
+
+CATS = ["quest", "mini", "raid", "dungeon", "lootrun", "discovery", "cave", "event", "altar", "trial",
+        "npc", "mob", "ability", "item", "gear"]
+QUEST, NPC, MOB = 1 << 0, 1 << 10, 1 << 11
+TABLES = {"zh_tw": {"cats": CATS, "rows": [
+    [QUEST, "Arachnids' Ascent", "蛛群登巔", 3],
+    [NPC, "Captain Enduyn", "Enduyn 隊長", 3],
+    [QUEST, "Cowfusion", "莫名其牛", 3],
+    [MOB, "Scarlet Megabat", "緋紅巨蝠", 3],
+]}}
+LORE = """# 第三章
+
+## 3.4 失落者峽谷
+
+### 峽谷巨像
+
+峽谷巨像是 Dogun 族信奉的守護者（Guardian），沉睡在失落者峽谷深處。
+
+## 易錯譯名
+
+| 英文 | 譯名 | 備註 |
+|---|---|---|
+| Guardian | 守護者 | 峽谷巨像是 Dogun 的守護者 |
+| Rune Guardians | 符文守護者 | 地城首領 |
+"""
+GUILD = 111
+OTHER_GUILD = 999
+EXAMPLE = "請問任務-蛛群登巔 要把補給送到Enduyn 隊長 但補給沒有了應該怎做"
+
+
+class FakeGemini:
+    def __init__(self):
+        self.calls = []
+        self.quota = False
+        self.forget_glossary_once = False
+
+    async def intent(self, text):
+        self.calls.append(("intent", text))
+        if self.quota:
+            raise GeminiError("quota")
+        intent, term = guess_intent(text)
+        if "處理一下" in text:
+            intent = "translate"
+        return intent, term
+
+    async def translate(self, text, glossary, insist=None):
+        self.calls.append(("translate", text, list(glossary), insist))
+        if self.quota:
+            raise GeminiError("quota")
+        terms = dict(glossary)
+        if text == EXAMPLE:
+            quest = terms.get("蛛群登巔", "Spider Climb")
+            captain = terms.get("Enduyn 隊長", "Captain Enduyn")
+            if self.forget_glossary_once and not insist:
+                quest = "Spider Peak"
+            return {"lang": "zh", "zh_tw": "",
+                    "en": f"For the quest {quest}, I need to bring supplies to {captain}, but I ran out. What should I do?"}
+        if text.startswith("Where"):
+            return {"lang": "en", "zh_tw": f"{terms.get('Scarlet Megabat', '紅色大蝙蝠')}在哪裡打？", "en": ""}
+        return {"lang": "zh", "zh_tw": "", "en": f"EN<{text}>"}
+
+    async def answer(self, question, passages, facts):
+        self.calls.append(("answer", question, passages, facts))
+        return "守護者（Guardian）指峽谷巨像，是 Dogun 族信奉的守護者。"
+
+    async def chat(self, history, text, facts):
+        self.calls.append(("chat", history, text, facts))
+        return "可以 扁的就是綠茶"
+
+
+def make(clock=None):
+    folder = Path(tempfile.mkdtemp())
+    (folder / "03-canyon.md").write_text(LORE, encoding="utf-8")
+    brain = FakeGemini()
+    now = [1000.0]
+    bot = Pocha(brain, names=lambda: NameBook(TABLES), lore=lambda lore=Lore.from_folder(folder): lore,
+                wake=Wake(_list(DEFAULT_WAKE), _list(DEFAULT_CASUAL_WAKE)),
+                allowed_guilds=frozenset({GUILD}), idle_seconds=1800, clock=clock or (lambda: now[0]))
+    return bot, brain, now
+
+
+class Chat:
+    def __init__(self, bot, guild=GUILD, channel=1):
+        self.bot, self.guild, self.channel = bot, guild, channel
+        self.log = []
+        self.next_id = 1
+
+    def say(self, content, author=7, name="芋圓", bot=False, mention=False, reply_to=None):
+        msg = Message(self.next_id, self.channel, self.guild, author, name, bot, content, mention, reply_to)
+        self.next_id += 1
+
+        async def earlier():
+            return list(reversed(self.log))
+
+        replies = asyncio.run(self.bot.handle(msg, earlier))
+        self.log.append(msg)
+        return msg, replies
+
+
+class TranslateMode(unittest.TestCase):
+    def test_wake_translates_previous_message_with_names(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        asked, _ = chat.say(EXAMPLE, author=1, name="小明")
+        _, replies = chat.say("破茶幫忙翻譯處理一下", author=2)
+        self.assertEqual(len(replies), 2)
+        self.assertIn("開始翻", replies[0].text)
+        embed = replies[1].embed
+        self.assertEqual(replies[1].to, asked.id)
+        self.assertIn("Arachnids' Ascent", embed["description"])
+        self.assertIn("Captain Enduyn", embed["description"])
+        names = embed["fields"][0]["value"]
+        self.assertIn("**蛛群登巔** ↔ [Arachnids' Ascent]", names)
+        self.assertIn("（任務）", names)
+        self.assertIn("**Enduyn 隊長** ↔ Captain Enduyn（NPC）", names)
+        glossary = [c for c in brain.calls if c[0] == "translate"][0][2]
+        self.assertIn(("蛛群登巔", "Arachnids' Ascent"), glossary)
+
+    def test_reply_target_wins(self):
+        bot, _, _ = make()
+        chat = Chat(bot)
+        first, _ = chat.say(EXAMPLE, author=1)
+        chat.say("今天天氣好好喔大家", author=3)
+        _, replies = chat.say("破茶 翻譯這句", author=2, reply_to=first)
+        self.assertEqual(replies[1].to, first.id)
+
+    def test_new_messages_and_english_goes_to_chinese(self):
+        bot, _, _ = make()
+        chat = Chat(bot)
+        chat.say("破茶幫忙翻譯處理一下", author=2)
+        msg, replies = chat.say("Where do I farm Scarlet Megabat?", author=5, name="Steve")
+        embed = replies[0].embed
+        self.assertEqual(embed["description"], "緋紅巨蝠在哪裡打？")
+        self.assertIn("English → 繁體中文", embed["footer"]["text"])
+        self.assertIn("**Scarlet Megabat** ↔ 緋紅巨蝠（怪物）", embed["fields"][0]["value"])
+
+    def test_skips_filler_and_links_and_bilingual(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        chat.say("破茶幫忙翻譯處理一下", author=2)
+        for text in ("哈哈", "哈哈哈哈", "ok", "lol", "https://example.com/x", "<:pog:123456>",
+                     "這個任務 is really hard to finish 我卡很久了 help me please"):
+            _, replies = chat.say(text)
+            self.assertEqual(replies, [], text)
+        self.assertEqual([c for c in brain.calls if c[0] == "translate"], [])
+
+    def test_leave_then_silence(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        chat.say("破茶幫忙翻譯處理一下", author=2)
+        _, replies = chat.say("破茶滾蛋")
+        self.assertIn("我閃", replies[0].text)
+        before = len(brain.calls)
+        _, replies = chat.say("這句話應該不會再被翻譯了吧")
+        self.assertEqual(replies, [])
+        self.assertEqual(len(brain.calls), before)
+
+    def test_idle_timeout(self):
+        bot, _, now = make()
+        chat = Chat(bot)
+        chat.say("破茶幫忙翻譯處理一下", author=2)
+        now[0] += 1801
+        gone = bot.sweep()
+        self.assertEqual(gone[0][0], 1)
+        self.assertEqual(chat.say("之後講的話都不用翻譯")[1], [])
+
+    def test_retry_when_glossary_ignored(self):
+        bot, brain, _ = make()
+        brain.forget_glossary_once = True
+        chat = Chat(bot)
+        chat.say(EXAMPLE, author=1)
+        _, replies = chat.say("破茶幫忙翻譯處理一下", author=2)
+        self.assertIn("Arachnids' Ascent", replies[1].embed["description"])
+        calls = [c for c in brain.calls if c[0] == "translate"]
+        self.assertEqual(len(calls), 2)
+        self.assertTrue(calls[1][3])
+
+    def test_quota_says_once(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        chat.say("破茶幫忙翻譯處理一下", author=2)
+        brain.quota = True
+        _, first = chat.say("第一句很長的中文訊息需要翻譯")
+        _, second = chat.say("第二句很長的中文訊息需要翻譯")
+        self.assertEqual(first[0].text, "現在翻不了，等一下再叫我。")
+        self.assertEqual(second, [])
+
+
+class WakeAndGuilds(unittest.TestCase):
+    def test_other_guild_ignored(self):
+        bot, brain, _ = make()
+        chat = Chat(bot, guild=OTHER_GUILD)
+        self.assertEqual(chat.say("破茶幫忙翻譯處理一下")[1], [])
+        self.assertEqual(chat.say("破茶 你好", mention=True)[1], [])
+        self.assertEqual(brain.calls, [])
+
+    def test_green_tea_is_not_a_wake_word_mid_sentence(self):
+        wake = Wake(_list(DEFAULT_WAKE), _list(DEFAULT_CASUAL_WAKE))
+        for text in ("我喜歡喝綠茶", "今天買了綠茶拿鐵", "綠茶好喝", "綠茶味的冰淇淋"):
+            self.assertFalse(wake.called(text, False), text)
+        for text in ("綠茶 幫我翻譯", "綠茶，你在嗎", "欸綠茶，可以痛扁芋圓嗎", "可以嗎 綠茶", "LuCha 你好",
+                     "lucha what is this", "胖呆", "嚕茶救我", "破茶滾蛋"):
+            self.assertTrue(wake.called(text, False), text)
+        self.assertFalse(wake.called("Lucharito is a word", False))
+        self.assertTrue(wake.called("隨便一句話", True))
+
+    def test_green_tea_drinker_not_woken(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        self.assertEqual(chat.say("我喜歡喝綠茶")[1], [])
+        self.assertEqual(brain.calls, [])
+
+
+class AskAndChat(unittest.TestCase):
+    def test_guardian_question_uses_names_and_lore(self):
+        bot, brain, _ = make()
+        _, replies = Chat(bot).say("胖呆 守護者是什麼")
+        embed = replies[0].embed
+        self.assertEqual(embed["title"], "守護者")
+        self.assertIn("峽谷巨像", embed["description"])
+        pairs = embed["fields"][0]["value"]
+        self.assertIn("**Guardian** ↔ 守護者", pairs)
+        self.assertIn("03-canyon.md", embed["fields"][1]["value"])
+        answer = [c for c in brain.calls if c[0] == "answer"][0]
+        self.assertTrue(any("Dogun" in p for p in answer[2]))
+        self.assertTrue(any("Guardian" in f for f in answer[3]))
+
+    def test_english_guardian_question(self):
+        bot, _, _ = make()
+        _, replies = Chat(bot).say("破茶 guardian 是什麼")
+        self.assertIn("**Guardian** ↔ 守護者", replies[0].embed["fields"][0]["value"])
+
+    def test_name_question_answers_from_table(self):
+        bot, _, _ = make()
+        _, replies = Chat(bot).say("破茶 Enduyn 中文叫什麼")
+        pairs = replies[0].embed["fields"][0]["value"]
+        self.assertIn("Enduyn 隊長", pairs)
+        _, replies = Chat(bot).say("破茶 蛛群登巔英文是哪個任務")
+        self.assertIn("Arachnids' Ascent", replies[0].embed["fields"][0]["value"])
+
+    def test_unknown_name_is_not_invented(self):
+        bot, brain, _ = make()
+        _, replies = Chat(bot).say("破茶 Zzyzx 中文叫什麼")
+        self.assertIn("查不到", replies[0].text)
+        self.assertEqual([c for c in brain.calls if c[0] in ("answer", "chat")], [])
+
+    def test_banter(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        chat.say("今天好累")
+        _, replies = chat.say("LuCha 可以痛扁芋圓嗎", name="阿茶")
+        self.assertEqual(replies[0].text, "可以 扁的就是綠茶")
+        self.assertIsNone(replies[0].embed)
+        call = [c for c in brain.calls if c[0] == "chat"][0]
+        self.assertIn(("芋圓", "今天好累"), call[1])
+        self.assertNotIn(1, bot.sessions)
+
+    def test_keyword_fallback_when_gemini_down(self):
+        bot, brain, _ = make()
+        brain.quota = True
+        _, replies = Chat(bot).say("破茶滾蛋")
+        self.assertIn("沒在翻", replies[0].text)
+
+
+class Rules(unittest.TestCase):
+    def test_skip_reasons(self):
+        book = NameBook(TABLES)
+        self.assertEqual(skip_reason("哈哈", []), "filler")
+        self.assertEqual(skip_reason("ok", []), "filler")
+        self.assertEqual(skip_reason("😂😂", []), "empty")
+        self.assertIsNone(skip_reason(EXAMPLE, book.find(EXAMPLE)))
+        self.assertIsNone(skip_reason("蛛群登巔", book.find("蛛群登巔")))
+
+
+if __name__ == "__main__":
+    unittest.main()
