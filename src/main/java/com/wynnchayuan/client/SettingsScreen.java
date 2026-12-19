@@ -45,6 +45,7 @@ public final class SettingsScreen extends GameScreen {
     final DisplayTabs displayTabs = new DisplayTabs(this);
     final LanguageTab languageTab = new LanguageTab(this);
     final ToolsTab toolsTab = new ToolsTab(this);
+    final FontTab fontTab = new FontTab();
     SettingsView view;
 
     private String status = "";
@@ -119,7 +120,8 @@ public final class SettingsScreen extends GameScreen {
         tabs.add(new Row.Tab("look", t("tab.look"), t("tab.look.about"), Icons.Icon.SCROLL,
                 Preview.Scene.PANEL, List.of(
                         new Row.Group(t("group.place"), false, displayTabs.place()),
-                        new Row.Group(t("group.look"), false, displayTabs.look()))));
+                        new Row.Group(t("group.look"), false, displayTabs.look()),
+                        new Row.Group(t("group.font"), false, fontTab.fonts()))));
         tabs.add(new Row.Tab("lang", t("tab.lang"), t("tab.lang.about"), Icons.Icon.GLOBE,
                 Preview.Scene.DATA, List.of(
                         new Row.Group(t("group.lang"), false, languageTab.languages()))));

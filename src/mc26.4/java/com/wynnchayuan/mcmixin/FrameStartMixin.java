@@ -1,5 +1,6 @@
 package com.wynnchayuan.mcmixin;
 
+import com.wynnchayuan.font.FontSwap;
 import com.wynnchayuan.render.ComponentMemo;
 import com.wynnchayuan.render.OriginalTooltipBox;
 import net.minecraft.client.DeltaTracker;
@@ -16,5 +17,6 @@ public abstract class FrameStartMixin {
     private void wynnchayuan$frame(DeltaTracker tracker, boolean tick, CallbackInfo ci) {
         ComponentMemo.nextFrame();
         OriginalTooltipBox.nextFrame();
+        FontSwap.frame();
     }
 }
