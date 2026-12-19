@@ -269,15 +269,19 @@ tasks.register('offlineChecks') {
     group = 'verification'
     description = '跑完 src/test/java 底下全部的 *Test'
 }
-if (project.ext.offlineChecksInCheck) {
-    tasks.named('check') { dependsOn 'offlineChecks' }
-}
+tasks.named('check') { dependsOn 'offlineChecks' }
 
+def offlineCheckMain = project.ext.has('offlineCheckMain') ? project.ext.offlineCheckMain : null
 offlineChecks.each { testClass ->
     def task = tasks.register(testClass.tokenize('.').last(), JavaExec) {
         group = 'verification'
         classpath = sourceSets.test.runtimeClasspath
-        mainClass = testClass
+        if (offlineCheckMain) {
+            mainClass = offlineCheckMain
+            args testClass
+        } else {
+            mainClass = testClass
+        }
     }
     tasks.named('offlineChecks') { dependsOn task }
 }
