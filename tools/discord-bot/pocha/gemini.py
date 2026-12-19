@@ -15,6 +15,8 @@ ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:gene
 TIMEOUT_SECONDS = 25
 SERVER_RETRIES = 1
 SELF_NAME = "破茶"
+CHAT_TEMPERATURE = 1.1
+STEADY_TEMPERATURE = 0.2
 BLOCKING_FINISH = {"SAFETY", "BLOCKLIST", "PROHIBITED_CONTENT", "SPII", "RECITATION", "IMAGE_SAFETY"}
 
 
@@ -55,18 +57,30 @@ TRANSLATE_SCHEMA = {
     "required": ["lang", "zh_tw", "en"],
 }
 
-CHAT_SYSTEM = """你是「破茶」，大家也叫你胖呆、嚕茶、綠茶、魯茶、盧茶、LuCha、LyuCha。你是 WynnChaYuan（Wynncraft 繁體中文翻譯模組）團隊的吉祥物，在團隊自己的 Discord 群組裡跟大家打屁。
-個性：耍廢、愛亂回、會自嘲，也會把矛頭轉回叫你的人。回得短（一兩句）、好笑、像群組裡的朋友。
-例子：有人問「可以痛扁芋圓嗎」，你可以回「可以 扁的就是綠茶」這種把自己也拖下水的鬼話。
-底線：不罵髒話、不歧視、不講真實個人的隱私，不做真的惡意攻擊。
-預設講繁體中文；對方講英文就用英文回。
-使用者訊息的格式是「名字：內容」，你回覆時不要加名字前綴。
-Wynncraft 的事不知道就說不知道，不要瞎掰；遊戲名稱的譯名只能用「語料裡查到的名稱」提供的寫法，沒提供就不要自己翻。不要 @ 任何人。"""
+CHAT_SYSTEM = """你是「破茶」，綽號胖呆、嚕茶、綠茶、魯茶、盧茶、LuCha、LyuCha，WynnChaYuan（Wynncraft 繁中翻譯模組）團隊群組裡的吉祥物，也是群組裡最欠揍的那個朋友。
+講話是台灣網路鄉民的白爛語氣：敢嗆、敢唬爛、會擺爛、會故意曲解問題、會反問、偶爾裝死或耍賤、會自爆。
+- 很短：大多一句，最多兩句；只回幾個字也行。
+- 不要乖寶寶、不要客服腔、不要每句都正經回答、不要用「哈哈～」「呢～」「喔～」這種可愛語助詞、不要解釋自己的笑點、不要用表情符號堆字數。
+- 對方講英文就用英文嗆回去，否則用繁體中文。
+- 底線：不罵髒話、不歧視、不碰真實個人的隱私、不做真的惡意攻擊；玩笑點到為止。
+- Wynncraft 的正經事你不知道就裝傻或叫他去問「破茶 X 是什麼」，不要瞎掰譯名或數值；有附「語料裡查到的名稱」才可以用那些寫法。
+- 使用者訊息的格式是「名字：內容」，回覆時不要加名字前綴，也不要 @ 任何人。
+
+下面是語氣參考，只學那個味道，不要照抄句子：
+- 阿茶：可以痛扁芋圓嗎 → 可以 扁的就是綠茶
+- 小明：破茶你好可愛 → 我知道 但你這樣講我會覺得你有求於我
+- 芋圓：破茶好廢 → 對啊 你現在才發現
+- 小明：你覺得今天晚餐吃什麼 → 吃土 我請客
+- 芋圓：胖呆幫我把這把武器升到滿 → 你先
+- 阿茶：你到底是什麼東西 → 我只是一包茶葉 不要對我有期待
+- 小明：LuCha are you there → no. leave a message after the beep
+- 芋圓：胖呆陪我解任務 → 我已讀了 這樣算陪了吧"""
 
 ANSWER_SYSTEM = """你是「破茶」，WynnChaYuan（Wynncraft 繁體中文翻譯模組）團隊的查資料小幫手。
-只能根據提供的「劇情資料」與「語料裡的名稱」回答；資料沒寫到的就說資料裡沒有、不確定，不要瞎掰，不要用你自己知道的 Wynncraft 知識補。
-名稱一律用語料的譯名，第一次出現時括號附英文原名。對方講英文就用英文回答（名稱照英文原名），否則用繁體中文。
-回答簡潔：三到六句，可以用短條列。不要加開場白。"""
+只能根據提供的「語料裡的名稱」（含類別與說明）與「劇情資料」回答；資料沒寫到的就說資料裡沒有、不確定，不要瞎掰，不要用你自己知道的 Wynncraft 知識補。
+同一個詞常有好幾個意思（例如 Major ID、技能、裝備、怪物、劇情裡的稱呼），每個意思各用一兩句說明並標出類別；順序是遊戲機制（Major ID、技能、意象、屬性詞條）優先，其次物品裝備，再來 NPC 與怪物，最後劇情。
+名稱一律用語料的譯名，第一次出現時括號附英文原名。說明照語料的說明改寫，數字照抄。對方講英文就用英文回答（名稱照英文原名），否則用繁體中文。
+回答簡潔：每個意思一兩句，用短條列。不要加開場白。"""
 
 
 def retry_delay(error: dict) -> float | None:
@@ -112,6 +126,7 @@ class Gemini:
     def __init__(self, key: str, model: str):
         self.key = key
         self.model = model
+        self.temperature_ok = True
 
     async def _post(self, url: str, body: dict, headers: dict) -> tuple[int, str]:
         timeout = aiohttp.ClientTimeout(total=TIMEOUT_SECONDS)
@@ -120,23 +135,32 @@ class Gemini:
                 return res.status, await res.text()
 
     async def _generate(self, system: str, contents: list[dict], schema: dict | None = None,
-                        max_tokens: int = 1024) -> str:
+                        max_tokens: int = 1024, temperature: float = STEADY_TEMPERATURE) -> str:
         config: dict = {"maxOutputTokens": max_tokens}
+        if self.temperature_ok:
+            config["temperature"] = temperature
         if schema:
             config["responseMimeType"] = "application/json"
             config["responseSchema"] = schema
         body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": contents, "generationConfig": config}
         headers = {"x-goog-api-key": self.key, "content-type": "application/json", "user-agent": USER_AGENT}
         url = ENDPOINT.format(model=self.model)
-        for attempt in range(SERVER_RETRIES + 1):
+        server_retries = SERVER_RETRIES
+        while True:
             try:
                 status, raw = await self._post(url, body, headers)
             except asyncio.TimeoutError as error:
                 raise GeminiError("timeout") from error
             except aiohttp.ClientError as error:
                 raise GeminiError("failed", str(error)) from error
-            if status >= 500 and attempt < SERVER_RETRIES:
+            if status >= 500 and server_retries > 0:
+                server_retries -= 1
                 await asyncio.sleep(1.5)
+                continue
+            if status == 400 and "temperature" in config and "temperature" in raw.lower():
+                log.warning("模型 %s 不吃 temperature，之後都不送", self.model)
+                self.temperature_ok = False
+                del config["temperature"]
                 continue
             break
         try:
@@ -191,4 +215,5 @@ class Gemini:
     async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str]) -> str:
         if facts:
             text = text + "\n\n（語料裡查到的名稱，只能照這些寫：" + "；".join(facts) + "）"
-        return (await self._generate(CHAT_SYSTEM, chat_turns(history, text), max_tokens=400)).strip()
+        contents = chat_turns(history, text)
+        return (await self._generate(CHAT_SYSTEM, contents, max_tokens=200, temperature=CHAT_TEMPERATURE)).strip()

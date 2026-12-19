@@ -11,13 +11,19 @@ from pocha.lore import Lore
 from pocha.names import NameBook
 
 CATS = ["quest", "mini", "raid", "dungeon", "lootrun", "discovery", "cave", "event", "altar", "trial",
-        "npc", "mob", "ability", "item", "gear"]
-QUEST, NPC, MOB = 1 << 0, 1 << 10, 1 << 11
+        "npc", "mob", "ability", "item", "gear", "majorid", "aspect", "identification", "archetype", "term"]
+QUEST, NPC, MOB, ABILITY, GEAR, MAJOR = 1 << 0, 1 << 10, 1 << 11, 1 << 12, 1 << 14, 1 << 15
+GUARDIAN_DESC = ["Devout Union gains +20% damage redirection and +4 radius.", "Devout Union 的傷害轉移提高 +20%，半徑增加 +4。"]
+ANGELS_DESC = ["Your Arrow Shield turns into 2 sentient bows that fire at nearby enemies.",
+               "你的箭矢護盾將轉化為 2 把有自主意志的弓，向附近敵人射擊。"]
 TABLES = {"zh_tw": {"cats": CATS, "rows": [
     [QUEST, "Arachnids' Ascent", "蛛群登巔", 3],
     [NPC, "Captain Enduyn", "Enduyn 隊長", 3],
     [QUEST, "Cowfusion", "莫名其牛", 3],
     [MOB, "Scarlet Megabat", "緋紅巨蝠", 3],
+    [GEAR | MAJOR, "Guardian", "守護者", 3, GUARDIAN_DESC],
+    [ABILITY, "Guardian Angels", "守護天使", 3, ANGELS_DESC],
+    [MOB, "Door Guardian", "大門守護者", 3],
 ]}}
 LORE = """# 第三章
 
@@ -72,7 +78,7 @@ class FakeGemini:
 
     async def answer(self, question, passages, facts):
         self.calls.append(("answer", question, passages, facts))
-        return "守護者（Guardian）指峽谷巨像，是 Dogun 族信奉的守護者。"
+        return "- Major ID：守護者（Guardian）讓 Devout Union 的傷害轉移提高。\n- 劇情：峽谷巨像是 Dogun 的守護者。"
 
     async def chat(self, history, text, facts):
         self.calls.append(("chat", history, text, facts))
@@ -223,31 +229,57 @@ class WakeAndGuilds(unittest.TestCase):
 
 
 class AskAndChat(unittest.TestCase):
-    def test_guardian_question_uses_names_and_lore(self):
+    def assert_major_id_first(self, embed):
+        first = embed["fields"][0]
+        self.assertTrue(first["name"].startswith("守護者 ↔ Guardian（Major ID"), first["name"])
+        self.assertIn("Devout Union 的傷害轉移提高 +20%", first["value"])
+
+    def test_guardian_question_puts_major_id_first(self):
         bot, brain, _ = make()
         _, replies = Chat(bot).say("胖呆 守護者是什麼")
         embed = replies[0].embed
         self.assertEqual(embed["title"], "守護者")
+        self.assert_major_id_first(embed)
         self.assertIn("峽谷巨像", embed["description"])
-        pairs = embed["fields"][0]["value"]
-        self.assertIn("**Guardian** ↔ 守護者", pairs)
-        self.assertIn("03-canyon.md", embed["fields"][1]["value"])
+        names = [f["name"] for f in embed["fields"]]
+        self.assertTrue(any("大門守護者" in f["value"] for f in embed["fields"] if f["name"] == "其他同名或相近的")
+                        or any("大門守護者" in n for n in names))
+        self.assertIn("03-canyon.md", embed["fields"][-1]["value"])
         answer = [c for c in brain.calls if c[0] == "answer"][0]
         self.assertTrue(any("Dogun" in p for p in answer[2]))
-        self.assertTrue(any("Guardian" in f for f in answer[3]))
+        self.assertTrue(answer[3][0].startswith("守護者 = Guardian（majorid"))
+        self.assertIn("Devout Union gains", answer[3][0])
 
-    def test_english_guardian_question(self):
+    def test_major_id_hint_in_english(self):
         bot, _, _ = make()
-        _, replies = Chat(bot).say("破茶 guardian 是什麼")
-        self.assertIn("**Guardian** ↔ 守護者", replies[0].embed["fields"][0]["value"])
+        _, replies = Chat(bot).say("破茶 guardian major id")
+        self.assertTrue(replies[0].embed["fields"][0]["name"].startswith("Guardian ↔ 守護者 (Major ID"))
+        _, replies = Chat(bot).say("胖呆 守護者詞條是什麼")
+        self.assert_major_id_first(replies[0].embed)
+
+    def test_ability_question(self):
+        bot, _, _ = make()
+        _, replies = Chat(bot).say("破茶 Guardian Angels 是什麼")
+        first = replies[0].embed["fields"][0]
+        self.assertEqual(first["name"], "守護天使 ↔ Guardian Angels（技能）")
+        self.assertIn("自主意志的弓", first["value"])
+        _, replies = Chat(bot).say("LuCha what is Guardian Angels")
+        first = replies[0].embed["fields"][0]
+        self.assertTrue(first["name"].startswith("Guardian Angels ↔ 守護天使 (Ability"), first["name"])
+        self.assertIn("sentient bows", first["value"])
+        _, replies = Chat(bot).say("破茶 守護天使是什麼技能")
+        first = replies[0].embed["fields"][0]
+        self.assertTrue(first["name"].startswith("守護天使 ↔ Guardian Angels（技能"), first["name"])
+        self.assertIn("自主意志的弓", first["value"])
 
     def test_name_question_answers_from_table(self):
         bot, _, _ = make()
         _, replies = Chat(bot).say("破茶 Enduyn 中文叫什麼")
-        pairs = replies[0].embed["fields"][0]["value"]
-        self.assertIn("Enduyn 隊長", pairs)
+        self.assertIn("Enduyn 隊長", replies[0].embed["fields"][0]["name"])
         _, replies = Chat(bot).say("破茶 蛛群登巔英文是哪個任務")
-        self.assertIn("Arachnids' Ascent", replies[0].embed["fields"][0]["value"])
+        first = replies[0].embed["fields"][0]
+        self.assertIn("Arachnids' Ascent", first["name"])
+        self.assertIn("wynncraft.wiki.gg", first["value"])
 
     def test_unknown_name_is_not_invented(self):
         bot, brain, _ = make()

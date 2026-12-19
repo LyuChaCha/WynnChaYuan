@@ -12,8 +12,21 @@ DENSE = re.compile(f"[{DENSE_RANGES}]")
 QUOTES = re.compile("['’‘`´]")
 WORD = re.compile(r"[^\W_]+")
 
-LOOKUP_ORDER = ("quest", "mini", "raid", "dungeon", "lootrun", "discovery", "cave", "event", "altar", "trial",
-                "npc", "ability", "item", "mob", "gear")
+LOOKUP_ORDER = ("majorid", "ability", "aspect", "identification", "archetype", "term", "item", "gear",
+                "quest", "mini", "raid", "dungeon", "lootrun", "discovery", "cave", "event", "altar", "trial",
+                "npc", "mob")
+HINTS = {
+    "majorid": r"major\s*ids?|主要詞條|大詞條|詞條|词条",
+    "ability": r"技能樹|技能|abilit(?:y|ies)|skills?",
+    "aspect": r"意象|aspects?",
+    "identification": r"屬性|属性|identifications?|stats?",
+    "archetype": r"流派|archetypes?",
+    "item": r"素材|材料|ingredients?",
+    "gear": r"裝備|武器|防具|gear|weapons?",
+    "quest": r"任務|quests?",
+    "mob": r"怪物|mobs?|monsters?",
+    "npc": r"\bnpc\b|人物|角色",
+}
 MAIN_LANG = "zh_tw"
 EXTRA_LANGS = ("zh_cn", "ja_jp", "ko_kr", "ru_ru", "th_th")
 LANGS = (MAIN_LANG, *EXTRA_LANGS)
@@ -21,10 +34,13 @@ LANGS = (MAIN_LANG, *EXTRA_LANGS)
 CAT_LABELS = {
     "zh": {"quest": "任務", "mini": "迷你任務", "raid": "討伐戰", "dungeon": "地城", "lootrun": "掠奪長征營地",
            "discovery": "探索點", "cave": "洞窟", "event": "世界事件", "altar": "首領祭壇", "trial": "計時賽",
-           "npc": "NPC", "mob": "怪物", "ability": "技能", "item": "素材", "gear": "裝備"},
+           "npc": "NPC", "mob": "怪物", "ability": "技能", "item": "素材", "gear": "裝備",
+           "majorid": "Major ID", "aspect": "意象", "identification": "屬性詞條", "archetype": "流派", "term": "技能術語"},
     "en": {"quest": "Quest", "mini": "Mini-Quest", "raid": "Raid", "dungeon": "Dungeon", "lootrun": "Lootrun Camp",
            "discovery": "Discovery", "cave": "Cave", "event": "World Event", "altar": "Boss Altar", "trial": "Time Trial",
-           "npc": "NPC", "mob": "Mob", "ability": "Ability", "item": "Ingredient", "gear": "Gear"},
+           "npc": "NPC", "mob": "Mob", "ability": "Ability", "item": "Ingredient", "gear": "Gear",
+           "majorid": "Major ID", "aspect": "Aspect", "identification": "Identification", "archetype": "Archetype",
+           "term": "Ability term"},
 }
 
 
@@ -72,6 +88,7 @@ class Hit:
     cats: tuple[str, ...]
     side: str
     lang: str
+    desc: tuple[str, str] | None = None
 
     def wiki(self) -> str | None:
         if "quest" not in self.cats:
@@ -95,7 +112,7 @@ class NameTable:
     def build(cls, lang: str, data: dict, english_side: bool) -> "NameTable":
         table = cls(lang=lang, rows=list(data.get("rows") or []), cats=list(data.get("cats") or []))
         for index, row in enumerate(table.rows):
-            _, en, dst, flags = row
+            _, en, dst, flags = row[:4]
             table.keys.append((word_key(en), squeeze(fold(dst))[0]))
             if english_side and flags & 1:
                 table._put_words(word_key(en), (index, "en"))
@@ -150,10 +167,13 @@ class NameBook:
             if lang in tables:
                 self.tables[lang] = NameTable.build(lang, tables[lang], english_side=lang == MAIN_LANG)
         self.zh_tw_of: dict[str, str] = {}
+        self.desc_of: dict[str, tuple[str, str]] = {}
         main = self.tables.get(MAIN_LANG)
         if main:
-            for _, en, dst, _ in main.rows:
-                self.zh_tw_of.setdefault(en, dst)
+            for row in main.rows:
+                self.zh_tw_of.setdefault(row[1], row[2])
+                if len(row) > 4 and row[4]:
+                    self.desc_of.setdefault(row[1], tuple(row[4]))
 
     def __bool__(self) -> bool:
         return bool(self.tables)
@@ -176,22 +196,38 @@ class NameBook:
         for _, lang, hits in kept:
             table = self.tables[lang]
             for index, side in hits:
-                mask, en, dst, _ = table.rows[index]
-                key = (en, dst if lang == MAIN_LANG else self.zh_tw_of.get(en, dst))
+                hit = self.hit(table, table.rows[index], side)
+                key = (hit.en, hit.zh_tw or hit.local)
                 if key in seen:
                     continue
                 seen.add(key)
-                cats = tuple(c for i, c in enumerate(table.cats) if mask >> i & 1)
-                found.append(Hit(en=en, local=dst, zh_tw=self.zh_tw_of.get(en) if lang != MAIN_LANG else dst,
-                                 cats=cats, side=side, lang=lang))
+                found.append(hit)
         return found
 
+    def hit(self, table: NameTable, row: list, side: str) -> Hit:
+        mask, en, dst = row[:3]
+        cats = tuple(sorted((c for i, c in enumerate(table.cats) if mask >> i & 1),
+                            key=lambda c: LOOKUP_ORDER.index(c) if c in LOOKUP_ORDER else len(LOOKUP_ORDER)))
+        zh_tw = dst if table.lang == MAIN_LANG else self.zh_tw_of.get(en)
+        own = tuple(row[4]) if len(row) > 4 and row[4] else None
+        desc = self.desc_of.get(en) if table.lang in (MAIN_LANG, "zh_cn") or own is None else own
+        return Hit(en=en, local=dst, zh_tw=zh_tw, cats=cats, side=side, lang=table.lang, desc=desc or own)
 
-def _hit(table: NameTable, row: list, side: str, zh_tw_of: dict) -> Hit:
-    mask, en, dst, _ = row
-    cats = tuple(c for i, c in enumerate(table.cats) if mask >> i & 1)
-    zh_tw = dst if table.lang == MAIN_LANG else zh_tw_of.get(en)
-    return Hit(en=en, local=dst, zh_tw=zh_tw, cats=cats, side=side, lang=table.lang)
+
+def split_hints(term: str) -> tuple[str, set[str]]:
+    wanted = set()
+    for cat, pattern in HINTS.items():
+        found = re.compile(pattern, re.I)
+        if found.search(term):
+            wanted.add(cat)
+            term = found.sub(" ", term)
+    if "majorid" in wanted:
+        wanted.add("identification")
+    return re.sub(r"\s+", " ", term).strip(" 的之?？"), wanted
+
+
+def rank(hit: Hit) -> int:
+    return min((LOOKUP_ORDER.index(c) for c in hit.cats if c in LOOKUP_ORDER), default=len(LOOKUP_ORDER))
 
 
 def langs_for(term: str) -> tuple[str, ...]:
@@ -206,34 +242,37 @@ def langs_for(term: str) -> tuple[str, ...]:
     return (MAIN_LANG, "zh_cn")
 
 
-def lookup(book: "NameBook", term: str, limit: int = 8) -> list[Hit]:
-    words, dense = word_key(term), squeeze(fold(term))[0]
+def lookup(book: "NameBook", term: str, limit: int = 8, hinted: set[str] | None = None) -> list[Hit]:
+    bare, wanted = split_hints(term)
+    wanted |= hinted or set()
+    words, dense = word_key(bare), squeeze(fold(bare))[0]
     if not dense:
         return []
-    exact, partial, seen = [], [], set()
-    langs = langs_for(term)
+    found: list[tuple[int, Hit]] = []
+    seen = set()
+    langs = langs_for(bare)
     for table in book.tables.values():
         if table.lang not in langs:
             continue
         main = table.lang == MAIN_LANG
         for row, (en_key, dst_key) in zip(table.rows, table.keys):
-            if main and words and en_key in (words, words + "s") or (main and words and en_key + "s" == words):
-                bucket, side = exact, "en"
+            if main and words and (en_key in (words, words + "s") or en_key + "s" == words):
+                exact, side = True, "en"
             elif dst_key == dense:
-                bucket, side = exact, "local"
+                exact, side = True, "local"
             elif main and words and len(words) >= 4 and (" " + words + " ") in (" " + en_key + " "):
-                bucket, side = partial, "en"
-            elif is_dense(term) and len(dense) >= 2 and dense in dst_key:
-                bucket, side = partial, "local"
+                exact, side = False, "en"
+            elif is_dense(bare) and len(dense) >= 2 and dense in dst_key:
+                exact, side = False, "local"
             else:
                 continue
-            hit = _hit(table, row, side, book.zh_tw_of)
+            hit = book.hit(table, row, side)
             key = (hit.en, hit.zh_tw or hit.local)
             if key not in seen:
                 seen.add(key)
-                bucket.append(hit)
-    partial.sort(key=lambda h: (min((LOOKUP_ORDER.index(c) for c in h.cats if c in LOOKUP_ORDER), default=99), len(h.en)))
-    return (exact + partial)[:limit]
+                found.append((0 if exact else 1, hit))
+    found.sort(key=lambda item: (not (wanted & set(item[1].cats)), item[0], rank(item[1]), len(item[1].en)))
+    return [hit for _, hit in found[:limit]]
 
 
 def describe(hit: Hit, ui: str = "zh") -> str:
@@ -245,6 +284,28 @@ def describe(hit: Hit, ui: str = "zh") -> str:
     kinds = "、".join(labels.get(c, c) for c in hit.cats) if ui == "zh" else ", ".join(labels.get(c, c) for c in hit.cats)
     kinds = f"（{kinds}）" if ui == "zh" else f" ({kinds})"
     return f"**{local}** ↔ {english}{kinds}" if hit.side == "local" else f"**{english}** ↔ {local}{kinds}"
+
+
+def kinds(hit: Hit, ui: str = "zh") -> str:
+    labels = CAT_LABELS[ui]
+    return ("、" if ui == "zh" else ", ").join(labels.get(c, c) for c in hit.cats)
+
+
+def heading(hit: Hit, ui: str = "zh") -> str:
+    local = hit.zh_tw or hit.local
+    if ui == "zh":
+        return f"{local} ↔ {hit.en}（{kinds(hit, ui)}）"
+    return f"{hit.en} ↔ {local} ({kinds(hit, ui)})"
+
+
+def explain(hit: Hit, ui: str = "zh", limit: int = 400) -> str:
+    text = ""
+    if hit.desc:
+        english, local = hit.desc
+        text = (english if ui == "en" else local) or english or local
+    if hit.wiki():
+        text = (text + "\n" if text else "") + f"[wiki](<{hit.wiki()}>)"
+    return text[:limit]
 
 
 def load_book(folder: Path) -> NameBook:

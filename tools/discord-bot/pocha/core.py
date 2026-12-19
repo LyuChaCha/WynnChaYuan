@@ -10,13 +10,14 @@ from typing import Awaitable, Callable, Protocol
 from .chat import Wake, guess_intent, skip_reason, speaks_english, used_term
 from .gemini import SELF_NAME, GeminiError
 from .lore import Lore, Term
-from .names import Hit, NameBook, describe, lookup
+from .names import Hit, NameBook, describe, explain, heading, lookup, split_hints
 
 log = logging.getLogger("pocha")
 
 EMBED_COLOUR = 0x7FD08A
 HISTORY_SIZE = 8
 QUOTA_PAUSE_SECONDS = 120
+MEANINGS = 4
 LANG_NAMES = {"zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어", "ru": "Русский", "th": "ไทย"}
 
 TEXT = {
@@ -30,7 +31,9 @@ TEXT = {
         "names_head": "遊戲名稱",
         "terms_head": "英文 ↔ 譯名",
         "sources_head": "資料來源",
-        "from_corpus": "語料裡的寫法如下（名稱表／術語表）。",
+        "from_corpus": "語料裡的寫法與說明如下。",
+        "no_desc": "（語料沒有說明，只有譯名）",
+        "more_head": "其他同名或相近的",
         "not_found": "語料跟劇情資料裡都查不到「{term}」，我不亂猜。",
         "unsure": "劇情資料裡沒寫到，我不確定，不亂講。",
         "chat_down": "我腦袋卡住了，等一下再聊。",
@@ -47,7 +50,9 @@ TEXT = {
         "names_head": "Game names",
         "terms_head": "English ↔ Chinese",
         "sources_head": "Sources",
-        "from_corpus": "Here is how the corpus writes it (name table / glossary).",
+        "from_corpus": "Here is what the corpus has.",
+        "no_desc": "(no description in the corpus, name only)",
+        "more_head": "Other matches",
         "not_found": "\"{term}\" isn't in the corpus or the lore notes, and I won't guess.",
         "unsure": "The lore notes don't cover that, so I'm not sure.",
         "chat_down": "My brain is stuck right now, talk later.",
@@ -182,8 +187,10 @@ class Pocha:
 
     def _gather(self, question: str, term: str) -> tuple[list[Hit], list[Term]]:
         book, lore = self.names(), self.lore()
-        hits = lookup(book, term) or book.find(question)
-        terms = [t for t in lore.find_terms(term) if not any(t.en.lower() == h.en.lower() for h in hits)]
+        bare, hinted = split_hints(term)
+        hinted |= split_hints(question)[1]
+        hits = lookup(book, term, hinted=hinted) or book.find(question)
+        terms = [t for t in lore.find_terms(bare or term) if not any(t.en.lower() == h.en.lower() for h in hits)]
         return hits, terms
 
     async def _ask(self, msg: Message, ui: str, question: str, term: str) -> Reply:
@@ -192,10 +199,9 @@ class Pocha:
         passages = self.lore().search(question, names)
         if not hits and not terms and not passages:
             return Reply(msg.id, text=self._say(ui, "not_found", term=term))
-        facts = [f"{h.zh_tw or h.local} = {h.en}（{'、'.join(h.cats)}）" for h in hits] + \
-                [f"{t.en} = {t.zh}" + (f"（{t.note}）" if t.note else "") for t in terms]
+        facts = [self._fact(h) for h in hits] + [f"{t.en} = {t.zh}" + (f"（{t.note}）" if t.note else "") for t in terms]
         body = ""
-        if passages and self.clock() >= self.quota_until:
+        if (passages or any(h.desc for h in hits)) and self.clock() >= self.quota_until:
             try:
                 body = await self.brain.answer(question, [f"［{p.trail}］\n{p.text}" for p in passages], facts)
             except GeminiError as error:
@@ -204,15 +210,25 @@ class Pocha:
                     self.quota_until = self._pause(error)
         if not body:
             body = self._say(ui, "from_corpus") if hits or terms else self._say(ui, "unsure")
-        embed = {"title": term[:250], "description": body[:3900], "color": EMBED_COLOUR,
-                 "footer": {"text": self._say(ui, "ask_footer")}, "fields": []}
-        pairs = [describe(h, ui) for h in hits[:8]] + [f"**{t.en}** ↔ {t.zh}" for t in terms[:6]]
-        if pairs:
-            embed["fields"].append({"name": self._say(ui, "terms_head"), "value": "\n".join(pairs)[:1000]})
+        featured = [h for h in hits if h.desc][:MEANINGS] or hits[:1]
+        fields = [{"name": heading(h, ui)[:250], "value": explain(h, ui) or self._say(ui, "no_desc")} for h in featured]
+        extra = [describe(h, ui) for h in hits if h not in featured] + [f"**{t.en}** ↔ {t.zh}" for t in terms[:6]]
+        if extra:
+            fields.append({"name": self._say(ui, "more_head"), "value": "\n".join(extra)[:1000]})
         if passages:
             links = [f"[{p.trail or p.file}](<{p.link()}>)" for p in passages]
-            embed["fields"].append({"name": self._say(ui, "sources_head"), "value": "\n".join(dict.fromkeys(links))[:1000]})
+            fields.append({"name": self._say(ui, "sources_head"), "value": "\n".join(dict.fromkeys(links))[:1000]})
+        embed = {"title": term[:250], "description": body[:3900], "color": EMBED_COLOUR,
+                 "footer": {"text": self._say(ui, "ask_footer")}, "fields": fields}
         return Reply(msg.id, embed=embed)
+
+    @staticmethod
+    def _fact(hit: Hit) -> str:
+        line = f"{hit.zh_tw or hit.local} = {hit.en}（{'、'.join(hit.cats)}）"
+        if hit.desc:
+            english, local = hit.desc
+            line += f"\n  英文說明：{english}" + (f"\n  譯文說明：{local}" if local else "")
+        return line
 
     async def _chat(self, msg: Message, ui: str, said: str, history: list[tuple[str, str]]) -> Reply:
         hits = self.names().find(said)

@@ -17,7 +17,8 @@ SEPARATOR = r"[\s,，、.。!！?？~～:：;；…]"
 
 LEAVE_HINTS = re.compile(r"滾|離開|离开|退下|閉嘴|闭嘴|不用翻|別翻|别翻|\bleave\b|\bstop\b|go away|shut up", re.I)
 TRANSLATE_HINTS = re.compile(r"翻譯|翻译|翻一下|幫忙翻|帮忙翻|\btranslat", re.I)
-ASK_HINTS = re.compile(r"是什麼|是什么|是誰|是谁|叫什麼|叫什么|英文|中文|譯名|译名|哪個|哪个|what is|what's|who is|who's|called", re.I)
+ASK_HINTS = re.compile(r"是什麼|是什么|是誰|是谁|叫什麼|叫什么|英文|中文|譯名|译名|哪個|哪个|詞條|词条|"
+                       r"what is|what's|who is|who's|called|major\s*ids?", re.I)
 
 
 class Wake:

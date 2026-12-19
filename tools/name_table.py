@@ -1,8 +1,9 @@
 """Discord 機器人認遊戲名稱用的名稱表：任務、地點、NPC、怪物、物品、技能這類完整名稱的英文與譯名。
 
 build-translate-index.py 會順便跑這支，每個語言輸出一份 names-<語言>.json：
-{"cats": [類別…], "rows": [[類別位元, 英文, 譯名, 比對旗標], …]}
-比對旗標 1＝英文那邊可以拿來比對，2＝譯名那邊可以；一般字（Light、殭屍）只留另一邊或整條不收。
+{"cats": [類別…], "rows": [[類別位元, 英文, 譯名, 比對旗標, [英文說明, 譯文說明]?], …]}
+比對旗標 1＝英文那邊可以拿來比對，2＝譯名那邊可以；一般字（Light、殭屍）只留另一邊或整條不收，
+遊戲機制（見 name_mechanics.py）兩邊都不能比對也照樣收，給機器人查「X 是什麼」用。
 """
 from __future__ import annotations
 
@@ -12,9 +13,12 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from name_mechanics import Mechanics
+
 CATS = ["quest", "mini", "raid", "dungeon", "lootrun", "discovery", "cave", "event", "altar", "trial",
-        "npc", "mob", "ability", "item", "gear"]
-LOOSE_CATS = {"npc", "mob", "ability", "item", "gear"}
+        "npc", "mob", "ability", "item", "gear", "majorid", "aspect", "identification", "archetype", "term"]
+LOOSE_CATS = {"npc", "mob", "ability", "item", "gear", "identification", "archetype", "term"}
+MECHANIC_CATS = {"majorid", "aspect", "ability", "identification", "archetype", "term"}
 
 CARD_LABELS = {
     "Quest": "quest", "Mini-Quest": "mini", "Cave": "cave", "Secret Discovery": "discovery",
@@ -136,7 +140,7 @@ def harvest(pairs, npcs: set[str]) -> list[tuple[str, str, str]]:
                 add(1, "npc", src, dst)
         elif rel in ("ingredient.json", "material.json") and role == "name":
             add(2, "item", src, dst)
-        elif (rel.startswith("gear-") or rel in ("tome.json", "charm.json", "aspect.json")) and role == "name":
+        elif (rel.startswith("gear-") or rel in ("tome.json", "charm.json")) and role == "name":
             add(2, "gear", src, dst)
         elif rel.startswith("ability/") and role == "name":
             add(2, "ability", src, dst)
@@ -239,12 +243,20 @@ def strong_english(key: str, loose: bool, everyday: bool) -> bool:
     return len(words) > 1 or len(key) >= (5 if loose else 4)
 
 
-def build_language(lang: str, pairs, npcs: set[str], english_uses: dict) -> dict:
+def build_language(lang: str, pairs, npcs: set[str], english_uses: dict, mechanics: list) -> dict:
     merged: dict[tuple[str, str], int] = defaultdict(int)
+    details: dict[tuple[str, str], list[str]] = {}
     for cat, en, dst in harvest(pairs, npcs):
         if fold(en) == fold(dst) or dense_key(en) == dense_key(dst):
             continue
         merged[(en, dst)] |= 1 << CATS.index(cat)
+    for cat, en, dst, desc in mechanics:
+        en, dst = clean(en), clean(dst)
+        if not en or not dst or "{" in dst or "\n" in dst or fold(en) == fold(dst):
+            continue
+        merged[(en, dst)] |= 1 << CATS.index(cat)
+        if desc and (en, dst) not in details:
+            details[(en, dst)] = desc
 
     dense_names: dict[str, set[str]] = defaultdict(set)
     word_names: dict[str, set[str]] = defaultdict(set)
@@ -267,20 +279,27 @@ def build_language(lang: str, pairs, npcs: set[str], english_uses: dict) -> dict
             key = words_key(dst)
             ok = strong_translation(key, False, loose, word_total[key], word_foreign[key], everyday(key, loose, word_common))
         flags |= 2 if ok else 0
-        if flags:
-            rows.append([mask, en, dst, flags])
+        mechanic = any(mask >> CATS.index(c) & 1 for c in MECHANIC_CATS)
+        if flags or mechanic:
+            row = [mask, en, dst, flags]
+            if (en, dst) in details:
+                row.append(details[(en, dst)])
+            rows.append(row)
     return {"cats": CATS, "rows": rows}
 
 
-def write_all(tr: Path, out: Path, langs: list[str]) -> None:
+def write_all(tr: Path, out: Path, langs: list[str], root: Path | None = None) -> None:
+    mechanics = Mechanics(tr, root or tr.parents[5])
     reference = load_pairs(tr / "zh_tw")
     npcs = known_npcs(reference, npc_candidates(reference))
     every = {lang: load_pairs(tr / lang) for lang in langs}
     english = {words_key(en) for pairs in every.values() for _, en, _ in harvest(pairs, npcs)}
     english_uses = word_uses((src for _, src, _, _ in reference), english)
     for lang in langs:
-        table = build_language(lang, every[lang], npcs, english_uses)
+        table = build_language(lang, every[lang], npcs, english_uses, mechanics.for_language(tr, lang))
         text = json.dumps(table, ensure_ascii=False, separators=(",", ":"))
         (out / f"names-{lang}.json").write_text(text, encoding="utf-8")
         both = sum(1 for row in table["rows"] if row[3] == 3)
-        print(f"names-{lang}: {len(table['rows'])} 個名稱（兩邊都比對 {both}）、{len(text.encode('utf-8')) // 1024} KB")
+        described = sum(1 for row in table["rows"] if len(row) > 4)
+        print(f"names-{lang}: {len(table['rows'])} 個名稱（兩邊都比對 {both}、帶說明 {described}）、"
+              f"{len(text.encode('utf-8')) // 1024} KB")

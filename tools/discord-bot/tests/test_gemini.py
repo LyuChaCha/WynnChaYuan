@@ -5,7 +5,7 @@ import unittest
 from unittest import mock
 
 from pocha import gemini as gemini_module
-from pocha.gemini import SELF_NAME, Gemini, GeminiError, chat_turns
+from pocha.gemini import CHAT_SYSTEM, CHAT_TEMPERATURE, SELF_NAME, STEADY_TEMPERATURE, Gemini, GeminiError, chat_turns
 
 EXAMPLE = "請問任務-蛛群登巔 要把補給送到Enduyn 隊長 但補給沒有了應該怎做"
 
@@ -65,6 +65,33 @@ class Requests(unittest.TestCase):
         self.assertNotIn("responseMimeType", body["generationConfig"])
         self.assertEqual([c["role"] for c in body["contents"]], ["user", "model", "user"])
         self.assertEqual(body["contents"][2]["parts"][0]["text"], "小明：哈哈\n阿茶：可以痛扁芋圓嗎")
+
+    def test_temperatures(self):
+        bot = Scripted(ok("你先"), ok('{"lang":"en","zh_tw":"嗨","en":""}'), ok("答案"))
+        run(bot.chat([], "芋圓：胖呆幫我", []))
+        run(bot.translate("hi", []))
+        run(bot.answer("問題", ["資料"], []))
+        temps = [sent[1]["generationConfig"]["temperature"] for sent in bot.sent]
+        self.assertEqual(temps, [CHAT_TEMPERATURE, STEADY_TEMPERATURE, STEADY_TEMPERATURE])
+        self.assertGreaterEqual(CHAT_TEMPERATURE, 1.0)
+        self.assertLessEqual(STEADY_TEMPERATURE, 0.3)
+
+    def test_persona_has_examples(self):
+        self.assertIn("可以 扁的就是綠茶", CHAT_SYSTEM)
+        self.assertGreaterEqual(CHAT_SYSTEM.count(" → "), 5)
+        self.assertIn("不要照抄", CHAT_SYSTEM)
+        bot = Scripted(ok("你先"))
+        run(bot.chat([], "芋圓：嗨", []))
+        self.assertEqual(bot.sent[0][1]["systemInstruction"]["parts"][0]["text"], CHAT_SYSTEM)
+
+    def test_drops_temperature_when_model_refuses(self):
+        refused = (400, json.dumps({"error": {"code": 400, "status": "INVALID_ARGUMENT",
+                                              "message": "temperature is not supported for this model"}}))
+        bot = Scripted(refused, ok("你先"), ok("我只是一包茶葉"))
+        self.assertEqual(run(bot.chat([], "芋圓：嗨", [])), "你先")
+        self.assertNotIn("temperature", bot.sent[1][1]["generationConfig"])
+        run(bot.chat([], "芋圓：你是什麼", []))
+        self.assertNotIn("temperature", bot.sent[2][1]["generationConfig"])
 
     def test_turns_start_with_user(self):
         turns = chat_turns([(SELF_NAME, "嗨"), ("芋圓", "安安")], "阿茶：在嗎")

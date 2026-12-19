@@ -72,7 +72,7 @@ def main() -> int:
         text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
         (out / f"{lang}.json").write_text(text, encoding="utf-8")
         print(f"{lang}: {len(data['files'])} 個檔、{len(data['rows'])} 條、{len(text.encode('utf-8')) // 1024} KB")
-    write_name_tables(TR, out, langs)
+    write_name_tables(TR, out, langs, ROOT)
     try:
         commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
                                 encoding="utf-8").stdout.strip()
