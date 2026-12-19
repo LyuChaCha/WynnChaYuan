@@ -92,6 +92,11 @@ public final class FontFitTest {
         check("俄文、泰文不換", !CjkText.swappable('Ж') && !CjkText.swappable('ก'));
         check("省略號與引號不換（寬度會變）", !CjkText.swappable('…') && !CjkText.swappable('“'));
         check("Wynncraft 的私用區圖示不換", !CjkText.swappable(0xE000) && !CjkText.swappable(0xF8FF));
+        check("拉丁、越南、西里爾、泰文、一般標點整段都不換",
+                java.util.stream.IntStream.concat(java.util.stream.IntStream.range(0, 0x1100),
+                        java.util.stream.IntStream.range(0x1200, 0x2E80)).noneMatch(CjkText::swappable));
+        check("私用區整段都不換",
+                java.util.stream.IntStream.rangeClosed(0xE000, 0xF8FF).noneMatch(CjkText::swappable));
     }
 
     private static void takeover() {

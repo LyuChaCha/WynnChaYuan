@@ -16,9 +16,11 @@ import java.util.stream.Stream;
 
 public final class FontCatalog {
 
-    public static final String MINECRAFT = "";
+    public static final String MINECRAFT = "minecraft";
 
     public static final String SOURCE_HAN = "source-han-sans";
+
+    public static final String DEFAULT = SOURCE_HAN;
 
     public static final String FILE = "file:";
 
@@ -86,6 +88,11 @@ public final class FontCatalog {
                 """;
     }
 
+    public static String normalise(String id) {
+        String v = id == null ? "" : id.strip();
+        return v.isEmpty() ? DEFAULT : v;
+    }
+
     public static List<Entry> list(Path configDir) {
         List<Entry> out = new ArrayList<>();
         out.add(new Entry(MINECRAFT, Kind.MINECRAFT, "", null, "", Problem.NONE));
@@ -97,7 +104,7 @@ public final class FontCatalog {
     }
 
     public static Optional<Entry> find(Path configDir, String id) {
-        String want = id == null ? MINECRAFT : id;
+        String want = normalise(id);
         return list(configDir).stream().filter(e -> e.id().equals(want)).findFirst();
     }
 

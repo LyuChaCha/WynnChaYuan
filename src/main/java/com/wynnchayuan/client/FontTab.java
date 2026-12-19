@@ -27,8 +27,8 @@ final class FontTab {
                 .choices(FontTab::choices)
                 .current(() -> SettingsScreen.cfg().textFont())
                 .choose(id -> SettingsScreen.cfg().setTextFont(id))
-                .reset(() -> SettingsScreen.cfg().textFont().isEmpty(),
-                        () -> SettingsScreen.cfg().setTextFont(FontCatalog.MINECRAFT)));
+                .reset(() -> FontCatalog.DEFAULT.equals(SettingsScreen.cfg().textFont()),
+                        () -> SettingsScreen.cfg().setTextFont(FontCatalog.DEFAULT)));
         rows.add(size());
         rows.add(offset());
         rows.add(SettingsScreen.toggle("font.paired", true, SettingsScreen.cfg()::textFontPaired,
@@ -47,9 +47,9 @@ final class FontTab {
         List<Row.Choice> out = new ArrayList<>();
         for (FontCatalog.Entry e : FontCatalog.list(WynnChaYuan.configDir())) {
             out.add(switch (e.kind()) {
-                case MINECRAFT -> new Row.Choice(e.id(), T.s("font.choice.minecraft"), "MC", true);
+                case MINECRAFT -> new Row.Choice(e.id(), T.s("font.choice.minecraft"), "MC", false);
                 case BUNDLED -> new Row.Choice(e.id(), T.s("font.choice.bundled"),
-                        BundledFont.region(WynnChaYuan.language()).name(), false);
+                        BundledFont.region(WynnChaYuan.language()).name(), true);
                 case FILE -> new Row.Choice(e.id(), e.name(), e.usable() ? e.format() : "!", false);
             });
         }

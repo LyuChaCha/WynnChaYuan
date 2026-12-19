@@ -5,6 +5,7 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.wynnchayuan.font.FontCatalog;
 import com.wynnchayuan.font.FontTuning;
 import com.wynnchayuan.translate.ErrorDebug;
 
@@ -167,7 +168,7 @@ final class ConfigFile {
                 }
             }
         }
-        config.textFont = str(o, "textFont", config.textFont).strip();
+        config.textFont = FontCatalog.normalise(str(o, "textFont", config.textFont));
         config.textFontPaired = bool(o, "textFontPaired", config.textFontPaired);
         config.fontTuning.clear();
         if (o.has("fontTuning") && o.get("fontTuning").isJsonObject()) {

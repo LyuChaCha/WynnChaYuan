@@ -57,7 +57,7 @@ public final class FontCatalogTest {
 
             List<FontCatalog.Entry> all = FontCatalog.list(config);
             List<String> ids = all.stream().map(FontCatalog.Entry::id).toList();
-            check("清單照順序：預設、內附、檔名排序（不分大小寫）", ids.equals(List.of("", FontCatalog.SOURCE_HAN,
+            check("清單照順序：預設、內附、檔名排序（不分大小寫）", ids.equals(List.of(FontCatalog.MINECRAFT, FontCatalog.SOURCE_HAN,
                     "file:b-cff.OTF", "file:empty.ttf", "file:Good.ttf", "file:photo.ttf", "file:web.woff2")));
             check("TTF 可以用", problem(all, "file:Good.ttf") == FontCatalog.Problem.NONE);
             check("OTF 可以用", problem(all, "file:b-cff.OTF") == FontCatalog.Problem.NONE);
@@ -66,8 +66,10 @@ public final class FontCatalogTest {
             check("網頁字型要轉檔", problem(all, "file:web.woff2") == FontCatalog.Problem.WEB_FONT);
             check("找得到指定的字型", FontCatalog.find(config, "file:Good.ttf").map(FontCatalog.Entry::usable).orElse(false));
             check("沒有的字型找不到", FontCatalog.find(config, "file:nope.ttf").isEmpty());
-            check("空字串是 Minecraft 預設",
-                    FontCatalog.find(config, "").map(e -> e.kind() == FontCatalog.Kind.MINECRAFT).orElse(false));
+            check("minecraft 是原版字型",
+                    FontCatalog.find(config, FontCatalog.MINECRAFT).map(e -> e.kind() == FontCatalog.Kind.MINECRAFT).orElse(false));
+            check("空字串是預設的思源黑體",
+                    FontCatalog.find(config, "").map(e -> e.kind() == FontCatalog.Kind.BUNDLED).orElse(false));
             check("說明檔有中英兩段", FontCatalog.readmeText().contains(".ttf") && FontCatalog.readmeText().contains("Font folder"));
         } finally {
             FontCatalog.forget();
