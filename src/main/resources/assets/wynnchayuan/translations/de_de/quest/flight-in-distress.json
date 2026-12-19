@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Flight in Distress",
-  "count": 110,
-  "translated": 110,
+  "count": 136,
+  "translated": 136,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -27,6 +27,16 @@
    "source": "wiki"
   },
   "Flight in Distress#002": {
+   "src": "Wonderful! May I see your passport please?",
+   "dst": "Wunderbar! Darf ich bitte deinen Pass sehen?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#003": {
    "src": "May I see your passport please?",
    "dst": "Darf ich bitte deinen Pass sehen?",
    "role": "desc",
@@ -36,7 +46,7 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#003": {
+  "Flight in Distress#004": {
    "src": "It's a bit dusty! It looks very old, but the picture looks like you.",
    "dst": "Der ist etwas staubig! Er sieht sehr alt aus, aber das Bild sieht aus wie du.",
    "role": "desc",
@@ -46,7 +56,17 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#004": {
+  "Flight in Distress#005": {
+   "src": "Huh, it's a bit dusty! It looks very old, but this picture definitely looks like you...",
+   "dst": "Hm, der ist etwas staubig! Er sieht sehr alt aus, aber das Bild sieht eindeutig aus wie du...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#006": {
    "src": "Well everything seems to be in order, climb aboard and I hope you have a pleasant journey.",
    "dst": "Nun, alles scheint in Ordnung zu sein. Steig ein, ich wünsche dir eine angenehme Reise.",
    "role": "desc",
@@ -56,7 +76,27 @@
    "speaker": "Airship Clerk",
    "source": "wiki"
   },
-  "Flight in Distress#005": {
+  "Flight in Distress#007": {
+   "src": "Well! Everything seems to be in order. Climb aboard and I hope you have a pleasant journey!",
+   "dst": "Nun! Alles scheint in Ordnung zu sein. Steig ein, ich wünsche dir eine angenehme Reise!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#008": {
+   "src": "You may now board the airship! Enjoy your flight!",
+   "dst": "Du kannst jetzt an Bord des Luftschiffs gehen! Guten Flug!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 1",
+   "speaker": "Airship Clerk",
+   "source": "captured"
+  },
+  "Flight in Distress#009": {
    "src": "Enter the airship.",
    "dst": "Betritt das Luftschiff.",
    "role": "desc",
@@ -66,7 +106,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#006": {
+  "Flight in Distress#010": {
    "src": "Please remain seated, passengers. We'll be taking off in a moment!",
    "dst": "Bitte bleibt sitzen, Passagiere. Wir heben gleich ab!",
    "role": "desc",
@@ -76,7 +116,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#007": {
+  "Flight in Distress#011": {
    "src": "Speak to Captain Ackbar regarding the missing child.",
    "dst": "Sprich mit Kapitän Ackbar über das vermisste Kind.",
    "role": "desc",
@@ -86,7 +126,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#008": {
+  "Flight in Distress#012": {
    "src": "Attention passengers. There has been a missing person reported aboard. If there are any volunteers to help search for them, please report to the bridge and speak to the captain.",
    "dst": "Achtung, Passagiere. An Bord wird eine Person vermisst. Wer bei der Suche helfen möchte, meldet sich bitte auf der Brücke beim Kapitän.",
    "role": "desc",
@@ -96,7 +136,7 @@
    "speaker": "Broadcast",
    "source": "wiki"
   },
-  "Flight in Distress#009": {
+  "Flight in Distress#013": {
    "src": "This area is off limits to passengers during take off. Climb up to the passenger decks, there will be an attendee at your cabin.",
    "dst": "Dieser Bereich ist für Passagiere während des Starts gesperrt. Geh hinauf zu den Passagierdecks, ein Steward erwartet dich an deiner Kabine.",
    "role": "desc",
@@ -106,7 +146,7 @@
    "speaker": "Ship Crew",
    "source": "wiki"
   },
-  "Flight in Distress#010": {
+  "Flight in Distress#014": {
    "src": "The bear seems hungry...",
    "dst": "Der Bär scheint hungrig zu sein...",
    "role": "desc",
@@ -116,7 +156,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#011": {
+  "Flight in Distress#015": {
    "src": "The bear really liked the cod!",
    "dst": "Der Bär mochte den Kabeljau sehr!",
    "role": "desc",
@@ -126,7 +166,7 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#012": {
+  "Flight in Distress#016": {
    "src": "I hope I don't get nauseous...",
    "dst": "Hoffentlich wird mir nicht übel...",
    "role": "desc",
@@ -136,7 +176,7 @@
    "speaker": "Passenger Jeremy",
    "source": "wiki"
   },
-  "Flight in Distress#013": {
+  "Flight in Distress#017": {
    "src": "Greetings, young adventurer. You haven't seen my glasses, have you?",
    "dst": "Sei gegrüßt, junger Abenteurer. Du hast nicht zufällig meine Brille gesehen?",
    "role": "desc",
@@ -146,7 +186,7 @@
    "speaker": "Baron Axol",
    "source": "wiki"
   },
-  "Flight in Distress#014": {
+  "Flight in Distress#018": {
    "src": "The interior of this ship is beautiful!",
    "dst": "Das Innere dieses Schiffs ist wunderschön!",
    "role": "desc",
@@ -156,7 +196,7 @@
    "speaker": "Passenger John",
    "source": "wiki"
   },
-  "Flight in Distress#015": {
+  "Flight in Distress#019": {
    "src": "Good day to you, soldier! This will be your quarters for the flight. I wish you a pleasant trip with us!",
    "dst": "Guten Tag, Soldat! Das ist dein Quartier für den Flug. Ich wünsche dir eine angenehme Reise mit uns!",
    "role": "desc",
@@ -166,7 +206,7 @@
    "speaker": "Attendant",
    "source": "wiki"
   },
-  "Flight in Distress#016": {
+  "Flight in Distress#020": {
    "src": "You can sleep through your journey here if you have nothing else to do!",
    "dst": "Du kannst hier die ganze Reise verschlafen, wenn du sonst nichts zu tun hast!",
    "role": "desc",
@@ -176,7 +216,17 @@
    "speaker": "Attendant",
    "source": "wiki"
   },
-  "Flight in Distress#017": {
+  "Flight in Distress#021": {
+   "src": "There is still much to do before going to bed.",
+   "dst": "Vor dem Schlafengehen gibt es noch viel zu tun.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#022": {
    "src": "The food they're serving here is dreadful! As if it was meant for the beasts they transport below deck.",
    "dst": "Das Essen hier ist grauenhaft! Als wäre es für die Bestien gedacht, die sie unter Deck transportieren.",
    "role": "desc",
@@ -186,7 +236,7 @@
    "speaker": "Passenger Casula",
    "source": "wiki"
   },
-  "Flight in Distress#018": {
+  "Flight in Distress#023": {
    "src": "*Sniff*... Have you seen my child? We were in our cabin, and then he just disappeared!",
    "dst": "*Schnief*... Hast du meinen Jungen gesehen? Wir waren in unserer Kabine, und dann war er plötzlich verschwunden!",
    "role": "desc",
@@ -196,7 +246,7 @@
    "speaker": "Passenger Nancy",
    "source": "wiki"
   },
-  "Flight in Distress#019": {
+  "Flight in Distress#024": {
    "src": "I heard that a big ship was approaching from north. I saw it from the entrance deck. I wonder what they are doing.",
    "dst": "Ich habe gehört, dass sich ein großes Schiff von Norden nähert. Ich hab's vom Eingangsdeck aus gesehen. Was die wohl vorhaben?",
    "role": "desc",
@@ -206,7 +256,27 @@
    "speaker": "Sub-engineer Akot",
    "source": "wiki"
   },
-  "Flight in Distress#020": {
+  "Flight in Distress#025": {
+   "src": "I need ta take care of the 'ngines, stay clear!",
+   "dst": "Ich muss mich um die Motor'n kümmern, bleib weg!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "captured"
+  },
+  "Flight in Distress#026": {
+   "src": "If'n you are lost, take a gander at ya content book.!",
+   "dst": "Wenn'de dich verlaufen hast, wirf 'n Blick in dein Inhaltsbuch.!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Engineer Eric",
+   "source": "captured"
+  },
+  "Flight in Distress#027": {
    "src": "Are you here to volunteer to search for the missing child?",
    "dst": "Bist du hier, um dich freiwillig für die Suche nach dem vermissten Kind zu melden?",
    "role": "desc",
@@ -216,7 +286,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#021": {
+  "Flight in Distress#028": {
    "src": "We only just set off and there is already an incident.",
    "dst": "Wir sind gerade erst los, und schon gibt es einen Zwischenfall.",
    "role": "desc",
@@ -226,7 +296,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#022": {
+  "Flight in Distress#029": {
    "src": "Hey! Look at that ship over in the distance. It's been following us since we lifted off.",
    "dst": "Hey! Sieh dir das Schiff da hinten an. Es folgt uns, seit wir abgehoben haben.",
    "role": "desc",
@@ -242,7 +312,27 @@
     "reason": "candidate"
    }
   },
-  "Flight in Distress#023": {
+  "Flight in Distress#030": {
+   "src": "{#} Be careful not to fall off of the ship!",
+   "dst": "{#} Pass auf, dass du nicht vom Schiff fällst!",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#031": {
+   "src": "Do you see that ship in the distance? I don't recognize it.",
+   "dst": "Siehst du das Schiff da hinten? Das kenne ich nicht.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 3",
+   "speaker": "Missing Child",
+   "source": "captured"
+  },
+  "Flight in Distress#032": {
    "src": "His mother informed us that her son disappeared soon after boarding.",
    "dst": "Seine Mutter hat uns mitgeteilt, dass ihr Sohn kurz nach dem Einsteigen verschwand.",
    "role": "desc",
@@ -252,7 +342,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#024": {
+  "Flight in Distress#033": {
    "src": "Poor parenting, if you ask me. Alas, we must find the lad.",
    "dst": "Schlechte Erziehung, wenn du mich fragst. Nun ja, wir müssen den Jungen finden.",
    "role": "desc",
@@ -262,7 +352,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#025": {
+  "Flight in Distress#034": {
    "src": "Since we don't have any leads, it might be best to ask some of the passengers for information.",
    "dst": "Da wir keine Spur haben, fragen wir am besten ein paar Passagiere.",
    "role": "desc",
@@ -272,7 +362,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#026": {
+  "Flight in Distress#035": {
    "src": "Most of them will be in the dining area or in the lounge.",
    "dst": "Die meisten sind im Speisesaal oder im Salon.",
    "role": "desc",
@@ -282,7 +372,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#027": {
+  "Flight in Distress#036": {
    "src": "Thank you so much for your help; I hope you find the lad soon.",
    "dst": "Vielen Dank für deine Hilfe; ich hoffe, du findest den Jungen bald.",
    "role": "desc",
@@ -292,7 +382,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#028": {
+  "Flight in Distress#037": {
    "src": "Try and find out where the missing child is located by speaking to the passengers.",
    "dst": "Finde heraus, wo das vermisste Kind ist, indem du mit den Passagieren sprichst.",
    "role": "desc",
@@ -302,7 +392,67 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#029": {
+  "Flight in Distress#038": {
+   "src": "I am busy at the moment. Look in your content book if you are lost.",
+   "dst": "Ich bin gerade beschäftigt. Sieh in deinem Inhaltsbuch nach, wenn du dich verlaufen hast.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Captain Ackbar",
+   "source": "captured"
+  },
+  "Flight in Distress#039": {
+   "src": "Apologies, I haven't seen the kid you're looking for.",
+   "dst": "Tut mir leid, ich habe das Kind, das du suchst, nicht gesehen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Casula",
+   "source": "captured"
+  },
+  "Flight in Distress#040": {
+   "src": "Ah, yes...I saw a little child run past me. He was shouting about an airship outside or something.",
+   "dst": "Ah, ja... Ich hab ein kleines Kind an mir vorbeirennen sehen. Es hat irgendwas von einem Luftschiff draußen gerufen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "captured"
+  },
+  "Flight in Distress#041": {
+   "src": "He swiftly made his way down the stairs to the bottom deck, nobody seems to have seen him since.",
+   "dst": "Es ist schnell die Treppe hinunter zum unteren Deck gelaufen, seitdem scheint es niemand mehr gesehen zu haben.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger John",
+   "source": "captured"
+  },
+  "Flight in Distress#042": {
+   "src": "The missing kid? He was here a while ago, running circles around the place before heading down.",
+   "dst": "Das vermisste Kind? Es war vor einer Weile hier und ist im Kreis gerannt, bevor es nach unten ging.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "captured"
+  },
+  "Flight in Distress#043": {
+   "src": "It was not helping my motion sickness at all!",
+   "dst": "Das hat meiner Reisekrankheit überhaupt nicht geholfen!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 4",
+   "speaker": "Passenger Jeremy",
+   "source": "captured"
+  },
+  "Flight in Distress#044": {
    "src": "Hey! Look at that ship over in the distance. It has been following the ship almost since we left off.",
    "dst": "Hey! Sieh dir das Schiff da hinten an. Es folgt uns schon fast, seit wir losgeflogen sind.",
    "role": "desc",
@@ -312,7 +462,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#030": {
+  "Flight in Distress#045": {
    "src": "I know I shouldn't be down here but...",
    "dst": "Ich weiß, ich sollte nicht hier unten sein, aber...",
    "role": "desc",
@@ -322,7 +472,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#031": {
+  "Flight in Distress#046": {
    "src": "I love airships, and I've never seen one like that.",
    "dst": "Ich liebe Luftschiffe, und so eins habe ich noch nie gesehen.",
    "role": "desc",
@@ -332,7 +482,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#032": {
+  "Flight in Distress#047": {
    "src": "Oh, my mummy wants me?",
    "dst": "Oh, meine Mama sucht mich?",
    "role": "desc",
@@ -342,7 +492,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#033": {
+  "Flight in Distress#048": {
    "src": "Okay then, I'll head back right now!",
    "dst": "Na gut, ich gehe sofort zurück!",
    "role": "desc",
@@ -352,7 +502,7 @@
    "speaker": "Missing Child",
    "source": "wiki"
   },
-  "Flight in Distress#034": {
+  "Flight in Distress#049": {
    "src": "Return back to the Captain.",
    "dst": "Kehre zum Kapitän zurück.",
    "role": "desc",
@@ -362,7 +512,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#035": {
+  "Flight in Distress#050": {
    "src": "Thank you so much for finding my child! He will not be leaving my side for the rest of the trip.",
    "dst": "Vielen Dank, dass du meinen Jungen gefunden hast! Für den Rest der Reise weicht er mir nicht mehr von der Seite.",
    "role": "desc",
@@ -372,7 +522,17 @@
    "speaker": "Passenger Nancy",
    "source": "wiki"
   },
-  "Flight in Distress#036": {
+  "Flight in Distress#051": {
+   "src": "Thank you so much for finding my boy! He won't be leaving my side for the rest of the trip.",
+   "dst": "Tausend Dank, dass du meinen Jungen gefunden hast! Für den Rest der Reise weicht er mir nicht mehr von der Seite.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 5",
+   "speaker": "Passenger Nancy",
+   "source": "captured"
+  },
+  "Flight in Distress#052": {
    "src": "I'm sorry I caused such a worry earlier...",
    "dst": "Tut mir leid, dass ich vorhin allen solche Sorgen gemacht habe...",
    "role": "desc",
@@ -382,7 +542,7 @@
    "speaker": "Found Child",
    "source": "wiki"
   },
-  "Flight in Distress#037": {
+  "Flight in Distress#053": {
    "src": "Hello again, did you find him?",
    "dst": "Hallo nochmal, hast du ihn gefunden?",
    "role": "desc",
@@ -392,7 +552,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#038": {
+  "Flight in Distress#054": {
    "src": "How did he get down there?! There is supposed to be someone on duty!",
    "dst": "Wie ist er da runtergekommen?! Da sollte doch jemand Dienst haben!",
    "role": "desc",
@@ -402,7 +562,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#039": {
+  "Flight in Distress#055": {
    "src": "Thank you so much for finding him. You were the only volunteer.",
    "dst": "Vielen Dank, dass du ihn gefunden hast. Sonst hat sich niemand freiwillig gemeldet.",
    "role": "desc",
@@ -412,7 +572,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#040": {
+  "Flight in Distress#056": {
    "src": "Hopefully that is the only hiccup in the journey.",
    "dst": "Hoffentlich bleibt das der einzige Zwischenfall auf dieser Reise.",
    "role": "desc",
@@ -422,7 +582,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#041": {
+  "Flight in Distress#057": {
    "src": "What in good heavens was that? Crew, report!",
    "dst": "Was um Himmels willen war das? Mannschaft, Meldung!",
    "role": "desc",
@@ -432,7 +592,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#042": {
+  "Flight in Distress#058": {
    "src": "Sir! One of our engines blew out! We've lost all thrust on that side.",
    "dst": "Käpt'n! Eins unserer Triebwerke ist explodiert! Auf der Seite haben wir keinen Schub mehr.",
    "role": "desc",
@@ -442,7 +602,7 @@
    "speaker": "Airship Crewmember",
    "source": "wiki"
   },
-  "Flight in Distress#043": {
+  "Flight in Distress#059": {
    "src": "Blast it all! We are sitting dead in the water without both engines.",
    "dst": "Verflucht noch mal! Ohne beide Triebwerke kommen wir keinen Meter voran.",
    "role": "desc",
@@ -452,7 +612,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#044": {
+  "Flight in Distress#060": {
    "src": "Go check on the condition of the passengers.",
    "dst": "Sieh nach, wie es den Passagieren geht.",
    "role": "desc",
@@ -462,7 +622,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#045": {
+  "Flight in Distress#061": {
    "src": "Soldier, go report to the Engineer in the engine room and see if there is anything you can do to help us get moving once again.",
    "dst": "Soldat, melde dich beim Ingenieur im Maschinenraum und sieh nach, ob du etwas tun kannst, damit wir wieder vorankommen.",
    "role": "desc",
@@ -472,7 +632,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#046": {
+  "Flight in Distress#062": {
    "src": "Look if the engineer has something for you to do in order to help.",
    "dst": "Sieh nach, ob der Ingenieur etwas für dich zu tun hat, um zu helfen.",
    "role": "desc",
@@ -482,7 +642,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#047": {
+  "Flight in Distress#063": {
    "src": "Ye must be the 'uman the captain done told me about.",
    "dst": "Du bis' wohl der Mensch, von dem mir der Käpt'n erzählt hat.",
    "role": "desc",
@@ -492,7 +652,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#048": {
+  "Flight in Distress#064": {
    "src": "We sure are havin' quite the situation down 'ere.",
    "dst": "Wir ham hier unten 'ne ganz schöne Bescherung.",
    "role": "desc",
@@ -502,7 +662,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#049": {
+  "Flight in Distress#065": {
    "src": "I hafta stay here and man the 'ngines, else she might damage 'erself.",
    "dst": "Ich muss hierbleib'n und die Triebwerke bedien'n, sonst tut se sich noch weh.",
    "role": "desc",
@@ -512,7 +672,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#050": {
+  "Flight in Distress#066": {
    "src": "If ye wanna help 'uman, go on up the riggin' and take a gander at the props.",
    "dst": "Wenn de helfen willst, Mensch, kletter die Takelage rauf und guck dir die Propeller an.",
    "role": "desc",
@@ -522,7 +682,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#051": {
+  "Flight in Distress#067": {
    "src": "Ye can get to 'em through the access 'atches in the bridge.",
    "dst": "Durch die Zugangsluken auf der Brücke kommste hin.",
    "role": "desc",
@@ -532,7 +692,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#052": {
+  "Flight in Distress#068": {
    "src": "If'n they are stopped, just hit the breakers that are off.",
    "dst": "Wenn se stillsteh'n, leg einfach die Schalter um, die aus sind.",
    "role": "desc",
@@ -542,7 +702,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#053": {
+  "Flight in Distress#069": {
    "src": "Come back here when ye done. I need ta stay here and keep her cool.",
    "dst": "Komm wieder her, wenn de fertig bist. Ich muss hierbleib'n und se kühl halt'n.",
    "role": "desc",
@@ -552,7 +712,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#054": {
+  "Flight in Distress#070": {
    "src": "Go find and fix the issue with the airship's engines. They are located on top of the balloon through the bridge.",
    "dst": "Finde und behebe das Problem mit den Triebwerken des Luftschiffs. Sie befinden sich oben auf dem Ballon, erreichbar über die Brücke.",
    "role": "desc",
@@ -562,17 +722,27 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#055": {
+  "Flight in Distress#071": {
+   "src": "You find some hastily-written notes on the side of the lever that read:",
+   "dst": "An der Seite des Hebels findest du ein paar hastig geschriebene Notizen. Darauf steht:",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#072": {
    "src": "In event of shut-down, maintenance must be performed.",
    "dst": "Bei Stillstand muss eine Wartung durchgeführt werden.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#056": {
+  "Flight in Distress#073": {
    "src": "That fixed the engine, better get back to the Engineer now.",
    "dst": "Damit läuft das Triebwerk wieder, jetzt besser zurück zum Ingenieur.",
    "role": "desc",
@@ -582,27 +752,47 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#057": {
+  "Flight in Distress#074": {
    "src": "Worker must restart all wooden switches before the engine overheats.",
    "dst": "Arbeiter muss alle Holzschalter wieder einschalten, bevor das Triebwerk überhitzt.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#058": {
+  "Flight in Distress#075": {
    "src": "DO NOT PRESS THE STONE SWITCHES",
    "dst": "STEINSCHALTER NICHT DRÜCKEN",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Flight in Distress",
    "stage": "Stage 7",
-   "speaker": "Engine Instructions",
+   "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#059": {
+  "Flight in Distress#076": {
+   "src": "DO NOT PRESS THE STONE SWITCHES!",
+   "dst": "STEINSCHALTER NICHT DRÜCKEN!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#077": {
+   "src": "That fixed the engine! You should probably get back to the Engineer now.",
+   "dst": "Damit läuft das Triebwerk wieder! Du solltest jetzt wohl zurück zum Ingenieur.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 7",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#078": {
    "src": "Report to Engineer Eric that you fixed the engines.",
    "dst": "Melde Ingenieur Eric, dass du die Triebwerke repariert hast.",
    "role": "desc",
@@ -612,7 +802,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#060": {
+  "Flight in Distress#079": {
    "src": "Thank ye! The 'ngines are back up and running!",
    "dst": "Danke dir! Die Triebwerke laufen wieder!",
    "role": "desc",
@@ -622,7 +812,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#061": {
+  "Flight in Distress#080": {
    "src": "I couldn't have dun it without ye.",
    "dst": "Ohne dich hätt' ich's nich' geschafft.",
    "role": "desc",
@@ -632,7 +822,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#062": {
+  "Flight in Distress#081": {
    "src": "You go back to yer quarters and get some rest. A passen'er like yerself shouldn' have to help the crew.",
    "dst": "Geh zurück in dei' Quartier und ruh dich aus. 'n Passagier wie du sollt' der Mannschaft nich' helfen müss'n.",
    "role": "desc",
@@ -642,7 +832,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#063": {
+  "Flight in Distress#082": {
    "src": "I hope the rest of yer journey is good. I'll let the good cap'n know so he can turn her up ta max and get us movin' again.",
    "dst": "Ich wünsch dir 'ne gute Weiterreise. Ich sag's dem Käpt'n, damit er se auf volle Kraft dreht und wir weiterkomm'n.",
    "role": "desc",
@@ -652,7 +842,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#064": {
+  "Flight in Distress#083": {
    "src": "Thanks 'uman.",
    "dst": "Danke, Mensch.",
    "role": "desc",
@@ -662,7 +852,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#065": {
+  "Flight in Distress#084": {
    "src": "Return back to your cabin.",
    "dst": "Kehre in deine Kabine zurück.",
    "role": "desc",
@@ -672,7 +862,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#066": {
+  "Flight in Distress#085": {
    "src": "muffled yelling",
    "dst": "gedämpftes Geschrei",
    "role": "desc",
@@ -682,7 +872,27 @@
    "speaker": "Airship Crew",
    "source": "wiki"
   },
-  "Flight in Distress#067": {
+  "Flight in Distress#086": {
+   "src": "You hear the muffled sounds of... screaming?",
+   "dst": "Du hörst gedämpfte Geräusche von ... Schreien?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#087": {
+   "src": "Maybe you can see what is going on in the loading bay...",
+   "dst": "Vielleicht findest du im Ladebereich heraus, was los ist...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 9",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#088": {
    "src": "All staff report to stations! This is not a drill! All staff, report to stations!",
    "dst": "Alle Mann auf ihre Posten! Das ist keine Übung! Alle Mann auf ihre Posten!",
    "role": "desc",
@@ -692,7 +902,7 @@
    "speaker": "Broadcast",
    "source": "wiki"
   },
-  "Flight in Distress#068": {
+  "Flight in Distress#089": {
    "src": "That should be enough of them gone. The way to the lower deck is open",
    "dst": "Das dürften genug von ihnen gewesen sein. Der Weg zum Unterdeck ist frei",
    "role": "desc",
@@ -702,7 +912,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#069": {
+  "Flight in Distress#090": {
+   "src": "There doesn't seem to be any more of them. The way to the lower deck is open!",
+   "dst": "Es scheinen keine mehr übrig zu sein. Der Weg zum Unterdeck ist frei!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#091": {
    "src": "Explore the lower deck and find out what caused the explosion.",
    "dst": "Erkunde das Unterdeck und finde heraus, was die Explosion verursacht hat.",
    "role": "desc",
@@ -712,7 +932,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#070": {
+  "Flight in Distress#092": {
    "src": "Hol' togetha old girl, ye got this!",
    "dst": "Halt durch, alte Dame, du schaffst das!",
    "role": "desc",
@@ -722,7 +942,7 @@
    "speaker": "Engineer Eric",
    "source": "wiki"
   },
-  "Flight in Distress#071": {
+  "Flight in Distress#093": {
    "src": "Men, hold her steady. We can still survive this! We just need to stop them following us.",
    "dst": "Männer, haltet sie ruhig. Wir können das noch überstehen! Wir müssen sie nur daran hindern, uns zu folgen.",
    "role": "desc",
@@ -732,7 +952,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#072": {
+  "Flight in Distress#094": {
    "src": "Get to the other ship.",
    "dst": "Gelange auf das andere Schiff.",
    "role": "desc",
@@ -742,7 +962,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#073": {
+  "Flight in Distress#095": {
    "src": "Look here girls, the meat has come to us!",
    "dst": "Seht mal, Mädels, das Frischfleisch kommt von selbst zu uns!",
    "role": "desc",
@@ -752,7 +972,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#074": {
+  "Flight in Distress#096": {
    "src": "Send more in! They can't get all of us!",
    "dst": "Schickt mehr rein! Die schaffen uns nicht alle!",
    "role": "desc",
@@ -762,7 +982,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#075": {
+  "Flight in Distress#097": {
    "src": "The rest of you all, get in here!",
    "dst": "Ihr anderen, alle rein hier!",
    "role": "desc",
@@ -772,7 +992,7 @@
    "speaker": "Sky Raider",
    "source": "wiki"
   },
-  "Flight in Distress#076": {
+  "Flight in Distress#098": {
    "src": "Head below deck.",
    "dst": "Geh unter Deck.",
    "role": "desc",
@@ -782,7 +1002,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#077": {
+  "Flight in Distress#099": {
    "src": "I heard fighting? Is someone there? I am in the jail cell!",
    "dst": "Ich habe Kampflärm gehört? Ist da jemand? Ich bin in der Gefängniszelle!",
    "role": "desc",
@@ -792,7 +1012,27 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#078": {
+  "Flight in Distress#100": {
+   "src": "Did I just hear fighting? Is someone there?! I am in the jail cell!",
+   "dst": "Habe ich da gerade Kampflärm gehört? Ist da jemand?! Ich bin in der Gefängniszelle!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#101": {
+   "src": "Hey! Don't leave before talking to me!",
+   "dst": "Hey! Geh nicht, bevor du mit mir gesprochen hast!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 12",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#102": {
    "src": "Speak to the prisoner.",
    "dst": "Sprich mit dem Gefangenen.",
    "role": "desc",
@@ -802,7 +1042,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#079": {
+  "Flight in Distress#103": {
    "src": "I heard the fighting above, well done! Any chance to see those raiders get what's coming warms my old heart.",
    "dst": "Ich habe den Kampf oben gehört, gut gemacht! Zu sehen, wie diese Plünderer ihre gerechte Strafe kriegen, wärmt mein altes Herz.",
    "role": "desc",
@@ -812,7 +1052,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#080": {
+  "Flight in Distress#104": {
    "src": "It looks like the way out is open.",
    "dst": "Sieht aus, als wäre der Ausgang offen.",
    "role": "desc",
@@ -822,7 +1062,17 @@
    "speaker": "",
    "source": "captured"
   },
-  "Flight in Distress#081": {
+  "Flight in Distress#105": {
+   "src": "It looks like the way out is open!",
+   "dst": "Sieht aus, als wäre der Ausgang offen!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Flight in Distress#106": {
    "src": "I used to be the greatest locksmith in all of Gavel! I was known all over, unfortunately.",
    "dst": "Ich war einst der größte Schlosser in ganz Gavel! Leider war ich überall bekannt.",
    "role": "desc",
@@ -832,7 +1082,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#082": {
+  "Flight in Distress#107": {
    "src": "These fiends captured me, years ago, and made me create hundreds of keys for their raids.",
    "dst": "Diese Unholde haben mich vor Jahren gefangen und gezwungen, Hunderte Schlüssel für ihre Raubzüge anzufertigen.",
    "role": "desc",
@@ -842,7 +1092,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#083": {
+  "Flight in Distress#108": {
    "src": "I am much too old now, but I would love to see them taken down before I leave this world.",
    "dst": "Ich bin jetzt viel zu alt, aber ich würde sie zu gern fallen sehen, bevor ich diese Welt verlasse.",
    "role": "desc",
@@ -852,7 +1102,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#084": {
+  "Flight in Distress#109": {
    "src": "My key making gear is stored down the hall, behind the staircase. You can use them to craft a way inside the Queen's quarters.",
    "dst": "Mein Werkzeug zum Schlüsselmachen liegt hinten im Gang, hinter der Treppe. Damit kannst du dir einen Weg ins Quartier der Königin anfertigen.",
    "role": "desc",
@@ -862,7 +1112,7 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#085": {
+  "Flight in Distress#110": {
    "src": "Just look into the keyhole to see how to make them. Good luck!",
    "dst": "Schau einfach ins Schlüsselloch, dann siehst du, wie man sie macht. Viel Glück!",
    "role": "desc",
@@ -872,7 +1122,17 @@
    "speaker": "Captured Prisoner",
    "source": "wiki"
   },
-  "Flight in Distress#086": {
+  "Flight in Distress#111": {
+   "src": "My key making gear is down the hall. Use it to make a key to the Queen's quarters.",
+   "dst": "Meine Schlüsselmacherwerkzeuge sind den Flur runter. Benutz sie, um einen Schlüssel für die Gemächer der Königin anzufertigen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Flight in Distress",
+   "stage": "Stage 13",
+   "speaker": "Captured Prisoner",
+   "source": "captured"
+  },
+  "Flight in Distress#112": {
    "src": "Make the key to reach the Skyraider Queen.",
    "dst": "Fertige den Schlüssel an, um zur Skyraider-Königin zu gelangen.",
    "role": "desc",
@@ -882,7 +1142,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#087": {
+  "Flight in Distress#113": {
    "src": "So you think you can just come on my ship, huh?",
    "dst": "Du glaubst also, du kannst einfach auf mein Schiff kommen, was?",
    "role": "desc",
@@ -892,7 +1152,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#088": {
+  "Flight in Distress#114": {
    "src": "Kill my crew? Interrupt my plunder?",
    "dst": "Meine Crew töten? Meine Plünderung stören?",
    "role": "desc",
@@ -902,7 +1162,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#089": {
+  "Flight in Distress#115": {
    "src": "I know how to deal with 'problems' like you!",
    "dst": "Ich weiß, wie man mit 'Problemen' wie dir umgeht!",
    "role": "desc",
@@ -912,7 +1172,7 @@
    "speaker": "Skyraider Queen",
    "source": "wiki"
   },
-  "Flight in Distress#090": {
+  "Flight in Distress#116": {
    "src": "Fight the Skyraider Queen and take one of her personal treasures with you.",
    "dst": "Kämpfe gegen die Skyraider-Königin und nimm einen ihrer persönlichen Schätze mit.",
    "role": "desc",
@@ -922,7 +1182,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#091": {
+  "Flight in Distress#117": {
    "src": "Escape the ship and speak to Captain Ackbar.",
    "dst": "Entkomme vom Schiff und sprich mit Kapitän Ackbar.",
    "role": "desc",
@@ -932,7 +1192,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#092": {
+  "Flight in Distress#118": {
    "src": "Wow... You single handedly took out a skyraider invasion.",
    "dst": "Wow... Du hast im Alleingang eine Skyraider-Invasion aufgehalten.",
    "role": "desc",
@@ -942,7 +1202,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#093": {
+  "Flight in Distress#119": {
    "src": "And you're a passenger! It's a good job you did...",
    "dst": "Und du bist nur ein Passagier! Gute Arbeit hast du geleistet...",
    "role": "desc",
@@ -952,7 +1212,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#094": {
+  "Flight in Distress#120": {
    "src": "We have no defense on this ship. We are a civilian carrier.",
    "dst": "Wir haben keine Verteidigung auf diesem Schiff. Wir sind ein ziviler Transporter.",
    "role": "desc",
@@ -962,7 +1222,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#095": {
+  "Flight in Distress#121": {
    "src": "What is this? A ring from the Queen?! It looks valuable. You should keep it.",
    "dst": "Was ist das? Ein Ring der Königin?! Sieht wertvoll aus. Den solltest du behalten.",
    "role": "desc",
@@ -972,7 +1232,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#096": {
+  "Flight in Distress#122": {
    "src": "I still do not know how to thank you... We owe you so much.",
    "dst": "Ich weiß immer noch nicht, wie ich dir danken soll... Wir schulden dir so viel.",
    "role": "desc",
@@ -982,7 +1242,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#097": {
+  "Flight in Distress#123": {
    "src": "Wait! I know! You can have free travel from {p} to {p}!",
    "dst": "Warte! Ich weiß! Du darfst kostenlos von {p} nach {p} reisen!",
    "role": "desc",
@@ -992,7 +1252,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#098": {
+  "Flight in Distress#124": {
    "src": "Wait! I know! You can have free travel between {p} and {p}!",
    "dst": "Warte! Ich weiß! Du darfst kostenlos zwischen {p} und {p} reisen!",
    "role": "desc",
@@ -1002,7 +1262,7 @@
    "speaker": "Captain Ackbar",
    "source": "captured"
   },
-  "Flight in Distress#099": {
+  "Flight in Distress#125": {
    "src": "A private airship owner called Calo owes me big.",
    "dst": "Ein privater Luftschiffbesitzer namens Calo schuldet mir einiges.",
    "role": "desc",
@@ -1012,7 +1272,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#100": {
+  "Flight in Distress#126": {
    "src": "I will tell him the deal. All you have to do is enter his ship and he'll take you back and forth!",
    "dst": "Ich sage ihm Bescheid. Du musst nur sein Schiff betreten, und er bringt dich hin und zurück!",
    "role": "desc",
@@ -1022,7 +1282,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#101": {
+  "Flight in Distress#127": {
    "src": "Oh, and you will also be rewarded kindly monetarily. I will also personally send him the ring, so that it doesn't get damaged on the way, and you will receive it there.",
    "dst": "Oh, und du wirst auch großzügig mit Geld belohnt. Den Ring schicke ich ihm persönlich, damit er unterwegs nicht beschädigt wird, und du bekommst ihn dort.",
    "role": "desc",
@@ -1032,7 +1292,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#102": {
+  "Flight in Distress#128": {
    "src": "Just head down to the entrance deck, and we are about to arrive at {p} Airbase now.",
    "dst": "Geh einfach hinunter zum Eingangsdeck, wir kommen gleich an der Luftbasis von {p} an.",
    "role": "desc",
@@ -1042,7 +1302,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#103": {
+  "Flight in Distress#129": {
    "src": "Thanks for helping us, really!",
    "dst": "Danke, dass du uns geholfen hast, wirklich!",
    "role": "desc",
@@ -1052,7 +1312,7 @@
    "speaker": "Captain Ackbar",
    "source": "wiki"
   },
-  "Flight in Distress#104": {
+  "Flight in Distress#130": {
    "src": "Head down to the entrance deck, and get off.",
    "dst": "Geh hinunter zum Eingangsdeck und steig aus.",
    "role": "desc",
@@ -1062,7 +1322,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#105": {
+  "Flight in Distress#131": {
    "src": "Speak to Calo next to the little ship at the {p} docks.",
    "dst": "Sprich mit Calo neben dem kleinen Schiff an den Docks von {p}.",
    "role": "desc",
@@ -1072,7 +1332,7 @@
    "speaker": "",
    "source": "wiki"
   },
-  "Flight in Distress#106": {
+  "Flight in Distress#132": {
    "src": "Hey there. You must be the Human Ackbar told me about.",
    "dst": "Hallo. Du musst der Mensch sein, von dem Ackbar mir erzählt hat.",
    "role": "desc",
@@ -1082,7 +1342,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#107": {
+  "Flight in Distress#133": {
    "src": "I heard what you did on the ship, very admirable. Fortunately for you, I owe Ackbar.",
    "dst": "Ich habe gehört, was du auf dem Schiff getan hast, sehr bewundernswert. Zu deinem Glück schulde ich Ackbar etwas.",
    "role": "desc",
@@ -1092,7 +1352,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#108": {
+  "Flight in Distress#134": {
    "src": "I'll take you from {p} to {p} or vice versa whenever you want.",
    "dst": "Ich bringe dich von {p} nach {p} oder umgekehrt, wann immer du willst.",
    "role": "desc",
@@ -1102,7 +1362,7 @@
    "speaker": "Calo",
    "source": "wiki"
   },
-  "Flight in Distress#109": {
+  "Flight in Distress#135": {
    "src": "All you have to do is board my ship. Oh, this was also from Ackbar.",
    "dst": "Du musst nur an Bord meines Schiffs gehen. Ach, das hier ist auch von Ackbar.",
    "role": "desc",
