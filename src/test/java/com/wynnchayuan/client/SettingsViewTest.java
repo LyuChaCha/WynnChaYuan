@@ -862,11 +862,11 @@ public final class SettingsViewTest {
         }
 
         private Row fontSelect() {
-            init("font.choice", "");
+            init("font.choice", "source-han-sans");
             return Row.select("font.choice", () -> tr("font.choice"), () -> tr("font.choice.hint"))
                     .choices(() -> List.of(
-                            new Row.Choice("", tr("font.choice.minecraft"), "MC", true),
-                            new Row.Choice("source-han-sans", tr("font.choice.bundled"), "TC", false),
+                            new Row.Choice("minecraft", tr("font.choice.minecraft"), "MC", false),
+                            new Row.Choice("source-han-sans", tr("font.choice.bundled"), "TC", true),
                             new Row.Choice("file:GenSenRounded-M.ttc", "GenSenRounded-M.ttc", "TTC", false)))
                     .current(() -> (String) values.get("font.choice"))
                     .choose(v -> values.put("font.choice", v));

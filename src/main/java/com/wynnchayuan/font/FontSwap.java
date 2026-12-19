@@ -138,7 +138,7 @@ public final class FontSwap {
 
     private static void rebuild(Wish wish) {
         drop();
-        if (wish.choice() == null || wish.choice().isEmpty()) {
+        if (FontCatalog.MINECRAFT.equals(wish.choice())) {
             status = Status.OFF;
             return;
         }

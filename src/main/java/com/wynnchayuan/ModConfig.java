@@ -2,6 +2,7 @@ package com.wynnchayuan;
 
 
 import com.wynnchayuan.capture.ChatLog;
+import com.wynnchayuan.font.FontCatalog;
 import com.wynnchayuan.font.FontTuning;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.TranslationCache;
@@ -883,7 +884,7 @@ public final class ModConfig {
 
     double nametagAngle = 6.0;
 
-    volatile String textFont = "";
+    volatile String textFont = FontCatalog.DEFAULT;
 
     volatile boolean textFontPaired = true;
 
@@ -894,7 +895,7 @@ public final class ModConfig {
     }
 
     public void setTextFont(String id) {
-        String v = id == null ? "" : id.strip();
+        String v = FontCatalog.normalise(id);
         if (!v.equals(textFont)) {
             textFont = v;
             save();
@@ -916,7 +917,7 @@ public final class ModConfig {
     }
 
     public void setFontTuningLive(String id, FontTuning tuning) {
-        if (id == null || id.isEmpty()) {
+        if (id == null || id.isEmpty() || FontCatalog.MINECRAFT.equals(id)) {
             return;
         }
         FontTuning v = tuning == null ? FontTuning.AUTO : tuning;

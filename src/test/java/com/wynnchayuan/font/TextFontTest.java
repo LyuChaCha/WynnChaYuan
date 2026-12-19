@@ -26,6 +26,22 @@ public final class TextFontTest {
 
     private TextFontTest() {}
 
+    private static void nonCjkLanguages() throws Exception {
+        Path empty = Files.createTempDirectory("wcy-font-lang");
+        for (String lang : java.util.List.of("en_us", "ru_ru", "es_es", "de_de", "fr_fr", "pt_br", "tr_tr",
+                "vi_vn", "th_th", "zh_tw", "")) {
+            BundledFont.Region region = BundledFont.region(lang);
+            check("遊戲語言 " + lang + " 用 jar 裡的繁中字型，不必下載",
+                    region == BundledFont.Region.TC
+                            && BundledFont.phase(region, empty) == BundledFont.Phase.READY
+                            && BundledFont.bytes(region, empty).isPresent());
+        }
+        check("簡中用 jar 裡的簡中字型", BundledFont.region("zh_cn") == BundledFont.Region.SC
+                && BundledFont.bytes(BundledFont.Region.SC, empty).isPresent());
+        check("日韓還沒下載時先用繁中", BundledFont.usable(BundledFont.Region.JP, empty) == BundledFont.Region.TC
+                && BundledFont.usable(BundledFont.Region.KR, empty) == BundledFont.Region.TC);
+    }
+
     public static void main(String[] args) throws Exception {
         System.out.println("=== 內附的思源黑體 ===");
         JsonObject manifest = JsonParser.parseString(
@@ -59,6 +75,7 @@ public final class TextFontTest {
             }
         }
         check("打進 jar 的字型不到 3.2 MB（未壓縮 " + inJar + "）", inJar < 3_200_000L);
+        nonCjkLanguages();
         System.out.println(failures == 0 ? "TextFont: 全部通過" : "TextFont: " + failures + " 項失敗");
         System.exit(failures == 0 ? 0 : 1);
     }
