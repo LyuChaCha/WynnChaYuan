@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from typing import Awaitable, Callable, Protocol
 
 from .chat import Wake, guess_intent, skip_reason, speaks_english, used_term
-from .gemini import GeminiError
+from .gemini import SELF_NAME, GeminiError
 from .lore import Lore, Term
 from .names import Hit, NameBook, describe, lookup
 
@@ -118,16 +118,16 @@ class Pocha:
     async def handle(self, msg: Message, earlier: Earlier) -> list[Reply]:
         if msg.is_bot or not self.allowed_here(msg):
             return []
-        try:
-            if self.wake.called(msg.content, msg.mentions_me):
-                return await self._woken(msg, earlier)
-            session = self.sessions.get(msg.channel_id)
-            if session:
-                session.last = self.clock()
-                return await self._translate(msg, session)
-            return []
-        finally:
-            self.history.setdefault(msg.channel_id, deque(maxlen=HISTORY_SIZE)).append((msg.author_name, msg.content))
+        record = self.history.setdefault(msg.channel_id, deque(maxlen=HISTORY_SIZE))
+        before = list(record)
+        record.append((msg.author_name, msg.content))
+        if self.wake.called(msg.content, msg.mentions_me):
+            return await self._woken(msg, earlier, before)
+        session = self.sessions.get(msg.channel_id)
+        if session:
+            session.last = self.clock()
+            return await self._translate(msg, session)
+        return []
 
     def sweep(self) -> list[tuple[int, str]]:
         now = self.clock()
@@ -141,7 +141,10 @@ class Pocha:
     def _say(self, ui: str, key: str, **values) -> str:
         return TEXT[ui][key].format(idle=self.idle_seconds // 60, **values)
 
-    async def _woken(self, msg: Message, earlier: Earlier) -> list[Reply]:
+    def _pause(self, error: GeminiError) -> float:
+        return self.clock() + max(error.retry_after or QUOTA_PAUSE_SECONDS, 10)
+
+    async def _woken(self, msg: Message, earlier: Earlier, before: list[tuple[str, str]]) -> list[Reply]:
         said = self.wake.strip(msg.content)
         ui = "en" if speaks_english(said) else "zh"
         try:
@@ -156,7 +159,7 @@ class Pocha:
             return await self._start(msg, ui, earlier)
         if intent == "ask":
             return [await self._ask(msg, ui, said, term.strip() or said)]
-        return [await self._chat(msg, ui, said)]
+        return [await self._chat(msg, ui, said, before)]
 
     async def _start(self, msg: Message, ui: str, earlier: Earlier) -> list[Reply]:
         session = self.sessions.get(msg.channel_id)
@@ -198,7 +201,7 @@ class Pocha:
             except GeminiError as error:
                 log.warning("查資料回答失敗（%s）", error.kind)
                 if error.kind == "quota":
-                    self.quota_until = self.clock() + QUOTA_PAUSE_SECONDS
+                    self.quota_until = self._pause(error)
         if not body:
             body = self._say(ui, "from_corpus") if hits or terms else self._say(ui, "unsure")
         embed = {"title": term[:250], "description": body[:3900], "color": EMBED_COLOUR,
@@ -211,10 +214,9 @@ class Pocha:
             embed["fields"].append({"name": self._say(ui, "sources_head"), "value": "\n".join(dict.fromkeys(links))[:1000]})
         return Reply(msg.id, embed=embed)
 
-    async def _chat(self, msg: Message, ui: str, said: str) -> Reply:
+    async def _chat(self, msg: Message, ui: str, said: str, history: list[tuple[str, str]]) -> Reply:
         hits = self.names().find(said)
         facts = [f"{hit.zh_tw or hit.local} = {hit.en}" for hit in hits]
-        history = list(self.history.get(msg.channel_id, []))
         if self.clock() < self.quota_until:
             return Reply(msg.id, text=self._say(ui, "chat_down"))
         try:
@@ -222,9 +224,13 @@ class Pocha:
         except GeminiError as error:
             log.warning("閒聊失敗（%s）", error.kind)
             if error.kind == "quota":
-                self.quota_until = self.clock() + QUOTA_PAUSE_SECONDS
+                self.quota_until = self._pause(error)
             return Reply(msg.id, text=self._say(ui, "chat_down"))
-        return Reply(msg.id, text=reply[:1800] or self._say(ui, "chat_down"))
+        reply = reply[:1800]
+        if not reply:
+            return Reply(msg.id, text=self._say(ui, "chat_down"))
+        self.history[msg.channel_id].append((SELF_NAME, reply))
+        return Reply(msg.id, text=reply)
 
     async def _translate(self, msg: Message, session: Session, force: bool = False) -> list[Reply]:
         hits = self.names().find(msg.content)
@@ -240,7 +246,7 @@ class Pocha:
                 log.warning("翻譯失敗（%s）", error.kind)
                 if error.kind != "quota":
                     return []
-                session.paused_until = self.clock() + QUOTA_PAUSE_SECONDS
+                session.paused_until = self._pause(error)
                 return [Reply(msg.id, text=self._say(session.ui, "quota"))]
         embed = self._embed(result, hits, session.ui)
         return [Reply(msg.id, embed=embed)] if embed else []

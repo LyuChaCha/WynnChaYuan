@@ -29,7 +29,8 @@
 
 1. 到 https://aistudio.google.com/apikey ，用 Google 帳號登入，按 **Create API key**。
 2. 金鑰貼進 `.env` 的 `GEMINI_API_KEY`。
-3. 預設模型是 `gemini-3.5-flash-lite`（便宜、有免費額度）。要換就在 `.env` 填 `GEMINI_MODEL`。
+3. 預設模型是 `gemini-3.5-flash-lite`（穩定版、有免費額度）。要換就在 `.env` 填 `GEMINI_MODEL=模型代碼`，例如 `gemini-3.1-flash-lite`、`gemini-3.6-flash`；可用的代碼與哪些有免費額度看 https://aistudio.google.com/docs/pricing 。改完重開機器人。
+   機器人呼叫的是 `https://generativelanguage.googleapis.com/v1beta/models/<模型>:generateContent`，金鑰放在 `x-goog-api-key` 標頭。
 4. 免費方案的內容 Google 會拿去改進產品；額度用完時機器人會回「現在翻不了，等一下再叫我」。
 
 ## 三、伺服器 ID
