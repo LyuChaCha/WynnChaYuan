@@ -15,6 +15,9 @@ on:
     paths:
       - 'src/main/resources/assets/wynnchayuan/translations/**'
       - 'tools/build-translate-index.py'
+      - 'tools/name_table.py'
+      - 'tools/name_mechanics.py'
+      - 'tools/fetch-majorids.py'
   workflow_dispatch:
 
 permissions:
