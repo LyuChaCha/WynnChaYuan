@@ -1,4 +1,5 @@
 import asyncio
+import random
 import tempfile
 import unittest
 from pathlib import Path
@@ -50,6 +51,7 @@ class FakeGemini:
         self.calls = []
         self.quota = False
         self.forget_glossary_once = False
+        self.chat_replies = []
 
     async def intent(self, text):
         self.calls.append(("intent", text))
@@ -80,19 +82,32 @@ class FakeGemini:
         self.calls.append(("answer", question, passages, facts))
         return "- Major ID：守護者（Guardian）讓 Devout Union 的傷害轉移提高。\n- 劇情：峽谷巨像是 Dogun 的守護者。"
 
-    async def chat(self, history, text, facts):
-        self.calls.append(("chat", history, text, facts))
+    async def chat(self, history, text, facts, avoid=None, fresh=False):
+        self.calls.append(("chat", history, text, facts, avoid, fresh))
+        if self.chat_replies:
+            return self.chat_replies.pop(0)
         return "可以 扁的就是綠茶"
 
 
-def make(clock=None):
+class Never(random.Random):
+    def random(self):
+        return 0.99
+
+
+class Always(random.Random):
+    def random(self):
+        return 0.0
+
+
+def make(clock=None, rng=None):
     folder = Path(tempfile.mkdtemp())
     (folder / "03-canyon.md").write_text(LORE, encoding="utf-8")
     brain = FakeGemini()
     now = [1000.0]
     bot = Pocha(brain, names=lambda: NameBook(TABLES), lore=lambda lore=Lore.from_folder(folder): lore,
                 wake=Wake(_list(DEFAULT_WAKE), _list(DEFAULT_CASUAL_WAKE)),
-                allowed_guilds=frozenset({GUILD}), idle_seconds=1800, clock=clock or (lambda: now[0]))
+                allowed_guilds=frozenset({GUILD}), idle_seconds=1800, clock=clock or (lambda: now[0]),
+                rng=rng or Never())
     return bot, brain, now
 
 
@@ -303,6 +318,54 @@ class AskAndChat(unittest.TestCase):
         brain.quota = True
         _, replies = Chat(bot).say("破茶滾蛋")
         self.assertIn("沒在翻", replies[0].text)
+
+
+class ChatContext(unittest.TestCase):
+    def test_channel_conversation_is_context(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        for i in range(20):
+            chat.say(f"第{i}句閒聊", author=10 + i % 3, name=["芋圓", "小明", "阿茶"][i % 3])
+        chat.say("破茶 你覺得呢", name="小明")
+        history = [c for c in brain.calls if c[0] == "chat"][0][1]
+        self.assertEqual(len(history), 15)
+        self.assertEqual(history[-1], ("小明", "第19句閒聊"))
+        self.assertEqual({who for who, _ in history}, {"芋圓", "小明", "阿茶"})
+        chat.say("芋圓剛剛說什麼")
+        _, replies = chat.say("胖呆 那你呢")
+        second = [c for c in brain.calls if c[0] == "chat"][1]
+        self.assertIn(("破茶", "可以 扁的就是綠茶"), second[1])
+        self.assertEqual(second[4], ["可以 扁的就是綠茶"])
+
+    def test_repeated_reply_is_rerolled(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        brain.chat_replies = ["你先", "你先啦", "我只是一包茶葉"]
+        chat.say("破茶 幫我")
+        _, replies = chat.say("破茶 幫我啦")
+        calls = [c for c in brain.calls if c[0] == "chat"]
+        self.assertEqual(len(calls), 3)
+        self.assertTrue(calls[2][5])
+        self.assertEqual(replies[0].text, "我只是一包茶葉")
+        self.assertEqual(list(bot.recent), ["你先", "我只是一包茶葉"])
+
+    def test_different_reply_is_kept(self):
+        bot, brain, _ = make()
+        chat = Chat(bot)
+        brain.chat_replies = ["你先", "晚餐吃土 我請"]
+        chat.say("破茶 幫我")
+        chat.say("破茶 晚餐吃什麼")
+        self.assertEqual(len([c for c in brain.calls if c[0] == "chat"]), 2)
+
+    def test_sometimes_only_reacts(self):
+        bot, brain, _ = make(rng=Always())
+        _, replies = Chat(bot).say("破茶你好可愛")
+        self.assertIsNotNone(replies[0].reaction)
+        self.assertIsNone(replies[0].text)
+        self.assertEqual([c for c in brain.calls if c[0] == "chat"], [])
+        bot, brain, _ = make(rng=Always())
+        _, replies = Chat(bot).say("破茶 晚餐吃什麼")
+        self.assertIsNone(replies[0].reaction)
 
 
 class Rules(unittest.TestCase):

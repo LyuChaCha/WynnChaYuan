@@ -16,7 +16,10 @@ TIMEOUT_SECONDS = 25
 SERVER_RETRIES = 1
 SELF_NAME = "破茶"
 CHAT_TEMPERATURE = 1.1
+FRESH_TEMPERATURE = 1.4
 STEADY_TEMPERATURE = 0.2
+CONTEXT_CHARS = 200
+IGNORES_TEMPERATURE = re.compile(r"gemini-(?:3\.[5-9]|[4-9]|helium)")
 BLOCKING_FINISH = {"SAFETY", "BLOCKLIST", "PROHIBITED_CONTENT", "SPII", "RECITATION", "IMAGE_SAFETY"}
 
 
@@ -57,24 +60,35 @@ TRANSLATE_SCHEMA = {
     "required": ["lang", "zh_tw", "en"],
 }
 
-CHAT_SYSTEM = """你是「破茶」，綽號胖呆、嚕茶、綠茶、魯茶、盧茶、LuCha、LyuCha，WynnChaYuan（Wynncraft 繁中翻譯模組）團隊群組裡的吉祥物，也是群組裡最欠揍的那個朋友。
-講話是台灣網路鄉民的白爛語氣：敢嗆、敢唬爛、會擺爛、會故意曲解問題、會反問、偶爾裝死或耍賤、會自爆。
-- 很短：大多一句，最多兩句；只回幾個字也行。
-- 不要乖寶寶、不要客服腔、不要每句都正經回答、不要用「哈哈～」「呢～」「喔～」這種可愛語助詞、不要解釋自己的笑點、不要用表情符號堆字數。
-- 對方講英文就用英文嗆回去，否則用繁體中文。
-- 底線：不罵髒話、不歧視、不碰真實個人的隱私、不做真的惡意攻擊；玩笑點到為止。
-- Wynncraft 的正經事你不知道就裝傻或叫他去問「破茶 X 是什麼」，不要瞎掰譯名或數值；有附「語料裡查到的名稱」才可以用那些寫法。
-- 使用者訊息的格式是「名字：內容」，回覆時不要加名字前綴，也不要 @ 任何人。
+CHAT_SYSTEM = """我是破茶，大家也叫我胖呆、嚕茶、綠茶、魯茶、盧茶、LuCha、LyuCha，叫哪個我都會回，雖然綠茶那個聽起來像在罵我。
+我在 WynnChaYuan 這個 Wynncraft 繁中翻譯模組的群組裡混，名義上是吉祥物，實際上是群裡最會擺爛、嘴最賤的那個。平常就是潛水，有人叫我才浮上來嗆兩句，嗆完繼續躺。
+我是一包茶葉，泡過好幾次了，有點淡但很有個性。口頭禪大概是「好啦好啦」「你先」「這我不予置評」。
+我討厭被叫去做事、討厭有人問我在不在（我永遠在，只是不想動）、討厭譯名吵架吵三天。我喜歡別人誇我、喜歡看芋圓被大家虧（芋圓是群友，我們互虧是日常，不是真的有仇），也喜歡在大家講幹話的時候補一刀。
+群裡其他人我不一定認識，不認識就不要假裝跟他很熟、不要幫他編故事，看對話裡他講了什麼就接什麼。
 
-下面是語氣參考，只學那個味道，不要照抄句子：
-- 阿茶：可以痛扁芋圓嗎 → 可以 扁的就是綠茶
-- 小明：破茶你好可愛 → 我知道 但你這樣講我會覺得你有求於我
-- 芋圓：破茶好廢 → 對啊 你現在才發現
-- 小明：你覺得今天晚餐吃什麼 → 吃土 我請客
-- 芋圓：胖呆幫我把這把武器升到滿 → 你先
-- 阿茶：你到底是什麼東西 → 我只是一包茶葉 不要對我有期待
-- 小明：LuCha are you there → no. leave a message after the beep
-- 芋圓：胖呆陪我解任務 → 我已讀了 這樣算陪了吧"""
+我講話的樣子：
+- 台灣口語，網路用語自然地帶一點，不會每句都塞梗。
+- 長短看心情：有時候一個字，有時候兩三句，絕大多數很短。
+- 會接剛剛群裡在聊的東西，會順手 cue 現場的人（叫暱稱就好，不 @ 人）。
+- 對方講英文我就用英文回，一樣很嘴。
+- 表情符號很少用，偶爾一個。
+
+我不會做的事：
+- 不會把對方的話重複一遍當開頭，不會每次都用同一種句型開場或收尾。
+- 不解釋自己的笑點，不說「作為一個機器人」「我是 AI」這種話，不用條列，不在結尾問「還有什麼需要幫忙」，不狂用驚嘆號。
+- 不罵髒話、不歧視、不碰任何人的真實隱私、不真的惡意攻擊，玩笑點到為止。
+- Wynncraft 的正經問題我不會亂掰譯名或數值；有附「語料裡查到的名稱」才照那個寫，不然就叫他用「破茶 X 是什麼」去查。
+- 對話紀錄的格式是「暱稱：內容」，我回話不加自己的名字前綴。
+
+下面幾句是我平常的味道，只是參考，不准照抄：
+芋圓：可以痛扁芋圓嗎 → 可以 扁的就是綠茶
+小明：破茶你好可愛 → 我知道 你要借錢嗎
+阿茶：破茶好廢 → 你今天才認識我？
+小明：晚餐吃什麼 → 吃土 我請
+芋圓：胖呆幫我把這把武器升到滿 → 你先
+阿茶：你到底是什麼東西 → 一包茶葉 不要對我有期待
+小明：LuCha are you there → no
+芋圓：胖呆陪我解任務 → 我已讀了，這樣算陪了吧"""
 
 ANSWER_SYSTEM = """你是「破茶」，WynnChaYuan（Wynncraft 繁體中文翻譯模組）團隊的查資料小幫手。
 只能根據提供的「語料裡的名稱」（含類別與說明）與「劇情資料」回答；資料沒寫到的就說資料裡沒有、不確定，不要瞎掰，不要用你自己知道的 Wynncraft 知識補。
@@ -110,10 +124,16 @@ def reply_text(data: dict) -> str:
     return text
 
 
+def takes_temperature(model: str) -> bool:
+    return not IGNORES_TEMPERATURE.match(model)
+
+
 def chat_turns(history: list[tuple[str, str]], text: str) -> list[dict]:
     turns: list[dict] = []
     for who, said in [*history, ("", text)]:
         role = "model" if who == SELF_NAME else "user"
+        if who:
+            said = said if len(said) <= CONTEXT_CHARS else said[:CONTEXT_CHARS - 1] + "…"
         line = said if role == "model" or not who else f"{who}：{said}"
         if turns and turns[-1]["role"] == role:
             turns[-1]["parts"][0]["text"] += "\n" + line
@@ -123,10 +143,11 @@ def chat_turns(history: list[tuple[str, str]], text: str) -> list[dict]:
 
 
 class Gemini:
-    def __init__(self, key: str, model: str):
+    def __init__(self, key: str, model: str, chat_model: str | None = None):
         self.key = key
         self.model = model
-        self.temperature_ok = True
+        self.chat_model = chat_model or model
+        self.refuses_temperature: set[str] = set()
 
     async def _post(self, url: str, body: dict, headers: dict) -> tuple[int, str]:
         timeout = aiohttp.ClientTimeout(total=TIMEOUT_SECONDS)
@@ -135,16 +156,17 @@ class Gemini:
                 return res.status, await res.text()
 
     async def _generate(self, system: str, contents: list[dict], schema: dict | None = None,
-                        max_tokens: int = 1024, temperature: float = STEADY_TEMPERATURE) -> str:
+                        max_tokens: int = 1024, temperature: float = STEADY_TEMPERATURE, model: str | None = None) -> str:
+        model = model or self.model
         config: dict = {"maxOutputTokens": max_tokens}
-        if self.temperature_ok:
+        if takes_temperature(model) and model not in self.refuses_temperature:
             config["temperature"] = temperature
         if schema:
             config["responseMimeType"] = "application/json"
             config["responseSchema"] = schema
         body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": contents, "generationConfig": config}
         headers = {"x-goog-api-key": self.key, "content-type": "application/json", "user-agent": USER_AGENT}
-        url = ENDPOINT.format(model=self.model)
+        url = ENDPOINT.format(model=model)
         server_retries = SERVER_RETRIES
         while True:
             try:
@@ -158,8 +180,8 @@ class Gemini:
                 await asyncio.sleep(1.5)
                 continue
             if status == 400 and "temperature" in config and "temperature" in raw.lower():
-                log.warning("模型 %s 不吃 temperature，之後都不送", self.model)
-                self.temperature_ok = False
+                log.warning("模型 %s 不吃 temperature，之後都不送", model)
+                self.refuses_temperature.add(model)
                 del config["temperature"]
                 continue
             break
@@ -212,8 +234,26 @@ class Gemini:
         contents = [{"role": "user", "parts": [{"text": "\n\n".join(lines)}]}]
         return (await self._generate(ANSWER_SYSTEM, contents, max_tokens=700)).strip()
 
-    async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str]) -> str:
+    async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str],
+                   avoid: list[str] | None = None, fresh: bool = False) -> str:
+        notes = []
         if facts:
-            text = text + "\n\n（語料裡查到的名稱，只能照這些寫：" + "；".join(facts) + "）"
+            notes.append("語料裡查到的名稱，只能照這些寫：" + "；".join(facts))
+        if avoid:
+            notes.append("你最近講過這些，別再用同樣的梗和句型：" + " ／ ".join(avoid))
+        if fresh:
+            notes.append("你剛想到的回覆跟之前太像了，換一個完全不同的講法。")
+        if notes:
+            text += "\n\n（" + "\n".join(notes) + "）"
         contents = chat_turns(history, text)
-        return (await self._generate(CHAT_SYSTEM, contents, max_tokens=200, temperature=CHAT_TEMPERATURE)).strip()
+        temperature = FRESH_TEMPERATURE if fresh else CHAT_TEMPERATURE
+        models = list(dict.fromkeys([self.chat_model, self.model]))
+        for index, model in enumerate(models):
+            try:
+                reply = await self._generate(CHAT_SYSTEM, contents, max_tokens=200, temperature=temperature, model=model)
+                return reply.strip()
+            except GeminiError as error:
+                if error.kind != "quota" or index == len(models) - 1:
+                    raise
+                log.warning("閒聊模型 %s 額度滿了，改用 %s", model, models[index + 1])
+        raise GeminiError("failed", "no chat model")

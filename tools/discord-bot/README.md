@@ -22,6 +22,7 @@
    - Read Message History（讀取訊息歷史）
    - Send Messages（傳送訊息）
    - Embed Links（嵌入連結）
+   - Add Reactions（新增反應；閒聊偶爾只回一個表情）
 
    用產生的網址把機器人邀進你們的伺服器。若沿用網站機器人的應用程式，也要用這個新網址再邀一次（舊的邀請沒有這些權限）。
 
@@ -29,7 +30,11 @@
 
 1. 到 https://aistudio.google.com/apikey ，用 Google 帳號登入，按 **Create API key**。
 2. 金鑰貼進 `.env` 的 `GEMINI_API_KEY`。
-3. 預設模型是 `gemini-3.5-flash-lite`（穩定版、有免費額度）。要換就在 `.env` 填 `GEMINI_MODEL=模型代碼`，例如 `gemini-3.1-flash-lite`、`gemini-3.6-flash`；可用的代碼與哪些有免費額度看 https://aistudio.google.com/docs/pricing 。改完重開機器人。
+3. 模型分兩個，都有免費額度：
+   - `GEMINI_MODEL`：翻譯、判斷意圖、查資料，預設 `gemini-3.5-flash-lite`（快、便宜、穩定）。
+   - `GEMINI_CHAT_MODEL`：閒聊，預設 `gemini-3.8-flash`（比較聰明，講話比較像人）。它的免費額度用完時，閒聊會自動改用 `GEMINI_MODEL`。
+   - 要換就在 `.env` 填模型代碼，例如 `gemini-3.1-flash-lite`、`gemini-3.6-flash`；可用的代碼與哪些有免費額度看 https://aistudio.google.com/docs/pricing 。改完重開機器人。
+   - Google 文件寫 3.5 以後的模型會忽略 temperature，所以閒聊的「隨機程度」只在 `gemini-3.1-flash-lite` 這類舊一點的模型有作用；新模型靠人設與防重複提示。
    機器人呼叫的是 `https://generativelanguage.googleapis.com/v1beta/models/<模型>:generateContent`，金鑰放在 `x-goog-api-key` 標頭。
 4. 免費方案的內容 Google 會拿去改進產品；額度用完時機器人會回「現在翻不了，等一下再叫我」。
 
@@ -56,7 +61,7 @@ Discord 使用者設定 → 進階 → 打開 **開發者模式**；在伺服器
 ## 六、隱私
 
 - 只有叫它的那則訊息會送 Gemini 判斷意圖；翻譯模式開著時，那個頻道的新訊息會送 Google Gemini 翻譯。
-- 閒聊會帶同頻道最近幾則訊息當上下文，只放在記憶體，重開就沒了。
+- 閒聊會帶同頻道最近 15 則訊息（每則截短）與它自己最近 10 則回覆當上下文，只放在記憶體，重開就沒了。
 - 機器人不存任何訊息；對外連線只用通用的 User-Agent。
 
 ## 七、測試

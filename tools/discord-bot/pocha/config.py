@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_CHAT_MODEL = "gemini-3.8-flash"
 DEFAULT_NAMES_URL = "https://raw.githubusercontent.com/LyuChaCha/WynnChaYuan/translate-index/names-{lang}.json"
 DEFAULT_WAKE = "破茶,胖呆,嚕茶,綠茶,魯茶,盧茶,LuCha,LyuCha"
 DEFAULT_CASUAL_WAKE = "綠茶"
@@ -20,6 +21,7 @@ class Config:
     discord_token: str
     gemini_key: str
     gemini_model: str
+    gemini_chat_model: str
     allowed_guilds: frozenset[int]
     wake_names: list[str]
     casual_wake_names: list[str]
@@ -37,6 +39,7 @@ class Config:
             discord_token=os.getenv("DISCORD_TOKEN", "").strip(),
             gemini_key=os.getenv("GEMINI_API_KEY", "").strip(),
             gemini_model=os.getenv("GEMINI_MODEL", "").strip() or DEFAULT_MODEL,
+            gemini_chat_model=os.getenv("GEMINI_CHAT_MODEL", "").strip() or DEFAULT_CHAT_MODEL,
             allowed_guilds=guilds,
             wake_names=_list(os.getenv("WAKE_NAMES", "")) or _list(DEFAULT_WAKE),
             casual_wake_names=_list(os.getenv("CASUAL_WAKE_NAMES", DEFAULT_CASUAL_WAKE)),

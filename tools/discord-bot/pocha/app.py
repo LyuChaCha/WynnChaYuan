@@ -29,7 +29,7 @@ class PochaClient(discord.Client):
         self.names = NameStore(config.names_url, config.data_dir / "names")
         self.lore = LoreStore(config.data_dir / "lore", config.lore_dir)
         self.pocha = Pocha(
-            brain=Gemini(config.gemini_key, config.gemini_model),
+            brain=Gemini(config.gemini_key, config.gemini_model, config.gemini_chat_model),
             names=lambda: self.names.book,
             lore=lambda: self.lore.lore,
             wake=Wake(config.wake_names, config.casual_wake_names),
@@ -44,7 +44,8 @@ class PochaClient(discord.Client):
         self.loop.create_task(self._sweep_loop())
 
     async def on_ready(self) -> None:
-        log.info("登入為 %s，允許的伺服器：%s，模型：%s", self.user, sorted(self.config.allowed_guilds), self.config.gemini_model)
+        log.info("登入為 %s，允許的伺服器：%s，模型：%s，閒聊模型：%s", self.user, sorted(self.config.allowed_guilds),
+                 self.config.gemini_model, self.config.gemini_chat_model)
 
     async def _refresh_loop(self) -> None:
         while not self.is_closed():
@@ -125,6 +126,12 @@ class PochaClient(discord.Client):
             await self._send(known.get(reply.to, message), reply)
 
     async def _send(self, target: discord.Message, reply: Reply) -> None:
+        if reply.reaction:
+            try:
+                await target.add_reaction(reply.reaction)
+            except discord.HTTPException as error:
+                log.warning("加不了反應：%s", error)
+            return
         embed = discord.Embed.from_dict(reply.embed) if reply.embed else None
         try:
             await target.reply(content=reply.text, embed=embed, mention_author=False, allowed_mentions=QUIET)

@@ -5,7 +5,8 @@ import unittest
 from unittest import mock
 
 from pocha import gemini as gemini_module
-from pocha.gemini import CHAT_SYSTEM, CHAT_TEMPERATURE, SELF_NAME, STEADY_TEMPERATURE, Gemini, GeminiError, chat_turns
+from pocha.gemini import (CHAT_SYSTEM, CHAT_TEMPERATURE, CONTEXT_CHARS, FRESH_TEMPERATURE, SELF_NAME,
+                          STEADY_TEMPERATURE, Gemini, GeminiError, chat_turns)
 
 EXAMPLE = "請問任務-蛛群登巔 要把補給送到Enduyn 隊長 但補給沒有了應該怎做"
 
@@ -19,9 +20,22 @@ def ok(text, finish="STOP"):
     })
 
 
+MAIN = "gemini-3.5-flash-lite"
+CHAT = "gemini-3.8-flash"
+OLD = "gemini-3.1-flash-lite"
+
+
+def model_of(url):
+    return url.rsplit("/", 1)[1].split(":")[0]
+
+
+def quota():
+    return 429, json.dumps({"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "quota"}})
+
+
 class Scripted(Gemini):
-    def __init__(self, *responses):
-        super().__init__("test-key", "gemini-3.5-flash-lite")
+    def __init__(self, *responses, model=MAIN, chat_model=CHAT):
+        super().__init__("test-key", model, chat_model)
         self.responses = list(responses)
         self.sent = []
 
@@ -66,20 +80,59 @@ class Requests(unittest.TestCase):
         self.assertEqual([c["role"] for c in body["contents"]], ["user", "model", "user"])
         self.assertEqual(body["contents"][2]["parts"][0]["text"], "小明：哈哈\n阿茶：可以痛扁芋圓嗎")
 
-    def test_temperatures(self):
-        bot = Scripted(ok("你先"), ok('{"lang":"en","zh_tw":"嗨","en":""}'), ok("答案"))
+    def test_models_split(self):
+        bot = Scripted(ok("你先"), ok('{"lang":"en","zh_tw":"嗨","en":""}'), ok("答案"), ok('{"intent":"chat","term":""}'))
         run(bot.chat([], "芋圓：胖呆幫我", []))
         run(bot.translate("hi", []))
         run(bot.answer("問題", ["資料"], []))
+        run(bot.intent("嗨"))
+        self.assertEqual([model_of(s[0]) for s in bot.sent], [CHAT, MAIN, MAIN, MAIN])
+
+    def test_chat_falls_back_to_main_model_on_quota(self):
+        bot = Scripted(quota(), ok("你先"))
+        self.assertEqual(run(bot.chat([], "芋圓：嗨", [])), "你先")
+        self.assertEqual([model_of(s[0]) for s in bot.sent], [CHAT, MAIN])
+        bot = Scripted(quota(), quota())
+        with self.assertRaises(GeminiError) as caught:
+            run(bot.chat([], "芋圓：嗨", []))
+        self.assertEqual(caught.exception.kind, "quota")
+
+    def test_temperatures(self):
+        bot = Scripted(ok("你先"), ok("你先啦"), ok('{"lang":"en","zh_tw":"嗨","en":""}'), ok("答案"),
+                       model=OLD, chat_model=OLD)
+        run(bot.chat([], "芋圓：胖呆幫我", []))
+        run(bot.chat([], "芋圓：胖呆幫我", [], fresh=True))
+        run(bot.translate("hi", []))
+        run(bot.answer("問題", ["資料"], []))
         temps = [sent[1]["generationConfig"]["temperature"] for sent in bot.sent]
-        self.assertEqual(temps, [CHAT_TEMPERATURE, STEADY_TEMPERATURE, STEADY_TEMPERATURE])
-        self.assertGreaterEqual(CHAT_TEMPERATURE, 1.0)
+        self.assertEqual(temps, [CHAT_TEMPERATURE, FRESH_TEMPERATURE, STEADY_TEMPERATURE, STEADY_TEMPERATURE])
         self.assertLessEqual(STEADY_TEMPERATURE, 0.3)
+
+    def test_newer_models_get_no_temperature(self):
+        bot = Scripted(ok("你先"), ok('{"lang":"en","zh_tw":"嗨","en":""}'))
+        run(bot.chat([], "芋圓：嗨", []))
+        run(bot.translate("hi", []))
+        for sent in bot.sent:
+            self.assertNotIn("temperature", sent[1]["generationConfig"])
+
+    def test_context_and_avoid_list(self):
+        long = "很長" * 200
+        history = [("芋圓", "剛剛那隻王好難"), ("小明", long), (SELF_NAME, "你先")]
+        bot = Scripted(ok("我只是一包茶葉"))
+        run(bot.chat(history, "阿茶：破茶你覺得呢", [], avoid=["你先", "吃土 我請"]))
+        contents = bot.sent[0][1]["contents"]
+        self.assertEqual([c["role"] for c in contents], ["user", "model", "user"])
+        first = contents[0]["parts"][0]["text"].split("\n")
+        self.assertEqual(first[0], "芋圓：剛剛那隻王好難")
+        self.assertEqual(len(first[1]), len("小明：") + CONTEXT_CHARS)
+        last = contents[2]["parts"][0]["text"]
+        self.assertTrue(last.startswith("阿茶：破茶你覺得呢"))
+        self.assertIn("你先 ／ 吃土 我請", last)
 
     def test_persona_has_examples(self):
         self.assertIn("可以 扁的就是綠茶", CHAT_SYSTEM)
         self.assertGreaterEqual(CHAT_SYSTEM.count(" → "), 5)
-        self.assertIn("不要照抄", CHAT_SYSTEM)
+        self.assertIn("不准照抄", CHAT_SYSTEM)
         bot = Scripted(ok("你先"))
         run(bot.chat([], "芋圓：嗨", []))
         self.assertEqual(bot.sent[0][1]["systemInstruction"]["parts"][0]["text"], CHAT_SYSTEM)
@@ -87,7 +140,7 @@ class Requests(unittest.TestCase):
     def test_drops_temperature_when_model_refuses(self):
         refused = (400, json.dumps({"error": {"code": 400, "status": "INVALID_ARGUMENT",
                                               "message": "temperature is not supported for this model"}}))
-        bot = Scripted(refused, ok("你先"), ok("我只是一包茶葉"))
+        bot = Scripted(refused, ok("你先"), ok("我只是一包茶葉"), model=OLD, chat_model=OLD)
         self.assertEqual(run(bot.chat([], "芋圓：嗨", [])), "你先")
         self.assertNotIn("temperature", bot.sent[1][1]["generationConfig"])
         run(bot.chat([], "芋圓：你是什麼", []))
@@ -105,7 +158,7 @@ class Requests(unittest.TestCase):
 
 class Failures(unittest.TestCase):
     def expect(self, kind, *responses):
-        bot = Scripted(*responses)
+        bot = Scripted(*responses, chat_model=MAIN)
         with self.assertRaises(GeminiError) as caught:
             run(bot.chat([], "嗨", []))
         self.assertEqual(caught.exception.kind, kind)

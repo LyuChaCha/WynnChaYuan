@@ -2,8 +2,11 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import random
+import re
 import time
 from collections import deque
+from difflib import SequenceMatcher
 from dataclasses import dataclass, field
 from typing import Awaitable, Callable, Protocol
 
@@ -15,7 +18,12 @@ from .names import Hit, NameBook, describe, explain, heading, lookup, split_hint
 log = logging.getLogger("pocha")
 
 EMBED_COLOUR = 0x7FD08A
-HISTORY_SIZE = 8
+HISTORY_SIZE = 15
+RECENT_REPLIES = 10
+SIMILAR = 0.6
+REACTION_CHANCE = 0.08
+REACTIONS = ("😏", "🙄", "🫠", "😎", "🍵", "👀")
+REACT_BAIT = re.compile(r"可愛|好棒|好強|厲害|讚|喜歡你|愛你|好廢|廢物|好爛|笨|蠢|很吵|閉嘴|cute|love you|useless|dumb", re.I)
 QUOTA_PAUSE_SECONDS = 120
 MEANINGS = 4
 LANG_NAMES = {"zh": "中文", "en": "English", "ja": "日本語", "ko": "한국어", "ru": "Русский", "th": "ไทย"}
@@ -80,6 +88,7 @@ class Reply:
     to: int
     text: str | None = None
     embed: dict | None = None
+    reaction: str | None = None
 
 
 class Brain(Protocol):
@@ -89,7 +98,8 @@ class Brain(Protocol):
 
     async def answer(self, question: str, passages: list[str], facts: list[str]) -> str: ...
 
-    async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str]) -> str: ...
+    async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str],
+                   avoid: list[str] | None = None, fresh: bool = False) -> str: ...
 
 
 @dataclass
@@ -105,7 +115,8 @@ Earlier = Callable[[], Awaitable[list[Message]]]
 
 class Pocha:
     def __init__(self, brain: Brain, names: Callable[[], NameBook], lore: Callable[[], Lore], wake: Wake,
-                 allowed_guilds: frozenset[int], idle_seconds: int = 1800, clock: Callable[[], float] = time.monotonic):
+                 allowed_guilds: frozenset[int], idle_seconds: int = 1800, clock: Callable[[], float] = time.monotonic,
+                 rng: random.Random | None = None):
         self.brain = brain
         self.names = names
         self.lore = lore
@@ -116,6 +127,8 @@ class Pocha:
         self.sessions: dict[int, Session] = {}
         self.history: dict[int, deque] = {}
         self.quota_until = 0.0
+        self.rng = rng or random.Random()
+        self.recent: deque[str] = deque(maxlen=RECENT_REPLIES)
 
     def allowed_here(self, msg: Message) -> bool:
         return msg.guild_id is not None and msg.guild_id in self.allowed
@@ -230,13 +243,27 @@ class Pocha:
             line += f"\n  英文說明：{english}" + (f"\n  譯文說明：{local}" if local else "")
         return line
 
+    def _echo(self, reply: str) -> float:
+        return max((SequenceMatcher(None, reply, old).ratio() for old in self.recent), default=0.0)
+
     async def _chat(self, msg: Message, ui: str, said: str, history: list[tuple[str, str]]) -> Reply:
+        if REACT_BAIT.search(said) and self.rng.random() < REACTION_CHANCE:
+            return Reply(msg.id, reaction=self.rng.choice(REACTIONS))
         hits = self.names().find(said)
         facts = [f"{hit.zh_tw or hit.local} = {hit.en}" for hit in hits]
         if self.clock() < self.quota_until:
             return Reply(msg.id, text=self._say(ui, "chat_down"))
+        text = f"{msg.author_name}：{msg.content}"
+        avoid = list(self.recent)
         try:
-            reply = await self.brain.chat(history, f"{msg.author_name}：{msg.content}", facts)
+            reply = await self.brain.chat(history, text, facts, avoid)
+            if reply and self._echo(reply) >= SIMILAR:
+                try:
+                    again = await self.brain.chat(history, text, facts, avoid, fresh=True)
+                    if again and self._echo(again) < self._echo(reply):
+                        reply = again
+                except GeminiError as error:
+                    log.warning("重抽失敗（%s），用第一次的", error.kind)
         except GeminiError as error:
             log.warning("閒聊失敗（%s）", error.kind)
             if error.kind == "quota":
@@ -246,6 +273,7 @@ class Pocha:
         if not reply:
             return Reply(msg.id, text=self._say(ui, "chat_down"))
         self.history[msg.channel_id].append((SELF_NAME, reply))
+        self.recent.append(reply)
         return Reply(msg.id, text=reply)
 
     async def _translate(self, msg: Message, session: Session, force: bool = False) -> list[Reply]:
