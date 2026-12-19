@@ -1,5 +1,6 @@
 package com.wynnchayuan.game;
 
+import com.mojang.blaze3d.font.GlyphBitmap;
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.NativeImage;
 import net.minecraft.client.gui.components.toasts.ToastManager;
@@ -76,6 +77,8 @@ public interface Game {
     String territoryAt(Vec3 position);
 
     void onItemTooltip(Consumer<TooltipEvent> handler);
+
+    GlyphBitmap lowered(GlyphBitmap bitmap, float dy);
 
     final class Holder {
 

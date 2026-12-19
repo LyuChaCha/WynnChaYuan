@@ -1,7 +1,9 @@
 package com.wynnchayuan.mc;
 
 import com.mojang.blaze3d.Blaze3D;
+import com.mojang.blaze3d.font.GlyphBitmap;
 import com.mojang.blaze3d.platform.InputConstants;
+import com.mojang.renderpearl.api.textures.GpuTexture;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.wynnchayuan.client.ui.Surface;
 import com.wynnchayuan.game.Game;
@@ -227,5 +229,68 @@ public final class McGame implements Game {
     @Override
     public void onItemTooltip(Consumer<TooltipEvent> handler) {
         WynntilsMod.registerEventListener(new McItemTooltips(handler));
+    }
+
+    @Override
+    public GlyphBitmap lowered(GlyphBitmap bitmap, float dy) {
+        return dy == 0 ? bitmap : new LoweredGlyph(bitmap, dy);
+    }
+
+    private record LoweredGlyph(GlyphBitmap glyph, float dy) implements GlyphBitmap {
+
+        @Override
+        public int getPixelWidth() {
+            return glyph.getPixelWidth();
+        }
+
+        @Override
+        public int getPixelHeight() {
+            return glyph.getPixelHeight();
+        }
+
+        @Override
+        public void upload(int x, int y, GpuTexture texture) {
+            glyph.upload(x, y, texture);
+        }
+
+        @Override
+        public boolean isColored() {
+            return glyph.isColored();
+        }
+
+        @Override
+        public float getOversample() {
+            return glyph.getOversample();
+        }
+
+        @Override
+        public float getLeft() {
+            return glyph.getLeft();
+        }
+
+        @Override
+        public float getRight() {
+            return glyph.getRight();
+        }
+
+        @Override
+        public float getTop() {
+            return glyph.getTop() + dy;
+        }
+
+        @Override
+        public float getBottom() {
+            return glyph.getBottom() + dy;
+        }
+
+        @Override
+        public float getBearingLeft() {
+            return glyph.getBearingLeft();
+        }
+
+        @Override
+        public float getBearingTop() {
+            return glyph.getBearingTop() - dy;
+        }
     }
 }

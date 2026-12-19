@@ -501,6 +501,20 @@ public final class SettingsViewTest {
         view.key(SettingsView.KEY_ESC, false);
         must("Esc 先收色盤，不是關掉整個畫面", !view.popoverOpen());
 
+        view.showTab(1);
+        for (int i = 0; i < 30; i++) {
+            view.scroll(-1);
+        }
+        render(view, 640, 360, 1);
+        c = render(view, 640, 360, 3);
+        ImageIO.write(c.image, "png", new File(out, "zh_tw-look-font.png"));
+        SettingsView.Placed fontChoice = find(view, "font.choice");
+        view.mouseDown(fontChoice.ctrlLeft() + 20, fontChoice.y() + fontChoice.h() / 2, 0);
+        must("點字型下拉會打開選單", view.popoverOpen());
+        c = render(view, 640, 360, 3);
+        ImageIO.write(c.image, "png", new File(out, "zh_tw-font-dropdown.png"));
+        view.key(SettingsView.KEY_ESC, false);
+
         view.showTab(2);
         render(view, 640, 360, 1);
         SettingsView.Placed language = find(view, "data.language");
@@ -848,6 +862,17 @@ public final class SettingsViewTest {
             return apply ? r.apply(() -> false, () -> { }) : r;
         }
 
+        private Row fontSelect() {
+            init("font.choice", "");
+            return Row.select("font.choice", () -> tr("font.choice"), () -> tr("font.choice.hint"))
+                    .choices(() -> List.of(
+                            new Row.Choice("", tr("font.choice.minecraft"), "MC", true),
+                            new Row.Choice("source-han-sans", tr("font.choice.bundled"), "TC", false),
+                            new Row.Choice("file:GenSenRounded-M.ttc", "GenSenRounded-M.ttc", "TTC", false)))
+                    .current(() -> (String) values.get("font.choice"))
+                    .choose(v -> values.put("font.choice", v));
+        }
+
         private Row action(String id, String labelKey) {
             return Row.action(id, () -> tr(id), () -> tr(id + ".hint")).label(() -> tr(labelKey));
         }
@@ -903,6 +928,13 @@ public final class SettingsViewTest {
                     toggle("dialogue.overlays", true, null));
             List<Row> look = List.of(colour("panel.colour"), colour("panel.theme"),
                     toggle("look.leaves", true, null));
+            List<Row> font = List.of(fontSelect(),
+                    slider("font.size", 12, 32, 18, false),
+                    slider("font.offset", -8, 8, 0, false),
+                    toggle("font.paired", true, null),
+                    Row.status("font.status", () -> tr("font.status"), () -> tr("font.status.hint"))
+                            .label(() -> tr("font.status.off")),
+                    action("font.folder", "font.folder.button"));
             List<Row> langs = List.of(
                     select("data.language", true, "data.language.auto"),
                     select("data.fallback", true, "data.fallback.auto"),
@@ -937,7 +969,8 @@ public final class SettingsViewTest {
                     group("group.overview.names", false, names),
                     group("group.mods", false, mods)), true));
             tabs.add(tab("look", Icons.Icon.SCROLL, Preview.Scene.PANEL,
-                    group("group.place", false, place), group("group.look", false, look)));
+                    group("group.place", false, place), group("group.look", false, look),
+                    group("group.font", false, font)));
             tabs.add(tab("lang", Icons.Icon.GLOBE, Preview.Scene.DATA, group("group.lang", false, langs)));
             tabs.add(tab("data", Icons.Icon.BOOK, Preview.Scene.DATA,
                     group("group.tools", true, tools), group("group.collect", false, collect)));
