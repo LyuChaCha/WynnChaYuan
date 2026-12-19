@@ -14,7 +14,8 @@
 
 輸出 <語言>.json：{"files": [檔名…], "rows": [[檔號, 鍵或 null, 原文, 譯文, 說話者?], …]}
 扁平檔的鍵就是原文，所以寫 null 省空間；任務檔的鍵是條目編號。
-另外寫 meta.json：{"built": 時間, "commit": 這份語料的 commit}。
+另外寫 meta.json：{"built": 時間, "commit": 這份語料的 commit}，
+以及 Discord 機器人認名稱用的 names-<語言>.json（見 name_table.py）。
 """
 from __future__ import annotations
 
@@ -25,6 +26,8 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+
+from name_table import write_all as write_name_tables
 
 ROOT = Path(__file__).resolve().parent.parent
 TR = ROOT / "src/main/resources/assets/wynnchayuan/translations"
@@ -69,6 +72,7 @@ def main() -> int:
         text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
         (out / f"{lang}.json").write_text(text, encoding="utf-8")
         print(f"{lang}: {len(data['files'])} 個檔、{len(data['rows'])} 條、{len(text.encode('utf-8')) // 1024} KB")
+    write_name_tables(TR, out, langs, ROOT)
     try:
         commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
                                 encoding="utf-8").stdout.strip()
