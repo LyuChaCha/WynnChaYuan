@@ -166,7 +166,7 @@ public final class SubViewsTest {
         float[] r = view.spot(key);
         must("找得到 " + key, r != null);
         if (r != null) {
-            view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, 0);
+            view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, Surface.MOUSE_LEFT);
             view.mouseUp();
         }
     }
@@ -211,7 +211,7 @@ public final class SubViewsTest {
         render(view, "zh_tw", 640, 360, 1, -100, -100);
         press(view, "t:dismiss");
         must("勾「不再自動顯示」", dismissed[0]);
-        view.mouseDown(5, 5, 0);
+        view.mouseDown(5, 5, Surface.MOUSE_LEFT);
         must("點卡片外面不會關（要讀過才走）", closes[0] == 0);
         press(view, "b:ok");
         must("按「知道了」才關", closes[0] == 1);
@@ -422,7 +422,7 @@ public final class SubViewsTest {
         FirstRunView view = new FirstRunView(shell, host);
         render(view, "zh_tw", 640, 360, 1, -100, -100);
         must("首次啟動先問同意", view.step() == FirstRunView.Step.CONSENT);
-        view.mouseDown(3, 3, 0);
+        view.mouseDown(3, 3, Surface.MOUSE_LEFT);
         must("點卡片外面不會關（要回答才走）", host.calls.isEmpty());
         must("Enter 不會替玩家按同意", !view.key(Surface.KEY_ENTER, false) && host.calls.isEmpty());
         scrollTo(view, "b:policy");
@@ -561,7 +561,7 @@ public final class SubViewsTest {
         if (a == null || b == null) {
             return;
         }
-        view.mouseDown(b[0] + 20, b[1] + 3, 0);
+        view.mouseDown(b[0] + 20, b[1] + 3, Surface.MOUSE_LEFT);
         view.mouseDrag(a[0] + 20, a[1] + 3);
         view.mouseUp();
         AwtCanvas shot = render(view, "zh_tw", 640, 360, 2, a[0] + 60, a[1] + 3);
@@ -572,7 +572,7 @@ public final class SubViewsTest {
                         && chat.copied.get(2) == chat.all.get(last).key());
 
         float[] mid = view.spot("row:" + (last - 1));
-        view.mouseDown(mid[0] + 20, mid[1] + 3, 0);
+        view.mouseDown(mid[0] + 20, mid[1] + 3, Surface.MOUSE_LEFT);
         view.mouseUp();
         chat.copied.clear();
         view.key('C', true);
@@ -584,12 +584,12 @@ public final class SubViewsTest {
         render(view, "zh_tw", 640, 360, 1, -100, -100);
         float[] one = view.spot("row:" + last);
         chat.copied.clear();
-        view.mouseDown(one[0] + 20, one[1] + 3, 1);
+        view.mouseDown(one[0] + 20, one[1] + 3, Surface.MOUSE_RIGHT);
         view.mouseUp();
         must("快速模式右鍵：直接複製那一則文字", chat.copied.size() == 1
                 && chat.copied.get(0) == chat.all.get(last).key());
         must("右鍵不拍圖", view.pendingShot() == null);
-        view.mouseDown(one[0] + 20, one[1] + 3, 0);
+        view.mouseDown(one[0] + 20, one[1] + 3, Surface.MOUSE_LEFT);
         view.mouseUp();
         must("左鍵還沒畫出來之前不拍", view.pendingShot() == null);
         AwtCanvas card = render(view, "zh_tw", 640, 360, 2, -100, -100);
@@ -609,11 +609,11 @@ public final class SubViewsTest {
         render(dock, "zh_tw", 640, 360, 1, -100, -100);
         float[] row = dock.spot("row:" + (docked.all.size() - 1));
         must("貼齊聊天欄：最新一則在面板裡", row != null && row[1] + row[3] <= 360 - 16);
-        must("面板外面的點擊交還給聊天畫面", !dock.mouseDown(600, 200, 0));
+        must("面板外面的點擊交還給聊天畫面", !dock.mouseDown(600, 200, Surface.MOUSE_LEFT));
         must("沒選取時 Ctrl+C 交給輸入框", !dock.key('C', true));
         must("上下鍵交給聊天的輸入歷史", !dock.key(Surface.KEY_UP, false));
         if (row != null) {
-            dock.mouseDown(row[0] + 20, row[1] + 3, 0);
+            dock.mouseDown(row[0] + 20, row[1] + 3, Surface.MOUSE_LEFT);
             dock.mouseUp();
         }
         AwtCanvas dockShot = render(dock, "zh_tw", 640, 360, 2, row == null ? -100 : row[0] + 40,
@@ -625,14 +625,14 @@ public final class SubViewsTest {
         must("捲軸抓得到", bar != null && bar[3] > 20);
         if (bar != null) {
             float bx = bar[0] + bar[2] / 2f;
-            dock.mouseDown(bx, bar[1] + 1, 0);
+            dock.mouseDown(bx, bar[1] + 1, Surface.MOUSE_LEFT);
             dock.mouseUp();
             for (int i = 0; i < 3; i++) {
                 render(dock, "zh_tw", 640, 360, 1, -100, -100);
             }
             float[] oldest = dock.spot("row:0");
             must("點捲軸最上面就跳到最舊的一則", oldest != null && oldest[3] > 0);
-            dock.mouseDown(bx, bar[1] + 1, 0);
+            dock.mouseDown(bx, bar[1] + 1, Surface.MOUSE_LEFT);
             dock.mouseDrag(bx, bar[1] + bar[3]);
             dock.mouseUp();
             for (int i = 0; i < 3; i++) {
