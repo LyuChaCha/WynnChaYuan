@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import contextlib
 import logging
 
 import discord
@@ -16,6 +17,7 @@ log = logging.getLogger("pocha.app")
 
 QUIET = discord.AllowedMentions(everyone=False, users=False, roles=False, replied_user=False)
 EARLIER_LIMIT = 15
+NEEDED = "需要檢視頻道／傳送訊息／讀取訊息歷史"
 
 
 class PochaClient(discord.Client):
@@ -26,6 +28,7 @@ class PochaClient(discord.Client):
         intents.message_content = True
         super().__init__(intents=intents, allowed_mentions=QUIET)
         self.config = config
+        self.warned_channels: set[int] = set()
         self.names = NameStore(config.names_url, config.data_dir / "names")
         self.lore = LoreStore(config.data_dir / "lore", config.lore_dir)
         self.pocha = Pocha(
@@ -65,8 +68,40 @@ class PochaClient(discord.Client):
                 if channel is not None:
                     try:
                         await channel.send(text)
+                    except discord.Forbidden as error:
+                        self._no_access(channel, error)
                     except discord.HTTPException as error:
                         log.warning("自動離開的通知送不出去：%s", error)
+
+    def _no_access(self, channel, error: Exception | None = None) -> None:
+        if channel.id in self.warned_channels:
+            return
+        self.warned_channels.add(channel.id)
+        log.warning("頻道 %s 沒有權限：%s%s", getattr(channel, "name", channel.id), NEEDED, f"（{error}）" if error else "")
+
+    def _can_talk(self, channel) -> bool:
+        me = channel.guild.me if getattr(channel, "guild", None) else None
+        if me is None:
+            return True
+        allowed = channel.permissions_for(me)
+        thread = isinstance(channel, discord.Thread)
+        can_send = allowed.send_messages_in_threads if thread else allowed.send_messages
+        return allowed.view_channel and allowed.read_message_history and can_send
+
+    @contextlib.asynccontextmanager
+    async def _typing(self, channel):
+        indicator = channel.typing()
+        try:
+            await indicator.__aenter__()
+        except discord.HTTPException as error:
+            log.debug("顯示正在輸入失敗：%s", error)
+            yield
+            return
+        try:
+            yield
+        finally:
+            with contextlib.suppress(discord.HTTPException):
+                await indicator.__aexit__(None, None, None)
 
     def _wrap(self, message: discord.Message, reply_to: Message | None = None) -> Message:
         return Message(
@@ -97,9 +132,12 @@ class PochaClient(discord.Client):
             return
         if message.guild.id not in self.config.allowed_guilds:
             return
+        woken = self.pocha.wake.called(message.content or "", self.user is not None and self.user in message.mentions)
+        if (woken or message.channel.id in self.pocha.sessions) and not self._can_talk(message.channel):
+            self._no_access(message.channel)
+            return
         known = {message.id: message}
         replied = None
-        woken = self.pocha.wake.called(message.content or "", self.user is not None and self.user in message.mentions)
         if woken:
             original = await self._replied(message)
             if original is not None:
@@ -112,13 +150,15 @@ class PochaClient(discord.Client):
                 async for older in message.channel.history(limit=EARLIER_LIMIT, before=message):
                     known[older.id] = older
                     found.append(self._wrap(older))
+            except discord.Forbidden as error:
+                self._no_access(message.channel, error)
             except discord.HTTPException as error:
                 log.warning("讀不到前面的訊息：%s", error)
             return found
 
         msg = self._wrap(message, replied)
-        if woken:
-            async with message.channel.typing():
+        if woken or message.channel.id in self.pocha.sessions:
+            async with self._typing(message.channel):
                 replies = await self.pocha.handle(msg, earlier)
         else:
             replies = await self.pocha.handle(msg, earlier)
@@ -129,11 +169,15 @@ class PochaClient(discord.Client):
         if reply.reaction:
             try:
                 await target.add_reaction(reply.reaction)
+            except discord.Forbidden:
+                log.debug("頻道 %s 不能加反應", getattr(target.channel, "name", target.channel.id))
             except discord.HTTPException as error:
                 log.warning("加不了反應：%s", error)
             return
         embed = discord.Embed.from_dict(reply.embed) if reply.embed else None
         try:
             await target.reply(content=reply.text, embed=embed, mention_author=False, allowed_mentions=QUIET)
+        except discord.Forbidden as error:
+            self._no_access(target.channel, error)
         except discord.HTTPException as error:
             log.warning("回覆送不出去：%s", error)

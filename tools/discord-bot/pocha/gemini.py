@@ -4,6 +4,10 @@ import asyncio
 import json
 import logging
 import re
+import time
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from typing import Callable
 
 import aiohttp
 
@@ -12,8 +16,19 @@ from .store import USER_AGENT
 log = logging.getLogger("pocha.gemini")
 
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-TIMEOUT_SECONDS = 25
+QUICK_TIMEOUT = 20
+ANSWER_TIMEOUT = 40
+CHAT_TIMEOUT = 40
+CHAT_FALLBACK_RESERVE = 15
+SLOW_STREAK = 3
+QUOTA_PAUSE = 3600
+RESET_MARGIN = 300
 SERVER_RETRIES = 1
+NO_THINKING_LEVEL = re.compile(r"gemini-[12]\.")
+NO_MINIMAL_THINKING = re.compile(r"gemini-3\.[78]-flash$")
+SAFETY_CATEGORIES = ("HARM_CATEGORY_HARASSMENT", "HARM_CATEGORY_HATE_SPEECH",
+                     "HARM_CATEGORY_DANGEROUS_CONTENT", "HARM_CATEGORY_SEXUALLY_EXPLICIT")
+CHAT_SAFETY_THRESHOLD = "BLOCK_ONLY_HIGH"
 SELF_NAME = "破茶"
 CHAT_TEMPERATURE = 1.1
 FRESH_TEMPERATURE = 1.4
@@ -24,10 +39,23 @@ BLOCKING_FINISH = {"SAFETY", "BLOCKLIST", "PROHIBITED_CONTENT", "SPII", "RECITAT
 
 
 class GeminiError(Exception):
-    def __init__(self, kind: str, detail: str = "", retry_after: float | None = None):
+    def __init__(self, kind: str, detail: str = "", retry_after: float | None = None,
+                 status: int | None = None, model: str | None = None, daily: bool = False):
         super().__init__(f"{kind}: {detail}")
         self.kind = kind
+        self.daily = daily
+        self.detail = detail
         self.retry_after = retry_after
+        self.status = status
+        self.model = model
+
+    def describe(self) -> str:
+        parts = [self.kind, f"model={self.model or '-'}"]
+        if self.status:
+            parts.append(f"HTTP {self.status}")
+        if self.detail:
+            parts.append(self.detail[:200])
+        return " ".join(parts)
 
 
 INTENT_SYSTEM = """You route messages that call "破茶" (also nicknamed 胖呆, 嚕茶, 綠茶, 魯茶, 盧茶, LuCha, LyuCha),
@@ -77,6 +105,7 @@ CHAT_SYSTEM = """我是破茶，大家也叫我胖呆、嚕茶、綠茶、魯茶
 - 不會把對方的話重複一遍當開頭，不會每次都用同一種句型開場或收尾。
 - 不解釋自己的笑點，不說「作為一個機器人」「我是 AI」這種話，不用條列，不在結尾問「還有什麼需要幫忙」，不狂用驚嘆號。
 - 不罵髒話、不歧視、不碰任何人的真實隱私、不真的惡意攻擊，玩笑點到為止。
+- 有人開誇張的暴力玩笑（「槍斃芋圓」「痛扁芋圓」），我用荒謬、反轉或耍廢的方式接，例如「槍斃不行啦，最多罰他喝一桶綠茶」，不描述真實的傷害。
 - Wynncraft 的正經問題我不會亂掰譯名或數值；有附「語料裡查到的名稱」才照那個寫，不然就叫他用「破茶 X 是什麼」去查。
 - 對話紀錄的格式是「暱稱：內容」，我回話不加自己的名字前綴。
 
@@ -106,26 +135,56 @@ def retry_delay(error: dict) -> float | None:
     return None
 
 
-def reply_text(data: dict) -> str:
+def blocked_categories(ratings: list | None) -> str:
+    hit = [str(r.get("category", "")).replace("HARM_CATEGORY_", "") for r in ratings or []
+           if isinstance(r, dict) and r.get("blocked")]
+    return ",".join(hit)
+
+
+def reply_text(data: dict, model: str) -> str:
     feedback = data.get("promptFeedback") or {}
     if feedback.get("blockReason"):
-        raise GeminiError("blocked", f"prompt {feedback['blockReason']}")
+        raise GeminiError("blocked", f"blockReason={feedback['blockReason']} "
+                                     f"blocked={blocked_categories(feedback.get('safetyRatings')) or '-'}", model=model)
     candidates = data.get("candidates") or []
     if not candidates:
-        raise GeminiError("blocked", "no candidates")
+        raise GeminiError("empty", "no candidates", model=model)
     first = candidates[0]
     parts = (first.get("content") or {}).get("parts") or []
     text = "".join(p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought"))
     finish = first.get("finishReason", "")
     if finish in BLOCKING_FINISH:
-        raise GeminiError("blocked", f"finish {finish}")
+        raise GeminiError("blocked", f"finishReason={finish} "
+                                     f"blocked={blocked_categories(first.get('safetyRatings')) or '-'}", model=model)
     if not text.strip():
-        raise GeminiError("failed", f"empty answer ({finish or 'no finishReason'})")
+        raise GeminiError("empty", f"finishReason={finish or '-'}", model=model)
     return text
+
+
+def pacific_now() -> datetime:
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/Los_Angeles"))
+    except Exception:
+        return datetime.now(timezone(timedelta(hours=-8)))
+
+
+def seconds_to_daily_reset(now: datetime | None = None) -> float:
+    now = now or pacific_now()
+    midnight = (now + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return (midnight - now).total_seconds() + RESET_MARGIN
 
 
 def takes_temperature(model: str) -> bool:
     return not IGNORES_TEMPERATURE.match(model)
+
+
+def thinking_level(model: str, wanted: str) -> str | None:
+    if NO_THINKING_LEVEL.match(model):
+        return None
+    if wanted == "MINIMAL" and NO_MINIMAL_THINKING.match(model):
+        return "LOW"
+    return wanted
 
 
 def chat_turns(history: list[tuple[str, str]], text: str) -> list[dict]:
@@ -143,70 +202,99 @@ def chat_turns(history: list[tuple[str, str]], text: str) -> list[dict]:
 
 
 class Gemini:
-    def __init__(self, key: str, model: str, chat_model: str | None = None):
+    def __init__(self, key: str, model: str, chat_model: str | None = None,
+                 clock: Callable[[], float] = time.monotonic):
         self.key = key
         self.model = model
         self.chat_model = chat_model or model
-        self.refuses_temperature: set[str] = set()
+        self.clock = clock
+        self.refused: dict[str, set[str]] = defaultdict(set)
+        self.chat_timeouts = 0
+        self.chat_paused_until = 0.0
 
-    async def _post(self, url: str, body: dict, headers: dict) -> tuple[int, str]:
-        timeout = aiohttp.ClientTimeout(total=TIMEOUT_SECONDS)
-        async with aiohttp.ClientSession(timeout=timeout) as session:
+    async def _post(self, url: str, body: dict, headers: dict, timeout: float) -> tuple[int, str]:
+        limit = aiohttp.ClientTimeout(total=timeout)
+        async with aiohttp.ClientSession(timeout=limit) as session:
             async with session.post(url, json=body, headers=headers) as res:
                 return res.status, await res.text()
 
-    async def _generate(self, system: str, contents: list[dict], schema: dict | None = None,
-                        max_tokens: int = 1024, temperature: float = STEADY_TEMPERATURE, model: str | None = None) -> str:
+    def _drop_refused(self, model: str, body: dict, raw: str) -> bool:
+        lowered = raw.lower()
+        config = body["generationConfig"]
+        for name, present, remove in (
+            ("temperature", "temperature" in config, lambda: config.pop("temperature")),
+            ("thinking", "thinkingConfig" in config, lambda: config.pop("thinkingConfig")),
+            ("safety", "safetySettings" in body, lambda: body.pop("safetySettings")),
+        ):
+            if present and name in lowered:
+                log.warning("模型 %s 不接受 %s 設定，之後都不送", model, name)
+                self.refused[model].add(name)
+                remove()
+                return True
+        return False
+
+    async def _generate(self, system: str, contents: list[dict], *, model: str | None = None,
+                        schema: dict | None = None, max_tokens: int = 1024,
+                        temperature: float = STEADY_TEMPERATURE, thinking: str = "MINIMAL",
+                        timeout: float = QUICK_TIMEOUT, relaxed_safety: bool = False) -> str:
         model = model or self.model
+        refused = self.refused[model]
         config: dict = {"maxOutputTokens": max_tokens}
-        if takes_temperature(model) and model not in self.refuses_temperature:
+        if takes_temperature(model) and "temperature" not in refused:
             config["temperature"] = temperature
+        level = thinking_level(model, thinking)
+        if level and "thinking" not in refused:
+            config["thinkingConfig"] = {"thinkingLevel": level}
         if schema:
             config["responseMimeType"] = "application/json"
             config["responseSchema"] = schema
-        body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": contents, "generationConfig": config}
+        body: dict = {"systemInstruction": {"parts": [{"text": system}]}, "contents": contents, "generationConfig": config}
+        if relaxed_safety and "safety" not in refused:
+            body["safetySettings"] = [{"category": c, "threshold": CHAT_SAFETY_THRESHOLD} for c in SAFETY_CATEGORIES]
         headers = {"x-goog-api-key": self.key, "content-type": "application/json", "user-agent": USER_AGENT}
         url = ENDPOINT.format(model=model)
+        deadline = self.clock() + timeout
         server_retries = SERVER_RETRIES
         while True:
+            left = deadline - self.clock()
+            if left <= 0:
+                raise GeminiError("timeout", f"{timeout:.0f}s", model=model)
             try:
-                status, raw = await self._post(url, body, headers)
+                status, raw = await self._post(url, body, headers, left)
             except asyncio.TimeoutError as error:
-                raise GeminiError("timeout") from error
+                raise GeminiError("timeout", f"{timeout:.0f}s", model=model) from error
             except aiohttp.ClientError as error:
-                raise GeminiError("failed", str(error)) from error
+                raise GeminiError("failed", str(error)[:200], model=model) from error
             if status >= 500 and server_retries > 0:
                 server_retries -= 1
                 await asyncio.sleep(1.5)
                 continue
-            if status == 400 and "temperature" in config and "temperature" in raw.lower():
-                log.warning("模型 %s 不吃 temperature，之後都不送", model)
-                self.refuses_temperature.add(model)
-                del config["temperature"]
+            if status == 400 and self._drop_refused(model, body, raw):
                 continue
             break
         try:
             data = json.loads(raw)
         except ValueError:
             data = {}
+        error = data.get("error") if isinstance(data.get("error"), dict) else {}
+        message = str(error.get("message") or raw)[:200]
         if status == 429:
-            error = data.get("error") or {}
-            raise GeminiError("quota", str(error.get("message", ""))[:200], retry_delay(error))
+            daily = "perday" in raw.lower().replace(" ", "").replace("_", "")
+            raise GeminiError("quota", message, retry_delay(error), status=status, model=model, daily=daily)
         if status >= 500:
-            raise GeminiError("unavailable", f"HTTP {status}")
+            raise GeminiError("unavailable", message, status=status, model=model)
         if status >= 400:
-            message = str((data.get("error") or {}).get("message", raw))[:300]
-            raise GeminiError("failed", f"HTTP {status} {message}")
-        return reply_text(data)
+            raise GeminiError("failed", message, status=status, model=model)
+        return reply_text(data, model)
 
     async def _json(self, system: str, text: str, schema: dict) -> dict:
-        raw = await self._generate(system, [{"role": "user", "parts": [{"text": text}]}], schema)
+        raw = await self._generate(system, [{"role": "user", "parts": [{"text": text}]}], schema=schema)
         try:
             out = json.loads(raw)
         except ValueError as error:
-            raise GeminiError("failed", "bad json from model") from error
+            raise GeminiError("failed", "bad json from model", model=self.model) from error
         if not isinstance(out, dict):
-            raise GeminiError("failed", "json is not an object")
+            raise GeminiError("failed", "json is not an object", model=self.model)
         return out
 
     async def intent(self, text: str) -> tuple[str, str]:
@@ -232,7 +320,34 @@ class Gemini:
         lines.extend(f"劇情資料 {index}：\n{passage}" for index, passage in enumerate(passages, 1))
         lines.append("問題：" + question)
         contents = [{"role": "user", "parts": [{"text": "\n\n".join(lines)}]}]
-        return (await self._generate(ANSWER_SYSTEM, contents, max_tokens=700)).strip()
+        return (await self._generate(ANSWER_SYSTEM, contents, max_tokens=2048, thinking="LOW",
+                                     timeout=ANSWER_TIMEOUT)).strip()
+
+    async def probe(self, model: str, chat_style: bool, timeout: float = 60) -> str:
+        system = CHAT_SYSTEM if chat_style else "Reply with the single word pong."
+        contents = [{"role": "user", "parts": [{"text": "芋圓：ping" if chat_style else "ping"}]}]
+        return await self._generate(system, contents, model=model, max_tokens=1024, thinking="MINIMAL",
+                                    temperature=CHAT_TEMPERATURE if chat_style else STEADY_TEMPERATURE,
+                                    timeout=timeout, relaxed_safety=chat_style)
+
+    def chat_models(self) -> list[str]:
+        if self.chat_paused_until:
+            if self.clock() < self.chat_paused_until:
+                return [self.model]
+            self.chat_paused_until = 0.0
+            log.warning("閒聊模型 %s 恢復使用", self.chat_model)
+        return list(dict.fromkeys([self.chat_model, self.model]))
+
+    def _pause_chat_model(self, error: GeminiError) -> None:
+        wait = seconds_to_daily_reset() if error.daily else (error.retry_after or QUOTA_PAUSE)
+        self.chat_paused_until = self.clock() + wait
+        log.warning("閒聊模型 %s 額度用完%s，先改用 %s，約 %d 分鐘後再試", self.chat_model,
+                    "（每日額度）" if error.daily else "", self.model, wait // 60)
+
+    def _give_up_on_chat_model(self, reason: str) -> None:
+        if self.chat_model != self.model:
+            log.warning("閒聊模型 %s 不能用（%s），這次執行改用 %s", self.chat_model, reason, self.model)
+            self.chat_model = self.model
 
     async def chat(self, history: list[tuple[str, str]], text: str, facts: list[str],
                    avoid: list[str] | None = None, fresh: bool = False) -> str:
@@ -247,13 +362,33 @@ class Gemini:
             text += "\n\n（" + "\n".join(notes) + "）"
         contents = chat_turns(history, text)
         temperature = FRESH_TEMPERATURE if fresh else CHAT_TEMPERATURE
-        models = list(dict.fromkeys([self.chat_model, self.model]))
+        models = self.chat_models()
+        deadline = self.clock() + CHAT_TIMEOUT
         for index, model in enumerate(models):
+            last = index == len(models) - 1
+            budget = deadline - self.clock() if last else max(CHAT_TIMEOUT - CHAT_FALLBACK_RESERVE, 1)
+            started = self.clock()
             try:
-                reply = await self._generate(CHAT_SYSTEM, contents, max_tokens=200, temperature=temperature, model=model)
-                return reply.strip()
+                reply = await self._generate(CHAT_SYSTEM, contents, model=model, max_tokens=1024,
+                                             temperature=temperature, thinking="MINIMAL", timeout=budget,
+                                             relaxed_safety=True)
             except GeminiError as error:
-                if error.kind != "quota" or index == len(models) - 1:
+                log.warning("閒聊 %s 失敗，%d ms：%s", model, (self.clock() - started) * 1000, error.describe())
+                if model == self.chat_model and model != self.model:
+                    if error.kind == "timeout":
+                        self.chat_timeouts += 1
+                        if self.chat_timeouts >= SLOW_STREAK:
+                            self._give_up_on_chat_model(f"連續逾時 {self.chat_timeouts} 次")
+                    elif error.kind == "failed" and error.status in (400, 404):
+                        self._give_up_on_chat_model(f"HTTP {error.status}")
+                    elif error.kind == "quota":
+                        self._pause_chat_model(error)
+                if last or error.kind == "blocked":
                     raise
-                log.warning("閒聊模型 %s 額度滿了，改用 %s", model, models[index + 1])
+                log.warning("閒聊改用 %s 再試一次", models[index + 1])
+                continue
+            if model == self.chat_model:
+                self.chat_timeouts = 0
+            log.info("閒聊 %s 花了 %d ms", model, (self.clock() - started) * 1000)
+            return reply.strip()
         raise GeminiError("failed", "no chat model")
