@@ -17,6 +17,7 @@ import net.minecraft.client.gui.components.toasts.ToastManager;
 import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
@@ -153,6 +154,17 @@ public final class McGame implements Game {
     @Override
     public boolean ctrlDown(KeyEvent event) {
         return (event.modifiers() & CTRL_OR_GUI) != 0;
+    }
+
+    @Override
+    public int surfaceButton(MouseButtonEvent event) {
+        if (event.isLeftMouse()) {
+            return Surface.MOUSE_LEFT;
+        }
+        if (event.isRightMouse()) {
+            return Surface.MOUSE_RIGHT;
+        }
+        return event.isMiddleMouse() ? Surface.MOUSE_MIDDLE : -1;
     }
 
     @Override

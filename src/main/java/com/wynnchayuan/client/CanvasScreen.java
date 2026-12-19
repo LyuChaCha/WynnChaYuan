@@ -41,7 +41,7 @@ abstract class CanvasScreen extends GameScreen {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        return view().mouseDown(event.x(), event.y(), event.button());
+        return view().mouseDown(event.x(), event.y(), Game.get().surfaceButton(event));
     }
 
     @Override

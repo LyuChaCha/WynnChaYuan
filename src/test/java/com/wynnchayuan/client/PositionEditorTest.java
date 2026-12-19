@@ -67,7 +67,7 @@ public final class PositionEditorTest {
         float[] r = view.spot(key);
         must("找得到 " + key, r != null);
         if (r != null) {
-            view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, 0);
+            view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, Surface.MOUSE_LEFT);
             view.mouseUp();
         }
     }
@@ -80,7 +80,7 @@ public final class PositionEditorTest {
         }
         double x = r[0] + Math.min(5, r[2] / 2);
         double y = r[1] + Math.min(5, r[3] / 2);
-        view.mouseDown(x, y, 0);
+        view.mouseDown(x, y, Surface.MOUSE_LEFT);
         view.mouseDrag(x + dx / 2, y + dy / 2);
         view.mouseDrag(x + dx, y + dy);
         view.mouseUp();
@@ -187,7 +187,7 @@ public final class PositionEditorTest {
     private static void clickMovesItem() throws Exception {
         FakePanels host = new FakePanels(new SubViewsTest.FakeShell("zh_tw"));
         PositionView view = editor(host);
-        view.mouseDown(500, 120, 0);
+        view.mouseDown(500, 120, Surface.MOUSE_LEFT);
         view.mouseUp();
         render(view, 100, 300);
         must("點空白處，示範物品框移過去（" + Arrays.toString(view.itemAt()) + "）",
@@ -214,7 +214,7 @@ public final class PositionEditorTest {
         drag(view, "item", 1000, 0);
         must("物品框拖得到最右邊（" + Arrays.toString(view.itemAt()) + "）",
                 view.itemAt()[0] == W - 1 && view.item().x() + view.item().w() <= W);
-        view.mouseDown(300, 120, 0);
+        view.mouseDown(300, 120, Surface.MOUSE_LEFT);
         view.mouseUp();
         render(view, -100, -100);
         drag(view, "item", -2000, 0);
@@ -340,7 +340,7 @@ public final class PositionEditorTest {
         if (r == null) {
             return false;
         }
-        view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, 0);
+        view.mouseDown(r[0] + r[2] / 2, r[1] + r[3] / 2, Surface.MOUSE_LEFT);
         view.mouseUp();
         render(view, -100, -100);
         float[] after = view.spot("box:DIALOGUE");

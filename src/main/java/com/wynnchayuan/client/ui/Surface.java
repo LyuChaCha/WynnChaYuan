@@ -25,6 +25,9 @@ public abstract class Surface {
     public static final int KEY_HOME = 268;
     public static final int KEY_END = 269;
     public static final int KEY_KP_ENTER = 335;
+    public static final int MOUSE_LEFT = 0;
+    public static final int MOUSE_RIGHT = 1;
+    public static final int MOUSE_MIDDLE = 2;
 
     protected static final float CTRL_H = 16;
     private static final long TIP_DELAY_MS = 380;
@@ -200,7 +203,7 @@ public abstract class Surface {
         if (dragging == null) {
             return false;
         }
-        dragging.drag.at(x, y, 0);
+        dragging.drag.at(x, y, MOUSE_LEFT);
         return true;
     }
 
