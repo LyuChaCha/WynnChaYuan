@@ -2,6 +2,7 @@ package com.wynnchayuan.mc;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.NativeImage;
+import com.wynnchayuan.client.ui.Surface;
 import com.wynnchayuan.game.Game;
 import com.wynnchayuan.game.GameTexture;
 import com.wynnchayuan.game.TooltipEvent;
@@ -14,6 +15,7 @@ import net.minecraft.client.gui.components.toasts.ToastManager;
 import net.minecraft.client.gui.screens.ConfirmLinkScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
@@ -126,6 +128,16 @@ public final class McGame implements Game {
     @Override
     public boolean ctrlDown(KeyEvent event) {
         return (event.modifiers() & CTRL_OR_SUPER) != 0;
+    }
+
+    @Override
+    public int surfaceButton(MouseButtonEvent event) {
+        return switch (event.button()) {
+            case InputConstants.MOUSE_BUTTON_LEFT -> Surface.MOUSE_LEFT;
+            case InputConstants.MOUSE_BUTTON_RIGHT -> Surface.MOUSE_RIGHT;
+            case InputConstants.MOUSE_BUTTON_MIDDLE -> Surface.MOUSE_MIDDLE;
+            default -> -1;
+        };
     }
 
     @Override
