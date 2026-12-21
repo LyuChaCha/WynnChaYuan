@@ -1,15 +1,42 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latestByMc 是每條 Minecraft 版本線各自的最新版，模組照自己跑的那條線讀；還沒發過的線不要放，不然那條線的玩家會看到有新版卻下載不到。latest 留給只認得這個欄位的舊版（1.0.11（含）以前的 1.21.11 與 1.0.11 的 26.4 都讀它），只能填兩條線都有發的版本；只發一條線時 latest 不要動。gradle.properties 的 mod_version 要是 latestByMc 裡的其中一個值，validate 會檢查。",
- "latest": "1.0.11",
+ "latest": "1.0.11_1",
  "latestByMc": {
-  "1.21.11": "1.0.11",
-  "26.4": "1.0.11"
+  "1.21.11": "1.0.11_1",
+  "26.4": "1.0.11_1"
  },
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.11_1": {
+   "headline": "1.0.11_1: 26.4 chat log fix and file names with the Minecraft version",
+   "items": [
+    "Fixed: on 26.4, left, right and middle clicks in the chat log window work again (thanks Hyperionml).",
+    "Changed: download file names now show the Minecraft version (+mc1.21.11 / +mc26.4).",
+    "Note: on 1.21.11, updating in game from 1.0.10 or 1.0.11 will fail this time; download it once by hand from the GitHub release page or CurseForge, and in-game updates work again after that.",
+    "Translations: Japanese contributions from yool141 and new lines in every language. These are already live without updating."
+   ],
+   "zh_tw": {
+    "headline": "1.0.11_1：26.4 聊天紀錄修正、檔名標示 Minecraft 版本",
+    "items": [
+     "修正：26.4 的聊天紀錄視窗，滑鼠左右鍵與中鍵恢復正常（感謝 Hyperionml）。",
+     "調整：下載檔名改為標示 Minecraft 版本（+mc1.21.11／+mc26.4）。",
+     "注意：1.21.11 的 1.0.10、1.0.11 這次在遊戲內按更新會失敗，請到 GitHub release 頁或 CurseForge 手動下載一次，之後就能在遊戲內更新。",
+     "譯文：日文社群貢獻（感謝 yool141）、各語言補上新句子。譯文不必更新模組就已生效。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.11_1：26.4 聊天记录修正、文件名标示 Minecraft 版本",
+    "items": [
+     "修正：26.4 的聊天记录窗口，鼠标左右键与中键恢复正常（感谢 Hyperionml）。",
+     "调整：下载文件名改为标示 Minecraft 版本（+mc1.21.11／+mc26.4）。",
+     "注意：1.21.11 的 1.0.10、1.0.11 这次在游戏内点更新会失败，请到 GitHub release 页或 CurseForge 手动下载一次，之后就能在游戏内更新。",
+     "译文：日文社区贡献（感谢 yool141）、各语言补上新句子。译文不必更新模组就已生效。"
+    ]
+   }
+  },
   "1.0.11": {
    "headline": "1.0.11: dialogue styles and stacked floating text",
    "items": [
