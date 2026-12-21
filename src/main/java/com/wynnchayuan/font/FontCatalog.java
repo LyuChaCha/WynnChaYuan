@@ -22,6 +22,10 @@ public final class FontCatalog {
 
     public static final String DEFAULT = SOURCE_HAN;
 
+    public static final String FOLLOW = "follow";
+
+    public static final String LATIN = "latin:";
+
     public static final String FILE = "file:";
 
     public static final String FOLDER = "fonts";
@@ -34,7 +38,7 @@ public final class FontCatalog {
 
     private static final long SCAN_TTL_MS = 2000L;
 
-    public enum Kind { MINECRAFT, BUNDLED, FILE }
+    public enum Kind { MINECRAFT, BUNDLED, FILE, FOLLOW }
 
     public enum Problem { NONE, EMPTY, TOO_LARGE, NOT_A_FONT, WEB_FONT, UNREADABLE }
 
@@ -77,20 +81,45 @@ public final class FontCatalog {
 
                 把字型檔放進這個資料夾，回到遊戲打開設定（/wcy 或 Mod Menu）→「外觀」→「字型」就能選。
                 支援 .ttf、.otf、.ttc、.otc（TrueType 或 OpenType 外框）；.woff／.woff2 網頁字型不行，要先轉成 .ttf。
-                字型只換中日韓文字，英文、數字與 Wynncraft 的圖示照舊。字型缺的字會自動用原本的字補上。
+                「中文字型」管中日韓文字；「英文字型」管英文字母、數字與半形標點，預設跟中文字型同一套。
+                Wynncraft 的圖示永遠不換。字型缺的字會依序用中文字型、原本的字補上。
                 每個字型可以各自調大小與上下位置；放進新檔案後重開設定畫面就會出現。
                 請只放你有權使用的字型。
 
                 Drop font files here, then pick them in the settings screen (/wcy or Mod Menu) → Appearance → Font.
                 Supported: .ttf, .otf, .ttc, .otc (TrueType or OpenType outlines). Web fonts (.woff/.woff2) need converting to .ttf first.
-                Only Chinese, Japanese and Korean characters use the font; Latin letters, digits and Wynncraft icons stay as they are.
-                Characters the font lacks fall back to the normal font. Size and vertical position can be adjusted per font.
+                "CJK font" draws Chinese, Japanese and Korean text; "Latin font" draws letters, digits and punctuation
+                and follows the CJK font unless you pick another one. Wynncraft icons never change.
+                Characters a font lacks fall back to the CJK font, then the normal font. Size and position can be adjusted per font.
                 """;
     }
 
     public static String normalise(String id) {
         String v = id == null ? "" : id.strip();
         return v.isEmpty() ? DEFAULT : v;
+    }
+
+    public static String normaliseLatin(String id) {
+        String v = id == null ? "" : id.strip();
+        return v.isEmpty() || SOURCE_HAN.equals(v) ? FOLLOW : v;
+    }
+
+    public static boolean isFile(String id) {
+        return id != null && id.startsWith(FILE);
+    }
+
+    public static String latinKey(String id) {
+        return LATIN + id;
+    }
+
+    public static List<Entry> latinList(Path configDir) {
+        List<Entry> out = new ArrayList<>();
+        out.add(new Entry(FOLLOW, Kind.FOLLOW, "", null, "", Problem.NONE));
+        out.add(new Entry(MINECRAFT, Kind.MINECRAFT, "", null, "", Problem.NONE));
+        if (configDir != null) {
+            out.addAll(files(folder(configDir)));
+        }
+        return out;
     }
 
     public static List<Entry> list(Path configDir) {

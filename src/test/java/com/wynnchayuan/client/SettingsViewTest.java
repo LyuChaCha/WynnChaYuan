@@ -873,6 +873,17 @@ public final class SettingsViewTest {
                     .choose(v -> values.put("font.choice", v));
         }
 
+        private Row latinSelect() {
+            init("font.latin", "follow");
+            return Row.select("font.latin", () -> tr("font.latin"), () -> tr("font.latin.hint"))
+                    .choices(() -> List.of(
+                            new Row.Choice("follow", tr("font.latin.follow"), "Aa", true),
+                            new Row.Choice("minecraft", tr("font.choice.minecraft"), "MC", false),
+                            new Row.Choice("file:GenSenRounded-M.ttc", "GenSenRounded-M.ttc", "TTC", false)))
+                    .current(() -> (String) values.get("font.latin"))
+                    .choose(v -> values.put("font.latin", v));
+        }
+
         private Row action(String id, String labelKey) {
             return Row.action(id, () -> tr(id), () -> tr(id + ".hint")).label(() -> tr(labelKey));
         }
@@ -928,12 +939,13 @@ public final class SettingsViewTest {
                     toggle("dialogue.overlays", true, null));
             List<Row> look = List.of(colour("panel.colour"), colour("panel.theme"),
                     toggle("look.leaves", true, null));
-            List<Row> font = List.of(fontSelect(),
+            List<Row> font = List.of(fontSelect(), latinSelect(),
+                    segment("font.target", 0, new Row.Tone[] {pl, pl}, "font.target.cjk", "font.target.latin"),
                     slider("font.size", 12, 32, 18, false),
                     slider("font.offset", -8, 8, 0, false),
                     toggle("font.paired", true, null),
                     Row.status("font.status", () -> tr("font.status"), () -> tr("font.status.hint"))
-                            .label(() -> tr("font.status.off")),
+                            .label(() -> tr("font.status.ready", 5708) + " · " + tr("font.status.latin.off")),
                     action("font.folder", "font.folder.button"));
             List<Row> langs = List.of(
                     select("data.language", true, "data.language.auto"),

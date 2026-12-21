@@ -70,7 +70,15 @@ public final class FontCatalogTest {
                     FontCatalog.find(config, FontCatalog.MINECRAFT).map(e -> e.kind() == FontCatalog.Kind.MINECRAFT).orElse(false));
             check("空字串是預設的思源黑體",
                     FontCatalog.find(config, "").map(e -> e.kind() == FontCatalog.Kind.BUNDLED).orElse(false));
-            check("說明檔有中英兩段", FontCatalog.readmeText().contains(".ttf") && FontCatalog.readmeText().contains("Font folder"));
+            List<String> latin = FontCatalog.latinList(config).stream().map(FontCatalog.Entry::id).toList();
+            check("英文字型清單：跟隨、原版、資料夾裡同一批檔案（沒有思源黑體）", latin.equals(List.of(FontCatalog.FOLLOW,
+                    FontCatalog.MINECRAFT, "file:b-cff.OTF", "file:empty.ttf", "file:Good.ttf", "file:photo.ttf",
+                    "file:web.woff2")));
+            check("英文字型的調整另存一格，不跟同一個檔案的中文字型共用",
+                    !FontCatalog.latinKey("file:Good.ttf").equals("file:Good.ttf"));
+            check("只有資料夾裡的檔案能當獨立的英文字型", FontCatalog.isFile("file:Good.ttf")
+                    && !FontCatalog.isFile(FontCatalog.FOLLOW) && !FontCatalog.isFile(FontCatalog.MINECRAFT));
+            check("說明檔有中英兩段",FontCatalog.readmeText().contains(".ttf") && FontCatalog.readmeText().contains("Font folder"));
         } finally {
             FontCatalog.forget();
             try (Stream<Path> walk = Files.walk(config)) {

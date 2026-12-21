@@ -888,6 +888,8 @@ public final class ModConfig {
 
     volatile boolean textFontPaired = true;
 
+    volatile String latinFont = FontCatalog.FOLLOW;
+
     final Map<String, FontTuning> fontTuning = new ConcurrentHashMap<>();
 
     public String textFont() {
@@ -898,6 +900,18 @@ public final class ModConfig {
         String v = FontCatalog.normalise(id);
         if (!v.equals(textFont)) {
             textFont = v;
+            save();
+        }
+    }
+
+    public String latinFont() {
+        return latinFont;
+    }
+
+    public void setLatinFont(String id) {
+        String v = FontCatalog.normaliseLatin(id);
+        if (!v.equals(latinFont)) {
+            latinFont = v;
             save();
         }
     }

@@ -76,8 +76,39 @@ public final class TextFontTest {
         }
         check("打進 jar 的字型不到 3.2 MB（未壓縮 " + inJar + "）", inJar < 3_200_000L);
         nonCjkLanguages();
+        warmLists();
         System.out.println(failures == 0 ? "TextFont: 全部通過" : "TextFont: " + failures + " 項失敗");
         System.exit(failures == 0 ? 0 : 1);
+    }
+
+    private static void warmLists() throws Exception {
+        JsonObject warm = JsonParser.parseString(
+                Files.readString(JAR_DIR.resolve("warm.json"), StandardCharsets.UTF_8)).getAsJsonObject();
+        for (String region : java.util.List.of("tc", "sc", "jp", "kr")) {
+            String list = warm.has(region) ? warm.get(region).getAsString() : "";
+            int[] cps = list.codePoints().toArray();
+            check(region + " 預熱字表有字、都是中日韓字、不重複（" + cps.length + " 字）", cps.length > 1000
+                    && java.util.Arrays.stream(cps).allMatch(CjkText::swappable)
+                    && java.util.Arrays.stream(cps).distinct().count() == cps.length);
+        }
+        for (Map.Entry<String, String> e : LANG.entrySet()) {
+            java.util.Set<Integer> listed = new java.util.HashSet<>();
+            warm.get(e.getKey()).getAsString().codePoints().forEach(listed::add);
+            long[] seen = new long[2];
+            try (Stream<Path> walk = Files.walk(TRANSLATIONS.resolve(e.getValue()))) {
+                for (Path p : walk.filter(x -> x.toString().endsWith(".json")).toList()) {
+                    Files.readString(p, StandardCharsets.UTF_8).codePoints().filter(CjkText::swappable).forEach(cp -> {
+                        seen[0]++;
+                        if (listed.contains(cp)) {
+                            seen[1]++;
+                        }
+                    });
+                }
+            }
+            double share = seen[0] == 0 ? 1 : seen[1] / (double) seen[0];
+            check(String.format(java.util.Locale.ROOT, "%s 預熱字表涵蓋語料 %.1f%% 的字（低於 97%% 要跑 tools/font-warm-list.py）",
+                    e.getValue(), share * 100), share >= 0.97);
+        }
     }
 
     private static TreeSet<Integer> corpus(String lang) throws Exception {

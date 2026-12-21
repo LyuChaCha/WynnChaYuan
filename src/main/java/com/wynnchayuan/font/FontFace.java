@@ -1,6 +1,5 @@
 package com.wynnchayuan.font;
 
-import com.mojang.blaze3d.font.TrueTypeGlyphProvider;
 import net.minecraft.client.gui.font.providers.FreeTypeUtil;
 import org.lwjgl.PointerBuffer;
 import org.lwjgl.system.MemoryStack;
@@ -32,12 +31,16 @@ final class FontFace {
 
     final byte[] data;
     final String name;
-    final FontFit fit;
+    private final FontFit cjkFit;
+    private final FontFit latinFit;
+    private final FontFit plain;
 
-    private FontFace(byte[] data, String name, FontFit fit) {
+    private FontFace(byte[] data, String name, FontFit cjkFit, FontFit latinFit, FontFit plain) {
         this.data = data;
         this.name = name;
-        this.fit = fit;
+        this.cjkFit = cjkFit;
+        this.latinFit = latinFit;
+        this.plain = plain;
     }
 
     static FontFace open(byte[] data, String name) throws Unusable {
@@ -46,25 +49,46 @@ final class FontFace {
         }
         Opened opened = openFace(data);
         try {
-            return new FontFace(data, name, measure(opened.face));
+            synchronized (FreeTypeUtil.LIBRARY_LOCK) {
+                FT_Face face = opened.face;
+                int upem = Short.toUnsignedInt(face.units_per_EM());
+                if (upem <= 0) {
+                    upem = 1000;
+                }
+                FontFit cjk = null;
+                for (int probe : CJK_PROBES) {
+                    cjk = glyphFit(face, upem, probe, true);
+                    if (cjk != null) {
+                        break;
+                    }
+                }
+                FontFit latin = glyphFit(face, upem, 'H', false);
+                return new FontFace(data, name, cjk, latin, new FontFit(upem, upem, (int) (upem * 0.7), 0, false));
+            }
         } finally {
             opened.close();
         }
     }
 
-    TrueTypeGlyphProvider provider(double size, int oversample) throws Unusable {
+    FontFit fit() {
+        return cjkFit != null ? cjkFit : latinFit != null ? latinFit : plain;
+    }
+
+    FontFit latinFit() {
+        return latinFit != null ? latinFit : cjkFit != null ? cjkFit : plain;
+    }
+
+    GlyphRaster raster(double size, int oversample) throws Unusable {
         Opened opened = openFace(data);
         try {
-            synchronized (FreeTypeUtil.LIBRARY_LOCK) {
-                return new TrueTypeGlyphProvider(opened.memory, opened.face, (float) size, oversample, 0, 0, "");
-            }
+            return GlyphRaster.open(opened, size, oversample);
         } catch (RuntimeException e) {
             opened.close();
             throw new Unusable("read", e.getMessage());
         }
     }
 
-    private record Opened(ByteBuffer memory, FT_Face face) {
+    record Opened(ByteBuffer memory, FT_Face face) {
         void close() {
             synchronized (FreeTypeUtil.LIBRARY_LOCK) {
                 FreeType.FT_Done_Face(face);
@@ -107,23 +131,6 @@ final class FontFace {
                 throw u;
             }
             throw new Unusable("read", e.getMessage());
-        }
-    }
-
-    private static FontFit measure(FT_Face face) {
-        synchronized (FreeTypeUtil.LIBRARY_LOCK) {
-            int upem = Short.toUnsignedInt(face.units_per_EM());
-            if (upem <= 0) {
-                upem = 1000;
-            }
-            for (int probe : CJK_PROBES) {
-                FontFit fit = glyphFit(face, upem, probe, true);
-                if (fit != null) {
-                    return fit;
-                }
-            }
-            FontFit latin = glyphFit(face, upem, 'H', false);
-            return latin != null ? latin : new FontFit(upem, upem, (int) (upem * 0.7), 0, false);
         }
     }
 

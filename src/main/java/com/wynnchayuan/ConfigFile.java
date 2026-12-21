@@ -170,6 +170,7 @@ final class ConfigFile {
         }
         config.textFont = FontCatalog.normalise(str(o, "textFont", config.textFont));
         config.textFontPaired = bool(o, "textFontPaired", config.textFontPaired);
+        config.latinFont = FontCatalog.normaliseLatin(str(o, "latinFont", config.latinFont));
         config.fontTuning.clear();
         if (o.has("fontTuning") && o.get("fontTuning").isJsonObject()) {
             for (Map.Entry<String, JsonElement> e : o.getAsJsonObject("fontTuning").entrySet()) {
@@ -384,6 +385,7 @@ final class ConfigFile {
             }
             o.addProperty("textFont", config.textFont);
             o.addProperty("textFontPaired", config.textFontPaired);
+            o.addProperty("latinFont", config.latinFont);
             if (!config.fontTuning.isEmpty()) {
                 JsonObject tunings = new JsonObject();
                 new TreeMap<>(config.fontTuning).forEach((id, t) -> {

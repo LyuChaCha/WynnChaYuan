@@ -29,6 +29,7 @@ public final class FontFitTest {
         tuning();
         ranges();
         takeover();
+        latinTakeover();
         pairedRows();
         System.out.println(failures == 0 ? "FontFit: 全部通過" : "FontFit: " + failures + " 項失敗");
         System.exit(failures == 0 ? 0 : 1);
@@ -115,6 +116,37 @@ public final class FontFitTest {
         GlyphProvider row = provider('A', '國');
         IntSet dialogue = FontSwap.takeover(set('國'), List.of(row, fusion), p -> p == fusion);
         check("對話列先被 Wynncraft 自己的字畫走的字不換", dialogue.isEmpty());
+    }
+
+    private static void latinTakeover() {
+        check("英文、數字、半形標點歸英文字型", CjkText.latin('A') && CjkText.latin('7') && CjkText.latin('.')
+                && CjkText.latin('('));
+        check("拉丁擴充、越南、希臘、西里爾歸英文字型", CjkText.latin('é') && CjkText.latin('ệ')
+                && CjkText.latin('α') && CjkText.latin('Ж'));
+        check("省略號與彎引號歸英文字型", CjkText.latin('…') && CjkText.latin('“'));
+        check("空白、不換行空白、軟連字號不換", !CjkText.latin(' ') && !CjkText.latin(0xA0) && !CjkText.latin(0xAD));
+        check("中日韓與全形標點不歸英文字型",
+                "國あ한，「。０Ａ".codePoints().noneMatch(CjkText::latin));
+        check("兩邊不重疊", java.util.stream.IntStream.range(0, 0x40000)
+                .noneMatch(cp -> CjkText.latin(cp) && CjkText.swappable(cp)));
+        check("私用區圖示、泰文不歸英文字型", !CjkText.latin(0xE001) && !CjkText.latin('ก'));
+
+        GlyphProvider fade = provider(0xC1);
+        GlyphProvider money = provider(0xB2, 0xBD);
+        GlyphProvider ascii = provider('A', 'a', '0', 'L', 'v', '.', 0xC1, 0xC9);
+        GlyphProvider accented = provider(0xE9, 0xE8, 0x1EC7);
+        GlyphProvider cyrillic = provider(0x416, 0x3B1, 0x2014, 0x2026);
+        GlyphProvider unifont = provider('國', 0x1E9E);
+        List<GlyphProvider> chain = List.of(fade, money, ascii, accented, cyrillic, unifont);
+        IntSet ours = set('A', 'L', 'v', '.', 0xC1, 0xC9, 0xE9, 0x416, 0x2026, 0xB2, 0x1E9E, 0x1EFA, '國', 0xE001);
+        IntSet takes = FontSwap.latinTakeover(ours, chain, p -> p == unifont);
+        check("原版字頁上的英文字換掉", takes.contains('A') && takes.contains('L') && takes.contains('.'));
+        check("重音字頁、西里爾字頁也算原版字頁", takes.contains(0xE9) && takes.contains(0x416) && takes.contains(0x2026));
+        check("Wynncraft 挪去當黑幕的 Á 不碰（被別的字頁先畫走）", !takes.contains(0xC1));
+        check("挪去當貨幣的 ² 不碰", !takes.contains(0xB2));
+        check("同一頁上沒被挪用的 É 照換", takes.contains(0xC9));
+        check("unifont 才有的字換、沒人畫的字也換", takes.contains(0x1E9E) && takes.contains(0x1EFA));
+        check("漢字與私用區不歸英文這條", !takes.contains('國') && !takes.contains(0xE001));
     }
 
     private static void pairedRows() throws Exception {

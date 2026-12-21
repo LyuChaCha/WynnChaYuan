@@ -6,6 +6,7 @@ import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.ModLog;
 import com.wynnchayuan.NetworkGate;
 import com.wynnchayuan.WynnChaYuan;
+import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import it.unimi.dsi.fastutil.ints.IntOpenHashSet;
 import it.unimi.dsi.fastutil.ints.IntSet;
@@ -21,13 +22,18 @@ import java.io.Reader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
 import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Function;
+import java.util.function.IntPredicate;
 import java.util.function.Predicate;
 
 public final class FontSwap {
@@ -46,7 +52,16 @@ public final class FontSwap {
     }
 
     private record Wish(String choice, BundledFont.Region region, FontTuning tuning, int oversample,
-                        boolean paired) {}
+                        boolean paired, String latin, FontTuning latinTuning) {}
+
+    private record Loaded(FontFace face, String label, BundledFont.Region used, Status failure) {
+
+        static Loaded failed(String problem, String detail) {
+            return new Loaded(null, detail, null, Status.failed(problem, detail));
+        }
+    }
+
+    static final int[] SHEET_PROBES = {'A', 'a', '0', 0xE9, 0x416, 0x3B1, 0x1EC7, 0x2014};
 
     private static final Identifier DEFAULT_ID = FontDescription.DEFAULT.id();
 
@@ -54,19 +69,21 @@ public final class FontSwap {
 
     private static final Identifier ATLAS = Identifier.fromNamespaceAndPath(OURS, "font/swap");
 
+    private static final Map<String, FontFace> FACES = new HashMap<>();
+
     private static volatile Function<Identifier, List<GlyphProvider>> chains;
 
     private static volatile Active active;
 
     private static volatile Status status = Status.OFF;
 
+    private static volatile Status latinStatus = Status.OFF;
+
     private static volatile boolean dirty = true;
 
+    private static volatile boolean reread;
+
     private static Wish built;
-
-    private static String faceKey;
-
-    private static FontFace face;
 
     private FontSwap() {}
 
@@ -98,13 +115,17 @@ public final class FontSwap {
     }
 
     public static void reloadFile() {
-        faceKey = null;
+        reread = true;
         FontCatalog.forget();
         dirty = true;
     }
 
     public static Status status() {
         return status;
+    }
+
+    public static Status latinStatus() {
+        return latinStatus;
     }
 
     public static void frame() {
@@ -114,16 +135,20 @@ public final class FontSwap {
                 return;
             }
             Wish wish = wish(config);
-            if (!dirty && wish.equals(built)) {
-                return;
+            if (dirty || !wish.equals(built)) {
+                dirty = false;
+                built = wish;
+                rebuild(wish);
             }
-            dirty = false;
-            built = wish;
-            rebuild(wish);
+            Active now = active;
+            if (now != null) {
+                now.tick();
+            }
         } catch (Throwable t) {
             ErrorDebug.note("FontSwap#frame", null, t);
             drop();
             status = Status.failed("read", t.getMessage());
+            latinStatus = Status.OFF;
         }
     }
 
@@ -132,78 +157,119 @@ public final class FontSwap {
         BundledFont.Region region = FontCatalog.SOURCE_HAN.equals(choice)
                 ? BundledFont.region(WynnChaYuan.language()) : null;
         int scale = Minecraft.getInstance().getWindow().getGuiScale();
+        String latin = config.latinFont();
+        FontTuning latinTuning = FontCatalog.isFile(latin)
+                ? config.fontTuning(FontCatalog.latinKey(latin)) : FontTuning.AUTO;
         return new Wish(choice, region, config.fontTuning(choice), Math.max(1, Math.min(8, scale)),
-                config.textFontPaired());
+                config.textFontPaired(), latin, latinTuning);
     }
 
     private static void rebuild(Wish wish) {
         drop();
-        if (FontCatalog.MINECRAFT.equals(wish.choice())) {
-            status = Status.OFF;
-            return;
+        if (reread) {
+            reread = false;
+            FACES.clear();
         }
         Path configDir = WynnChaYuan.configDir();
-        BundledFont.Region used = null;
-        String key;
-        byte[] data;
-        String label;
-        if (FontCatalog.SOURCE_HAN.equals(wish.choice())) {
-            used = BundledFont.usable(wish.region(), configDir);
-            if (used != wish.region()
-                    && BundledFont.phase(wish.region(), configDir) != BundledFont.Phase.DOWNLOADING
-                    && NetworkGate.online()) {
-                BundledFont.startDownload(wish.region(), configDir, FontSwap::reloadFile);
+        Loaded cjk = FontCatalog.MINECRAFT.equals(wish.choice()) ? null : load(wish.choice(), wish.region(), configDir);
+        Loaded latin = FontCatalog.isFile(wish.latin()) ? load(wish.latin(), null, configDir) : null;
+        Set<FontFace> keep = Collections.newSetFromMap(new IdentityHashMap<>());
+        for (Loaded l : new Loaded[]{cjk, latin}) {
+            if (l != null && l.face() != null) {
+                keep.add(l.face());
             }
-            key = wish.choice() + "/" + used;
+        }
+        FACES.values().removeIf(f -> !keep.contains(f));
+        FontFace cjkFace = cjk == null ? null : cjk.face();
+        FontFace latinFace = latin == null ? null : latin.face();
+        Status cjkFailed = cjk == null ? Status.OFF : cjk.failure();
+        Status latinFailed = latin == null ? Status.OFF : latin.failure();
+        if (cjkFace == null && latinFace == null) {
+            status = cjkFailed;
+            latinStatus = latinFailed;
+            return;
+        }
+        try {
+            Active made = new Active(cjkFace, latinFace, wish);
+            active = made;
+            made.defaultLane();
+            if (cjkFace == null) {
+                status = cjkFailed;
+            } else {
+                status = new Status(State.READY, made.cjkGlyphs == 0 ? "nocjk" : "", cjk.label(), made.cjkGlyphs,
+                        cjk.used(), cjk.used() != null && cjk.used() != wish.region(), cjkFace.fit().autoSize());
+            }
+            if (latinFace != null) {
+                latinStatus = new Status(State.READY, made.latinGlyphs == 0 ? "nolatin" : "", latin.label(),
+                        made.latinGlyphs, null, false, latinFace.latinFit().autoSize());
+            } else if (latin != null) {
+                latinStatus = latinFailed;
+            } else if (FontCatalog.FOLLOW.equals(wish.latin()) && made.latinGlyphs > 0) {
+                latinStatus = new Status(State.READY, "", cjk.label(), made.latinGlyphs, null, false,
+                        cjkFace.fit().autoSize());
+            } else {
+                latinStatus = Status.OFF;
+            }
+            ModLog.info("譯文字型換成 " + (cjkFace == null ? "原版" : cjk.label()) + "（" + made.cjkGlyphs
+                    + " 個中日韓字），英文 " + (latinFace == null ? wish.latin() : latin.label()) + "（"
+                    + made.latinGlyphs + " 字）");
+        } catch (FontFace.Unusable e) {
+            drop();
+            FACES.clear();
+            status = Status.failed(e.reason, e.detail);
+            latinStatus = Status.OFF;
+            ModLog.warn("字型讀不進來，維持原本的字: " + e.getMessage());
+        }
+    }
+
+    private static Loaded load(String choice, BundledFont.Region region, Path configDir) {
+        String key;
+        String label;
+        BundledFont.Region used = null;
+        if (FontCatalog.SOURCE_HAN.equals(choice)) {
+            used = BundledFont.usable(region, configDir);
+            if (used != region && BundledFont.phase(region, configDir) != BundledFont.Phase.DOWNLOADING
+                    && NetworkGate.online()) {
+                BundledFont.startDownload(region, configDir, FontSwap::reloadFile);
+            }
+            key = choice + "/" + used;
             label = "Source Han Sans " + used;
-            data = key.equals(faceKey) ? null : BundledFont.bytes(used, configDir).orElse(null);
-            if (data == null && !key.equals(faceKey)) {
-                status = Status.failed("missing", label);
-                return;
+        } else {
+            Optional<FontCatalog.Entry> entry = FontCatalog.find(configDir, choice);
+            if (entry.isEmpty()) {
+                return Loaded.failed("gone", choice.substring(Math.min(choice.length(), FontCatalog.FILE.length())));
+            }
+            if (!entry.get().usable()) {
+                return Loaded.failed(entry.get().problem().name().toLowerCase(Locale.ROOT), entry.get().name());
+            }
+            key = choice;
+            label = entry.get().name();
+        }
+        FontFace known = FACES.get(key);
+        if (known != null) {
+            return new Loaded(known, label, used, null);
+        }
+        byte[] data;
+        if (used != null) {
+            data = BundledFont.bytes(used, configDir).orElse(null);
+            if (data == null) {
+                return Loaded.failed("missing", label);
             }
         } else {
-            Optional<FontCatalog.Entry> entry = FontCatalog.find(configDir, wish.choice());
-            if (entry.isEmpty()) {
-                status = Status.failed("gone", wish.choice().substring(FontCatalog.FILE.length()));
-                return;
-            }
-            FontCatalog.Entry file = entry.get();
-            if (!file.usable()) {
-                status = Status.failed(file.problem().name().toLowerCase(Locale.ROOT), file.name());
-                return;
-            }
-            key = wish.choice();
-            label = file.name();
-            data = null;
-            if (!key.equals(faceKey)) {
-                try {
-                    data = Files.readAllBytes(file.file());
-                } catch (Exception e) {
-                    ErrorDebug.note("FontSwap#rebuild", file.name(), e);
-                    status = Status.failed("unreadable", file.name());
-                    return;
-                }
+            try {
+                data = Files.readAllBytes(FontCatalog.find(configDir, choice).orElseThrow().file());
+            } catch (Exception e) {
+                ErrorDebug.note("FontSwap#load", label, e);
+                return Loaded.failed("unreadable", label);
             }
         }
         try {
-            boolean opened = !key.equals(faceKey);
-            if (opened) {
-                face = FontFace.open(data, label);
-                faceKey = key;
-            }
-            Active made = new Active(face, wish);
-            active = made;
-            int glyphs = made.defaultLane().map(GlyphLane::size).orElse(0);
-            status = new Status(State.READY, glyphs == 0 ? "nocjk" : "", label, glyphs, used,
-                    used != null && used != wish.region(), face.fit.autoSize());
-            if (opened) {
-                ModLog.info("譯文字型換成 " + label + "（" + glyphs + " 個中日韓字）");
-            }
+            FontFace face = FontFace.open(data, label);
+            FACES.put(key, face);
+            return new Loaded(face, label, used, null);
         } catch (FontFace.Unusable e) {
-            faceKey = null;
-            face = null;
-            status = Status.failed(e.reason, e.detail);
             ModLog.warn("字型 " + label + " 讀不進來，維持原本的字: " + e.getMessage());
+            return new Loaded(null, label, used, Status.failed(e.reason, e.detail == null ? label : e.detail));
         }
     }
 
@@ -216,10 +282,15 @@ public final class FontSwap {
     }
 
     static IntSet takeover(IntSet ours, List<GlyphProvider> chain, Predicate<GlyphProvider> replaceable) {
+        return takeover(ours, CjkText::swappable, chain, replaceable);
+    }
+
+    static IntSet takeover(IntSet ours, IntPredicate script, List<GlyphProvider> chain,
+                           Predicate<GlyphProvider> replaceable) {
         Map<GlyphProvider, IntSet> supported = new IdentityHashMap<>();
         IntSet out = new IntOpenHashSet();
         ours.forEach((int cp) -> {
-            if (!CjkText.swappable(cp)) {
+            if (!script.test(cp)) {
                 return;
             }
             for (GlyphProvider p : chain) {
@@ -235,23 +306,88 @@ public final class FontSwap {
         return out;
     }
 
+    static IntSet latinTakeover(IntSet ours, List<GlyphProvider> chain, Predicate<GlyphProvider> fallback) {
+        Set<GlyphProvider> sheets = textSheets(chain);
+        return takeover(ours, CjkText::latin, chain, p -> sheets.contains(p) || fallback.test(p));
+    }
+
+    static Set<GlyphProvider> textSheets(List<GlyphProvider> chain) {
+        Set<GlyphProvider> sheets = Collections.newSetFromMap(new IdentityHashMap<>());
+        Map<GlyphProvider, IntSet> supported = new IdentityHashMap<>();
+        for (int probe : SHEET_PROBES) {
+            for (GlyphProvider p : chain) {
+                if (supported.computeIfAbsent(p, GlyphProvider::getSupportedGlyphs).contains(probe)) {
+                    sheets.add(p);
+                    break;
+                }
+            }
+        }
+        return sheets;
+    }
+
+    static GlyphLane composeDefault(GlyphCache cjk, GlyphCache latin, boolean cjkLatin,
+                                 List<GlyphProvider> chain, Predicate<GlyphProvider> fallback, int[] counts) {
+        List<GlyphLane.Layer> layers = new ArrayList<>();
+        IntSet latinTakes = new IntOpenHashSet();
+        if (latin != null) {
+            latinTakes = latinTakeover(latin.raster().supported(), chain, fallback);
+            layers.add(new GlyphLane.Layer(latin, latinTakes));
+        }
+        int cjkCount = 0;
+        int borrowed = 0;
+        if (cjk != null) {
+            IntSet takes = takeover(cjk.raster().supported(), CjkText::swappable, chain, fallback);
+            cjkCount = takes.size();
+            if (cjkLatin) {
+                IntSet extra = latinTakeover(cjk.raster().supported(), chain, fallback);
+                extra.removeAll(latinTakes);
+                borrowed = extra.size();
+                takes.addAll(extra);
+            }
+            layers.add(new GlyphLane.Layer(cjk, takes));
+        }
+        counts[0] = cjkCount;
+        counts[1] = latinTakes.size() + borrowed;
+        return new GlyphLane(layers);
+    }
+
+    private record CacheKey(GlyphRaster raster, float dy) {}
+
+    private record RasterKey(FontFace face, double size) {}
+
     private static final class Active {
 
-        private final FontFace face;
+        private final FontFace cjkFace;
+        private final FontFace latinFace;
         private final Wish wish;
-        private final double size;
+        private final double cjkSize;
+        private final double latinSize;
         private final GlyphStitcher stitcher;
-        private final Map<Double, TrueTypeGlyphProvider> providers = new ConcurrentHashMap<>();
+        private final GlyphSheet sheet;
+        private final Map<RasterKey, GlyphRaster> rasters = new HashMap<>();
+        private final Map<CacheKey, GlyphCache> caches = new HashMap<>();
         private final Map<Identifier, Optional<GlyphLane>> lanes = new ConcurrentHashMap<>();
         private final Map<GlyphSource, GlyphSource> wrapped = new ConcurrentHashMap<>();
         private volatile boolean closed;
+        private volatile int cjkGlyphs;
+        private volatile int latinGlyphs;
+        private FontWarmup warmup;
 
-        Active(FontFace face, Wish wish) throws FontFace.Unusable {
-            this.face = face;
+        Active(FontFace cjkFace, FontFace latinFace, Wish wish) throws FontFace.Unusable {
+            this.cjkFace = cjkFace;
+            this.latinFace = latinFace;
             this.wish = wish;
-            this.size = wish.tuning().sizeOr(face.fit.autoSize());
+            this.cjkSize = cjkFace == null ? FontFit.LINE_ADVANCE : wish.tuning().sizeOr(cjkFace.fit().autoSize());
+            this.latinSize = latinFace == null ? FontFit.LINE_ADVANCE
+                    : wish.latinTuning().sizeOr(latinFace.latinFit().autoSize());
             this.stitcher = new GlyphStitcher(Minecraft.getInstance().getTextureManager(), ATLAS);
-            provider(size);
+            this.sheet = (info, pixels) -> stitcher.stitch(info, Game.get().glyphBitmap(pixels));
+            if (cjkFace != null) {
+                raster(cjkFace, cjkSize);
+            }
+            if (latinFace != null) {
+                raster(latinFace, latinSize);
+            }
         }
 
         GlyphSource wrap(Identifier id, GlyphSource base) {
@@ -274,6 +410,23 @@ public final class FontSwap {
             wrapped.clear();
         }
 
+        void tick() {
+            if (closed) {
+                return;
+            }
+            if (warmup == null) {
+                Optional<GlyphLane> lane = defaultLane();
+                if (lane.isEmpty() || chains == null) {
+                    return;
+                }
+                BundledFont.Region region = wish.region() != null ? wish.region()
+                        : BundledFont.region(WynnChaYuan.language());
+                warmup = new FontWarmup(lane.get(), FontWarmup.order(region));
+                warmup.start();
+            }
+            warmup.frame();
+        }
+
         private Optional<GlyphLane> lane(Identifier id) {
             Function<Identifier, List<GlyphProvider>> lookup = chains;
             if (lookup == null || closed) {
@@ -281,14 +434,9 @@ public final class FontSwap {
             }
             try {
                 if (id.equals(DEFAULT_ID)) {
-                    TrueTypeGlyphProvider ours = provider(size);
-                    float dy = FontFit.snap(face.fit.autoShift(size, FontFit.LINE_CENTRE)
-                            + wish.tuning().offset(), wish.oversample());
-                    IntSet takes = takeover(ours.getSupportedGlyphs(), lookup.apply(id),
-                            p -> p instanceof UnihexProvider);
-                    return Optional.of(new GlyphLane(ours, stitcher, dy, takes));
+                    return Optional.of(buildDefault(lookup.apply(id)));
                 }
-                if (!wish.paired() || !OURS.equals(id.getNamespace())) {
+                if (cjkFace == null || !wish.paired() || !OURS.equals(id.getNamespace())) {
                     return Optional.empty();
                 }
                 Optional<CjkText.PairedRow> row = pairedRow(id);
@@ -296,51 +444,79 @@ public final class FontSwap {
                     return Optional.empty();
                 }
                 double rowSize = row.get().size();
-                double scaled = FontFit.clampSize(size * rowSize / FontFit.LINE_ADVANCE);
-                TrueTypeGlyphProvider ours = provider(scaled);
+                double scaled = FontFit.clampSize(cjkSize * rowSize / FontFit.LINE_ADVANCE);
+                GlyphRaster ours = raster(cjkFace, scaled);
                 float dy = FontFit.snap(row.get().shiftY()
-                        + face.fit.autoShift(scaled, FontFit.fusionCentre(rowSize))
+                        + cjkFace.fit().autoShift(scaled, FontFit.fusionCentre(rowSize))
                         + wish.tuning().offset(), wish.oversample());
-                IntSet takes = takeover(ours.getSupportedGlyphs(), lookup.apply(id),
-                        p -> p instanceof TrueTypeGlyphProvider);
-                return Optional.of(new GlyphLane(ours, stitcher, dy, takes));
+                IntSet takes = takeover(ours.supported(), lookup.apply(id), p -> p instanceof TrueTypeGlyphProvider);
+                return Optional.of(new GlyphLane(List.of(new GlyphLane.Layer(cache(ours, dy), takes))));
             } catch (Exception e) {
                 ErrorDebug.note("FontSwap#lane", id.toString(), e);
                 return Optional.empty();
             }
         }
 
-        private TrueTypeGlyphProvider provider(double px) throws FontFace.Unusable {
-            TrueTypeGlyphProvider known = providers.get(px);
-            if (known != null) {
-                return known;
+        private GlyphLane buildDefault(List<GlyphProvider> chain) throws FontFace.Unusable {
+            GlyphCache cjk = null;
+            if (cjkFace != null) {
+                float dy = FontFit.snap(cjkFace.fit().autoShift(cjkSize, FontFit.LINE_CENTRE)
+                        + wish.tuning().offset(), wish.oversample());
+                cjk = cache(raster(cjkFace, cjkSize), dy);
             }
-            synchronized (providers) {
-                known = providers.get(px);
+            GlyphCache latin = null;
+            if (latinFace != null) {
+                float dy = FontFit.snap(latinFace.latinFit().autoShift(latinSize, FontFit.LINE_CENTRE)
+                        + wish.latinTuning().offset(), wish.oversample());
+                latin = cache(raster(latinFace, latinSize), dy);
+            }
+            int[] counts = new int[2];
+            GlyphLane lane = composeDefault(cjk, latin, !FontCatalog.MINECRAFT.equals(wish.latin()), chain,
+                    p -> p instanceof UnihexProvider, counts);
+            cjkGlyphs = counts[0];
+            latinGlyphs = counts[1];
+            return lane;
+        }
+
+        private GlyphRaster raster(FontFace face, double size) throws FontFace.Unusable {
+            synchronized (rasters) {
+                RasterKey key = new RasterKey(face, size);
+                GlyphRaster known = rasters.get(key);
                 if (known == null) {
-                    known = face.provider(px, wish.oversample());
-                    providers.put(px, known);
+                    known = face.raster(size, wish.oversample());
+                    rasters.put(key, known);
                 }
                 return known;
             }
         }
 
+        private GlyphCache cache(GlyphRaster raster, float dy) {
+            synchronized (caches) {
+                return caches.computeIfAbsent(new CacheKey(raster, dy), k -> new GlyphCache(raster, dy, sheet));
+            }
+        }
+
         void close() {
             closed = true;
+            if (warmup != null) {
+                warmup.stop();
+            }
             forget();
             try {
                 stitcher.close();
             } catch (RuntimeException e) {
                 ErrorDebug.note("FontSwap#close", null, e);
             }
-            providers.values().forEach(p -> {
-                try {
-                    p.close();
-                } catch (RuntimeException e) {
-                    ErrorDebug.note("FontSwap#close", null, e);
-                }
-            });
-            providers.clear();
+            synchronized (rasters) {
+                rasters.values().forEach(r -> {
+                    try {
+                        r.close();
+                    } catch (RuntimeException e) {
+                        ErrorDebug.note("FontSwap#close", null, e);
+                    }
+                });
+                rasters.clear();
+            }
         }
     }
 

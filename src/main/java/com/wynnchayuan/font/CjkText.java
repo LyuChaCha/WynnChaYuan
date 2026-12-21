@@ -25,6 +25,15 @@ public final class CjkText {
                 || (cp >= 0x20000 && cp <= 0x3FFFF);
     }
 
+    public static boolean latin(int cp) {
+        return (cp >= 0x21 && cp <= 0x7E)
+                || (cp >= 0xA1 && cp <= 0x24F && cp != 0xAD)
+                || (cp >= 0x370 && cp <= 0x52F)
+                || (cp >= 0x1E00 && cp <= 0x1EFF)
+                || (cp >= 0x2010 && cp <= 0x2027)
+                || (cp >= 0x2030 && cp <= 0x205E);
+    }
+
     public static Optional<PairedRow> pairedRow(Reader json) {
         try {
             JsonElement root = JsonParser.parseReader(json);

@@ -220,6 +220,7 @@ public final class UpgradeSafetyTest {
         expected.addProperty("chatLogButtonY", -1.0);
         expected.addProperty("textFont", "source-han-sans");
         expected.addProperty("textFontPaired", true);
+        expected.addProperty("latinFont", "follow");
         JsonObject rewritten = JsonParser.parseString(Files.readString(file)).getAsJsonObject();
         check("重寫後少了 shareCaptures、多了補寫的那幾欄，其他每一欄都一樣",
                 expected.equals(rewritten));
