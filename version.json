@@ -1,15 +1,39 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latestByMc 是每條 Minecraft 版本線各自的最新版，模組照自己跑的那條線讀；還沒發過的線不要放，不然那條線的玩家會看到有新版卻下載不到。latest 留給只認得這個欄位的舊版（1.0.11（含）以前的 1.21.11 與 1.0.11 的 26.4 都讀它），只能填兩條線都有發的版本；只發一條線時 latest 不要動。gradle.properties 的 mod_version 要是 latestByMc 裡的其中一個值，validate 會檢查。",
- "latest": "1.0.11_1",
+ "latest": "1.0.12",
  "latestByMc": {
-  "1.21.11": "1.0.11_1",
-  "26.4": "1.0.11_1"
+  "1.21.11": "1.0.12",
+  "26.4": "1.0.12"
  },
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.12": {
+   "headline": "1.0.12: translation font setting with bundled Source Han Sans",
+   "items": [
+    "Added: translation font setting (F6 → Appearance → Font). The default is now Source Han Sans (Traditional and Simplified Chinese are bundled; the Japanese and Korean versions download automatically the first time they are used). You can switch back to the Minecraft font, or put your own .ttf / .otf / .ttc files in config/wynnchayuan/fonts/. Size and vertical position are adjustable and remembered per font; quest dialogue switches too by default, and that can be turned off.",
+    "Added: a separate Latin font, chosen independently of the CJK font (used for letters, digits and the Latin, Greek and Cyrillic alphabets).",
+    "Fixed: opening the inventory no longer stutters the first time a font is shown (common characters are prepared in the background)."
+   ],
+   "zh_tw": {
+    "headline": "1.0.12：翻譯字型設定（內附思源黑體）",
+    "items": [
+     "新增：翻譯字型設定（F6 → 外觀 → 字型）。預設改用思源黑體（內附繁中、簡中；日文、韓文第一次用到時自動下載），也可以改回 Minecraft 原版字型，或把自己的 .ttf／.otf／.ttc 放進 config/wynnchayuan/fonts/。可調大小與上下位置，每套字型各自記住；任務對話框預設也一起換，可以關掉。",
+     "新增：英文字型，可跟中文字型分開選（英文字母、數字、半形標點與俄文等字母用它）。",
+     "修正：字型第一次顯示時開背包會卡頓（背景預先準備常用字）。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.12：翻译字体设置（内附思源黑体）",
+    "items": [
+     "新增：翻译字体设置（F6 → 外观 → 字体）。默认改用思源黑体（内附繁中、简中；日文、韩文第一次用到时自动下载），也可以改回 Minecraft 原版字体，或把自己的 .ttf／.otf／.ttc 放进 config/wynnchayuan/fonts/。可调大小和上下位置，每套字体各自记住；任务对话框默认也一起换，可以关掉。",
+     "新增：英文字体，可以跟中文字体分开选（英文字母、数字、半角标点与俄文等字母用它）。",
+     "修正：字体第一次显示时打开背包会卡顿（后台预先准备常用字）。"
+    ]
+   }
+  },
   "1.0.11_1": {
    "headline": "1.0.11_1: 26.4 chat log fix and file names with the Minecraft version",
    "items": [
