@@ -1,9 +1,13 @@
 package com.wynnchayuan.mc;
 
 import com.mojang.blaze3d.Blaze3D;
+import com.mojang.blaze3d.font.GlyphBitmap;
 import com.mojang.blaze3d.platform.InputConstants;
+import com.mojang.renderpearl.api.textures.GpuTexture;
 import com.mojang.blaze3d.platform.NativeImage;
+import com.mojang.blaze3d.systems.RenderSystem;
 import com.wynnchayuan.client.ui.Surface;
+import com.wynnchayuan.font.GlyphPixels;
 import com.wynnchayuan.game.Game;
 import com.wynnchayuan.game.GameTexture;
 import com.wynnchayuan.game.TooltipEvent;
@@ -26,6 +30,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.phys.Vec3;
 import org.lwjgl.sdl.SDLMouse;
+import org.lwjgl.system.MemoryUtil;
 
 import java.net.URI;
 import java.nio.file.Path;
@@ -227,5 +232,52 @@ public final class McGame implements Game {
     @Override
     public void onItemTooltip(Consumer<TooltipEvent> handler) {
         WynntilsMod.registerEventListener(new McItemTooltips(handler));
+    }
+
+    @Override
+    public GlyphBitmap glyphBitmap(GlyphPixels glyph) {
+        return new PixelGlyph(glyph);
+    }
+
+    private record PixelGlyph(GlyphPixels glyph) implements GlyphBitmap {
+
+        @Override
+        public int getPixelWidth() {
+            return glyph.width();
+        }
+
+        @Override
+        public int getPixelHeight() {
+            return glyph.height();
+        }
+
+        @Override
+        public void upload(int x, int y, GpuTexture texture) {
+            byte[] pixels = glyph.pixels();
+            try (NativeImage image = new NativeImage(NativeImage.Format.LUMINANCE, glyph.width(), glyph.height(), false)) {
+                MemoryUtil.memByteBuffer(image.getPointer(), pixels.length).put(pixels);
+                image.writeToGpuTexture(RenderSystem.getDevice().createCommandEncoder(), texture, 0, 0, x, y);
+            }
+        }
+
+        @Override
+        public boolean isColored() {
+            return false;
+        }
+
+        @Override
+        public float getOversample() {
+            return glyph.oversample();
+        }
+
+        @Override
+        public float getBearingLeft() {
+            return glyph.left();
+        }
+
+        @Override
+        public float getBearingTop() {
+            return glyph.top();
+        }
     }
 }

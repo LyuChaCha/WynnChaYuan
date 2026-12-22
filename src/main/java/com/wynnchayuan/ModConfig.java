@@ -2,6 +2,8 @@ package com.wynnchayuan;
 
 
 import com.wynnchayuan.capture.ChatLog;
+import com.wynnchayuan.font.FontCatalog;
+import com.wynnchayuan.font.FontTuning;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.TranslationCache;
 
@@ -11,6 +13,7 @@ import java.util.EnumMap;
 import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 public final class ModConfig {
 
@@ -880,6 +883,63 @@ public final class ModConfig {
     double nametagRange = 6.0;
 
     double nametagAngle = 6.0;
+
+    volatile String textFont = FontCatalog.DEFAULT;
+
+    volatile boolean textFontPaired = true;
+
+    volatile String latinFont = FontCatalog.FOLLOW;
+
+    final Map<String, FontTuning> fontTuning = new ConcurrentHashMap<>();
+
+    public String textFont() {
+        return textFont;
+    }
+
+    public void setTextFont(String id) {
+        String v = FontCatalog.normalise(id);
+        if (!v.equals(textFont)) {
+            textFont = v;
+            save();
+        }
+    }
+
+    public String latinFont() {
+        return latinFont;
+    }
+
+    public void setLatinFont(String id) {
+        String v = FontCatalog.normaliseLatin(id);
+        if (!v.equals(latinFont)) {
+            latinFont = v;
+            save();
+        }
+    }
+
+    public boolean textFontPaired() {
+        return textFontPaired;
+    }
+
+    public boolean toggleTextFontPaired() {
+        textFontPaired = !textFontPaired;
+        save();
+        return textFontPaired;
+    }
+
+    public FontTuning fontTuning(String id) {
+        return id == null ? FontTuning.AUTO : fontTuning.getOrDefault(id, FontTuning.AUTO);
+    }
+
+    public void setFontTuningLive(String id, FontTuning tuning) {
+        if (id == null || id.isEmpty() || FontCatalog.MINECRAFT.equals(id)) {
+            return;
+        }
+        FontTuning v = tuning == null ? FontTuning.AUTO : tuning;
+        FontTuning old = v.isAuto() ? fontTuning.remove(id) : fontTuning.put(id, v);
+        if (!v.equals(old == null ? FontTuning.AUTO : old)) {
+            dirty = true;
+        }
+    }
 
     final Map<String, Boolean> badgeRoles = new LinkedHashMap<>();
 

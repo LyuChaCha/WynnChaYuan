@@ -11,6 +11,7 @@ import com.wynnchayuan.capture.Whereabouts;
 import com.wynnchayuan.client.ChatLogButton;
 import com.wynnchayuan.client.MarketPicker;
 import com.wynnchayuan.client.SettingsScreen;
+import com.wynnchayuan.font.FontCatalog;
 import com.wynnchayuan.game.Game;
 import com.wynnchayuan.listener.ActionBarListener;
 import com.wynnchayuan.listener.BadgeListener;
@@ -126,6 +127,7 @@ public final class WynnChaYuan {
             FpsLog.init(debug);
         }
         ErrorDebug.into(dir);
+        FontCatalog.prepare(dir);
         Releases.init();
 
         language = Languages.pick(config.language(), LanguageLayers.gameLanguage());
