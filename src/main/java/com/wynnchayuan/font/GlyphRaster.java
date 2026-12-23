@@ -18,9 +18,9 @@ final class GlyphRaster implements AutoCloseable {
 
     static final int MAX_PIXELS = 256;
 
-    static final double BOLD_WIDEN_EM = 0.06;
+    static final double BOLD_WIDEN_EM = 0.04;
 
-    static final double BOLD_THICKEN_EM = 0.03;
+    static final double BOLD_THICKEN_EM = 0;
 
     private static final int LOAD = FreeType.FT_LOAD_RENDER | FreeType.FT_LOAD_NO_BITMAP;
 
