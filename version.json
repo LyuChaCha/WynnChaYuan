@@ -1,15 +1,33 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latestByMc 是每條 Minecraft 版本線各自的最新版，模組照自己跑的那條線讀；還沒發過的線不要放，不然那條線的玩家會看到有新版卻下載不到。latest 留給只認得這個欄位的舊版（1.0.11（含）以前的 1.21.11 與 1.0.11 的 26.4 都讀它），只能填兩條線都有發的版本；只發一條線時 latest 不要動。gradle.properties 的 mod_version 要是 latestByMc 裡的其中一個值，validate 會檢查。",
- "latest": "1.0.12",
+ "latest": "1.0.12_1",
  "latestByMc": {
-  "1.21.11": "1.0.12",
-  "26.4": "1.0.12"
+  "1.21.11": "1.0.12_1",
+  "26.4": "1.0.12_1"
  },
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.12_1": {
+   "headline": "1.0.12_1: clearer bold text in the translation font",
+   "items": [
+    "Fixed: bold text (such as the yellow Trade Market headings) was smeared when using Source Han Sans or a custom font. Bold strokes are now thickened and drawn once."
+   ],
+   "zh_tw": {
+    "headline": "1.0.12_1：翻譯字型的粗體字不再糊掉",
+    "items": [
+     "修正：使用思源黑體或自訂字型時，粗體字（例如交易市場的黃色標題）會糊成一團。現在改成直接加粗筆畫，只畫一次。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.12_1：翻译字体的粗体字不再糊掉",
+    "items": [
+     "修正：使用思源黑体或自定义字体时，粗体字（例如交易市场的黄色标题）会糊成一团。现在改成直接加粗笔画，只画一次。"
+    ]
+   }
+  },
   "1.0.12": {
    "headline": "1.0.12: translation font setting with bundled Source Han Sans",
    "items": [
