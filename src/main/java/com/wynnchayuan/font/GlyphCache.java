@@ -17,6 +17,8 @@ final class GlyphCache {
     private final GlyphSheet sheet;
     private final Int2ObjectMap<Ready> ready = new Int2ObjectOpenHashMap<>();
     private final IntSet refused = new IntOpenHashSet();
+    private final Int2ObjectMap<Ready> heavy = new Int2ObjectOpenHashMap<>();
+    private final IntSet heavyRefused = new IntOpenHashSet();
     private int uploads;
 
     GlyphCache(GlyphRaster raster, float dy, GlyphSheet sheet) {
@@ -67,6 +69,10 @@ final class GlyphCache {
         return uploads;
     }
 
+    synchronized int heavyPrepared() {
+        return heavy.size();
+    }
+
     private Ready draw(int cp) {
         GlyphPixels pixels = raster.render(cp);
         synchronized (this) {
@@ -78,23 +84,58 @@ final class GlyphCache {
                 refused.add(cp);
                 return null;
             }
-            Ready made = new Ready(pixels.lowered(dy));
+            Ready made = new Ready(cp, pixels.lowered(dy), raster.boldAdvance());
             ready.put(cp, made);
+            return made;
+        }
+    }
+
+    private Ready heavy(int cp) {
+        synchronized (this) {
+            Ready known = heavy.get(cp);
+            if (known != null || heavyRefused.contains(cp)) {
+                return known;
+            }
+        }
+        GlyphPixels pixels = raster.renderBold(cp);
+        synchronized (this) {
+            Ready known = heavy.get(cp);
+            if (known != null) {
+                return known;
+            }
+            if (pixels == null) {
+                heavyRefused.add(cp);
+                return null;
+            }
+            Ready made = new Ready(cp, pixels.lowered(dy), 0);
+            heavy.put(cp, made);
             return made;
         }
     }
 
     private final class Ready implements BakedGlyph {
 
+        private final int cp;
         private final GlyphPixels pixels;
         private final GlyphInfo info;
         private BakedGlyph baked;
         private boolean tried;
 
-        Ready(GlyphPixels pixels) {
+        Ready(int cp, GlyphPixels pixels, float boldAdvance) {
+            this.cp = cp;
             this.pixels = pixels;
             float advance = pixels.advance();
-            this.info = () -> advance;
+            this.info = new GlyphInfo() {
+                @Override
+                public float getAdvance() {
+                    return advance;
+                }
+
+                @Override
+                public float getBoldOffset() {
+                    return boldAdvance;
+                }
+            };
         }
 
         @Override
@@ -105,6 +146,12 @@ final class GlyphCache {
         @Override
         public TextRenderable.Styled createGlyph(float x, float y, int colour, int shadowColour, Style style,
                                                  float boldOffset, float shadowOffset) {
+            if (style.isBold()) {
+                Ready thick = heavy(cp);
+                if (thick != null) {
+                    return thick.createGlyph(x, y, colour, shadowColour, style.withBold(false), 0, shadowOffset);
+                }
+            }
             BakedGlyph done = bake();
             return done == null ? null : done.createGlyph(x, y, colour, shadowColour, style, boldOffset, shadowOffset);
         }
