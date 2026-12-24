@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25365,
-  "translated": 25363,
+  "count": 25372,
+  "translated": 25370,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -173149,13 +173149,14 @@
   },
   "Temple of the Legends (Quest)#023": {
    "src": "Oh, fine. You've got me interested. What is special about you? You look like a common soldier, and yet...",
-   "dst": "ええい、分かった。興味が湧いた。君の何が特別なんだ？ただの一兵卒に見えるが、それでも…",
+   "dst": "ええい、{c2}分かった{/}。興味が湧いた。君の何が特別なんだ？ただの一兵卒に見えるが、それでも…",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 1",
    "speaker": "Kelight",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}fine{/} {c2} は太字"
   },
   "Temple of the Legends (Quest)#024": {
    "src": "Very well. I will allow you to attempt the trial. Perhaps, then, you will be able to prove yourself.",
@@ -173179,13 +173180,14 @@
   },
   "Temple of the Legends (Quest)#026": {
    "src": "His name is Jorkin, and he knows more about that realm than anyone else I know. Find him near the {p}, in {p}, and request his aid. Tell him I sent you.",
-   "dst": "名は Jorkin、あの領域について私の知る誰よりも詳しい。{p} の {p} 近くで彼を探し、助力を頼め。私の紹介だと言うといい。",
+   "dst": "名は Jorkin、あの領域について私の知る誰よりも詳しい。{c2}{p} の {p} 近くで彼を探し、助力を頼め{c:#FFFFFF}。私の紹介だと言うといい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 1",
    "speaker": "Kelight",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}{p}, in {p}, and request his aid{c:#FFFFFF}. Tell him I sent you."
   },
   "Temple of the Legends (Quest)#027": {
    "src": "I guess you shouldn't.",
@@ -173339,13 +173341,14 @@
   },
   "Temple of the Legends (Quest)#042": {
    "src": "Down in the Roots, there is a cave full of the Light Dust you'll need.",
-   "dst": "the Roots を下った先に、必要な Light Dust だらけの洞窟がある。",
+   "dst": "{c1}the Roots を下った先に、必要な Light Dust だらけの洞窟がある。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 2",
    "speaker": "Jorkin",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}Down in the Roots, there is a cave full of the Light Dust you'll need.{/}"
   },
   "Temple of the Legends (Quest)#043": {
    "src": "Powerful corrupteds live in that cave, so be very careful retrieving it, and bring it back to me once you find it.",
@@ -173419,13 +173422,14 @@
   },
   "Temple of the Legends (Quest)#050": {
    "src": "An old acquaintance of mine, Rayshyroth, has a method. He lives on {p}.",
-   "dst": "古い知人の Rayshyroth が方法を知っている。{p} に住んでいる。",
+   "dst": "古い知人の Rayshyroth が方法を知っている。{c2}{p} に住んでいる。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 4",
    "speaker": "Jorkin",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}He lives on {p}.{/}"
   },
   "Temple of the Legends (Quest)#051": {
    "src": "He knows even more about that...thing, than I do in my years of studying the Nether. Maybe he'll be able to talk you out of this.",
@@ -173499,13 +173503,14 @@
   },
   "Temple of the Legends (Quest)#058": {
    "src": "I would say, given how badly corrupted this is, I will need at least [{~} Sky Vapor] for the task.",
-   "dst": "これほど腐敗がひどいと、少なくとも [{~} Sky Vapor] は必要ですね。",
+   "dst": "これほど腐敗がひどいと、{c2}少なくとも {c3}[{~} Sky Vapor]{c2} は必要ですね。{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 5",
    "speaker": "Rayshyroth",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}I will need at least {c3}[{~} Sky Vapor] {c2}for the task.{/}"
   },
   "Temple of the Legends (Quest)#059": {
    "src": "Find the cave on {p} where the Sky Flux gathers at [{~}, {~}, -{~}].",
@@ -173619,13 +173624,14 @@
   },
   "Temple of the Legends (Quest)#070": {
    "src": "He was always ranting and raving about Creepers... he really thought they were real, can you imagine? What complete and utter nonsense.",
-   "dst": "いつもクリーパーのことをわめき散らしていてな…本当にいると思っていたんだ、信じられるか？まったくの戯言だ。",
+   "dst": "いつも{c2}クリーパーのことをわめき散らしていてな{/}…本当にいると思っていたんだ、信じられるか？まったくの戯言だ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 8",
    "speaker": "Kelight",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}ranting and raving about Creepers{/}"
   },
   "Temple of the Legends (Quest)#071": {
    "src": "In any case, it is somewhere to begin your search! Should you manage to find him, and convince him to craft you the helmet, return here and we can proceed.",
@@ -173699,53 +173705,47 @@
   },
   "Temple of the Legends (Quest)#078": {
    "src": "So, for me to craft you this helmet, I'll need you to bring me not just the [Old Touroto Hide], but also the means to restore it to its previous power. Do listen up, there's a lot to tell you!",
-   "dst": "だから兜を作るには、[Old Touroto Hide] だけじゃなく、元の力を取り戻す材料も持ってきてほしい。よく聞けよ、話すことは山ほどある！",
+   "dst": "だから兜を作るには、{c2}[Old Touroto Hide]{/} だけじゃなく、元の力を取り戻す材料も持ってきてほしい。よく聞けよ、話すことは山ほどある！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 9",
    "speaker": "Garull",
-   "source": "wiki"
-  },
-  "Temple of the Legends (Quest)#079": {
-   "src": "There's the [Aseado Leaf], grown someplace in the {p}... it has powerful medicinal qualities, supposedly able to reverse aging.",
-   "dst": "まず [Aseado Leaf]、{p} のどこかに生えてる…強い薬効があって、老化を逆戻りさせるらしい。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Temple of the Legends (Quest)",
-   "stage": "Stage 9",
-   "speaker": "Garull",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[Old Touroto Hide]{/}"
   },
   "Temple of the Legends (Quest)#080": {
    "src": "There's the [Aseado Leaf], grown someplace in the {p}...it has powerful medicinal qualities, supposedly able to reverse aging.",
-   "dst": "[Aseado Leaf] というのがあってね、{p} のどこかで育つんだ……強い薬効があって、老いを若返らせることもできるらしい。",
+   "dst": "{c2}[Aseado Leaf]{c:#FFFFFF} というのがあってね、{c3}{p} {c:#FFFFFF} のどこかで育つんだ……強い薬効があって、老いを若返らせることもできるらしい。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 9",
    "speaker": "Garull",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c:#FFFFFF}There's the {c2}[Aseado Leaf]{c:#FFFFFF}, grown someplace {c3}in the {p}...{c:#FFFFFF}it has powerful medicinal qualities, supposedly able to reverse aging."
   },
   "Temple of the Legends (Quest)#081": {
    "src": "Then, a [Maro's Eye Jewel], which is an amazing magical focus from...well, where else, the {p}. Using its dust, I'll be able to return its magical resilience manually.",
-   "dst": "次に [Maro's Eye Jewel]、すごい魔法の焦点具で…出どころはもちろん {p} だ。その粉で、魔法の耐性を手作業で戻せる。",
+   "dst": "次に {c2}[Maro's Eye Jewel]{/}、すごい魔法の焦点具で…出どころはもちろん {c3}{p}{c:#FFFFFF} だ。その粉で、魔法の耐性を手作業で戻せる。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 9",
    "speaker": "Garull",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[Maro's Eye Jewel]{/} , {c3}the {p}{c:#FFFFFF}. Using its dust, I'll be able to return its magical resilience manually."
   },
   "Temple of the Legends (Quest)#082": {
    "src": "Finally, I'll need a [Coral of Nelfors], which can be found in the {p}. This is what I need to use to enchant the hide to be magically resistant.",
-   "dst": "最後に [Coral of Nelfors]、{p} で見つかる。これで皮に魔法耐性の付呪をするんだ。",
+   "dst": "最後に {c2}[Coral of Nelfors]{/}、{c3}{p}{/} で見つかる。これで皮に魔法耐性の付呪をするんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 9",
    "speaker": "Garull",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[Coral of Nelfors]{/} , {c3}in the {p}{/}"
   },
   "Temple of the Legends (Quest)#083": {
    "src": "I wrote all that down in your content book. If you can get it all, come back to see me, but don't be so sneaky about coming up to me please!",
@@ -173839,13 +173839,14 @@
   },
   "Temple of the Legends (Quest)#092": {
    "src": "Bring me concrete proof of your triumph over the beast, and I will grant you passage into the Temple of the Legends! Do be quick, would you?",
-   "dst": "獣に勝った確かな証拠を持ってこい、そうすれば伝説の神殿への通行を許そう！急いでくれたまえよ？",
+   "dst": "{c1}獣に勝った確かな証拠を持ってこい、そうすれば伝説の神殿への通行を許そう！急いでくれたまえよ？{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 11",
    "speaker": "Kelight",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}Bring me concrete proof of your triumph over the beast, and I will grant you passage into the Temple of the Legends! Do be quick, would you?{/}"
   },
   "Temple of the Legends (Quest)#093": {
    "src": "Kill the Corrupter of Worlds in the cave at [-{~}, {~}, -{~}] and bring proof of its death to Kelight at [-{~}, {~}, -{~}].",
@@ -174206,7 +174207,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#128": {
@@ -174297,13 +174298,14 @@
   },
   "Temple of the Legends (Quest)#136": {
    "src": "As it stands, I have no idea where you could find him. He spoke of wanting to research the Pigman Ravines several times, though none of our rank have ever seen him there.",
-   "dst": "今となっては、どこにいるか見当もつかん。Pigman Ravines を研究したいと何度か言っていたが、仲間の誰もそこで彼を見ていない。",
+   "dst": "今となっては、どこにいるか見当もつかん。{c2}Pigman Ravines{c:#FFFFFF} を研究したいと何度か言っていたが、仲間の誰もそこで彼を見ていない。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "Stage 8",
    "speaker": "Kelight",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c2}Pigman Ravines{c:#FFFFFF}several times, though none of our rank have ever seen him there.{/}"
   },
   "Temple of the Legends (Quest)#137": {
    "src": "Well? You've been given a task, haven't you? Don't come back until you've found Garull and obtained a helmet.",
@@ -174312,7 +174314,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#138": {
@@ -174352,7 +174354,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#142": {
@@ -174430,6 +174432,92 @@
    "stage": "",
    "speaker": "",
    "source": "captured"
+  },
+  "Temple of the Legends (Quest)#149": {
+   "src": "Indeed. Now, run along. Return when you have something truly impressive to show me.",
+   "dst": "いかにも。さあ、行きたまえ。本当に感心させるものを見せられるようになったら出直すことだ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 1",
+   "speaker": "Kelight",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#150": {
+   "src": "Ah, need help about the items? I'm fine with giving you a refresher, yeah.",
+   "dst": "ああ、アイテムについて何か分からないところがある？　じゃあ、もう一度説明してあげるよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture"
+  },
+  "Temple of the Legends (Quest)#151": {
+   "src": "The [Old Touroto Hide] can be bought in {p}'s black market somewhere, for a premium. Be prepared to pay out the nose for it.",
+   "dst": "{c2}[Old Touroto Hide]{/} は、{c3}{p}の闇市場のどこかで{c:#FFFFFF}、高値で購入できる。法外な値段を払う覚悟をしておいたほうがいい。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture",
+   "note": "{c2}[Old Touroto Hide]{/} , {c3}{p}'s black market somewhere,{c:#FFFFFF}for a premium. Be prepared to pay out the nose for it."
+  },
+  "Temple of the Legends (Quest)#152": {
+   "src": "The [Aseado Leaf] grows in the {p}. The natives around the {p} might have a better idea of where in the jungle they grow.",
+   "dst": "{c2}[Aseado Leaf]{/} は{c3}{p}{/}に生えてる。{p} 周辺の先住民ならジャングルのどこに生えているか、もっと詳しいことを知っているかもしれない。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture",
+   "note": "{c2}[Aseado Leaf]{/} , {c3}in the {p}.{/}"
+  },
+  "Temple of the Legends (Quest)#153": {
+   "src": "The [Maro's Eye Jewel] is found, of course, in the {p}. Search around the abandoned mines, and bring a Climbing Helmet.",
+   "dst": "{c2}[Maro's Eye Jewel]{/} はもちろん {c3}{p}{c:#FFFFFF} にある。登山用ヘルメットを持参して廃坑周辺を探せば見つかる。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture",
+   "note": "{c2}[Maro's Eye Jewel]{/} , {c3}in the {p}.{c:#FFFFFF}Search around the abandoned mines, and bring a Climbing Helmet."
+  },
+  "Temple of the Legends (Quest)#154": {
+   "src": "The [Coral of Nelfors] grows in the {p}. You'll have to get a Breathing Helmet to trawl for it along the seafloor.",
+   "dst": "{c2}[Coral of Nelfors]{/} は {c3}{p}{/} に生息してる。海底をくまなく探して採集するには、呼吸用ヘルメットが必要だ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture",
+   "note": "{c2}[Coral of Nelfors]{/} , {c3}in the {p}.{/}"
+  },
+  "Temple of the Legends (Quest)#155": {
+   "src": "Once you have all four items, bring them back to me and I can craft you the helmet.",
+   "dst": "4つのアイテムをすべて集めたら、私のところへ持ってきてくれ。そうすれば兜を作ってやろう。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "capture",
+   "note": ""
+  },
+  "Temple of the Legends (Quest)#156": {
+   "src": "You start to feel weaker as you enter the cave...",
+   "dst": "洞窟に入ると、だんだん力が抜けていく……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 12",
+   "speaker": "",
+   "source": "capture",
+   "note": ""
   },
   "Tempo Town Trouble#000": {
    "src": "New Quest Started: {p} Trouble",
