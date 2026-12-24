@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "tr_tr",
-  "count": 25365,
-  "translated": 25363,
+  "count": 25372,
+  "translated": 25370,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -172701,16 +172701,6 @@
    "speaker": "Garull",
    "source": "wiki"
   },
-  "Temple of the Legends (Quest)#079": {
-   "src": "There's the [Aseado Leaf], grown someplace in the {p}... it has powerful medicinal qualities, supposedly able to reverse aging.",
-   "dst": "Önce [Aseado Leaf] var, {p} bölgesinde bir yerde yetişir... güçlü şifalı özellikleri vardır, yaşlanmayı tersine çevirebildiği söylenir.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Temple of the Legends (Quest)",
-   "stage": "Stage 9",
-   "speaker": "Garull",
-   "source": "wiki"
-  },
   "Temple of the Legends (Quest)#080": {
    "src": "There's the [Aseado Leaf], grown someplace in the {p}...it has powerful medicinal qualities, supposedly able to reverse aging.",
    "dst": "Bir de {p} içinde bir yerde yetişen [Aseado Leaf] var... güçlü şifa özellikleri varmış, sözde yaşlanmayı bile tersine çevirebiliyormuş.",
@@ -173200,7 +173190,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#128": {
@@ -173306,7 +173296,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#138": {
@@ -173346,7 +173336,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#142": {
@@ -173422,6 +173412,86 @@
    "kind": "objective",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#149": {
+   "src": "Indeed. Now, run along. Return when you have something truly impressive to show me.",
+   "dst": "Elbette. Hadi bakalım, yürü. Bana gösterecek gerçekten etkileyici bir şeyin olduğunda dön.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 1",
+   "speaker": "Kelight",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#150": {
+   "src": "Ah, need help about the items? I'm fine with giving you a refresher, yeah.",
+   "dst": "Ah, eşyalar hakkında yardım mı lazım? Sana bir daha anlatmaktan sıkılmam, evet.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#151": {
+   "src": "The [Old Touroto Hide] can be bought in {p}'s black market somewhere, for a premium. Be prepared to pay out the nose for it.",
+   "dst": "{c2}[Old Touroto Hide]{/}, {c3}{p} karaborsasında bir yerlerde{/} fahiş bir fiyata satın alınabilir. Bunun için servet ödemeye hazır ol.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#152": {
+   "src": "The [Aseado Leaf] grows in the {p}. The natives around the {p} might have a better idea of where in the jungle they grow.",
+   "dst": "{c2}[Aseado Leaf]{/}, {c3}{p} bölgesinde{/} yetişir. {p} çevresindeki yerliler ormanda tam nerede yetiştiğini daha iyi bilebilir.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#153": {
+   "src": "The [Maro's Eye Jewel] is found, of course, in the {p}. Search around the abandoned mines, and bring a Climbing Helmet.",
+   "dst": "{c2}[Maro's Eye Jewel]{/} tabii ki {c3}{p} bölgesinde{/} bulunur. Terk edilmiş madenlerin çevresine bak ve yanına bir Tırmanış Miğferi al.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#154": {
+   "src": "The [Coral of Nelfors] grows in the {p}. You'll have to get a Breathing Helmet to trawl for it along the seafloor.",
+   "dst": "{c2}[Coral of Nelfors]{/}, {c3}{p} bölgesinde{/} yetişir. Deniz tabanında onu aramak için bir Nefes Miğferi edinmen gerekecek.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#155": {
+   "src": "Once you have all four items, bring them back to me and I can craft you the helmet.",
+   "dst": "Dört eşyanın hepsini bulduğunda bana getir, sana miğferi yapayım.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#156": {
+   "src": "You start to feel weaker as you enter the cave...",
+   "dst": "Mağaraya girdikçe zayıfladığını hissediyorsun...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 12",
    "speaker": "",
    "source": "captured"
   },

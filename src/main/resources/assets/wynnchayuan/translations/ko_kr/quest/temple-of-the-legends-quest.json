@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Temple of the Legends (Quest)",
-  "count": 149,
-  "translated": 148,
+  "count": 156,
+  "translated": 155,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -796,16 +796,6 @@
    "speaker": "Garull",
    "source": "wiki"
   },
-  "Temple of the Legends (Quest)#079": {
-   "src": "There's the [Aseado Leaf], grown someplace in the {p}... it has powerful medicinal qualities, supposedly able to reverse aging.",
-   "dst": "[Aseado Leaf]라는 게 있는데, {p} 어딘가에서 자란다네... 약효가 강력해서 노화를 되돌릴 수 있다고들 하지.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Temple of the Legends (Quest)",
-   "stage": "Stage 9",
-   "speaker": "Garull",
-   "source": "wiki"
-  },
   "Temple of the Legends (Quest)#080": {
    "src": "There's the [Aseado Leaf], grown someplace in the {p}...it has powerful medicinal qualities, supposedly able to reverse aging.",
    "dst": "[Aseado Leaf]라는 게 있는데, {p} 어딘가에서 자란다네... 약효가 강력해서 노화를 되돌릴 수 있다고들 하지.",
@@ -1295,7 +1285,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#128": {
@@ -1401,7 +1391,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#138": {
@@ -1441,7 +1431,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#142": {
@@ -1517,6 +1507,86 @@
    "kind": "objective",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#149": {
+   "src": "Indeed. Now, run along. Return when you have something truly impressive to show me.",
+   "dst": "그렇지. 이제 가 봐. 정말 대단한 걸 보여 줄 수 있을 때 돌아와.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 1",
+   "speaker": "Kelight",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#150": {
+   "src": "Ah, need help about the items? I'm fine with giving you a refresher, yeah.",
+   "dst": "아, 물건들에 대해 도움이 필요한가? 다시 한번 설명해 주는 거야 어렵지 않지.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#151": {
+   "src": "The [Old Touroto Hide] can be bought in {p}'s black market somewhere, for a premium. Be prepared to pay out the nose for it.",
+   "dst": "{c2}[Old Touroto Hide]{/}는 {c3}{p}의 암시장 어딘가{/}에서 비싼 값에 살 수 있네. 바가지 쓸 각오는 해 두게.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#152": {
+   "src": "The [Aseado Leaf] grows in the {p}. The natives around the {p} might have a better idea of where in the jungle they grow.",
+   "dst": "{c2}[Aseado Leaf]{/}는 {c3}{p}{/}에서 자라네. {p} 주변의 원주민들이라면 정글 어디서 자라는지 더 잘 알지도 모르지.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#153": {
+   "src": "The [Maro's Eye Jewel] is found, of course, in the {p}. Search around the abandoned mines, and bring a Climbing Helmet.",
+   "dst": "{c2}[Maro's Eye Jewel]{/}은 당연히 {c3}{p}{/}에서 찾을 수 있지. 버려진 광산 주변을 뒤져 보게. 등반용 투구도 챙기고.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#154": {
+   "src": "The [Coral of Nelfors] grows in the {p}. You'll have to get a Breathing Helmet to trawl for it along the seafloor.",
+   "dst": "{c2}[Coral of Nelfors]{/}는 {c3}{p}{/}에서 자라네. 해저를 훑으며 찾으려면 호흡 투구를 구해야 할 걸세.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#155": {
+   "src": "Once you have all four items, bring them back to me and I can craft you the helmet.",
+   "dst": "네 가지 물건을 모두 모으면 가져오게. 그럼 투구를 만들어 주지.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#156": {
+   "src": "You start to feel weaker as you enter the cave...",
+   "dst": "동굴에 들어서자 점점 힘이 빠지는 것이 느껴진다...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 12",
    "speaker": "",
    "source": "captured"
   }
