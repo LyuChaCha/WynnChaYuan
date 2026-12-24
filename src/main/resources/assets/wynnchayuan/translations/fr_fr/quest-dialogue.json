@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "fr_fr",
-  "count": 25365,
-  "translated": 25363,
+  "count": 25372,
+  "translated": 25370,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -172701,16 +172701,6 @@
    "speaker": "Garull",
    "source": "wiki"
   },
-  "Temple of the Legends (Quest)#079": {
-   "src": "There's the [Aseado Leaf], grown someplace in the {p}... it has powerful medicinal qualities, supposedly able to reverse aging.",
-   "dst": "Il y a la [Aseado Leaf], qui pousse quelque part dans {p}... elle a de puissantes vertus médicinales, et inverserait même le vieillissement.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Temple of the Legends (Quest)",
-   "stage": "Stage 9",
-   "speaker": "Garull",
-   "source": "wiki"
-  },
   "Temple of the Legends (Quest)#080": {
    "src": "There's the [Aseado Leaf], grown someplace in the {p}...it has powerful medicinal qualities, supposedly able to reverse aging.",
    "dst": "Il y a la [Aseado Leaf], qui pousse quelque part dans {p}...elle a de puissantes vertus médicinales, et inverserait même le vieillissement.",
@@ -173200,7 +173190,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#128": {
@@ -173306,7 +173296,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#138": {
@@ -173346,7 +173336,7 @@
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Kelight",
    "source": "captured"
   },
   "Temple of the Legends (Quest)#142": {
@@ -173422,6 +173412,86 @@
    "kind": "objective",
    "quest": "Temple of the Legends (Quest)",
    "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#149": {
+   "src": "Indeed. Now, run along. Return when you have something truly impressive to show me.",
+   "dst": "En effet. Maintenant, file. Reviens quand tu auras quelque chose de vraiment impressionnant à me montrer.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 1",
+   "speaker": "Kelight",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#150": {
+   "src": "Ah, need help about the items? I'm fine with giving you a refresher, yeah.",
+   "dst": "Ah, besoin d'aide pour les objets? Je veux bien te rafraîchir la mémoire, oui.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#151": {
+   "src": "The [Old Touroto Hide] can be bought in {p}'s black market somewhere, for a premium. Be prepared to pay out the nose for it.",
+   "dst": "La {c2}[Old Touroto Hide]{/} s'achète {c3}quelque part au marché noir de {p}{/}, à prix d'or. Prépare-toi à payer une fortune.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#152": {
+   "src": "The [Aseado Leaf] grows in the {p}. The natives around the {p} might have a better idea of where in the jungle they grow.",
+   "dst": "La {c2}[Aseado Leaf]{/} pousse {c3}dans {p}{/}. Les autochtones des environs de {p} sauront peut-être mieux où elle pousse dans la jungle.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#153": {
+   "src": "The [Maro's Eye Jewel] is found, of course, in the {p}. Search around the abandoned mines, and bring a Climbing Helmet.",
+   "dst": "Le {c2}[Maro's Eye Jewel]{/} se trouve, bien sûr, {c3}dans {p}{/}. Fouille les environs des mines abandonnées, et prends un casque d'escalade.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#154": {
+   "src": "The [Coral of Nelfors] grows in the {p}. You'll have to get a Breathing Helmet to trawl for it along the seafloor.",
+   "dst": "Le {c2}[Coral of Nelfors]{/} pousse {c3}dans {p}{/}. Il te faudra un casque respiratoire pour le chercher au fond de la mer.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#155": {
+   "src": "Once you have all four items, bring them back to me and I can craft you the helmet.",
+   "dst": "Une fois que tu auras les quatre objets, rapporte-les-moi et je pourrai te fabriquer le casque.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 9",
+   "speaker": "Garull",
+   "source": "captured"
+  },
+  "Temple of the Legends (Quest)#156": {
+   "src": "You start to feel weaker as you enter the cave...",
+   "dst": "Vous commencez à vous sentir plus faible en entrant dans la grotte...",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Temple of the Legends (Quest)",
+   "stage": "Stage 12",
    "speaker": "",
    "source": "captured"
   },
