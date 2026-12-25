@@ -188,14 +188,12 @@ public final class LineTranslator {
 
             Component replaced = body.isEmpty()
                     ? null : translateOneSegment(body, style, store, percent);
-            if (replaced != null && store.itemNameOnly(body)) {
+            if (replaced != null) {
                 if (inName == null) {
                     inName = PhraseRuns.wordsOfLongerName(parts);
                 }
                 if (inName[index]) {
-                    try (LookupScope scope = LookupScope.barItemNames(true)) {
-                        replaced = translateOneSegment(body, style, store, percent);
-                    }
+                    replaced = null;
                 }
             }
             if (replaced == null) {
