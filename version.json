@@ -1,15 +1,36 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latestByMc 是每條 Minecraft 版本線各自的最新版，模組照自己跑的那條線讀；還沒發過的線不要放，不然那條線的玩家會看到有新版卻下載不到。latest 留給只認得這個欄位的舊版（1.0.11（含）以前的 1.21.11 與 1.0.11 的 26.4 都讀它），只能填兩條線都有發的版本；只發一條線時 latest 不要動。gradle.properties 的 mod_version 要是 latestByMc 裡的其中一個值，validate 會檢查。",
- "latest": "1.0.12_1",
+ "latest": "1.0.12_2",
  "latestByMc": {
-  "1.21.11": "1.0.12_1",
-  "26.4": "1.0.12_1"
+  "1.21.11": "1.0.12_2",
+  "26.4": "1.0.12_2"
  },
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.12_2": {
+   "headline": "1.0.12_2: names in chat no longer mixed with gear names",
+   "items": [
+    "Fixed: aspect, Lootrun mission and other longer names in chat no longer have one word swapped for a gear name or an unrelated translation.",
+    "Translations: Turkish and Vietnamese quest dialogue reread to sound natural, and a batch of quest item names put back to English."
+   ],
+   "zh_tw": {
+    "headline": "1.0.12_2：聊天裡的名稱不再夾著裝備名",
+    "items": [
+     "修正：聊天訊息裡的意象、掠奪長征使命等較長的名稱，不會再有其中一個字被換成裝備名或別的譯名。",
+     "翻譯：土耳其文與越南文的任務對話重新讀過，改得更通順；一批任務道具的名字改回英文。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.12_2：聊天里的名称不再夹着装备名",
+    "items": [
+     "修正：聊天信息里的意象、掠夺长征使命等较长的名称，不会再有其中一个字被换成装备名或别的译名。",
+     "翻译：土耳其文与越南文的任务对话重新读过，改得更通顺；一批任务道具的名字改回英文。"
+    ]
+   }
+  },
   "1.0.12_1": {
    "headline": "1.0.12_1: clearer bold text in the translation font",
    "items": [
