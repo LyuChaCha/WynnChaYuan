@@ -154,8 +154,12 @@ public final class LineTranslator {
         boolean any = false;
         boolean percent = hasPercentValue(line);
         List<Integer> connectorAt = new ArrayList<>();
+        List<StyledTextPart> parts = new ArrayList<>();
+        line.forEach(parts::add);
+        boolean[] inName = null;
 
-        for (StyledTextPart part : line) {
+        for (int index = 0; index < parts.size(); index++) {
+            StyledTextPart part = parts.get(index);
             String raw = part.getString(null, StyleType.NONE);
             if (raw.isEmpty()) {
                 continue;
@@ -184,6 +188,16 @@ public final class LineTranslator {
 
             Component replaced = body.isEmpty()
                     ? null : translateOneSegment(body, style, store, percent);
+            if (replaced != null && store.itemNameOnly(body)) {
+                if (inName == null) {
+                    inName = PhraseRuns.wordsOfLongerName(parts);
+                }
+                if (inName[index]) {
+                    try (LookupScope scope = LookupScope.barItemNames(true)) {
+                        replaced = translateOneSegment(body, style, store, percent);
+                    }
+                }
+            }
             if (replaced == null) {
                 if (!body.isEmpty() && TemplateLookup.isConnectorSegment(body)) {
                     connectorAt.add(pieces.size());
