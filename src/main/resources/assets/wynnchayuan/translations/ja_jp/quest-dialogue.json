@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25372,
-  "translated": 25370,
+  "count": 25373,
+  "translated": 25371,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -95027,13 +95027,14 @@
   },
   "Grand Youth#013": {
    "src": "You're quite lucky, I only have a couple of bottles left, so it won't go cheap, but this is the good stuff! Only [{~} Liquified Emeralds]!",
-   "dst": "運がいいね、残りは数本だけだから安くはないが、こいつは本物だよ！たったの [{~} 液体エメラルド]！",
+   "dst": "運がいいね、残りは数本だけだから安くはないが、こいつは本物だよ！たったの {c2}[{~} 液体エメラルド]{/}！",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Grand Youth",
    "stage": "Stage 2",
    "speaker": "Salesman",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}[{~} Liquified Emeralds]{/}"
   },
   "Grand Youth#014": {
    "src": "What? Don't give me that look! This is the real stuff, very valuable and rare! What do ya take me for, some guy who'd sell lake water for a fortune?!",
@@ -95294,6 +95295,17 @@
    "stage": "Stage 6",
    "speaker": "Monte",
    "source": "wiki"
+  },
+  "Grand Youth#040": {
+   "src": "He seems engrossed in his research. Might be best not to bother him right now.",
+   "dst": "{c1}彼は研究に没頭しているようだ。今は邪魔しないほうがいいかもしれない。{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Grand Youth",
+   "stage": "",
+   "speaker": "",
+   "source": "capture",
+   "note": "{c1}He seems engrossed in his research. Might be best not to bother him right now.{/}"
   },
   "Green Gloop#000": {
    "src": "You gotten me [{~} Soft Sand] yet? You can dig it up from all those sand piles 'round the desert.",
