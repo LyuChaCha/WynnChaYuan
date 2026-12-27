@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "zh_tw",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序(頁 → 列 → 欄)，也就是由上而下、由左而右。 技能名稱刻意保留英文(keep: en)，見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "用箭矢炸彈直接命中怪物\n會造成額外傷害。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "箭矢炸彈的爆炸會射出 {~} 塊碎片，\n對大範圍內的敵人造成傷害。\n(每個敵人最多只能被四枚碎片擊中)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "你的箭矢護盾將轉化為 {~1} 把有自主意志的弓，\n每隔 {~2} 秒向附近敵人射擊，\n每把弓擁有 {~3} 發彈藥。再次施放可補充彈藥，最多 {~4} 發。\n(箭矢護盾將不再擊退敵人\n或提供抗性)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "你的獵犬攻擊敵人時\n會挖出爆炸陷阱。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} 效果: +{~} 野獸傷害加成",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "獵人的耐心效果變為 {~} 倍，\n且在完全充能之前，\n你的爆炸陷阱不會被敵人觸發。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "潛行時可以選取一塊區域。\n潛行時施放箭矢炸彈，\n可引爆區域內所有爆炸陷阱。\n範圍內的爆炸陷阱不會被新的陷阱取代。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

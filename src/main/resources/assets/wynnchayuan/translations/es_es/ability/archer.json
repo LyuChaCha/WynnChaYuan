@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "es_es",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序(頁 → 列 → 欄)，也就是由上而下、由左而右。 技能名稱刻意保留英文(keep: en)，見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "Golpear a un monstruo directamente con Arrow Bomb\ninfligirá daño adicional.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "La explosión de Arrow Bomb lanzará {~}\nfragmentos de metralla que dañan un área amplia.\n(Cada enemigo solo puede recibir cuatro fragmentos)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "Tu Arrow Shield se convierte en {~} arcos conscientes\nque disparan a los enemigos cercanos cada {~}s, cada uno\ncon {~} proyectiles. Relanzarlo añade proyectiles, hasta {~}.\n(Arrow Shield ya no repelerá\nenemigos ni dará resistencia)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "Tus Sabuesos desentierran Trampas explosivas\nal atacar a enemigos.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} Efecto: +{~} de bonificación de daño a bestias",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "Patient Hunter es {~}x más efectivo e\nimpide que los enemigos activen tus Trampas\nexplosivas hasta que esté cargado del todo.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "Ir agachado te permite seleccionar un área.\nLanza Arrow Bomb agachado para detonar todas\nlas Trampas explosivas que haya dentro. Las que estén\nen el área no serán reemplazadas por otras nuevas.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

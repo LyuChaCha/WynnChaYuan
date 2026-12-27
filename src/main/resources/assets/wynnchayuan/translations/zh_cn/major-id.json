@@ -3,7 +3,7 @@
   "domain": "major-id",
   "itemNames": false,
   "lang": "zh_cn",
-  "count": 366,
+  "count": 370,
   "note": "Major ID。名称一定对得上；说明会按画面宽度自动换行，整段多半对不上，但翻名称时看得到上下文。由 tools/fetch-majorids.py 从官方 CDN 生成。",
   "translated": 366
  },
@@ -1955,6 +1955,26 @@
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
    "dst": "隐身时 Shadow Dance 的冷却减少 {~} 秒，Shadow Siphon 会立刻刷新 Vanish。\nSurprise Strike 的倍率降低 -{~}。",
+   "role": "desc"
+  },
+  "major-id#0322": {
+   "src": "Your next spell after leaving Vanish is free ({~} second cooldown).",
+   "dst": "",
+   "role": "desc"
+  },
+  "major-id#0323": {
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
+   "dst": "",
+   "role": "desc"
+  },
+  "major-id#0324": {
+   "src": "Your hound gains {~} more movement speed, attack speed and vision. Arrow Bomb's damage is reduced by {#}-{~}.",
+   "dst": "",
+   "role": "desc"
+  },
+  "major-id#0325": {
+   "src": "Provoke's Cooldown is reduced to {~}s but its duration is reduced to {~}s.",
+   "dst": "",
    "role": "desc"
   }
  }

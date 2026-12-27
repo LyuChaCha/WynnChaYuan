@@ -3,9 +3,9 @@
   "domain": "major-id",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 366,
+  "count": 370,
   "note": "Major ID。名稱一定對得上；說明會依畫面寬度自動斷行，整段多半對不上，但翻名稱時看得到上下文。由 tools/fetch-majorids.py 從官方 CDN 產生。",
-  "translated": 366
+  "translated": 370
  },
  "entries": {
   "Accretion Chain": {
@@ -1955,6 +1955,26 @@
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
    "dst": "Vanish で姿を消すと Shadow Dance のクールダウンが {~} 秒短くなり、Shadow Siphon が Vanish を即座に回復させる。Surprise Strike の倍率が -{~} 下がる。",
+   "role": "desc"
+  },
+  "major-id#0322": {
+   "src": "Your next spell after leaving Vanish is free ({~} second cooldown).",
+   "dst": "Vanish を解除した後、次に使う呪文のコストがなくなる (クールダウン {~} 秒)。",
+   "role": "desc"
+  },
+  "major-id#0323": {
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
+   "dst": "Arrow Shield を発動すると、地面に印章が {~} 秒間現れる (クールダウン {~} 秒)。印章の中にいる味方は、自分の体力回復 ID の合計の {~} を {~} 秒ごとに回復する。",
+   "role": "desc"
+  },
+  "major-id#0324": {
+   "src": "Your hound gains {~} more movement speed, attack speed and vision. Arrow Bomb's damage is reduced by {#}-{~}.",
+   "dst": "猟犬の移動速度、攻撃速度、視野が {~} 上がる。Arrow Bomb のダメージが {#}-{~} 下がる。",
+   "role": "desc"
+  },
+  "major-id#0325": {
+   "src": "Provoke's Cooldown is reduced to {~}s but its duration is reduced to {~}s.",
+   "dst": "Provoke のクールダウンが {~} 秒に短くなるが、持続時間も {~} 秒に短くなる。",
    "role": "desc"
   }
  }

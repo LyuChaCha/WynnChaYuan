@@ -3,9 +3,9 @@
   "domain": "major-id",
   "itemNames": false,
   "lang": "tr_tr",
-  "count": 366,
+  "count": 370,
   "note": "Major ID。名稱一定對得上；說明會依畫面寬度自動斷行，整段多半對不上，但翻名稱時看得到上下文。由 tools/fetch-majorids.py 從官方 CDN 產生。",
-  "translated": 366,
+  "translated": 370,
   "review": {
    "translator": "claude",
    "proofread": false
@@ -1959,6 +1959,26 @@
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
    "dst": "Vanish ile kaybolduğunda Shadow Dance bekleme süresi {~} sn azalır ve Shadow Siphon, Vanish'i anında yeniler. Surprise Strike çarpanı -{~} azalır.",
+   "role": "desc"
+  },
+  "major-id#0322": {
+   "src": "Your next spell after leaving Vanish is free ({~} second cooldown).",
+   "dst": "Vanish'ten çıktıktan sonraki ilk büyün mana harcamaz ({~} saniye bekleme süresi).",
+   "role": "desc"
+  },
+  "major-id#0323": {
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
+   "dst": "Arrow Shield kullanmak yerde {~1} sn süren bir mühür oluşturur ({~2} sn bekleme süresi). Mühürdeki müttefikler her {~4} sn'de toplam Can Yenilenmesi ID'nin {~3} kadarını iyileşme olarak alır.",
+   "role": "desc"
+  },
+  "major-id#0324": {
+   "src": "Your hound gains {~} more movement speed, attack speed and vision. Arrow Bomb's damage is reduced by {#}-{~}.",
+   "dst": "Tazın {~1} hareket hızı, saldırı hızı ve görüş kazanır. Arrow Bomb'un hasarı {#}-{~2} azalır.",
+   "role": "desc"
+  },
+  "major-id#0325": {
+   "src": "Provoke's Cooldown is reduced to {~}s but its duration is reduced to {~}s.",
+   "dst": "Provoke'un bekleme süresi {~} sn'ye, etki süresi de {~} sn'ye düşer.",
    "role": "desc"
   }
  }

@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "The Hidden City",
-  "count": 93,
-  "translated": 93,
+  "count": 104,
+  "translated": 104,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -227,7 +227,7 @@
    "source": "wiki"
   },
   "The Hidden City#022": {
-   "src": "loud mechanical noise can be heard coming from the door",
+   "src": "A loud mechanical noise can be heard coming from the door.",
    "dst": "ได้ยินเสียงกลไกดังมาจากประตู",
    "role": "desc",
    "kind": "dialogue",
@@ -677,7 +677,7 @@
    "source": "wiki"
   },
   "The Hidden City#067": {
-   "src": "Head up to the Airbase's Tower to confront the hooded man.",
+   "src": "Head up the Airbase's Tower to confront the hooded man",
    "dst": "ขึ้นไปบนหอคอยของฐานทัพอากาศเพื่อเผชิญหน้ากับชายใส่ฮู้ด",
    "role": "desc",
    "kind": "objective",
@@ -934,6 +934,116 @@
    "quest": "The Hidden City",
    "stage": "",
    "speaker": "Thesead's Mayor",
+   "source": "captured"
+  },
+  "The Hidden City#093": {
+   "src": "Talk to Narder at the {p} Coal Mines at [{~}, {~}, -{~}]",
+   "dst": "คุยกับ Narder ที่เหมืองถ่านหิน {p} ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#094": {
+   "src": "Talk to {p}'s Mayor at [{~}, {~}, -{~}] at the top of {p}",
+   "dst": "คุยกับนายกเทศมนตรีของ {p} ที่ [{~}, {~}, -{~}] ที่ยอดสุดของ {p}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#095": {
+   "src": "Head to {p}'s Airbase at [{~} {~}, -{~}]",
+   "dst": "ไปที่ฐานเรือเหาะของ {p} ที่ [{~} {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#096": {
+   "src": "Talk to the Curious Villager",
+   "dst": "คุยกับชาวบ้านขี้สงสัย",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#097": {
+   "src": "Find a way to get the Curious Villager out of the cave",
+   "dst": "หาทางพาชาวบ้านขี้สงสัยออกจากถ้ำ",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#098": {
+   "src": "Return to the gate and inspect the loud noise",
+   "dst": "กลับไปที่ประตูแล้วตรวจสอบเสียงดังนั้น",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#099": {
+   "src": "Talk to Mayor Eoric in the town hall at [{~}, {~}, -{~}]",
+   "dst": "คุยกับนายกเทศมนตรี Eoric ที่ศาลาว่าการที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#100": {
+   "src": "Inspect anything beyond the Eastern Exit at [{~}, {~}, -{~}]",
+   "dst": "ตรวจสอบสิ่งที่อยู่นอกทางออกฝั่งตะวันออกที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#101": {
+   "src": "There appears to be a cave up above.",
+   "dst": "ดูเหมือนจะมีถ้ำอยู่ข้างบน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#102": {
+   "src": "Inspect the cave above at [{~}, {~}, -{~}]",
+   "dst": "ตรวจสอบถ้ำข้างบนที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#103": {
+   "src": "Look for clues in Ardulf's house",
+   "dst": "หาเบาะแสในบ้านของ Ardulf",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   }
  }

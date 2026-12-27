@@ -3,8 +3,8 @@
   "domain": "ability/mage",
   "itemNames": false,
   "lang": "tr_tr",
-  "count": 238,
-  "translated": 238,
+  "count": 239,
+  "translated": 239,
   "note": "法師的技能樹。照遊戲裡的版面排序(頁 → 列 → 欄)，也就是由上而下、由左而右。 技能名稱刻意保留英文(keep: en)，見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。",
   "_note_from_98": "我快被 AI 改的文本氣瘋了。",
@@ -3292,6 +3292,13 @@
    "_raw": "Frost Dragon's Breath attacks -0.15s faster\nbut gains -0.5s duration per cast and -2\nMana Bank ✺ per hit.",
    "ability": "Blitz",
    "code": "MAGE"
+  },
+  "ability-mage#0252": {
+   "src": "Increase Ophanim's damage and increase its speed by {~}.",
+   "dst": "Ophanim'in hasarını artırır ve hızını {~} yükseltir.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["mage/Void Acceleration"]
   }
  }
 }

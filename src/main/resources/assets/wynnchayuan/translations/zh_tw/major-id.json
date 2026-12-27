@@ -3,9 +3,9 @@
   "domain": "major-id",
   "itemNames": false,
   "lang": "zh_tw",
-  "count": 366,
+  "count": 370,
   "note": "Major ID。名稱一定對得上；說明會依畫面寬度自動斷行，整段多半對不上，但翻名稱時看得到上下文。由 tools/fetch-majorids.py 從官方 CDN 產生。",
-  "translated": 366
+  "translated": 370
  },
  "entries": {
   "Accretion Chain": {
@@ -1955,6 +1955,26 @@
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
    "dst": "隱身時 Shadow Dance 的冷卻減少 {~} 秒，Shadow Siphon 會立刻刷新 Vanish。Surprise Strike 的倍率降低 -{~}。",
+   "role": "desc"
+  },
+  "major-id#0322": {
+   "src": "Your next spell after leaving Vanish is free ({~} second cooldown).",
+   "dst": "離開 Vanish 後的下一個法術不消耗魔力(冷卻 {~} 秒)。",
+   "role": "desc"
+  },
+  "major-id#0323": {
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
+   "dst": "施放 Arrow Shield 時會在地面留下印記，持續 {~1} 秒(冷卻 {~2} 秒)。印記內的隊友每 {~4} 秒回復你生命回復屬性總和的 {~3}。",
+   "role": "desc"
+  },
+  "major-id#0324": {
+   "src": "Your hound gains {~} more movement speed, attack speed and vision. Arrow Bomb's damage is reduced by {#}-{~}.",
+   "dst": "你的獵犬獲得 {~1} 移動速度、攻擊速度與視野，但 Arrow Bomb 的傷害降低 {#}-{~2}。",
+   "role": "desc"
+  },
+  "major-id#0325": {
+   "src": "Provoke's Cooldown is reduced to {~}s but its duration is reduced to {~}s.",
+   "dst": "Provoke 的冷卻時間縮短至 {~} 秒，但持續時間也縮短至 {~} 秒。",
    "role": "desc"
   }
  }
