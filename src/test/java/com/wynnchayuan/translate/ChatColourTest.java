@@ -50,12 +50,12 @@ public final class ChatColourTest {
         all.append(lit("Welcome to Wynncraft!", GOLD, true));
         all.append(lit("\n", GREY, false));
         all.append(lit(ICON, GREY, false));
-        all.append(lit("play.wynncraft.com ", GREY, false));
-        all.append(lit("-/-", GREY, false));
-        all.append(lit(" wynncraft.com", GREY, false));
+        all.append(lit("play.wynncraft.com ", WHITE, false));
+        all.append(lit("-/- ", GREY, false));
+        all.append(lit("wynncraft.com", WHITE, false));
         all.append(lit("\n\n", GREY, false));
         all.append(lit(ICON, BROWN, false));
-        all.append(lit("2 ", BROWN, false));
+        all.append(lit("2 ", LIGHT, true));
         all.append(lit("mounts have", BROWN, false));
         all.append(lit(" ", LIGHT, false));
         all.append(lit("no food", LIGHT, false));
@@ -135,8 +135,8 @@ public final class ChatColourTest {
             check("混色的行套的是原文的多數色", feeder != null && feeder == BROWN);
             Integer stillGold = colourOf(one, "歡迎來到");
             check("標題還是金色", stillGold != null && stillGold == GOLD);
-            Integer stillGrey = colourOf(one, "wynncraft.com");
-            check("網址還是灰色", stillGrey != null && stillGrey == GREY);
+            Integer stillWhite = colourOf(one, "wynncraft.com");
+            check("網址還是白色", stillWhite != null && stillWhite == WHITE);
         }
 
         Component pad = LineTranslator.translate(padded(), store);
