@@ -138,7 +138,7 @@
   },
   "Grand Youth#013": {
    "src": "You're quite lucky, I only have a couple of bottles left, so it won't go cheap, but this is the good stuff! Only [{~} Liquified Emeralds]!",
-   "dst": "운이 좋으시네요, 몇 병 안 남아서 싸게는 못 드려도 진짜 좋은 물건이에요! 단돈 [{~} 액체 에메랄드]!",
+   "dst": "운이 좋으시네요, 몇 병 안 남아서 싸게는 못 드려도 진짜 좋은 물건이에요! 단돈 {c2}[{~} 액체 에메랄드]{/}!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Grand Youth",
@@ -405,6 +405,16 @@
    "stage": "Stage 6",
    "speaker": "Monte",
    "source": "wiki"
+  },
+  "Grand Youth#040": {
+   "src": "He seems engrossed in his research. Might be best not to bother him right now.",
+   "dst": "{c1}연구에 푹 빠져 있는 것 같다. 지금은 방해하지 않는 게 좋겠다.{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Grand Youth",
+   "stage": "",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }
