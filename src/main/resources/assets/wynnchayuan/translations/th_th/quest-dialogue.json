@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "th_th",
-  "count": 25372,
-  "translated": 25370,
+  "count": 25471,
+  "translated": 25469,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -16275,6 +16275,256 @@
    "kind": "objective",
    "quest": "A Sandy Scandal",
    "stage": "Stage 11",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Sticky Situation#000": {
+   "src": "Pff, sending me to find glue, like some lap dog. I barely get a lunch break as it is and I'm being sent on erra- hey, you there! Watch where you're going.",
+   "dst": "เฮอะ ส่งฉันมาหากาว ยังกับหมารับใช้ แค่พักเที่ยงก็แทบไม่มีอยู่แล้ว ยังต้องมาวิ่งทำธุ- เฮ้ นายตรงนั้น! เดินดูทางหน่อย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#001": {
+   "src": "Ugh, save your apologies! You've made a bad day worse. Get out of my sight, an-",
+   "dst": "โอ๊ย เก็บคำขอโทษไว้เถอะ! นายทำให้วันแย่ๆ แย่ลงไปอีก ไปให้พ้นหน้าฉัน แล้-",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#002": {
+   "src": "Actually, wait a minute. Have you visited the Aelumia University?",
+   "dst": "อ๊ะ เดี๋ยวก่อน นายเคยไปมหาวิทยาลัย Aelumia ไหม?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#003": {
+   "src": "Actually, don't bother answering, someone as clumsy as you would never be admitted.",
+   "dst": "ช่างเถอะ ไม่ต้องตอบหรอก คนซุ่มซ่ามอย่างนายไม่มีทางได้รับเข้าเรียนอยู่แล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#004": {
+   "src": "Anyway. We have, in our possession, a full Adasaur skeleton. Remarkable, I know. But we need some glue to hold it in place.",
+   "dst": "เอาเป็นว่า พวกเรามีโครงกระดูก Adasaur ครบทั้งตัวอยู่ในครอบครอง น่าทึ่งใช่ไหมล่ะ แต่เราต้องใช้กาวมายึดมันไว้กับที่",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#005": {
+   "src": "Despite your clumsiness, you do look like a resourceful individual. If you can go and find me some, I'll reward you for your efforts.",
+   "dst": "ถึงจะซุ่มซ่าม แต่นายก็ดูเป็นคนหัวไว ถ้าไปหากาวมาให้ฉันได้ ฉันจะตอบแทนความพยายามของนาย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#006": {
+   "src": "As I understand, glue can either be made from horses, or obtained from merchants - just be careful who you buy from, there are some shady folk around.",
+   "dst": "เท่าที่ฉันรู้ กาวทำจากม้าก็ได้ หรือหาซื้อจากพ่อค้าก็ได้ - แค่ระวังหน่อยว่าซื้อจากใคร แถวนี้มีพวกไม่น่าไว้ใจอยู่",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#007": {
+   "src": "Let me know what you'd like to do and I'll scribble down some notes in that book of yours.",
+   "dst": "บอกมาว่านายอยากทำแบบไหน แล้วฉันจะจดโน้ตลงในสมุดของนายให้",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#008": {
+   "src": "So, what would you like to do?",
+   "dst": "งั้นนายอยากทำยังไง?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#009": {
+   "src": "Very well. If you'd like to change your decision, speak to me again.",
+   "dst": "ก็ได้ ถ้าอยากเปลี่ยนใจก็มาคุยกับฉันอีกที",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#010": {
+   "src": "Hey there matey, whatcha buyin'?",
+   "dst": "ว่าไงเพื่อนยาก จะซื้ออะไรดีล่ะ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Shady Merchant",
+   "source": "captured"
+  },
+  "A Sticky Situation#011": {
+   "src": "Got anything here you could possibly desire, eheheh... only the highest quality...",
+   "dst": "ที่นี่มีทุกอย่างที่นายจะอยากได้เลย เอ๊ะเฮะเฮะ... มีแต่ของเกรดดีที่สุด...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Shady Merchant",
+   "source": "captured"
+  },
+  "A Sticky Situation#012": {
+   "src": "Glue, eh? Yeah, sure, got some back here somewhere...",
+   "dst": "กาวเหรอ? ได้สิ มีอยู่ข้างหลังนี่แหละ แถวๆ นี้...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Shady Merchant",
+   "source": "captured"
+  },
+  "A Sticky Situation#013": {
+   "src": "Gonna set you back... {~} emeralds... eheh, a small sum for someone like you, I'm sure.",
+   "dst": "ราคาก็... {~} มรกต... เอ๊ะเฮะ เงินแค่นี้จิ๊บจ๊อยสำหรับคนอย่างนายอยู่แล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Shady Merchant",
+   "source": "captured"
+  },
+  "A Sticky Situation#014": {
+   "src": "Sold! Sold your way for {~} emeralds. No take-backsies, no refunds!",
+   "dst": "ขาย! ขายให้นายในราคา {~} มรกต ห้ามเปลี่ยนใจ ไม่รับคืนเงิน!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Shady Merchant",
+   "source": "captured"
+  },
+  "A Sticky Situation#015": {
+   "src": "There you are! Took you long enough.",
+   "dst": "มาแล้วเหรอ! ช้าชะมัด",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#016": {
+   "src": "A strange looking glue... much thinner than any I've seen before. But I'm sure you know what you're doing.",
+   "dst": "กาวหน้าตาแปลกๆ... เหลวกว่าที่ฉันเคยเห็นมาเยอะเลย แต่ฉันเชื่อว่านายคงรู้ตัวว่าทำอะไรอยู่",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#017": {
+   "src": "Very well, a reward I promised, and a reward you shall receive.",
+   "dst": "เอาละ ฉันสัญญารางวัลไว้ นายก็จะได้รางวัลนั้น",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#018": {
+   "src": "Right, I'd better get this to Mowa. He's nothing if not enthusiastic...",
+   "dst": "ฉันต้องรีบเอานี่ไปให้ Mowa แล้ว หมอนั่นมีดีก็ตรงความกระตือรือร้นนี่แหละ...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#019": {
+   "src": "I'd say I'll see you later, but I truly doubt that will happen.",
+   "dst": "ฉันก็อยากพูดว่าแล้วเจอกันนะ แต่ฉันสงสัยจริงๆ ว่าคงไม่ได้เจอกันอีก",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#020": {
+   "src": "Adieu!",
+   "dst": "ลาก่อน!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "Barnabas",
+   "source": "captured"
+  },
+  "A Sticky Situation#021": {
+   "src": "Speak to Barnabas at [-{~}, {~}, -{~}], or find Mowa in the Royal University",
+   "dst": "คุยกับ Barnabas ที่ [-{~}, {~}, -{~}] หรือตามหา Mowa ใน Royal University",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Sticky Situation#022": {
+   "src": "Look for merchants around [-{~}, {~}, -{~}]",
+   "dst": "ตามหาพ่อค้าแถว [-{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Sticky Situation#023": {
+   "src": "Return to Barnabas at [-{~}, {~}, -{~}] with the glue",
+   "dst": "กลับไปหา Barnabas ที่ [-{~}, {~}, -{~}] พร้อมกาว",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "A Sticky Situation",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "A Sticky Situation#024": {
+   "src": "[New Mini-Quest Started: A Sticky Situation]",
+   "dst": "[เริ่มมินิเควสใหม่: สถานการณ์เหนียวหนึบ]",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "A Sticky Situation",
+   "stage": "",
    "speaker": "",
    "source": "captured"
   },
@@ -94394,7 +94644,7 @@
   },
   "Grand Youth#013": {
    "src": "You're quite lucky, I only have a couple of bottles left, so it won't go cheap, but this is the good stuff! Only [{~} Liquified Emeralds]!",
-   "dst": "โชคดีนะ ฉันเหลือแค่สองสามขวด เลยไม่ถูกหรอก แต่นี่ของดี! แค่ [{~} มรกตเหลว]!",
+   "dst": "โชคดีนะ ฉันเหลือแค่สองสามขวด เลยไม่ถูกหรอก แต่นี่ของดี! แค่ {c2}[{~} มรกตเหลว]{/}!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Grand Youth",
@@ -94661,6 +94911,16 @@
    "stage": "Stage 6",
    "speaker": "Monte",
    "source": "wiki"
+  },
+  "Grand Youth#040": {
+   "src": "He seems engrossed in his research. Might be best not to bother him right now.",
+   "dst": "{c1}ดูเหมือนเขากำลังจดจ่ออยู่กับงานวิจัย ตอนนี้อย่าเพิ่งไปรบกวนจะดีกว่า{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Grand Youth",
+   "stage": "",
+   "speaker": "",
+   "source": "capture"
   },
   "Green Gloop#000": {
    "src": "You gotten me [{~} Soft Sand] yet? You can dig it up from all those sand piles 'round the desert.",
@@ -130127,6 +130387,536 @@
    "speaker": "Prentiss",
    "source": "captured"
   },
+  "Overdue Package#000": {
+   "src": "Don't worry, you'll get better. The gases out there might make you a little ill at first... But you'll get used to them, I'm sure.",
+   "dst": "ไม่ต้องห่วง เดี๋ยวเจ้าก็ดีขึ้น ก๊าซข้างนอกนั่นอาจทำให้เจ้าไม่สบายนิดหน่อยในช่วงแรก... แต่ข้าแน่ใจว่าเดี๋ยวเจ้าก็ชิน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#001": {
+   "src": "Well, assuming you make a habit of going to the {p}, anyway. But of course you will; those treasures would have anyone coming back.",
+   "dst": "ก็นั่นแหละ ถ้าเจ้าไป {p} จนเป็นนิสัยน่ะนะ แต่แน่นอนว่าเจ้าต้องไปอยู่แล้ว สมบัติพวกนั้นใครเห็นก็ต้องกลับไปอีก",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#002": {
+   "src": "Ah, to go out there again... But I'm in no state for that. A recent visit has left me... injured. And it's all thanks to this worthless box.",
+   "dst": "อา ถ้าได้ออกไปข้างนอกนั่นอีก... แต่สภาพข้าไม่ไหวหรอก ไปครั้งล่าสุดทำให้ข้า... บาดเจ็บ และทั้งหมดก็เพราะกล่องไร้ค่าใบนี้",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#003": {
+   "src": "I had to risk a dangerous jump to catch this beauty before it fell out of reach. It was... heavier than anticipated. And my back was not prepared for the strain.",
+   "dst": "ข้าต้องเสี่ยงกระโดดอันตรายเพื่อคว้าเจ้างามนี่ไว้ก่อนมันจะร่วงไปไกลเกินเอื้อม มัน... หนักกว่าที่คิด และหลังของข้าก็ไม่ได้เตรียมรับน้ำหนักขนาดนั้น",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#004": {
+   "src": "Thought it'd at least be worth it for the loot within. I was wrong. Look at this!",
+   "dst": "นึกว่าอย่างน้อยของข้างในจะคุ้มค่า ข้าคิดผิด ดูนี่สิ!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#005": {
+   "src": "Useless, useless, useless! What am I to make of a bunch of green rocks? They look pretty, but that's about it.",
+   "dst": "ไร้ค่า ไร้ค่า ไร้ค่า! ก้อนหินสีเขียวๆ พวกนี้ข้าจะเอาไปทำอะไรได้? มันก็สวยดี แต่ก็แค่นั้น",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#006": {
+   "src": "I've tried everything with them, tinkering around with whatever I already had, but they just don't do anything. What a waste...",
+   "dst": "ข้าลองกับมันมาทุกอย่างแล้ว ปรับโน่นแต่งนี่กับของที่มีอยู่ แต่มันไม่ทำอะไรเลย เสียเปล่าจริงๆ...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#007": {
+   "src": "Ugh. If only I could tell mysel- hmm? You seem quite interested in all those green rocks, visitor. Do you know something about them I don't?",
+   "dst": "เฮ้อ ถ้าข้าบอกตัวเองได้ว่- หืม? ดูเหมือนเจ้าจะสนใจก้อนหินสีเขียวพวกนั้นมากนะ ผู้มาเยือน เจ้ารู้อะไรเกี่ยวกับมันที่ข้าไม่รู้หรือเปล่า?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#008": {
+   "src": "Hm. How about we make a deal... You bring me some of the gifts from the {p}, and in exchange, you may have some of these gems.",
+   "dst": "อืม เรามาตกลงกันดีไหม... เจ้าเอาของขวัญจาก {p} มาให้ข้า แล้วแลกกับอัญมณีพวกนี้ไปบ้าง",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#009": {
+   "src": "No no NO! Arrggh! My boss is going to kill me!",
+   "dst": "ไม่ ไม่ ไม่นะ! อ๊ากก! หัวหน้าต้องฆ่าฉันแน่!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#010": {
+   "src": "I'm already late! What am I going to do now!?",
+   "dst": "ฉันสายอยู่แล้วด้วย! ทีนี้จะทำยังไงดี!?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#011": {
+   "src": "Hey you! Human in the shiny armor! You look pretty well-traveled.",
+   "dst": "เฮ้ คุณน่ะ! มนุษย์ในเกราะแวววาว! คุณดูเป็นคนเดินทางมาเยอะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#012": {
+   "src": "Listen, I just dropped a really important package down into the void.",
+   "dst": "ฟังนะ ฉันเพิ่งทำพัสดุสำคัญมากหล่นลงไปในห้วงสุญญตา",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#013": {
+   "src": "I've heard rumors there are islands down there with all sorts of lost items.",
+   "dst": "ฉันได้ยินข่าวลือว่าข้างล่างนั่นมีเกาะที่เต็มไปด้วยของหายสารพัด",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#014": {
+   "src": "I'd check myself, but I get slightly... oh, who am I kidding. I get severely motion sick going up and down.",
+   "dst": "ฉันก็อยากไปดูเองนะ แต่ฉันจะเวียนหัวนิดหน่อย... โธ่ จะหลอกใครได้ ฉันเมาขึ้นๆ ลงๆ แบบหนักเลยต่างหาก",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#015": {
+   "src": "Will you please go down there and help me find this package? It's imperative that it's recipient gets it on time.",
+   "dst": "คุณช่วยลงไปข้างล่างแล้วตามหาพัสดุนั่นให้หน่อยได้ไหม? ผู้รับต้องได้มันตรงเวลาให้ได้เลย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#016": {
+   "src": "Yes! Thank you so much!",
+   "dst": "เยส! ขอบคุณมากๆ เลย!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#017": {
+   "src": "See that Crane Mechanic over there?",
+   "dst": "เห็นช่างเครื่องเครนตรงนั้นไหม?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#018": {
+   "src": "I've heard he's been working on those cranes for quite a while.",
+   "dst": "ได้ยินว่าเขาทำงานกับเครนพวกนั้นมานานแล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#019": {
+   "src": "See if he'll help you go down into the Void.",
+   "dst": "ลองถามดูว่าเขาจะช่วยคุณลงไปในห้วงสุญญตาไหม",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#020": {
+   "src": "New Quest Started: Overdue Package",
+   "dst": "เริ่มเควสใหม่: พัสดุเกินกำหนด",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#021": {
+   "src": "What? You want me to send you back down into The Void?",
+   "dst": "อะไรนะ? อยากให้ผมส่งคุณกลับลงไปในห้วงสุญญตาเหรอ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Crane Mechanic",
+   "source": "captured"
+  },
+  "Overdue Package#022": {
+   "src": "Well I don't see why not. These cranes are much more stable than whatever Ynnos had made.",
+   "dst": "ก็ไม่เห็นมีเหตุผลอะไรจะปฏิเสธ เครนพวกนี้มั่นคงกว่าไอ้ที่ Ynnos สร้างไว้เยอะ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Crane Mechanic",
+   "source": "captured"
+  },
+  "Overdue Package#023": {
+   "src": "Don't know why he didn't ask us for help honestly.",
+   "dst": "พูดตรงๆ ไม่รู้ทำไมเขาไม่มาขอให้พวกเราช่วย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Crane Mechanic",
+   "source": "captured"
+  },
+  "Overdue Package#024": {
+   "src": "Just step on the crane platform beside me and I'll lower you down!",
+   "dst": "ก้าวขึ้นมาบนแท่นเครนข้างๆ ผม แล้วผมจะหย่อนคุณลงไป!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Crane Mechanic",
+   "source": "captured"
+  },
+  "Overdue Package#025": {
+   "src": "Maybe the Void Villagers have seen the package?",
+   "dst": "บางทีชาวบ้านห้วงสุญญตาอาจเห็นพัสดุ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#026": {
+   "src": "Helloooo and welcome back huuuuuuman.",
+   "dst": "หวัดดีจ้าาาาา ยินดีต้อนรับกลับมานะ เจ้ามนุษย์เอ๋ยยยยยย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Celuuse",
+   "source": "captured"
+  },
+  "Overdue Package#027": {
+   "src": "What brings yooooooooou here to our village?",
+   "dst": "ลมอะไรหอบเธอออออออมาถึงหมู่บ้านของเราล่ะ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Celuuse",
+   "source": "captured"
+  },
+  "Overdue Package#028": {
+   "src": "A package? No we haven't seen such an item.",
+   "dst": "พัสดุเหรอ? ไม่นะ พวกเราไม่เห็นของแบบนั้นเลย",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Celuuse",
+   "source": "captured"
+  },
+  "Overdue Package#029": {
+   "src": "Youuu should try checking south at the debris field.",
+   "dst": "เธอออลองไปดูทางใต้ตรงทุ่งเศษซากสิ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Celuuse",
+   "source": "captured"
+  },
+  "Overdue Package#030": {
+   "src": "A lot of lost things end up there.",
+   "dst": "ของหายหลายอย่างไปจบลงที่นั่น",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Celuuse",
+   "source": "captured"
+  },
+  "Overdue Package#031": {
+   "src": "This looks like the package Volyu dropped. You can hear a faint chirp coming from inside... Should you open it? Or take it back to Volyu?",
+   "dst": "นี่ดูเหมือนพัสดุที่ Volyu ทำหล่น คุณได้ยินเสียงร้องจิ๊บๆ แผ่วเบาดังมาจากข้างใน... จะเปิดมันดีไหม? หรือเอากลับไปให้ Volyu?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#032": {
+   "src": "A dragonling came out of the crate?!",
+   "dst": "ลูกมังกรออกมาจากลัง?!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#033": {
+   "src": "... You're starting to feel sick... probably best you leave this area now.",
+   "dst": "... คุณเริ่มรู้สึกไม่สบาย... ควรออกจากพื้นที่นี้ตอนนี้จะดีที่สุด",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#034": {
+   "src": "Was that the Scavenger near their hut?",
+   "dst": "นั่นใช่นักคุ้ยซากที่อยู่ใกล้กระท่อมหรือเปล่า?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#035": {
+   "src": "Were they watching you?",
+   "dst": "พวกเขาจับตาดูคุณอยู่เหรอ?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#036": {
+   "src": "Looks like they went inside... you should see what they want.",
+   "dst": "ดูเหมือนจะเข้าไปข้างในแล้ว... คุณควรไปดูว่าต้องการอะไร",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#037": {
+   "src": "Ah, welcome back traveler. I see you've made it a habit to return to those outer rocks.",
+   "dst": "อา ยินดีต้อนรับกลับมา นักเดินทาง ข้าเห็นเจ้ากลับไปที่โขดหินรอบนอกพวกนั้นจนเป็นนิสัยแล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#038": {
+   "src": "I am confident in your abilities. You should know how to get around by now.",
+   "dst": "ข้ามั่นใจในความสามารถของเจ้า ป่านนี้เจ้าคงรู้ทางหนีทีไล่แล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#039": {
+   "src": "Of course, bring me any of those treasures you find out there. I have plenty more of those green rocks to trade you.",
+   "dst": "แน่นอน เจอสมบัติอะไรข้างนอกนั่นก็เอามาให้ข้าได้เลย ข้ายังมีก้อนหินสีเขียวพวกนั้นให้แลกอีกเพียบ",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#040": {
+   "src": "The Workbench is always open for you to use as well. Use it at your leisure. You may find some items useful when inside the {p}.",
+   "dst": "โต๊ะช่างก็เปิดให้เจ้าใช้เสมอเช่นกัน ใช้ได้ตามสบาย เจ้าอาจพบว่าไอเทมบางอย่างมีประโยชน์ตอนอยู่ใน {p}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "The Scavenger",
+   "source": "captured"
+  },
+  "Overdue Package#041": {
+   "src": "... Odd. You shouldn't keep Volyu waiting.",
+   "dst": "... แปลก คุณไม่ควรปล่อยให้ Volyu รอนาน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#042": {
+   "src": "Did you find the package?",
+   "dst": "คุณเจอพัสดุหรือยัง?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#043": {
+   "src": "What do you mean you opened it!?",
+   "dst": "หมายความว่ายังไงที่ว่าคุณเปิดมันแล้ว!?",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#044": {
+   "src": "No no no! I'm in so much trouble!",
+   "dst": "ไม่ ไม่ ไม่! ฉันซวยหนักแน่!",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#045": {
+   "src": "I better go plead my case to my boss now, the client is not going to be happy about this...",
+   "dst": "ฉันรีบไปอธิบายกับหัวหน้าก่อนดีกว่า ลูกค้าต้องไม่พอใจเรื่องนี้แน่...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "Volyu",
+   "source": "captured"
+  },
+  "Overdue Package#046": {
+   "src": "Find out why Volyu is frustrated at [{~}, {~}, -{~}].",
+   "dst": "ไปดูว่าทำไม Volyu ถึงหงุดหงิดที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#047": {
+   "src": "Talk to the Crane Mechanic about being lowered into The Void at [{~}, {~}, -{~}].",
+   "dst": "คุยกับช่างเครื่องเครนเรื่องหย่อนตัวลงไปในห้วงสุญญตาที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#048": {
+   "src": "Ask about the package around the Void Village at [{~}, {~}, -{~}].",
+   "dst": "ถามหาพัสดุแถวหมู่บ้านห้วงสุญญตาที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#049": {
+   "src": "Find the package in the meteor field at [{~}, {~}, -{~}].",
+   "dst": "ตามหาพัสดุในทุ่งอุกกาบาตที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#050": {
+   "src": "Leave the {p} at [{~}, {~}, -{~}].",
+   "dst": "ออกจาก {p} ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#051": {
+   "src": "Talk to the mysterious figure in the void at [{~}, {~}, -{~}].",
+   "dst": "คุยกับบุคคลลึกลับในห้วงสุญญตาที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Overdue Package#052": {
+   "src": "Talk to Volyu near his airship in {p} at [{~}, {~}, -{~}].",
+   "dst": "คุยกับ Volyu ใกล้เรือเหาะของเขาใน {p} ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Overdue Package",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
   "Overture to Despair#000": {
    "src": "- No weaponry or blessed equipment in common areas.",
    "dst": "- ห้ามนำอาวุธหรืออุปกรณ์ที่ได้รับพรเข้าพื้นที่ส่วนกลาง",
@@ -148856,6 +149646,16 @@
   "Recipe For Disaster#213": {
    "src": "It's a strange grey fruit that's cold and dry to the touch... not the voidroot you're looking for though.",
    "dst": "เป็นผลไม้สีเทาแปลกๆ เย็นและแห้งเมื่อจับ... แต่ไม่ใช่ voidroot ที่คุณตามหา",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Recipe For Disaster",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "Recipe For Disaster#214": {
+   "src": "Obtain Moonsalt from the Moon.",
+   "dst": "หา Moonsalt จากดวงจันทร์",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Recipe For Disaster",
@@ -178234,7 +179034,7 @@
    "source": "wiki"
   },
   "The Canary Calls#064": {
-   "src": "Follow the rail tracks and find a way to escape the mine",
+   "src": "Follow the rail tracks to find a way to escape the mine",
    "dst": "ตามรางไปแล้วหาทางหนีออกจากเหมือง",
    "role": "desc",
    "kind": "objective",
@@ -178244,7 +179044,7 @@
    "source": "wiki"
   },
   "The Canary Calls#065": {
-   "src": "Continue further in the mine to find a way out.",
+   "src": "Continue further into the mine to find a way out",
    "dst": "เข้าไปในเหมืองลึกกว่านี้เพื่อหาทางออก",
    "role": "desc",
    "kind": "objective",
@@ -180893,6 +181693,76 @@
    "speaker": "",
    "source": "ja_jp"
   },
+  "The Canary Calls#332": {
+   "src": "Kill me now or I'll kill everyone in {u}.",
+   "dst": "ฆ่าฉันซะ ไม่งั้นฉันจะฆ่าทุกคนใน {u}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "Canary",
+   "source": "captured"
+  },
+  "The Canary Calls#333": {
+   "src": "Enter the mineshaft at [{~}, {~}, -{~}] and ride a minecart to progress through the mine",
+   "dst": "เข้าไปในปล่องเหมืองที่ [{~}, {~}, -{~}] แล้วขึ้นรถรางเหมืองเพื่อเดินหน้าผ่านเหมือง",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Canary Calls#334": {
+   "src": "Defeat the canary",
+   "dst": "เอาชนะนกคีรีบูน",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Canary Calls#335": {
+   "src": "Speak to Chief Clight at [{~}, {~}, -{~}]",
+   "dst": "คุยกับหัวหน้า Clight ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Canary Calls#336": {
+   "src": "Your mind begins to feel numb...",
+   "dst": "จิตใจของคุณเริ่มรู้สึกชา...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Canary Calls#337": {
+   "src": "You are overwhelmed with pain...",
+   "dst": "ความเจ็บปวดถาโถมใส่คุณ...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Canary Calls#338": {
+   "src": "Otherworldly voices linger around you...",
+   "dst": "เสียงจากต่างโลกวนเวียนอยู่รอบตัวคุณ...",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Canary Calls",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
   "The Canyon Guides#000": {
    "src": "Welcome to Bantisu Temple, wandering human. We aid travelers such as yourself in navigating the capricious canyon walls.",
    "dst": "ยินดีต้อนรับสู่วิหาร Bantisu มนุษย์ผู้พเนจร เราช่วยนักเดินทางอย่างคุณให้ผ่านผนังหุบผาที่แปรปรวนได้",
@@ -181638,6 +182508,16 @@
    "stage": "Stage 1",
    "speaker": "Gana",
    "source": "ja_jp"
+  },
+  "The Canyon Guides#074": {
+   "src": "Return to Seluc at [{~}, {~}, -{~}]",
+   "dst": "กลับไปหา Seluc ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Canyon Guides",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
   },
   "The Corrupted Village#000": {
    "src": "Did you do what I asked? No? Check your content book.",
@@ -201712,7 +202592,7 @@
    "source": "wiki"
   },
   "The Hidden City#022": {
-   "src": "loud mechanical noise can be heard coming from the door",
+   "src": "A loud mechanical noise can be heard coming from the door.",
    "dst": "ได้ยินเสียงกลไกดังมาจากประตู",
    "role": "desc",
    "kind": "dialogue",
@@ -202162,7 +203042,7 @@
    "source": "wiki"
   },
   "The Hidden City#067": {
-   "src": "Head up to the Airbase's Tower to confront the hooded man.",
+   "src": "Head up the Airbase's Tower to confront the hooded man",
    "dst": "ขึ้นไปบนหอคอยของฐานทัพอากาศเพื่อเผชิญหน้ากับชายใส่ฮู้ด",
    "role": "desc",
    "kind": "objective",
@@ -202419,6 +203299,116 @@
    "quest": "The Hidden City",
    "stage": "",
    "speaker": "Thesead's Mayor",
+   "source": "captured"
+  },
+  "The Hidden City#093": {
+   "src": "Talk to Narder at the {p} Coal Mines at [{~}, {~}, -{~}]",
+   "dst": "คุยกับ Narder ที่เหมืองถ่านหิน {p} ที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#094": {
+   "src": "Talk to {p}'s Mayor at [{~}, {~}, -{~}] at the top of {p}",
+   "dst": "คุยกับนายกเทศมนตรีของ {p} ที่ [{~}, {~}, -{~}] ที่ยอดสุดของ {p}",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#095": {
+   "src": "Head to {p}'s Airbase at [{~} {~}, -{~}]",
+   "dst": "ไปที่ฐานเรือเหาะของ {p} ที่ [{~} {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#096": {
+   "src": "Talk to the Curious Villager",
+   "dst": "คุยกับชาวบ้านขี้สงสัย",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#097": {
+   "src": "Find a way to get the Curious Villager out of the cave",
+   "dst": "หาทางพาชาวบ้านขี้สงสัยออกจากถ้ำ",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#098": {
+   "src": "Return to the gate and inspect the loud noise",
+   "dst": "กลับไปที่ประตูแล้วตรวจสอบเสียงดังนั้น",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#099": {
+   "src": "Talk to Mayor Eoric in the town hall at [{~}, {~}, -{~}]",
+   "dst": "คุยกับนายกเทศมนตรี Eoric ที่ศาลาว่าการที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#100": {
+   "src": "Inspect anything beyond the Eastern Exit at [{~}, {~}, -{~}]",
+   "dst": "ตรวจสอบสิ่งที่อยู่นอกทางออกฝั่งตะวันออกที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#101": {
+   "src": "There appears to be a cave up above.",
+   "dst": "ดูเหมือนจะมีถ้ำอยู่ข้างบน",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#102": {
+   "src": "Inspect the cave above at [{~}, {~}, -{~}]",
+   "dst": "ตรวจสอบถ้ำข้างบนที่ [{~}, {~}, -{~}]",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
+   "source": "captured"
+  },
+  "The Hidden City#103": {
+   "src": "Look for clues in Ardulf's house",
+   "dst": "หาเบาะแสในบ้านของ Ardulf",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "The Hidden City",
+   "stage": "",
+   "speaker": "",
    "source": "captured"
   },
   "The House of Twain (Quest)#000": {
