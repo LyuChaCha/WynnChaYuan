@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序（頁 → 列 → 欄），也就是由上而下、由左而右。 技能名稱刻意保留英文（keep: en），見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "爆発する長射程の矢を放ち、\n広い範囲に大ダメージを与える。\n(自分にも DPS の {~} のダメージ)",
+   "dst": "爆発する長射程の矢を放ち、\n広い範囲に大ダメージを与える。\n{c2}(自分にも DPS の {~} のダメージ){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} 総ダメージ: +{~} (DPSに対して、Arrow Shield)",
+   "dst": "{#} 総ダメージ: +{~} {c3}(DPSに対して、Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "Phantom Ray を外さずに当てるたびに、\nダメージが {~} 上がる。(上限 {~})",
+   "dst": "Phantom Ray を外さずに当てるたびに、\nダメージが {~} 上がる。{c4}(上限 {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "効果が切れたとき、または F を使ったとき、マークしたすべての敵へ\n呪文の矢と通常攻撃の矢を放つ。\n矢は対象の Twilight {#} のスタックごとに\n追加ダメージを与える。",
+   "dst": "効果が切れたとき、または {c2}F{/} を使ったとき、マークしたすべての敵へ\n呪文の矢と通常攻撃の矢を放つ。\n矢は対象の {c3}Twilight{/} {#} のスタックごとに\n追加ダメージを与える。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "この状態の間、高く跳び、ゆっくり落ち、\n視界内のすべての敵が {~1}秒ごとに\nTwilight {#} でマークされる。(上限 {~2})",
+   "dst": "この状態の間、高く跳び、ゆっくり落ち、\n視界内のすべての敵が {~1}秒ごとに\n{c2}Twilight{/} {#} でマークされる。{c4}(上限 {~2}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "敵に当てると、短いあいだ移動速度 +{~} のバフを得る。\n毎秒最大 {~} 回。(上限 +{~})",
+   "dst": "敵に当てると、短いあいだ移動速度 +{~} のバフを得る。\n毎秒最大 {~} 回。{c3}(上限 +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "Arrow Storm が命中ごとに敵へ\nBleeding {#} を +{~}秒付与するようになる。(上限 {~}秒)",
+   "dst": "Arrow Storm が命中ごとに敵へ\nBleeding {#} を +{~}秒付与するようになる。{c5}(上限 {~}秒){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "Arrow Bomb をモブに直撃させると、\n追加ダメージを与える。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "Arrow Bomb の爆発で破片を {~} 個飛ばし、\n広い範囲にダメージを与える。\n(敵1体に当たる破片は4つまで)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "Arrow Shield が意思を持つ弓 {~1} 張に変わり、\n{~2}秒ごとに近くの敵を撃つ。弾はそれぞれ {~3} 発。\n再発動すると弾が補充される (最大 {~4} 発)。\n(Arrow Shield は敵を押し返さず、\n耐性も与えなくなる)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "猟犬は敵を攻撃するとき、\n爆発罠を掘り出す。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} 効果: 獣のダメージボーナス +{~}",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "Patient Hunter の効果が {~} 倍になる。\nまた、最大までチャージされるまで、\n爆発罠は敵に触れても作動しない。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "スニーク中は範囲を選択できる。\nスニーク中に Arrow Bomb を使うと、\n範囲内のすべての爆発罠を起爆する。\n範囲内の爆発罠は、新しい罠に置き換えられない。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

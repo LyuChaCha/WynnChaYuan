@@ -3,7 +3,7 @@
   "domain": "aspect-desc",
   "itemNames": true,
   "lang": "zh_cn",
-  "count": 230,
+  "count": 231,
   "translated": 230,
   "note": "Aspect 各阶的能力说明，取自 Wynntils CDN。句式重复度很高，所以是按规则转的——同一个句式永远得到同样的中文。技能名保持原样，交给技能名词表去换。dst 空着表示还没有对应的句式规则，画面上会显示灰色原文。 名称不受「翻译物品名称」开关影响——那个开关是为了让装备名保持英文，跟这里的道具无关。",
   "gearNames": false
@@ -1550,6 +1550,13 @@
    "role": "desc",
    "aspect": "Aspect of Acceleration",
    "class": "shaman"
+  },
+  "aspect-desc#0203": {
+   "src": "Guardian Angels gain +{~} additional ammunition\nand +{~} maximum ammunition.",
+   "dst": "",
+   "role": "desc",
+   "aspect": "Aspect of the Heavenly Mandate",
+   "class": "archer"
   }
  }
 }

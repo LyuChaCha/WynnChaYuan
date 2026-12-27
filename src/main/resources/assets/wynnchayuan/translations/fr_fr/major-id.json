@@ -3,9 +3,9 @@
   "domain": "major-id",
   "itemNames": false,
   "lang": "zh_tw",
-  "count": 366,
+  "count": 370,
   "note": "Major ID。名稱一定對得上；說明會依畫面寬度自動斷行，整段多半對不上，但翻名稱時看得到上下文。由 tools/fetch-majorids.py 從官方 CDN 產生。",
-  "translated": 366
+  "translated": 370
  },
  "entries": {
   "Accretion Chain": {
@@ -1955,6 +1955,26 @@
   "Woe's Epithet::desc": {
    "src": "Shadow Dance's cooldown is reduced by {~}s when vanishing and Shadow Siphon immediately refreshes Vanish. Surprise Strike's multiplier is reduced by -{~}.",
    "dst": "La recharge de Shadow Dance est réduite de {~}s quand vous disparaissez et Shadow Siphon réinitialise aussitôt Vanish. Le multiplicateur de Surprise Strike est réduit de -{~}.",
+   "role": "desc"
+  },
+  "major-id#0322": {
+   "src": "Your next spell after leaving Vanish is free ({~} second cooldown).",
+   "dst": "Le sort que vous lancez juste après être sorti de Vanish est gratuit (recharge de {~} secondes).",
+   "role": "desc"
+  },
+  "major-id#0323": {
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
+   "dst": "Lancer Arrow Shield crée un sceau au sol pendant {~}s (recharge de {~}s). Les alliés dans le sceau sont soignés de {~} du total de vos ID de Régénération de vie toutes les {~}s.",
+   "role": "desc"
+  },
+  "major-id#0324": {
+   "src": "Your hound gains {~} more movement speed, attack speed and vision. Arrow Bomb's damage is reduced by {#}-{~}.",
+   "dst": "Votre limier gagne {~} de vitesse de déplacement, de vitesse d'attaque et de vision. Les dégâts d'Arrow Bomb sont réduits de {#}-{~}.",
+   "role": "desc"
+  },
+  "major-id#0325": {
+   "src": "Provoke's Cooldown is reduced to {~}s but its duration is reduced to {~}s.",
+   "dst": "La recharge de Provoke est réduite à {~}s, mais sa durée est réduite à {~}s.",
    "role": "desc"
   }
  }

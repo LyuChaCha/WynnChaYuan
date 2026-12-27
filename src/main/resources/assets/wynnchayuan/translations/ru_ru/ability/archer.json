@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "ru_ru",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序（頁 → 列 → 欄），也就是由上而下、由左而右。 技能名稱刻意保留英文（keep: en），見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "Выпускает дальнобойную стрелу, которая взрывается\nи наносит большой урон по большой области.\n(Урон себе: {~} от вашего DPS)",
+   "dst": "Выпускает дальнобойную стрелу, которая взрывается\nи наносит большой урон по большой области.\n{c2}(Урон себе: {~} от вашего DPS){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} Общий урон: +{~} (от вашего DPS, для Arrow Shield)",
+   "dst": "{#} Общий урон: +{~} {c3}(от вашего DPS, для Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "Урон Phantom Ray растёт на {~}\nс каждым попаданием без промаха. (макс. {~})",
+   "dst": "Урон Phantom Ray растёт на {~}\nс каждым попаданием без промаха. {c4}(макс. {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "По окончании действия или по нажатию F выпускает стрелу заклинания\nи стрелу основной атаки в каждого отмеченного врага.\nСтрелы наносят доп. урон за\nкаждый заряд Сумерек {#} на цели.",
+   "dst": "По окончании действия или по нажатию {c2}F{/} выпускает стрелу заклинания\nи стрелу основной атаки в каждого отмеченного врага.\nСтрелы наносят доп. урон за\nкаждый заряд {c3}Сумерек{/} {#} на цели.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "В этом состоянии вы прыгаете выше, падаете медленнее,\nа все враги в поле зрения\nполучают метку Сумерек {#} каждые {~} с. (макс. {~})",
+   "dst": "В этом состоянии вы прыгаете выше, падаете медленнее,\nа все враги в поле зрения\nполучают метку {c2}Сумерек{/} {#} каждые {~} с. {c4}(макс. {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "Попадание по врагу ненадолго даёт\n+{~} к скорости ходьбы, до {~} раз в секунду. (макс. +{~})",
+   "dst": "Попадание по врагу ненадолго даёт\n+{~} к скорости ходьбы, до {~} раз в секунду. {c3}(макс. +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "Ваш Arrow Storm теперь накладывает на врагов\nКровотечение {#} на +{~} с за попадание. (Макс. {~} с).",
+   "dst": "Ваш Arrow Storm теперь накладывает на врагов\nКровотечение {#} на +{~} с за попадание. {c5}(Макс. {~} с).{/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "Прямое попадание Arrow Bomb по мобу\nнаносит дополнительный урон.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "Взрыв Arrow Bomb разбрасывает {~}\nосколков, нанося урон по большой области.\n(По каждому врагу попадают максимум четыре осколка)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "Ваш Arrow Shield превращается в {~} разумных лука,\nкоторые стреляют по ближайшим врагам каждые {~} с,\nс запасом в {~} стрел у каждого. Повторное применение\nпополняет запас, максимум до {~}. (Arrow Shield больше\nне отталкивает врагов и не даёт сопротивления)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "Ваши Гончие выкапывают Взрывные ловушки\nпри атаке врагов.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} Эффект: +{~} к Бонусу урона питомцам",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "Patient Hunter в {~} раза эффективнее, а ваши\nВзрывные ловушки не срабатывают от врагов,\nпока он не заряжен полностью.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "В приседе вы можете выбрать область.\nПримените Arrow Bomb в приседе, чтобы\nподорвать все Взрывные ловушки внутри неё. Взрывные\nловушки в пределах области не заменяются новыми.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

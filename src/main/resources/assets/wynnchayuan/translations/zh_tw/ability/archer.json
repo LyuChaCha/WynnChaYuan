@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "zh_tw",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序(頁 → 列 → 欄)，也就是由上而下、由左而右。 技能名稱刻意保留英文(keep: en)，見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "射出一發遠程爆炸箭矢，\n在命中處爆炸，對大範圍造成大量傷害。\n(若被自己的爆炸波及會受到你的每秒傷害 {~} 的傷害)",
+   "dst": "射出一發遠程爆炸箭矢，\n在命中處爆炸，對大範圍造成大量傷害。\n{c2}(若被自己的爆炸波及會受到你的每秒傷害 {~} 的傷害){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} 總傷害: +{~} (你的每秒傷害，箭矢護盾)",
+   "dst": "{#} 總傷害: +{~} {c3}(你的每秒傷害，箭矢護盾){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "魅影光束每次沒有落空，\n傷害就會提升 {~1}。(上限 {~2})",
+   "dst": "魅影光束每次沒有落空，\n傷害就會提升 {~1}。{c4}(上限 {~2}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "屏氣凝神狀態結束時(或再次按下 F 提前結束)，\n向每個被標記的敵人發射法術傷害箭矢與普攻傷害箭矢，\n並根據目標身上的暮光 {#} 層數造成額外傷害。",
+   "dst": "屏氣凝神狀態結束時(或再次按下 {c2}F{/} 提前結束)，\n向每個被標記的敵人發射法術傷害箭矢與普攻傷害箭矢，\n並根據目標身上的{c3}暮光{/} {#} 層數造成額外傷害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "在此狀態下，你的跳躍高度增加，受到的重力降低，\n且視野內的所有敵人每隔 {~} 秒\n會被標記上一層暮光 {#} 效果。(上限 {~})",
+   "dst": "在此狀態下，你的跳躍高度增加，受到的重力降低，\n且視野內的所有敵人每隔 {~} 秒\n會被標記上一層{c2}暮光{/} {#} 效果。{c4}(上限 {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "擊中敵人時獲得短暫的 +{~} 移動速度加成，\n每秒最多觸發 {~} 次。(上限 +{~})",
+   "dst": "擊中敵人時獲得短暫的 +{~} 移動速度加成，\n每秒最多觸發 {~} 次。{c3}(上限 +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "你的箭矢風暴現在每次命中會對敵人施加\n+{~} 秒的失血 {#}。(最多 {~} 秒)",
+   "dst": "你的箭矢風暴現在每次命中會對敵人施加\n+{~} 秒的失血 {#}。{c5}(最多 {~} 秒){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "用箭矢炸彈直接命中怪物\n會造成額外傷害。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "箭矢炸彈的爆炸會射出 {~} 塊碎片，\n對大範圍內的敵人造成傷害。\n(每個敵人最多只能被四枚碎片擊中)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "你的箭矢護盾將轉化為 {~1} 把有自主意志的弓，\n每隔 {~2} 秒向附近敵人射擊，\n每把弓擁有 {~3} 發彈藥。再次施放可補充彈藥，最多 {~4} 發。\n(箭矢護盾將不再擊退敵人\n或提供抗性)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "你的獵犬攻擊敵人時\n會挖出爆炸陷阱。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} 效果: +{~} 野獸傷害加成",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "獵人的耐心效果變為 {~} 倍，\n且在完全充能之前，\n你的爆炸陷阱不會被敵人觸發。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "潛行時可以選取一塊區域。\n潛行時施放箭矢炸彈，\n可引爆區域內所有爆炸陷阱。\n範圍內的爆炸陷阱不會被新的陷阱取代。",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

@@ -3,7 +3,7 @@
   "domain": "ability/mage",
   "itemNames": false,
   "lang": "zh_cn",
-  "count": 242,
+  "count": 243,
   "translated": 242,
   "note": "法师的技能树。按游戏里的排版顺序（页 → 行 → 列），也就是从上到下、从左到右。 技能自己的名字翻成中文；描述里提到别的技能时保留英文，由 ability-terms.json 在画面上替换。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。",
@@ -3346,6 +3346,13 @@
    "tree": "01/mage/09/002/001",
    "ability": "Dawn",
    "code": "MAGE-P9-R02-C01"
+  },
+  "ability-mage#0253": {
+   "src": "Increase Ophanim's damage and increase its speed by {~}.",
+   "dst": "",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["mage/Void Acceleration"]
   }
  }
 }

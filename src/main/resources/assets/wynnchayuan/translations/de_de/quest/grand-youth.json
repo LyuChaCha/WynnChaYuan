@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Grand Youth",
-  "count": 40,
-  "translated": 40,
+  "count": 41,
+  "translated": 41,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -138,7 +138,7 @@
   },
   "Grand Youth#013": {
    "src": "You're quite lucky, I only have a couple of bottles left, so it won't go cheap, but this is the good stuff! Only [{~} Liquified Emeralds]!",
-   "dst": "Du hast Glück, ich hab nur noch ein paar Flaschen, billig wird's also nicht, aber das ist das gute Zeug! Nur [{~} Flüssige Smaragde]!",
+   "dst": "Du hast Glück, ich hab nur noch ein paar Flaschen, billig wird's also nicht, aber das ist das gute Zeug! Nur {c2}[{~} Flüssige Smaragde]{/}!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Grand Youth",
@@ -405,6 +405,16 @@
    "stage": "Stage 6",
    "speaker": "Monte",
    "source": "wiki"
+  },
+  "Grand Youth#040": {
+   "src": "He seems engrossed in his research. Might be best not to bother him right now.",
+   "dst": "{c1}Er scheint in seine Forschung vertieft zu sein. Stör ihn jetzt lieber nicht.{/}",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Grand Youth",
+   "stage": "",
+   "speaker": "",
+   "source": "capture"
   }
  }
 }

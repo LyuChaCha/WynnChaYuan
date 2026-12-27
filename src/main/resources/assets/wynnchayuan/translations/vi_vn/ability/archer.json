@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "zh_tw",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序(頁 → 列 → 欄)，也就是由上而下、由左而右。 技能名稱刻意保留英文(keep: en)，見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "Bắn một mũi tên tầm xa phát nổ\nvà gây sát thương lớn trên diện rộng.\n(Tự gây sát thương bằng {~} DPS của bạn)",
+   "dst": "Bắn một mũi tên tầm xa phát nổ\nvà gây sát thương lớn trên diện rộng.\n{c2}(Tự gây sát thương bằng {~} DPS của bạn){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} Tổng sát thương: +{~} (DPS của bạn, cho Arrow Shield)",
+   "dst": "{#} Tổng sát thương: +{~} {c3}(DPS của bạn, cho Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "Phantom Ray tăng sát thương thêm {~}\nmỗi lần bạn không bắn trượt. (Tối đa {~})",
+   "dst": "Phantom Ray tăng sát thương thêm {~}\nmỗi lần bạn không bắn trượt. {c4}(Tối đa {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "Khi hết thời lượng hoặc khi thi triển F, bắn một tên phép\nvà một tên đánh thường vào mọi kẻ địch bị đánh dấu.\nMũi tên gây thêm sát thương cho\nmỗi cộng dồn Chạng vạng {#} trên mục tiêu.",
+   "dst": "Khi hết thời lượng hoặc khi thi triển {c2}F{/}, bắn một tên phép\nvà một tên đánh thường vào mọi kẻ địch bị đánh dấu.\nMũi tên gây thêm sát thương cho\nmỗi cộng dồn {c3}Chạng vạng{/} {#} trên mục tiêu.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "Trong trạng thái này, bạn nhảy cao hơn, rơi chậm hơn,\nvà mọi kẻ địch trong tầm nhìn đều bị\nđánh dấu Chạng vạng {#} mỗi {~} giây. (Tối đa {~})",
+   "dst": "Trong trạng thái này, bạn nhảy cao hơn, rơi chậm hơn,\nvà mọi kẻ địch trong tầm nhìn đều bị\nđánh dấu {c2}Chạng vạng{/} {#} mỗi {~} giây. {c4}(Tối đa {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "Đánh trúng kẻ địch cho bạn cường hóa ngắn\n+{~} Tốc độ di chuyển, tối đa {~} lần mỗi giây. (Tối đa +{~})",
+   "dst": "Đánh trúng kẻ địch cho bạn cường hóa ngắn\n+{~} Tốc độ di chuyển, tối đa {~} lần mỗi giây. {c3}(Tối đa +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "Arrow Storm giờ gây Chảy máu {#} lên kẻ địch\nthêm +{~}s mỗi đòn trúng. (Tối đa {~}s)",
+   "dst": "Arrow Storm giờ gây Chảy máu {#} lên kẻ địch\nthêm +{~}s mỗi đòn trúng. {c5}(Tối đa {~}s){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "Bắn trực tiếp Arrow Bomb trúng một con quái\nsẽ gây thêm sát thương.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "Vụ nổ của Arrow Bomb bắn ra {~}\nmảnh văng, gây sát thương trên diện rộng.\n(Mỗi kẻ địch chỉ trúng tối đa bốn mảnh)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "Arrow Shield biến thành {~} cây cung có linh trí\nbắn kẻ địch gần đó mỗi {~}s, mỗi cây\ncó {~} phát. Thi triển lại sẽ thêm đạn, tối đa {~}.\n(Arrow Shield không còn đẩy lùi\nkẻ địch hay giảm sát thương)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "Chó săn của bạn đào Bẫy nổ lên\nkhi tấn công kẻ địch.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} Hiệu ứng: +{~} Thưởng sát thương cho Thú dữ",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "Patient Hunter có hiệu quả gấp {~}x và\nngăn kẻ địch kích hoạt Bẫy nổ của bạn\ncho đến khi nó tích đầy.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "Khi đang lén, bạn có thể chọn một vùng.\nThi triển Arrow Bomb khi đang lén để kích nổ\nmọi Bẫy nổ trong vùng đó. Bẫy nổ\ntrong tầm sẽ không bị bẫy mới thay thế.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

@@ -3,8 +3,8 @@
   "domain": "aspect-desc",
   "itemNames": true,
   "lang": "tr_tr",
-  "count": 215,
-  "translated": 215,
+  "count": 216,
+  "translated": 216,
   "note": "Aspect 各階的能力說明，取自 Wynntils CDN。句型高度重複，所以是用規則轉的——同一個句型永遠得到同樣的中文。技能名稱原樣留著，交給既有的技能名詞典去換。dst 空白的代表還沒有對應的句型規則，畫面上會顯示灰色原文。 名稱不受「翻譯物品名稱」開關影響——那個開關是為了讓裝備名稱保持英文，跟這裡的道具無關。",
   "gearNames": false,
   "review": {
@@ -785,7 +785,7 @@
   },
   "aspect-desc#0112": {
    "src": "Riftbound gains +{~}s {#} Duration.",
-   "dst": "Riftbound +{~} sn {#} Süre kazanır.",
+   "dst": "Riftbound {c3}+{~} sn{/} {#} Süre kazanır.",
    "role": "desc",
    "aspect": "Riftwalker's Embodiment of Reality Alteration",
    "class": "mage"
@@ -876,7 +876,7 @@
   },
   "aspect-desc#0126": {
    "src": "Mystics Masks' positive buffs are {~} stronger.",
-   "dst": "Mystics Masks'ın olumlu güçlendirmeleri {~} daha güçlü olur.",
+   "dst": "{c1}Mystics Masks{/}'ın olumlu güçlendirmeleri {~} daha güçlü olur.",
    "role": "desc",
    "aspect": "Aspect of Stances",
    "class": "shaman"
@@ -1395,7 +1395,7 @@
   },
   "blk025": {
    "src": "⚔ Total Damage: +{~} (of your DPS, as Main Attack damage) (✣ Damage: +{~})",
-   "dst": "⚔ Toplam Hasar: +{~} (DPS'inin, Ana Saldırı hasarı olarak) (✣ Hasar: +{~})",
+   "dst": "⚔ Toplam Hasar: +{~} {c4}(DPS'inin, Ana Saldırı hasarı olarak) ({c5}✣{c4} Hasar: +{~}){/}",
    "role": "desc"
   },
   "blk026": {
@@ -1454,6 +1454,13 @@
    "dst": "Tangled Traps +{~} daha hızlı hasar verir ve +{~} {#} Etki Alanı kazanır.",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
+   "class": "archer"
+  },
+  "aspect-desc#0192": {
+   "src": "Guardian Angels gain +{~} additional ammunition\nand +{~} maximum ammunition.",
+   "dst": "Koruyucu Melekler +{~} ek cephane ve\n+{~} maksimum cephane kazanır.",
+   "role": "desc",
+   "aspect": "Aspect of the Heavenly Mandate",
    "class": "archer"
   }
  }

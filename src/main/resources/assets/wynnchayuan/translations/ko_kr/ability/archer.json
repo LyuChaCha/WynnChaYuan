@@ -3,8 +3,8 @@
   "domain": "ability/archer",
   "itemNames": false,
   "lang": "ko_kr",
-  "count": 243,
-  "translated": 243,
+  "count": 250,
+  "translated": 250,
   "note": "弓箭手的技能樹。照遊戲裡的版面排序（頁 → 列 → 欄），也就是由上而下、由左而右。 技能名稱刻意保留英文（keep: en），見 GLOSSARY.md。",
   "legend": "ability = 這一條屬於哪個技能(共用的會列出全部)；code = 遊戲版面上的位置，P 頁 R 列 C 欄。排序即遊戲裡由上而下、由左而右。"
  },
@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "멀리 날아가 폭발하는 화살을 쏘아\n넓은 범위에 높은 피해를 줍니다.\n(자신에게 DPS의 {~}만큼 피해)",
+   "dst": "멀리 날아가 폭발하는 화살을 쏘아\n넓은 범위에 높은 피해를 줍니다.\n{c2}(자신에게 DPS의 {~}만큼 피해){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} 총 피해: +{~} (DPS 대비, Arrow Shield)",
+   "dst": "{#} 총 피해: +{~} {c3}(DPS 대비, Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "환영 광선을 빗맞히지 않을 때마다\n피해가 {~} 증가합니다. (최대 {~})",
+   "dst": "환영 광선을 빗맞히지 않을 때마다\n피해가 {~} 증가합니다. {c4}(최대 {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "지속 시간이 끝나거나 F로 시전하면, 표식이 남은 모든 적에게\n주문 화살과 기본 공격 화살을 한 발씩 발사합니다.\n화살은 대상에게 쌓인\n황혼 {#} 중첩마다 추가 피해를 줍니다.",
+   "dst": "지속 시간이 끝나거나 {c2}F{/}로 시전하면, 표식이 남은 모든 적에게\n주문 화살과 기본 공격 화살을 한 발씩 발사합니다.\n화살은 대상에게 쌓인\n{c3}황혼{/} {#} 중첩마다 추가 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "이 상태에서는 더 높이 뛰고 더 천천히 떨어지며,\n시야 안의 모든 적이 {~1}초마다\n황혼 {#} 표식을 받습니다. (최대 {~2})",
+   "dst": "이 상태에서는 더 높이 뛰고 더 천천히 떨어지며,\n시야 안의 모든 적이 {~1}초마다\n{c2}황혼{/} {#} 표식을 받습니다. {c4}(최대 {~2}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "적을 맞히면 잠시 이동 속도가 +{~} 증가하며,\n초당 최대 {~}회까지 쌓입니다. (최대 +{~})",
+   "dst": "적을 맞히면 잠시 이동 속도가 +{~} 증가하며,\n초당 최대 {~}회까지 쌓입니다. {c3}(최대 +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "이제 화살 폭풍이 타격마다 적에게\n출혈 {#}을 +{~}초 부여합니다. (최대 {~}초)",
+   "dst": "이제 화살 폭풍이 타격마다 적에게\n출혈 {#}을 +{~}초 부여합니다. {c5}(최대 {~}초){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3341,6 +3341,55 @@
    "tree": "02/archer/07/004/003",
    "ability": "Barbed Barrage",
    "code": "ARCHER-P7-R04-C03"
+  },
+  "ability-archer#0256": {
+   "src": "Hitting a mob directly with Arrow Bomb\nwill deal additional damage.",
+   "dst": "화살 폭탄으로 몹을 직접 맞히면\n추가 피해를 줍니다.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Heart Shatter"]
+  },
+  "ability-archer#0257": {
+   "src": "Arrow Bomb's explosion will fling {~}\nshrapnel, dealing damage in a large area.\n(Each enemy can only be hit by four shrapnel)",
+   "dst": "화살 폭탄의 폭발이 파편 {~}개를 흩뿌려\n넓은 범위에 피해를 줍니다.\n(적 하나당 파편은 최대 네 개까지 맞습니다)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Shrapnel Bomb"]
+  },
+  "ability-archer#0258": {
+   "src": "Your Arrow Shield turns into {~} sentient bows\nthat fire at nearby enemies every {~}s, each\nwith {~} ammunition. Recasts add ammo, up to {~}.\n(Arrow Shield will no longer pushes\nenemies away or provide resistance)",
+   "dst": "화살 방패가 자아를 지닌 활 {~1}개로 변해 {~2}초마다\n주변의 적에게 발사합니다. 활마다 탄약을 {~3}발\n지니며, 재시전하면 탄약이 최대 {~4}발까지 추가됩니다.\n(화살 방패가 더 이상 적을 밀쳐 내거나\n저항을 부여하지 않습니다)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Guardian Angels"]
+  },
+  "ability-archer#0259": {
+   "src": "Your Hounds dig up Explosive Traps\nwhen attacking enemies.",
+   "dst": "사냥개가 적을 공격할 때\n폭발 덫을 파냅니다.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Sniffer Dogs"]
+  },
+  "ability-archer#0260": {
+   "src": "{#} Effect: +{~} Damage Bonus to Beasts",
+   "dst": "{#} 효과: 야수의 피해 보너스 +{~}",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": ["archer/Barbed Barrage"]
+  },
+  "ability-archer#0261": {
+   "src": "Patient Hunter is {~}x as effective and\nprevents your Explosive Traps from being\ntriggered by enemies until it's fully charged.",
+   "dst": "인내하는 사냥꾼의 효과가 {~}배가 되며,\n완전히 충전될 때까지 적이\n폭발 덫을 발동시키지 못합니다.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0262": {
+   "src": "Sneaking will allow you to select an area.\nCast Arrow Bomb while sneaking to detonate\nall Explosive Traps inside of it. Explosive Traps\nwithin range do not get replaced by new ones.",
+   "dst": "웅크리면 구역을 선택할 수 있습니다.\n웅크린 채 화살 폭탄을 시전하면\n그 안의 모든 폭발 덫이 폭발합니다. 범위 안의\n폭발 덫은 새 덫으로 대체되지 않습니다.",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": ["archer/Controlled Blast"]
   }
  }
 }

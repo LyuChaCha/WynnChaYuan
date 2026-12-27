@@ -3,8 +3,8 @@
   "domain": "aspect-desc",
   "itemNames": true,
   "lang": "ja_jp",
-  "count": 215,
-  "translated": 215,
+  "count": 216,
+  "translated": 216,
   "note": "Aspect 各階的能力說明，取自 Wynntils CDN。句型高度重複，所以是用規則轉的——同一個句型永遠得到同樣的中文。技能名稱原樣留著，交給既有的技能名詞典去換。dst 空白的代表還沒有對應的句型規則，畫面上會顯示灰色原文。 名稱不受「翻譯物品名稱」開關影響——那個開關是為了讓裝備名稱保持英文，跟這裡的道具無關。",
   "gearNames": false
  },
@@ -781,7 +781,7 @@
   },
   "aspect-desc#0112": {
    "src": "Riftbound gains +{~}s {#} Duration.",
-   "dst": "Riftbound の {#} 持続時間が +{~}秒 延びる。",
+   "dst": "Riftbound の {#} 持続時間が {c3}+{~}秒{/} 延びる。",
    "role": "desc",
    "aspect": "Riftwalker's Embodiment of Reality Alteration",
    "class": "mage"
@@ -872,7 +872,7 @@
   },
   "aspect-desc#0126": {
    "src": "Mystics Masks' positive buffs are {~} stronger.",
-   "dst": "Mystic Masks の良い効果が {~} 強まる。",
+   "dst": "{c1}Mystic Masks{/} の良い効果が {~} 強まる。",
    "role": "desc",
    "aspect": "Aspect of Stances",
    "class": "shaman"
@@ -1391,7 +1391,7 @@
   },
   "blk025": {
    "src": "⚔ Total Damage: +{~} (of your DPS, as Main Attack damage) (✣ Damage: +{~})",
-   "dst": "⚔ 総ダメージ: +{~1} (DPSに対して、通常攻撃ダメージ扱い) (✣ ダメージ: +{~2})",
+   "dst": "⚔ 総ダメージ: +{~1} {c4}(DPSに対して、通常攻撃ダメージ扱い) ({c5}✣{c4} ダメージ: +{~2}){/}",
    "role": "desc"
   },
   "blk026": {
@@ -1450,6 +1450,13 @@
    "dst": "Tangled Traps がダメージを与える速さが +{~1}、{#} 効果範囲が +{~2} 上がる。",
    "role": "desc",
    "aspect": "Trapper's Embodiment of Persistence Predation",
+   "class": "archer"
+  },
+  "aspect-desc#0192": {
+   "src": "Guardian Angels gain +{~} additional ammunition\nand +{~} maximum ammunition.",
+   "dst": "Guardian Angels の弾が +{~}、\n弾の上限が +{~} 増える。",
+   "role": "desc",
+   "aspect": "Aspect of the Heavenly Mandate",
    "class": "archer"
   }
  }
