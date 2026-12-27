@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "射出一發遠程爆炸箭矢，\n在命中處爆炸，對大範圍造成大量傷害。\n(若被自己的爆炸波及會受到你的每秒傷害 {~} 的傷害)",
+   "dst": "射出一發遠程爆炸箭矢，\n在命中處爆炸，對大範圍造成大量傷害。\n{c2}(若被自己的爆炸波及會受到你的每秒傷害 {~} 的傷害){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} 總傷害: +{~} (你的每秒傷害，箭矢護盾)",
+   "dst": "{#} 總傷害: +{~} {c3}(你的每秒傷害，箭矢護盾){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "魅影光束每次沒有落空，\n傷害就會提升 {~1}。(上限 {~2})",
+   "dst": "魅影光束每次沒有落空，\n傷害就會提升 {~1}。{c4}(上限 {~2}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "屏氣凝神狀態結束時(或再次按下 F 提前結束)，\n向每個被標記的敵人發射法術傷害箭矢與普攻傷害箭矢，\n並根據目標身上的暮光 {#} 層數造成額外傷害。",
+   "dst": "屏氣凝神狀態結束時(或再次按下 {c2}F{/} 提前結束)，\n向每個被標記的敵人發射法術傷害箭矢與普攻傷害箭矢，\n並根據目標身上的{c3}暮光{/} {#} 層數造成額外傷害。",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "在此狀態下，你的跳躍高度增加，受到的重力降低，\n且視野內的所有敵人每隔 {~} 秒\n會被標記上一層暮光 {#} 效果。(上限 {~})",
+   "dst": "在此狀態下，你的跳躍高度增加，受到的重力降低，\n且視野內的所有敵人每隔 {~} 秒\n會被標記上一層{c2}暮光{/} {#} 效果。{c4}(上限 {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "擊中敵人時獲得短暫的 +{~} 移動速度加成，\n每秒最多觸發 {~} 次。(上限 +{~})",
+   "dst": "擊中敵人時獲得短暫的 +{~} 移動速度加成，\n每秒最多觸發 {~} 次。{c3}(上限 +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "你的箭矢風暴現在每次命中會對敵人施加\n+{~} 秒的失血 {#}。(最多 {~} 秒)",
+   "dst": "你的箭矢風暴現在每次命中會對敵人施加\n+{~} 秒的失血 {#}。{c5}(最多 {~} 秒){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [

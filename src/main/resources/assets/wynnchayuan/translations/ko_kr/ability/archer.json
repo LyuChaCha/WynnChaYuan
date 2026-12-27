@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "멀리 날아가 폭발하는 화살을 쏘아\n넓은 범위에 높은 피해를 줍니다.\n(자신에게 DPS의 {~}만큼 피해)",
+   "dst": "멀리 날아가 폭발하는 화살을 쏘아\n넓은 범위에 높은 피해를 줍니다.\n{c2}(자신에게 DPS의 {~}만큼 피해){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} 총 피해: +{~} (DPS 대비, Arrow Shield)",
+   "dst": "{#} 총 피해: +{~} {c3}(DPS 대비, Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "환영 광선을 빗맞히지 않을 때마다\n피해가 {~} 증가합니다. (최대 {~})",
+   "dst": "환영 광선을 빗맞히지 않을 때마다\n피해가 {~} 증가합니다. {c4}(최대 {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "지속 시간이 끝나거나 F로 시전하면, 표식이 남은 모든 적에게\n주문 화살과 기본 공격 화살을 한 발씩 발사합니다.\n화살은 대상에게 쌓인\n황혼 {#} 중첩마다 추가 피해를 줍니다.",
+   "dst": "지속 시간이 끝나거나 {c2}F{/}로 시전하면, 표식이 남은 모든 적에게\n주문 화살과 기본 공격 화살을 한 발씩 발사합니다.\n화살은 대상에게 쌓인\n{c3}황혼{/} {#} 중첩마다 추가 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "이 상태에서는 더 높이 뛰고 더 천천히 떨어지며,\n시야 안의 모든 적이 {~1}초마다\n황혼 {#} 표식을 받습니다. (최대 {~2})",
+   "dst": "이 상태에서는 더 높이 뛰고 더 천천히 떨어지며,\n시야 안의 모든 적이 {~1}초마다\n{c2}황혼{/} {#} 표식을 받습니다. {c4}(최대 {~2}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "적을 맞히면 잠시 이동 속도가 +{~} 증가하며,\n초당 최대 {~}회까지 쌓입니다. (최대 +{~})",
+   "dst": "적을 맞히면 잠시 이동 속도가 +{~} 증가하며,\n초당 최대 {~}회까지 쌓입니다. {c3}(최대 +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "이제 화살 폭풍이 타격마다 적에게\n출혈 {#}을 +{~}초 부여합니다. (최대 {~}초)",
+   "dst": "이제 화살 폭풍이 타격마다 적에게\n출혈 {#}을 +{~}초 부여합니다. {c5}(최대 {~}초){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [

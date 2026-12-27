@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "Schießt einen weitreichenden Pfeil, der explodiert\nund großflächig hohen Schaden verursacht.\n(Eigenschaden: {~} deines DPS)",
+   "dst": "Schießt einen weitreichenden Pfeil, der explodiert\nund großflächig hohen Schaden verursacht.\n{c2}(Eigenschaden: {~} deines DPS){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} Gesamtschaden: +{~} (deines DPS, für Arrow Shield)",
+   "dst": "{#} Gesamtschaden: +{~} {c3}(deines DPS, für Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "Phantom Ray erhöht seinen Schaden um {~},\njedes Mal wenn du damit triffst. (Max. {~})",
+   "dst": "Phantom Ray erhöht seinen Schaden um {~},\njedes Mal wenn du damit triffst. {c4}(Max. {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "Am Ende der Dauer oder beim Wirken von F feuerst du einen Zauber-\nund einen Hauptangriffspfeil auf jeden markierten Gegner.\nDie Pfeile verursachen Bonusschaden für\njeden Stapel Zwielicht {#} auf einem Ziel.",
+   "dst": "Am Ende der Dauer oder beim Wirken von {c2}F{/} feuerst du einen Zauber-\nund einen Hauptangriffspfeil auf jeden markierten Gegner.\nDie Pfeile verursachen Bonusschaden für\njeden Stapel {c3}Zwielicht{/} {#} auf einem Ziel.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "In diesem Zustand springst du höher, fällst langsamer,\nund alle Gegner in deinem Sichtfeld werden\nalle {~}s mit Zwielicht {#} markiert. (Max. {~})",
+   "dst": "In diesem Zustand springst du höher, fällst langsamer,\nund alle Gegner in deinem Sichtfeld werden\nalle {~}s mit {c2}Zwielicht{/} {#} markiert. {c4}(Max. {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "Triffst du einen Gegner, erhältst du kurz eine Stärkung von\n+{~} Laufgeschwindigkeit, bis zu {~}-mal pro Sekunde. (Max. +{~})",
+   "dst": "Triffst du einen Gegner, erhältst du kurz eine Stärkung von\n+{~} Laufgeschwindigkeit, bis zu {~}-mal pro Sekunde. {c3}(Max. +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "Dein Arrow Storm belegt Gegner nun\npro Treffer mit +{~}s Blutung {#}. (Max. {~}s).",
+   "dst": "Dein Arrow Storm belegt Gegner nun\npro Treffer mit +{~}s Blutung {#}. {c5}(Max. {~}s).{/}",
    "role": "desc",
    "kind": "block",
    "ctx": [

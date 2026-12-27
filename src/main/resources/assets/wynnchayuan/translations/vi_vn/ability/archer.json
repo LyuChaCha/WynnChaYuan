@@ -38,7 +38,7 @@
   },
   "ability-archer#0002": {
    "src": "Shoots a long-ranged arrow that explodes\nand deals high damage over a large area.\n(Self-damage for {~} of your DPS)",
-   "dst": "Bắn một mũi tên tầm xa phát nổ\nvà gây sát thương lớn trên diện rộng.\n(Tự gây sát thương bằng {~} DPS của bạn)",
+   "dst": "Bắn một mũi tên tầm xa phát nổ\nvà gây sát thương lớn trên diện rộng.\n{c2}(Tự gây sát thương bằng {~} DPS của bạn){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1507,7 +1507,7 @@
   },
   "ability-archer#0111": {
    "src": "{#} Total Damage: +{~} (of your DPS, for Arrow Shield)",
-   "dst": "{#} Tổng sát thương: +{~} (DPS của bạn, cho Arrow Shield)",
+   "dst": "{#} Tổng sát thương: +{~} {c3}(DPS của bạn, cho Arrow Shield){/}",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -1899,7 +1899,7 @@
   },
   "ability-archer#0140": {
    "src": "Phantom Ray will increase its damage by {~}\nevery time you do not miss with it. (Max {~})",
-   "dst": "Phantom Ray tăng sát thương thêm {~}\nmỗi lần bạn không bắn trượt. (Tối đa {~})",
+   "dst": "Phantom Ray tăng sát thương thêm {~}\nmỗi lần bạn không bắn trượt. {c4}(Tối đa {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2878,7 +2878,7 @@
   },
   "ability-archer#0223": {
    "src": "At the end of its duration, or by casting F, fire a Spell\nand a Main Attack arrow at every marked enemy.\nArrows will deal bonus damage for\neach Twilight {#} stack on a target.",
-   "dst": "Khi hết thời lượng hoặc khi thi triển F, bắn một tên phép\nvà một tên đánh thường vào mọi kẻ địch bị đánh dấu.\nMũi tên gây thêm sát thương cho\nmỗi cộng dồn Chạng vạng {#} trên mục tiêu.",
+   "dst": "Khi hết thời lượng hoặc khi thi triển {c2}F{/}, bắn một tên phép\nvà một tên đánh thường vào mọi kẻ địch bị đánh dấu.\nMũi tên gây thêm sát thương cho\nmỗi cộng dồn {c3}Chạng vạng{/} {#} trên mục tiêu.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2908,7 +2908,7 @@
   },
   "ability-archer#0225": {
    "src": "While in this state, you jump higher, fall slower,\nand all enemies within your line of sight are\nmarked by Twilight {#} every {~}s. (Max {~})",
-   "dst": "Trong trạng thái này, bạn nhảy cao hơn, rơi chậm hơn,\nvà mọi kẻ địch trong tầm nhìn đều bị\nđánh dấu Chạng vạng {#} mỗi {~} giây. (Tối đa {~})",
+   "dst": "Trong trạng thái này, bạn nhảy cao hơn, rơi chậm hơn,\nvà mọi kẻ địch trong tầm nhìn đều bị\nđánh dấu {c2}Chạng vạng{/} {#} mỗi {~} giây. {c4}(Tối đa {~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3006,7 +3006,7 @@
   },
   "ability-archer#0232": {
    "src": "Hitting an enemy will give you a brief buff of\n+{~} Walk Speed, up to {~} times per second. (Max +{~})",
-   "dst": "Đánh trúng kẻ địch cho bạn cường hóa ngắn\n+{~} Tốc độ di chuyển, tối đa {~} lần mỗi giây. (Tối đa +{~})",
+   "dst": "Đánh trúng kẻ địch cho bạn cường hóa ngắn\n+{~} Tốc độ di chuyển, tối đa {~} lần mỗi giây. {c3}(Tối đa +{~}){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3301,7 +3301,7 @@
   },
   "ability-archer#0253": {
    "src": "Your Arrow Storm now inflicts enemies\nwith Bleeding {#} for +{~}s per hit. (Max {~}s).",
-   "dst": "Arrow Storm giờ gây Chảy máu {#} lên kẻ địch\nthêm +{~}s mỗi đòn trúng. (Tối đa {~}s)",
+   "dst": "Arrow Storm giờ gây Chảy máu {#} lên kẻ địch\nthêm +{~}s mỗi đòn trúng. {c5}(Tối đa {~}s){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
