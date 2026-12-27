@@ -249,7 +249,8 @@ GLUED = re.compile(r"(?<![A-Za-z])[A-Za-z]{3,}\{~\}|\{~\}[A-Za-z]{3,}(?![A-Za-z]
 #   {~}min       分鐘。其他時間單位都在兩個字母以內，GLUED 本來就不會中
 #   {~}xpcombat  經驗卷軸的名字
 #   LOBBY{~}     大廳伺服器的編號
-GLUED_OK = ("{~}stx", "{~}min", "{~}xpcombat", "LOBBY{~}")
+#   fhwisbk{~}   Corrupted Garoth 台詞裡的亂碼字
+GLUED_OK = ("{~}stx", "{~}min", "{~}xpcombat", "LOBBY{~}", "fhwisbk{~}")
 
 
 def glued_name(src: str) -> str | None:
