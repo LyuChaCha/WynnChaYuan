@@ -1,15 +1,36 @@
 {
  "note": "目前最新的版本與各版的更新內容。模組會在啟動時讀線上這一份（跟譯文同一套來源），所以發了新版只要改這個檔，玩家進遊戲就會看到提示——不必等他們自己去逛下載頁。同一份也打包進 jar，斷網時 F6 的『本版更新內容』照樣看得到。notes 的每一版預設寫英文；要哪一種語言另一套說法，就在那一版底下加一個語言代碼的物件（見 0.1.1 的 zh_tw / zh_cn）。latestByMc 是每條 Minecraft 版本線各自的最新版，模組照自己跑的那條線讀；還沒發過的線不要放，不然那條線的玩家會看到有新版卻下載不到。latest 留給只認得這個欄位的舊版（1.0.11（含）以前的 1.21.11 與 1.0.11 的 26.4 都讀它），只能填兩條線都有發的版本；只發一條線時 latest 不要動。gradle.properties 的 mod_version 要是 latestByMc 裡的其中一個值，validate 會檢查。",
- "latest": "1.0.12_2",
+ "latest": "1.0.12_3",
  "latestByMc": {
-  "1.21.11": "1.0.12_2",
-  "26.4": "1.0.12_2"
+  "1.21.11": "1.0.12_3",
+  "26.4": "1.0.12_3"
  },
  "download": {
   "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wynnchayuan",
   "github": "https://github.com/LyuChaCha/WynnChaYuan/releases/latest"
  },
  "notes": {
+  "1.0.12_3": {
+   "headline": "1.0.12_3: gradients and clearer text in the translation font",
+   "items": [
+    "Fixed: gradient, blinking and other special-effect text (such as \"all elements\" in Major IDs) showed as plain bright green when using Source Han Sans or a custom font.",
+    "Fixed: Source Han Sans and custom fonts are clearer. Stroke edges are no longer darkened, and shadows are as thin as the vanilla Chinese font's."
+   ],
+   "zh_tw": {
+    "headline": "1.0.12_3：翻譯字型有漸層、更清楚",
+    "items": [
+     "修正：使用思源黑體或自訂字型時，漸層、閃爍等特效字（例如 Major ID 的「所有元素」）只顯示成單一的亮綠色。",
+     "修正：思源黑體與自訂字型更清楚，筆畫邊緣不再偏暗，陰影改得跟原版中文字一樣細。"
+    ]
+   },
+   "zh_cn": {
+    "headline": "1.0.12_3：翻译字体有渐变、更清楚",
+    "items": [
+     "修正：使用思源黑体或自定义字体时，渐变、闪烁等特效字（例如 Major ID 的“所有元素”）只显示成单一的亮绿色。",
+     "修正：思源黑体与自定义字体更清楚，笔画边缘不再偏暗，阴影改得跟原版中文字一样细。"
+    ]
+   }
+  },
   "1.0.12_2": {
    "headline": "1.0.12_2: names in chat no longer mixed with gear names",
    "items": [
