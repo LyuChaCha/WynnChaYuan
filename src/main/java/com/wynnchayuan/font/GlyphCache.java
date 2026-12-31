@@ -10,6 +10,8 @@ import net.minecraft.client.gui.font.TextRenderable;
 import net.minecraft.client.gui.font.glyphs.BakedGlyph;
 import net.minecraft.network.chat.Style;
 
+import java.util.OptionalInt;
+
 final class GlyphCache {
 
     private final GlyphRaster raster;
@@ -125,6 +127,7 @@ final class GlyphCache {
             this.cp = cp;
             this.pixels = pixels;
             float advance = pixels.advance();
+            float shadowOffset = FontFit.shadowOffset(Math.round(pixels.oversample()));
             this.info = new GlyphInfo() {
                 @Override
                 public float getAdvance() {
@@ -134,6 +137,11 @@ final class GlyphCache {
                 @Override
                 public float getBoldOffset() {
                     return boldAdvance;
+                }
+
+                @Override
+                public float getShadowOffset() {
+                    return shadowOffset;
                 }
             };
         }
@@ -146,6 +154,13 @@ final class GlyphCache {
         @Override
         public TextRenderable.Styled createGlyph(float x, float y, int colour, int shadowColour, Style style,
                                                  float boldOffset, float shadowOffset) {
+            OptionalInt plain = ShaderSlant.plain(colour);
+            if (plain.isPresent()) {
+                int rgb = plain.getAsInt();
+                int shadow = shadowColour == 0 ? 0 : shadowColour & 0xFF000000 | rgb >> 2 & 0x3F3F3F;
+                return createGlyph(x, y, colour & 0xFF000000 | rgb, shadow, style.withItalic(true), boldOffset,
+                        shadowOffset);
+            }
             if (style.isBold()) {
                 Ready thick = heavy(cp);
                 if (thick != null) {

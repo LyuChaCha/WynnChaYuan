@@ -1,5 +1,6 @@
 package com.wynnchayuan.translate;
 
+import com.wynnchayuan.font.ShaderSlant;
 import com.wynnchayuan.game.Game;
 import com.wynnchayuan.render.PairedFont;
 import net.minecraft.ChatFormatting;
@@ -10,6 +11,7 @@ import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
 
 import java.util.Optional;
+import java.util.OptionalInt;
 import java.util.regex.Pattern;
 
 final class DisplayStyles {
@@ -134,38 +136,17 @@ final class DisplayStyles {
     }
 
     private static boolean hasShaderSlant(Component line) {
-        return Game.get().visit(line, (style, text) -> plainOfShaderSlant(style.getColor()) == NO_SHADER_SLANT
+        return Game.get().visit(line, (style, text) -> plainOfShaderSlant(style.getColor()).isEmpty()
                 ? Optional.<Boolean>empty() : Optional.of(true), Style.EMPTY).isPresent();
     }
 
     private static Style withoutShaderSlant(Style style) {
-        int plain = plainOfShaderSlant(style.getColor());
-        return plain == NO_SHADER_SLANT ? style : style.withColor(plain).withItalic(true);
+        OptionalInt plain = plainOfShaderSlant(style.getColor());
+        return plain.isEmpty() ? style : style.withColor(plain.getAsInt()).withItalic(true);
     }
 
-    private static final int NO_SHADER_SLANT = -1;
-
-    // Wynncraft 的斜體是這幾個顏色叫 shader 把字左移「圖集 v 座標 × 64」，非第一列的字會散開
-    private static int plainOfShaderSlant(TextColor colour) {
-        if (colour == null) {
-            return NO_SHADER_SLANT;
-        }
-        int rgb = colour.getValue();
-        int r = rgb >> 16 & 0xFF;
-        int g = rgb >> 8 & 0xFF;
-        int b = rgb & 0xFF;
-        if (g == 235 && b == 52) {
-            return 0xFFFFFF;
-        }
-        if (r < 4 && g >= 240 && g < 244) {
-            if (b >= 28 && b < 32) {
-                return 0x55FFFF;
-            }
-            if (b >= 32 && b < 36) {
-                return 0xC6C6C6;
-            }
-        }
-        return NO_SHADER_SLANT;
+    private static OptionalInt plainOfShaderSlant(TextColor colour) {
+        return colour == null ? OptionalInt.empty() : ShaderSlant.plain(colour.getValue());
     }
 
     private static boolean hasCjk(String text) {

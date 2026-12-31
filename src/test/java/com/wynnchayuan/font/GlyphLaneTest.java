@@ -33,6 +33,9 @@ public final class GlyphLaneTest {
 
     private static int stitched;
     private static int fallbacks;
+    private static int drawnColour;
+    private static int drawnShadow;
+    private static boolean drawnItalic;
 
     private static final BakedGlyph BASE = new BakedGlyph() {
         @Override
@@ -58,6 +61,9 @@ public final class GlyphLaneTest {
             @Override
             public TextRenderable.Styled createGlyph(float x, float y, int colour, int shadowColour, Style style,
                                                      float boldOffset, float shadowOffset) {
+                drawnColour = colour;
+                drawnShadow = shadowColour;
+                drawnItalic = style.isItalic();
                 return null;
             }
         };
@@ -91,6 +97,8 @@ public final class GlyphLaneTest {
         fallback(fusion, latin, chain, unifont);
         follow(tc, fusion, chain, unifont);
         fits(tc, latin);
+        shaderColours(tc);
+        sheetPixels(tc);
         warmup(tc, chain, unifont);
 
         System.out.println(failures == 0 ? "GlyphLane: 全部通過" : "GlyphLane: " + failures + " 項失敗");
@@ -168,6 +176,44 @@ public final class GlyphLaneTest {
         check("英文字型不自動上下位移（基線跟原版一樣）",
                 latin.latinFit().autoShift(latin.latinFit().autoSize(), FontFit.LINE_CENTRE) == 0);
         check("中文字型的自動大小照舊看漢字寬", tc.fit().cjk() && tc.fit().autoSize() == 9.0);
+    }
+
+    private static void shaderColours(FontFace tc) throws Exception {
+        BakedGlyph glyph = new GlyphCache(tc.raster(9, 2), 0, SHEET).glyph('國');
+        glyph.createGlyph(0, 0, 0xFF00F000, 0xFF003C00, Style.EMPTY, 0, 0.5f);
+        check("漸層的記號色原樣交給 shader", drawnColour == 0xFF00F000 && drawnShadow == 0xFF003C00 && !drawnItalic);
+        glyph.createGlyph(0, 0, 0x8000F020, 0x80003C08, Style.EMPTY, 0, 0.5f);
+        check("會讓字飄走的斜體記號換成原本的顏色加斜體",
+                drawnColour == 0x80C6C6C6 && drawnShadow == 0x80313131 && drawnItalic);
+        glyph.createGlyph(0, 0, 0xFF00F01C, 0, Style.EMPTY, 0, 0.5f);
+        check("沒有陰影的斜體不會多出陰影", drawnColour == 0xFF55FFFF && drawnShadow == 0);
+    }
+
+    private static void sheetPixels(FontFace tc) throws Exception {
+        byte[] every = new byte[256];
+        for (int i = 0; i < every.length; i++) {
+            every[i] = (byte) i;
+        }
+        byte[] rgba = new GlyphPixels(16, 16, 2, 0, 0, 9, every).rgba();
+        boolean white = true;
+        boolean kept = true;
+        boolean marker = false;
+        for (int i = 0; i < every.length; i++) {
+            int alpha = rgba[i * 4 + 3] & 0xFF;
+            int colour = i == 0 ? 0 : 0xFF;
+            for (int c = 0; c < 3; c++) {
+                white &= (rgba[i * 4 + c] & 0xFF) == colour;
+            }
+            kept &= alpha == (i > GlyphPixels.HIGHEST_PARTIAL_ALPHA ? 0xFF : i);
+            marker |= alpha == 253 || alpha == 254;
+        }
+        check("字表是白色配透明度，空白處全空", white && kept);
+        check("不會撞到 shader 的透明度記號（253 全螢幕、254 挖洞）", !marker);
+        check("陰影跟原版中文字一樣半格，而且落在實際像素上", FontFit.shadowOffset(1) == 1f
+                && FontFit.shadowOffset(2) == 0.5f && FontFit.shadowOffset(3) == 1 / 3f
+                && FontFit.shadowOffset(4) == 0.5f);
+        check("字真的帶著那個陰影距離",
+                new GlyphCache(tc.raster(9, 2), 0, SHEET).glyph('國').info().getShadowOffset() == 0.5f);
     }
 
     private static void warmup(FontFace tc, List<GlyphProvider> chain, GlyphProvider unifont) throws Exception {
