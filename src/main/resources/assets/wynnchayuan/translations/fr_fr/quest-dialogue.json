@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "fr_fr",
-  "count": 25471,
-  "translated": 25469,
+  "count": 25469,
+  "translated": 25467,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -5049,7 +5049,7 @@
    "src": "An end, ousted by further action. An end, brought to six. An end, to the surety of the haughty. An end, of the world...in some fashion.",
    "dst": "Une fin, chassée par d'autres actes. Une fin, portée à six. Une fin, à la certitude de l'orgueilleux. Une fin, du monde... d'une certaine façon.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "A Hunter's Calling",
    "stage": "Stage 11",
    "speaker": "Bak'al",
@@ -7242,8 +7242,8 @@
    "source": "wiki"
   },
   "A Journey Beyond#182": {
-   "src": "YOU STAY OUT OF THIS?",
-   "dst": "TOI, NE TE MÊLE PAS DE ÇA?",
+   "src": "YOU STAY OUT OF THIS!!",
+   "dst": "TOI, NE TE MÊLE PAS DE ÇA!!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Journey Beyond",
@@ -9228,7 +9228,7 @@
    "kind": "objective",
    "quest": "A Journey Further",
    "stage": "Stage 12",
-   "speaker": "???",
+   "speaker": "",
    "source": "wiki"
   },
   "A Journey Further#090": {
@@ -10039,7 +10039,7 @@
   },
   "A Journey Home#073": {
    "src": "Look, there's a loot chest in the cave just there, so you need to head in and get yourself some proper equipment.",
-   "dst": "Écoute, il y a un coffre à butin dans la grotte juste là, alors vas-y et trouve-toi un équipement digne de ce nom.",
+   "dst": "Écoute, il y a un coffre de butin dans la grotte juste là, alors vas-y et trouve-toi un équipement digne de ce nom.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Journey Home",
@@ -10099,7 +10099,7 @@
   },
   "A Journey Home#079": {
    "src": "Good stuff. There's a loot chest in that cave there, so you should find everything you need. Get to it!",
-   "dst": "Parfait. Il y a un coffre à butin dans cette grotte, tu devrais y trouver tout ce qu'il te faut. Au boulot!",
+   "dst": "Parfait. Il y a un coffre de butin dans cette grotte, tu devrais y trouver tout ce qu'il te faut. Au boulot!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Journey Home",
@@ -10119,7 +10119,7 @@
   },
   "A Journey Home#081": {
    "src": "Enter the cave and open the loot chest.",
-   "dst": "Entre dans la grotte et ouvre le coffre à butin.",
+   "dst": "Entre dans la grotte et ouvre le coffre de butin.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Journey Home",
@@ -11584,7 +11584,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Espren Border Guard",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#001": {
@@ -11594,7 +11594,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Espren Border Guard",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#002": {
@@ -11694,7 +11694,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#012": {
@@ -11704,7 +11704,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Syndra",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#013": {
@@ -11714,7 +11714,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#014": {
@@ -11724,7 +11724,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#015": {
@@ -11734,7 +11734,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#016": {
@@ -11744,7 +11744,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Mora",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#017": {
@@ -11754,7 +11754,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Rex",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#018": {
@@ -11764,7 +11764,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Rex",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#019": {
@@ -12114,7 +12114,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "Stage 4",
-   "speaker": "\"Unknown Cursed One\"",
+   "speaker": "",
    "source": "captured"
   },
   "A New Beginning#054": {
@@ -38608,7 +38608,7 @@
   },
   "Arachnids' Ascent#052": {
    "src": "I need some more time to dec",
-   "dst": "Je dois encore réfléchir",
+   "dst": "Je dois encore réfléchir.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Arachnids' Ascent",
@@ -48674,7 +48674,7 @@
   },
   "Celebrations in Smoke#304": {
    "src": "Are you sure you're a green",
-   "dst": "Êtes-vous vraiment un marchand de thé",
+   "dst": "Êtes-vous vraiment un marchand de thé vert? Personne à qui j'ai parlé ne vous connaît.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Celebrations in Smoke",
@@ -50284,7 +50284,7 @@
   },
   "Celebrations in Smoke#465": {
    "src": "If you will entertain an old woman, then I have no use for you. Quit blocking my view.",
-   "dst": "Si c'est pour distraire une vieille, vous ne me servez à rien. Ne me bouchez pas la vue.",
+   "dst": "Si vous ne voulez pas distraire une vieille, vous ne me servez à rien. Ne me bouchez pas la vue.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Celebrations in Smoke",
@@ -57311,7 +57311,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Voer",
    "source": "captured"
   },
   "Death Whistle (Quest)#023": {
@@ -57321,7 +57321,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Death Whistle (Quest)#024": {
@@ -57331,7 +57331,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Voer",
    "source": "captured"
   },
   "Death Whistle (Quest)#025": {
@@ -63127,7 +63127,7 @@
    "kind": "objective",
    "quest": "Dwelling Walls",
    "stage": "",
-   "speaker": "Leucsaa",
+   "speaker": "",
    "source": "wiki"
   },
   "Dwelling Walls#002": {
@@ -66532,7 +66532,7 @@
   },
   "Echoes of Change#319": {
    "src": "Her orders made you lose you",
-   "dst": "Ses ordres vous ont fait perdre v",
+   "dst": "Ses ordres vous ont fait perdre votre maison?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Echoes of Change",
@@ -79334,7 +79334,7 @@
    "src": "This is it, we stand at the precipice of change...",
    "dst": "Ça y est, nous voici au seuil du changement...",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Arnol",
@@ -79344,7 +79344,7 @@
    "src": "With your help, the resistance can create a better future for Fruma, and put an end to this madness!",
    "dst": "Avec votre aide, la résistance peut bâtir un avenir meilleur pour Fruma et mettre fin à cette folie!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Arnol",
@@ -79354,7 +79354,7 @@
    "src": "...As if it wasn't already enough that I missed that train and had to buy ANOTHER ticket...",
    "dst": "...Comme si ça ne suffisait pas d'avoir raté ce train et d'avoir dû racheter un AUTRE billet...",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79364,7 +79364,7 @@
    "src": "...I get home and an insurgency has taken over the damn place??? What is going on???",
    "dst": "...je rentre chez moi et une insurrection a pris le contrôle de ce fichu endroit??? Qu'est-ce qui se passe???",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79374,7 +79374,7 @@
    "src": "OH, OH, AND JUST AS I THOUGHT IT COULDN'T GET WORSE, LOOK WHO SHOWS UP TO ADD INSULT TO INJURY. YOU.",
    "dst": "OH, OH, ET JUSTE QUAND JE CROYAIS QUE ÇA NE POUVAIT PAS ÊTRE PIRE, REGARDEZ QUI VIENT EN RAJOUTER. TOI.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79384,7 +79384,7 @@
    "src": "SO, WHAT, HUH? WHAT'S GOING ON? IS THIS ALL SOME SORT OF... DIVINE PUNISHMENT FOR THE WAY I SPOKE TO YOU BACK OUTSIDE THE SUBWAY??? I'M SORRY, I'M SORRY, OKAY??? PLEASE... MAKE IT END!!!",
    "dst": "ALORS QUOI, HEIN? QU'EST-CE QUI SE PASSE? C'EST UNE SORTE DE... CHÂTIMENT DIVIN POUR LA FAÇON DONT JE T'AI PARLÉ DEVANT LE MÉTRO??? PARDON, PARDON, D'ACCORD??? PITIÉ... FAIS QUE ÇA S'ARRÊTE!!!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79394,7 +79394,7 @@
    "src": "GAAAAHH!!! FINE!!! LEAVE ME IN MY MISERY THEN!!!",
    "dst": "GAAAAHH!!! TRÈS BIEN!!! LAISSE-MOI DANS MA MISÈRE, ALORS!!!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79404,7 +79404,7 @@
    "src": "Take care out there, {u}.",
    "dst": "Prends soin de toi, {u}.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 22",
    "speaker": "Rurie",
@@ -79482,7 +79482,7 @@
   },
   "Enter the Dojo#007": {
    "src": "To the one who should master the arts, I would bequeath the Master's Gi, a symbol of resolute skill. Of course, do not feel pressured to take over for me, hoho!",
-   "dst": "A celui qui maîtrisera les arts, je léguerai le Master's Gi, symbole d'un talent inébranlable. Bien sûr, ne vous sentez pas obligé de me succéder, hoho!",
+   "dst": "A celui qui maîtrisera les arts, je léguerai le Gi du maître, symbole d'un talent inébranlable. Bien sûr, ne vous sentez pas obligé de me succéder, hoho!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Enter the Dojo",
@@ -79732,7 +79732,7 @@
   },
   "Enter the Dojo#032": {
    "src": "Wear this [Master's Gi] with pride, and remember this final lesson- There is never a point in life that you will stop learning. See the world and its lessons every day of your life, young master.",
-   "dst": "Portez ce [Master's Gi] avec fierté, et retenez cette dernière leçon: on n'a jamais fini d'apprendre. Contemplez le monde et ses leçons chaque jour de votre vie, jeune maître.",
+   "dst": "Portez ce [Gi du maître] avec fierté, et retenez cette dernière leçon: on n'a jamais fini d'apprendre. Contemplez le monde et ses leçons chaque jour de votre vie, jeune maître.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Enter the Dojo",
@@ -94216,7 +94216,7 @@
    "src": "Convenient, convenient, convenient! Our day is will be no longer trashy. Good tasks have been concluded!",
    "dst": "Commode, commode, commode! Notre journée est sera plus jamais ordureuse. Bonnes tâches ont été conclues!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "Stage 10",
    "speaker": "Lecade",
@@ -94226,7 +94226,7 @@
    "src": "Lecade is up the hill and into the barracks. If he asks, tell him I greeted you with a squat-kick dance or something.",
    "dst": "Lecade est en haut de la colline, dans la caserne. S'il demande, dis-lui que je t'ai accueilli avec une danse de coups de pied accroupi ou un truc du genre.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94246,7 +94246,7 @@
    "src": "Here for some whiskey? Or maybe you'd like a flower. Gahaha, just pullin' your leg.",
    "dst": "Un petit whisky? Ou peut-être une fleur? Gahaha, je te fais marcher.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94266,7 +94266,7 @@
    "src": "Don't have much spare water in house, so I guess I'll be using booze to water 'em.",
    "dst": "J'ai pas beaucoup d'eau en réserve, alors je crois que je vais les arroser à la gnôle.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94316,7 +94316,7 @@
    "src": "Hey, do you know what a \"Springy\" is? The General asked me to install them down the south hallway there.",
    "dst": "Dites, vous savez ce qu'est un \"Ressortin\"? Le général m'a demandé d'en installer dans le couloir sud, là-bas.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94336,7 +94336,7 @@
    "src": "So excited to start my new job here! I don't understand why diving in to a pond is a part of the inauguration though.",
    "dst": "J'ai hâte de commencer mon nouveau travail ici! Mais je ne comprends pas pourquoi plonger dans un étang fait partie de l'intronisation.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94376,7 +94376,7 @@
    "src": "This is just insane. My task was to make a doorway here, but this tower is just filled with some really dark material! Where is it supposed to lead!?",
    "dst": "C'est de la folie. Je devais percer une porte ici, mais cette tour est remplie d'un matériau vraiment sombre! Où est-ce censé mener!?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94396,7 +94396,7 @@
    "src": "Who's telling the truth?",
    "dst": "Qui dit la vérité?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94406,7 +94406,7 @@
    "src": "Who's the real General Lecade?",
    "dst": "Qui est le vrai général Lecade?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94426,7 +94426,7 @@
    "src": "If I had to guess, I bet that morphing creature came from a shipment of gear from the southwest.",
    "dst": "A mon avis, cette créature qui change de forme est arrivée dans une livraison d'équipement venue du sud-ouest.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94436,7 +94436,7 @@
    "src": "Sorry for not catching it for you two, I had to wash myself off from that explosion you caused.",
    "dst": "Désolé de ne pas l'avoir attrapé pour vous deux, j'ai dû me laver après l'explosion que vous avez provoquée.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94466,7 +94466,7 @@
    "src": "The soldiers understood the situation, luckily. Can't believe it got that far. I'll make sure nothing like that ever happens again!",
    "dst": "Les soldats ont compris la situation, heureusement. Dire que ça a pu aller si loin. Je veillerai à ce que ça ne se reproduise jamais!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -98290,7 +98290,7 @@
   },
   "Hollow Serenity#198": {
    "src": "Why do you live in this town",
-   "dst": "Pourquoi vivez-vous dans ce village",
+   "dst": "Pourquoi vivez-vous dans ce village?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hollow Serenity",
@@ -98780,7 +98780,7 @@
   },
   "Hollow Serenity#247": {
    "src": "How long have you lived here",
-   "dst": "Vous vivez ici depuis combien de temps",
+   "dst": "Vous vivez ici depuis combien de temps?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hollow Serenity",
@@ -101410,7 +101410,7 @@
   },
   "Hunger of the Gerts Part I#063": {
    "src": "I'll pay you to let me take",
-   "dst": "Je te paie pour en prendre une",
+   "dst": "Je te paie pour prendre une citrouille.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hunger of the Gerts Part I",
@@ -102500,7 +102500,7 @@
   },
   "Hunger of the Gerts Part II#042": {
    "src": "You need to leave right away",
-   "dst": "Tu dois partir tout de suite",
+   "dst": "Tu dois partir tout de suite!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hunger of the Gerts Part II",
@@ -102700,7 +102700,7 @@
   },
   "Hunger of the Gerts Part II#062": {
    "src": "Do you want to go have a sna",
-   "dst": "Tu veux aller grignot",
+   "dst": "Tu veux aller grignoter?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hunger of the Gerts Part II",
@@ -114496,7 +114496,7 @@
    "kind": "dialogue",
    "quest": "Misadventure on the Sea",
    "stage": "",
-   "speaker": "",
+   "speaker": "Seth",
    "source": "captured"
   },
   "Misadventure on the Sea#033": {
@@ -118039,52 +118039,6 @@
    "quest": "Mushroom Man",
    "stage": "",
    "speaker": "",
-   "source": "captured"
-  },
-  "Mushroom Man#001": {
-   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
-   "dst": "Il est... difficile. C'est le fils de ma soeur, que les araignées nous ont prise il y a un moment.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured",
-   "similar": {
-    "text": "He's... difficult. He's the son of my sister, who was unfortunately killed by spiders some time ago.",
-    "file": "quest/supply-and-delivery.json",
-    "ratio": 0.852,
-    "reason": "candidate"
-   }
-  },
-  "Mushroom Man#002": {
-   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
-   "dst": "Son père n'étant plus là, j'ai dû le recueillir. C'est un adulte maintenant, oui, mais... je crains que cette perte nous ait marqués tous les deux.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured"
-  },
-  "Mushroom Man#003": {
-   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
-   "dst": "J'espère sincèrement qu'il cessera bientôt ces manigances ridicules... mais je n'arrive pas à faire plus que le sermonner sévèrement.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured"
-  },
-  "Mushroom Man#004": {
-   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
-   "dst": "C'est un brave homme, vraiment. J'en suis convaincu de tout mon coeur. J'aimerais juste qu'il montre ce côté de lui aux autres.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
    "source": "captured"
   },
   "Mushroom Man#005": {
@@ -135363,7 +135317,7 @@
   },
   "Overture to Despair#443": {
    "src": "Why does she care about all",
-   "dst": "Pourquoi s'intéresse-t-elle tant à tout",
+   "dst": "Pourquoi s'intéresse-t-elle tant à tout ça?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Overture to Despair",
@@ -145768,7 +145722,7 @@
   },
   "Queen's Recruit#530": {
    "src": "I'm... not sure what you mea",
-   "dst": "Je... ne vois pas ce que vous voulez dir",
+   "dst": "Je... ne vois pas ce que vous voulez dire.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Queen's Recruit",
@@ -149143,7 +149097,7 @@
    "src": "Follow me into the kitchen, mon ami.",
    "dst": "Suis-moi dans la cuisine, mon ami.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Recipe For Disaster",
    "source": "captured",
    "speaker": "Chef Hamsey",
@@ -149153,7 +149107,7 @@
    "src": "You need [{~} Sunrise Wheat] to refine using the mill!",
    "dst": "Il te faut [{~} Sunrise Wheat] à moudre au moulin!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Recipe For Disaster",
    "source": "captured",
    "speaker": "Chef Hamsey",
@@ -151045,7 +150999,7 @@
   },
   "Recover the Past#057": {
    "src": "What are you going to do now",
-   "dst": "Qu'est-ce que tu vas faire maintenant",
+   "dst": "Qu'est-ce que tu vas faire maintenant?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Recover the Past",
@@ -157554,7 +157508,7 @@
    "kind": "dialogue",
    "quest": "Revelations in Fall",
    "stage": "Stage 11",
-   "speaker": "Mora",
+   "speaker": "",
    "source": "captured"
   },
   "Revelations in Fall#305": {
@@ -157564,7 +157518,7 @@
    "kind": "dialogue",
    "quest": "Revelations in Fall",
    "stage": "Stage 12",
-   "speaker": "Sui",
+   "speaker": "",
    "source": "captured"
   },
   "Revelations in Fall#306": {
@@ -158834,7 +158788,7 @@
    "kind": "Chat",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
-   "speaker": "Dado",
+   "speaker": "",
    "source": "captured"
   },
   "Rise of the Quartron#126": {
@@ -158844,7 +158798,7 @@
    "kind": "Chat",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
-   "speaker": "Dado",
+   "speaker": "",
    "source": "captured"
   },
   "Rise of the Quartron#127": {
@@ -161539,7 +161493,7 @@
   },
   "Shrouded in Mist#078": {
    "src": "Why are you getting us to do",
-   "dst": "Pourquoi nous fais-tu faire",
+   "dst": "Pourquoi nous fais-tu faire ça?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Shrouded in Mist",
@@ -164024,7 +163978,7 @@
    "kind": "dialogue",
    "quest": "Solidarity of Steel",
    "stage": "",
-   "speaker": "",
+   "speaker": "Aihan",
    "source": "captured"
   },
   "Solidarity of Steel#008": {
@@ -168464,7 +168418,7 @@
    "kind": "dialogue",
    "quest": "Solidarity of Steel",
    "stage": "",
-   "speaker": "",
+   "speaker": "Aihan",
    "source": "captured"
   },
   "Solidarity of Steel#452": {
@@ -169729,7 +169683,7 @@
   },
   "Stable Story#017": {
    "src": "Now! Right Click the Feeder and place your [Horse Saddle] in there.",
-   "dst": "Bon! Fais un clic droit sur la mangeoire et mets-y ta [Horse Saddle].",
+   "dst": "Bon! Fais un clic droit sur la mangeoire et mets-y ta [Selle de cheval].",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Stable Story",
@@ -170664,8 +170618,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "Oh, salut . Tu viens t'entraîner toi aussi? Ou- vu ta tête, tu es là pour autre chose.",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "Oh, salut {u}. Tu viens t'entraîner toi aussi? Ou- vu ta tête, tu es là pour autre chose.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170755,7 +170709,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "D'accord, j'apporte la caisse à",
+   "dst": "D'accord, j'apporte la caisse.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170785,7 +170739,7 @@
   },
   "Supply and Delivery#044": {
    "src": "Why can't you just take the",
-   "dst": "Pourquoi tu n'apportes pas toi-même la",
+   "dst": "Pourquoi tu n'apportes pas la caisse toi-même?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170855,7 +170809,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "J'apporte une caisse de ravitaillement de D",
+   "dst": "J'apporte une caisse de ravitaillement.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170972,6 +170926,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "Il est... difficile. C'est le fils de ma soeur, que les araignées nous ont prise il y a un moment.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "Son père n'étant plus là, j'ai dû le recueillir. C'est un adulte maintenant, oui, mais... je crains que cette perte nous ait marqués tous les deux.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "J'espère sincèrement qu'il cessera bientôt ces manigances ridicules... mais je n'arrive pas à faire plus que le sermonner sévèrement.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "C'est un brave homme, vraiment. J'en suis convaincu de tout mon coeur. J'aimerais juste qu'il montre ce côté de lui aux autres.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   },
   "Taking the Tower#000": {
    "src": "You look like an adventurer in need of some work, pal. I have need of your services, but you'll need to be level {~} at least.",
@@ -171205,7 +171199,7 @@
   },
   "Taking the Tower#023": {
    "src": "I've got something to do her",
-   "dst": "J'ai quelque chose à faire ici",
+   "dst": "J'ai quelque chose à faire ici.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taking the Tower",
@@ -176333,7 +176327,7 @@
   },
   "The Breaking Point#117": {
    "src": "But the war is over. The dwa",
-   "dst": "Mais la guerre est finie. Les Na",
+   "dst": "Mais la guerre est finie. Les Nains et les Doguns ont fait la paix.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177033,7 +177027,7 @@
   },
   "The Breaking Point#187": {
    "src": "When were the elders first i",
-   "dst": "Quand les Anciens ont-ils été",
+   "dst": "Quand les Anciens ont-ils été emprisonnés ici?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177183,7 +177177,7 @@
   },
   "The Breaking Point#202": {
    "src": "If an Ice Drake formed this",
-   "dst": "Si un Ice Drake a formé ça",
+   "dst": "Si un Ice Drake a formé cette glace... un dragon de feu pourrait peut-être la fondre?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177263,7 +177257,7 @@
   },
   "The Breaking Point#210": {
    "src": "Not all of the dragons are g",
-   "dst": "Les dragons n'ont pas tous d",
+   "dst": "Les dragons n'ont pas tous disparu. J'ai aidé à en installer un près de Thanos.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -183791,7 +183785,7 @@
   },
   "The Cursed One#041": {
    "src": "If given the right tools and",
-   "dst": "Avec les bons outils et",
+   "dst": "Avec les bons outils et de l'entraînement.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -183971,7 +183965,7 @@
   },
   "The Cursed One#059": {
    "src": "There are people like that i",
-   "dst": "Il existe des gens comme ça e",
+   "dst": "Il existe des gens comme ça à Wynn. C'est juste... peu courant.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -184421,7 +184415,7 @@
   },
   "The Cursed One#104": {
    "src": "I didn't know we were racing",
-   "dst": "Je ne savais pas qu'on faisait la course",
+   "dst": "Je ne savais pas qu'on faisait la course.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -184661,7 +184655,7 @@
   },
   "The Cursed One#128": {
    "src": "Rex is right, I'm not sure t",
-   "dst": "Rex a raison, je ne suis pas sûr q",
+   "dst": "Rex a raison, je ne sais pas si c'est une bonne idée.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -185461,7 +185455,7 @@
   },
   "The Cursed One#208": {
    "src": "Having a weapon helps me cas",
-   "dst": "Avoir une arme m'aide à lan",
+   "dst": "Avoir une arme m'aide à lancer des sorts.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -204085,7 +204079,7 @@
    "src": "So we're just gonna launch ourselves out of this pit? You got it!",
    "dst": "Alors on va juste se catapulter hors de ce trou? Compris!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "The Lost",
    "stage": "Stage 2",
    "speaker": "Gordon",
@@ -205933,7 +205927,7 @@
   },
   "The Mercenary#125": {
    "src": "He went off to Gavel, I thin",
-   "dst": "Il est parti à Gavel, je cro",
+   "dst": "Il est parti à Gavel, je crois.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Mercenary",
@@ -212206,26 +212200,6 @@
   "The Missing Piece#618": {
    "src": "Still as poor as the day I was born! But I have a home... and sometimes even good company. That's enough for silly old me.",
    "dst": "Toujours aussi pauvre qu'à ma naissance! Mais j'ai un toit... et parfois de la bonne compagnie. Ça suffit à la vieille sotte que je suis.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "The Missing Piece",
-   "stage": "",
-   "speaker": "Elise",
-   "source": "captured"
-  },
-  "The Missing Piece#619": {
-   "src": "Oh, I know! We could have a picnic underneath its canopy. Doesn't that sound nice, tZoEsb?",
-   "dst": "Oh, je sais! On pourrait pique-niquer sous ses branches. Ça ne te dit pas, tZoEsb?",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "The Missing Piece",
-   "stage": "",
-   "speaker": "Elise",
-   "source": "captured"
-  },
-  "The Missing Piece#620": {
-   "src": "What is it, RxmCQz?",
-   "dst": "Qu'y a-t-il, RxmCQz?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Missing Piece",
@@ -240636,7 +240610,7 @@
    "kind": "dialogue",
    "quest": "Through the Pipes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fichu",
    "source": "captured"
   },
   "Through the Pipes#175": {
@@ -240976,7 +240950,7 @@
    "kind": "dialogue",
    "quest": "Through the Pipes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fichu",
    "source": "captured"
   },
   "Through the Pipes#209": {
@@ -246737,7 +246711,7 @@
   },
   "True Colours#417": {
    "src": "Are you prepared for a fight",
-   "dst": "Tu es prête à te battre",
+   "dst": "Tu es prête à te battre?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "True Colours",

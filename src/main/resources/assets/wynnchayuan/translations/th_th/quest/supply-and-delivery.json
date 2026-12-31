@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Supply and Delivery",
-  "count": 63,
-  "translated": 63,
+  "count": 67,
+  "translated": 67,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -333,8 +333,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "อ้าว สวัสดี มาฝึกเหมือนกันเหรอ? หรือ- สีหน้าคุณบอกว่ามาเพราะเรื่องอื่น",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "อ้าว สวัสดี {u} มาฝึกเหมือนกันเหรอ? หรือ- สีหน้าคุณบอกว่ามาเพราะเรื่องอื่น",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -424,7 +424,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "ก็ได้ จะเอากล่องไปส่งที่",
+   "dst": "ก็ได้ จะเอากล่องไปส่งให้",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -524,7 +524,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "มีกล่องเสบียงมาส่งจาก D",
+   "dst": "มีกล่องเสบียงมาส่ง",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -641,6 +641,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "เขา... ยุ่งยากหน่อย เป็นลูกของน้องสาวผม ที่เราเสียเธอไปให้แมงมุมเมื่อนานมาแล้ว",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "เมื่อพ่อของเขาไม่อยู่ ผมจึงต้องรับเขามาเลี้ยง ตอนนี้เขาโตเป็นผู้ใหญ่แล้ว ใช่ แต่... ผมเกรงว่าการสูญเสียทำร้ายเราทั้งคู่",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "ผมหวังจริงๆ ว่าเขาจะเลิกแผนการไร้สาระพวกนี้เสียที... แต่ผมก็ทำได้แค่ดุเขาเท่านั้น",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "เขาเป็นคนดีจริงๆ ผมเชื่ออย่างนั้นสุดหัวใจ แค่อยากให้เขาแสดงด้านนั้นให้คนอื่นเห็นบ้าง",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   }
  }
 }
