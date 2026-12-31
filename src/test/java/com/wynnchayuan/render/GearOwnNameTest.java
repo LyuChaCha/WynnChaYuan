@@ -109,7 +109,8 @@ public final class GearOwnNameTest {
 
         TranslationStore rs = new TranslationStore();
         rs.loadAll(dir);
-        for (String lang : List.of("zh_tw", "zh_cn", "ja_jp", "ko_kr", "ru_ru", "es_es")) {
+        for (String lang : List.of("zh_tw", "zh_cn", "ja_jp", "ko_kr", "ru_ru", "es_es",
+                "tr_tr", "pt_br", "vi_vn", "th_th", "de_de", "fr_fr")) {
             Path real = Path.of("src/main/resources/assets/wynnchayuan/translations", lang);
             Path file = real.resolve("scoped").resolve("gear.json");
             if (!Files.exists(file)) {
@@ -120,6 +121,28 @@ public final class GearOwnNameTest {
             rs.setNameMode(com.wynnchayuan.ModConfig.ItemNames.ON);
             com.google.gson.JsonObject own = com.google.gson.JsonParser.parseString(
                     Files.readString(file, StandardCharsets.UTF_8)).getAsJsonObject();
+            List<String> twice = new ArrayList<>();
+            rs.setNameMode(com.wynnchayuan.ModConfig.ItemNames.BOTH);
+            for (boolean abilities : new boolean[] {false, true}) {
+                rs.setAbilityNamesWithOriginal(abilities);
+                for (String key : own.keySet()) {
+                    if (key.startsWith("_") || own.get(key).getAsString().isEmpty()) {
+                        continue;
+                    }
+                    for (String name : rs.lookup("Shiny " + key) == null
+                            ? List.of(key) : List.of(key, "Shiny " + key)) {
+                        String row = shown(item(name), rs).get(1);
+                        if (!row.contains(own.get(key).getAsString())
+                                || !row.endsWith(" (" + name + ") [58.2%]")
+                                || row.indexOf('(') != row.lastIndexOf('(')) {
+                            twice.add(name + "→" + row);
+                        }
+                    }
+                }
+            }
+            rs.setAbilityNamesWithOriginal(false);
+            rs.setNameMode(com.wynnchayuan.ModConfig.ItemNames.ON);
+            check("★ 真實語料 " + lang + "：附的原文沒有再翻一次（" + twice + "）", twice.isEmpty());
             int total = 0;
             int blank = 0;
             List<String> missed = new ArrayList<>();

@@ -242,8 +242,9 @@ final class ItemNameRules {
             return out;
         }
         int at = appendedOriginalAt(text);
-        if (at >= 0) {
-            out.add(new int[] {at, text.length()});
+        int[] span = at >= 0 ? new int[] {at, text.length()} : appendedOriginalSpan(text);
+        if (span != null) {
+            out.add(span);
         }
         if (translations.store.pageNameMode() != ModConfig.ItemNames.ON) {
             out.addAll(LootrunNames.spans(text));
