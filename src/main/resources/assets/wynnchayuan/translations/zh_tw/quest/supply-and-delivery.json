@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Supply and Delivery",
-  "count": 63,
-  "translated": 63,
+  "count": 67,
+  "translated": 67,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -333,8 +333,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "哦，你好。你也是來受訓的嗎？還是——你臉上那個表情告訴我，你是為了別的事來的。",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "哦，{u}，你好。你也是來受訓的嗎？還是——你臉上那個表情告訴我，你是為了別的事來的。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -424,7 +424,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "好吧，我會把箱子送到",
+   "dst": "好吧，我會把箱子送過去。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -454,7 +454,7 @@
   },
   "Supply and Delivery#044": {
    "src": "Why can't you just take the",
-   "dst": "你為什麼不自己把",
+   "dst": "你為什麼不自己把箱子送去？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -524,7 +524,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "我帶了一箱補給，來自 D",
+   "dst": "我帶了一箱補給過來。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -641,6 +641,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "他……不好相處。他是我姊姊的兒子，我姊姊前陣子被蜘蛛奪走了性命。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "他父親又早已不在，我只好把他接來養。他現在是個大人了沒錯，可是……我怕喪親之痛在我們兩個心裡都留了傷。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "我真心希望他快點收起這些荒唐的把戲……但除了嚴厲說他幾句，我也狠不下心多做什麼。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "他是個好人，真的。我打從心底相信這一點。我只希望他願意把那一面展現給別人看。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   }
  }
 }

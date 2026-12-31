@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Supply and Delivery",
-  "count": 63,
-  "translated": 63,
+  "count": 67,
+  "translated": 67,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -333,8 +333,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "Ồ, chào. Cậu cũng tới tập luyện à? Hay- nhìn mặt cậu là biết cậu tới vì chuyện khác.",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "Ồ, chào {u}. Cậu cũng tới tập luyện à? Hay- nhìn mặt cậu là biết cậu tới vì chuyện khác.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -424,7 +424,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "Được, tôi sẽ mang thùng tới",
+   "dst": "Được, tôi sẽ mang thùng tới đó.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -454,7 +454,7 @@
   },
   "Supply and Delivery#044": {
    "src": "Why can't you just take the",
-   "dst": "Sao cậu không tự mang",
+   "dst": "Sao cậu không tự mang thùng đi?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -524,7 +524,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "Tôi có thùng tiếp tế từ D",
+   "dst": "Tôi có mang một thùng tiếp tế đây.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -641,6 +641,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "Nó... khó bảo. Nó là con của em gái tôi, người đã mất vì lũ nhện cách đây đã lâu.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "Cha nó không còn, nên tôi phải nhận nuôi. Giờ nó đã lớn, đúng vậy, nhưng... tôi sợ mất mát ấy đã giày vò cả hai chúng tôi.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "Tôi thật lòng mong nó sớm thôi mấy trò lố bịch này... nhưng tôi chẳng nỡ làm gì hơn ngoài mắng nó một trận.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "Nó là người tốt, thật đấy. Tôi tin vậy bằng cả trái tim. Tôi chỉ mong nó cho người khác thấy mặt đó của mình.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   }
  }
 }

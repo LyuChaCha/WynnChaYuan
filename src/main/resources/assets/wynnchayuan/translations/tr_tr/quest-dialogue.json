@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "tr_tr",
-  "count": 25471,
-  "translated": 25469,
+  "count": 25469,
+  "translated": 25467,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -5049,7 +5049,7 @@
    "src": "An end, ousted by further action. An end, brought to six. An end, to the surety of the haughty. An end, of the world...in some fashion.",
    "dst": "Bir son, başka bir eylemle bozulan. Bir son, altıya varan. Bir son, kibirlinin özgüvenine. Bir son, dünyanın... bir bakıma.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "A Hunter's Calling",
    "stage": "Stage 11",
    "speaker": "Bak'al",
@@ -7242,8 +7242,8 @@
    "source": "wiki"
   },
   "A Journey Beyond#182": {
-   "src": "YOU STAY OUT OF THIS?",
-   "dst": "SEN BU İŞE KARIŞMA?",
+   "src": "YOU STAY OUT OF THIS!!",
+   "dst": "SEN BU İŞE KARIŞMA!!",
    "role": "desc",
    "kind": "dialogue",
    "quest": "A Journey Beyond",
@@ -9228,7 +9228,7 @@
    "kind": "objective",
    "quest": "A Journey Further",
    "stage": "Stage 12",
-   "speaker": "???",
+   "speaker": "",
    "source": "wiki"
   },
   "A Journey Further#090": {
@@ -11584,7 +11584,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Espren Border Guard",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#001": {
@@ -11594,7 +11594,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Espren Border Guard",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#002": {
@@ -11694,7 +11694,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#012": {
@@ -11704,7 +11704,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Syndra",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#013": {
@@ -11714,7 +11714,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#014": {
@@ -11724,7 +11724,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#015": {
@@ -11734,7 +11734,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Zeph",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#016": {
@@ -11744,7 +11744,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Mora",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#017": {
@@ -11754,7 +11754,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Rex",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#018": {
@@ -11764,7 +11764,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "",
-   "speaker": "Rex",
+   "speaker": "Player",
    "source": "captured"
   },
   "A New Beginning#019": {
@@ -12114,7 +12114,7 @@
    "kind": "dialogue",
    "quest": "A New Beginning",
    "stage": "Stage 4",
-   "speaker": "\"Unknown Cursed One\"",
+   "speaker": "",
    "source": "captured"
   },
   "A New Beginning#054": {
@@ -38608,7 +38608,7 @@
   },
   "Arachnids' Ascent#052": {
    "src": "I need some more time to dec",
-   "dst": "Karar vermek için biraz daha",
+   "dst": "Karar vermek için biraz daha zamana ihtiyacım var.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Arachnids' Ascent",
@@ -48674,7 +48674,7 @@
   },
   "Celebrations in Smoke#304": {
    "src": "Are you sure you're a green",
-   "dst": "Sen gerçekten yeşil çay",
+   "dst": "Sen gerçekten yeşil çay tüccarı mısın? Konuştuğum hiç kimse seni duymamış.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Celebrations in Smoke",
@@ -50284,7 +50284,7 @@
   },
   "Celebrations in Smoke#465": {
    "src": "If you will entertain an old woman, then I have no use for you. Quit blocking my view.",
-   "dst": "Sadece yaşlı bir kadını eğlendireceksen sana ihtiyacım yok. Manzaramı kapatmayı bırak.",
+   "dst": "Yaşlı bir kadını eğlendirmeyeceksen sana ihtiyacım yok. Manzaramı kapatmayı bırak.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Celebrations in Smoke",
@@ -56522,7 +56522,7 @@
   },
   "Dearly Departed#000": {
    "src": "{#} Dexterity's a bit of a tricky one. The more of it you've got, the higher the likelihood is that your attacks will deal double damage. Neat, right?",
-   "dst": "{#} Beceri biraz çetrefilli. Ne kadar çok olursa saldırılarının çift hasar verme ihtimali o kadar artar. Hoş, değil mi?",
+   "dst": "{#} Maharet biraz çetrefilli. Ne kadar çok olursa saldırılarının çift hasar verme ihtimali o kadar artar. Hoş, değil mi?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Dearly Departed",
@@ -56953,7 +56953,7 @@
   },
   "Dearly Departed#049": {
    "src": "There's five of them. {#} Strength, {#} Dexterity, {#} Intelligence, {#} Defence, and {#} Agility, each with different bonuses.",
-   "dst": "Beş tane var. {#} Güç, {#} Beceri, {#} Zekâ, {#} Savunma ve {#} Çeviklik, her birinin farklı bonusu var.",
+   "dst": "Beş tane var. {#} Güç, {#} Maharet, {#} Zekâ, {#} Savunma ve {#} Çeviklik, her birinin farklı bonusu var.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Dearly Departed",
@@ -56993,7 +56993,7 @@
   },
   "Dearly Departed#054": {
    "src": "About Dexterity.",
-   "dst": "Beceri hakkında.",
+   "dst": "Maharet hakkında.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Dearly Departed",
@@ -57311,7 +57311,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Voer",
    "source": "captured"
   },
   "Death Whistle (Quest)#023": {
@@ -57321,7 +57321,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Lari",
    "source": "captured"
   },
   "Death Whistle (Quest)#024": {
@@ -57331,7 +57331,7 @@
    "kind": "dialogue",
    "quest": "Death Whistle (Quest)",
    "stage": "",
-   "speaker": "",
+   "speaker": "Voer",
    "source": "captured"
   },
   "Death Whistle (Quest)#025": {
@@ -63127,7 +63127,7 @@
    "kind": "objective",
    "quest": "Dwelling Walls",
    "stage": "",
-   "speaker": "Leucsaa",
+   "speaker": "",
    "source": "wiki"
   },
   "Dwelling Walls#002": {
@@ -66532,7 +66532,7 @@
   },
   "Echoes of Change#319": {
    "src": "Her orders made you lose you",
-   "dst": "Onun emirleri yüzünden",
+   "dst": "Onun emirleri yüzünden mi evini kaybettin?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Echoes of Change",
@@ -79334,7 +79334,7 @@
    "src": "This is it, we stand at the precipice of change...",
    "dst": "İşte bu, değişimin eşiğindeyiz...",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Arnol",
@@ -79344,7 +79344,7 @@
    "src": "With your help, the resistance can create a better future for Fruma, and put an end to this madness!",
    "dst": "Senin yardımınla direniş Fruma için daha iyi bir gelecek yaratabilir ve bu deliliğe bir son verebilir!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Arnol",
@@ -79354,7 +79354,7 @@
    "src": "...As if it wasn't already enough that I missed that train and had to buy ANOTHER ticket...",
    "dst": "...O treni kaçırıp BİR bilet daha almak zorunda kalmam yetmiyormuş gibi...",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79364,7 +79364,7 @@
    "src": "...I get home and an insurgency has taken over the damn place??? What is going on???",
    "dst": "...eve geliyorum ve lanet olası yeri bir isyan ele geçirmiş??? Neler oluyor???",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79374,7 +79374,7 @@
    "src": "OH, OH, AND JUST AS I THOUGHT IT COULDN'T GET WORSE, LOOK WHO SHOWS UP TO ADD INSULT TO INJURY. YOU.",
    "dst": "OH, OH, VE TAM DAHA KÖTÜ OLAMAZ DERKEN, YARAYA TUZ BASMAYA KİM GELMİŞ BAK. SEN.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79384,7 +79384,7 @@
    "src": "SO, WHAT, HUH? WHAT'S GOING ON? IS THIS ALL SOME SORT OF... DIVINE PUNISHMENT FOR THE WAY I SPOKE TO YOU BACK OUTSIDE THE SUBWAY??? I'M SORRY, I'M SORRY, OKAY??? PLEASE... MAKE IT END!!!",
    "dst": "EE, NE, HA? NELER OLUYOR? BÜTÜN BUNLAR METRONUN ÖNÜNDE SENİNLE KONUŞMA ŞEKLİM YÜZÜNDEN BİR TÜR... İLAHİ CEZA MI??? ÖZÜR DİLERİM, ÖZÜR DİLERİM, TAMAM MI??? LÜTFEN... BİTSİN ARTIK!!!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79394,7 +79394,7 @@
    "src": "GAAAAHH!!! FINE!!! LEAVE ME IN MY MISERY THEN!!!",
    "dst": "GAAAAHH!!! PEKİ!!! O ZAMAN BENİ SEFALETİMLE BAŞ BAŞA BIRAK!!!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 20",
    "speaker": "Businessman",
@@ -79404,7 +79404,7 @@
    "src": "Take care out there, {u}.",
    "dst": "Dışarıda kendine dikkat et, {u}.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Ensemble of Hope",
    "stage": "Stage 22",
    "speaker": "Rurie",
@@ -94216,7 +94216,7 @@
    "src": "Convenient, convenient, convenient! Our day is will be no longer trashy. Good tasks have been concluded!",
    "dst": "Elverişli, elverişli, elverişli! Günümüz artık çöpsü olmayacak olacak. İyi görevler bitirildi!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "Stage 10",
    "speaker": "Lecade",
@@ -94226,7 +94226,7 @@
    "src": "Lecade is up the hill and into the barracks. If he asks, tell him I greeted you with a squat-kick dance or something.",
    "dst": "Lecade tepeden yukarı, kışlanın içinde. Sorarsa seni çömelip tekme atmalı bir dansla falan karşıladığımı söyle.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94246,7 +94246,7 @@
    "src": "Here for some whiskey? Or maybe you'd like a flower. Gahaha, just pullin' your leg.",
    "dst": "Biraz viski mi istersin? Yoksa bir çiçek mi? Gahaha, şaka yapıyorum.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94266,7 +94266,7 @@
    "src": "Don't have much spare water in house, so I guess I'll be using booze to water 'em.",
    "dst": "Barda pek fazla su yok, o yüzden sanırım onları içkiyle sulayacağım.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94316,7 +94316,7 @@
    "src": "Hey, do you know what a \"Springy\" is? The General asked me to install them down the south hallway there.",
    "dst": "Hey, \"Yaylı\" nedir biliyor musun? General şuradaki güney koridoruna onlardan kurmamı istedi.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94336,7 +94336,7 @@
    "src": "So excited to start my new job here! I don't understand why diving in to a pond is a part of the inauguration though.",
    "dst": "Buradaki yeni işime başlayacağım için çok heyecanlıyım! Ama göreve başlama töreninin neden bir gölete dalmayı içerdiğini anlamıyorum.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94376,7 +94376,7 @@
    "src": "This is just insane. My task was to make a doorway here, but this tower is just filled with some really dark material! Where is it supposed to lead!?",
    "dst": "Bu düpedüz delilik. Görevim buraya bir kapı açmaktı ama bu kule kapkara bir maddeyle dolu! Bu nereye çıkacak ki!?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94396,7 +94396,7 @@
    "src": "Who's telling the truth?",
    "dst": "Kim doğruyu söylüyor?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94406,7 +94406,7 @@
    "src": "Who's the real General Lecade?",
    "dst": "Gerçek General Lecade hangisi?",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94426,7 +94426,7 @@
    "src": "If I had to guess, I bet that morphing creature came from a shipment of gear from the southwest.",
    "dst": "Tahmin etmem gerekirse, o şekil değiştiren yaratık güneybatıdan gelen bir teçhizat sevkiyatıyla gelmiştir.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94436,7 +94436,7 @@
    "src": "Sorry for not catching it for you two, I had to wash myself off from that explosion you caused.",
    "dst": "Onu sizin için yakalayamadığım için kusura bakmayın, yol açtığınız o patlamanın kirini üstümden yıkamam gerekiyordu.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -94466,7 +94466,7 @@
    "src": "The soldiers understood the situation, luckily. Can't believe it got that far. I'll make sure nothing like that ever happens again!",
    "dst": "Neyse ki askerler durumu anladı. İşin bu kadar ileri gittiğine inanamıyorum. Böyle bir şeyin bir daha asla olmamasını sağlayacağım!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "General's Orders",
    "stage": "",
    "speaker": "",
@@ -114496,7 +114496,7 @@
    "kind": "dialogue",
    "quest": "Misadventure on the Sea",
    "stage": "",
-   "speaker": "",
+   "speaker": "Seth",
    "source": "captured"
   },
   "Misadventure on the Sea#033": {
@@ -118039,52 +118039,6 @@
    "quest": "Mushroom Man",
    "stage": "",
    "speaker": "",
-   "source": "captured"
-  },
-  "Mushroom Man#001": {
-   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
-   "dst": "O... zor biridir. Bir süre önce örümceklere kurban verdiğimiz kız kardeşimin oğlu.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured",
-   "similar": {
-    "text": "He's... difficult. He's the son of my sister, who was unfortunately killed by spiders some time ago.",
-    "file": "quest/supply-and-delivery.json",
-    "ratio": 0.852,
-    "reason": "candidate"
-   }
-  },
-  "Mushroom Man#002": {
-   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
-   "dst": "Babası da ortada olmayınca onu yanıma almak zorunda kaldım. Artık yetişkin bir adam, evet, ama... korkarım bu kayıp ikimizi de yıprattı.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured"
-  },
-  "Mushroom Man#003": {
-   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
-   "dst": "Umarım bu saçma oyunlarına yakında son verir... ama ona sert bir nutuk çekmekten öte bir şey yapmaya elim varmıyor.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
-   "source": "captured"
-  },
-  "Mushroom Man#004": {
-   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
-   "dst": "Aslında iyi bir adamdır, gerçekten. Buna tüm kalbimle inanıyorum. Keşke bu yanını başkalarına da gösterse.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Mushroom Man",
-   "stage": "",
-   "speaker": "Mayor Alvin",
    "source": "captured"
   },
   "Mushroom Man#005": {
@@ -135363,7 +135317,7 @@
   },
   "Overture to Despair#443": {
    "src": "Why does she care about all",
-   "dst": "Bütün bunları neden önemsiyor",
+   "dst": "Bütün bunları neden önemsiyor?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Overture to Despair",
@@ -145768,7 +145722,7 @@
   },
   "Queen's Recruit#530": {
    "src": "I'm... not sure what you mea",
-   "dst": "Ben... ne demek istediğini",
+   "dst": "Ben... ne demek istediğini pek anlamadım.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Queen's Recruit",
@@ -149143,7 +149097,7 @@
    "src": "Follow me into the kitchen, mon ami.",
    "dst": "Beni mutfağa kadar takip et, mon ami.",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Recipe For Disaster",
    "source": "captured",
    "speaker": "Chef Hamsey",
@@ -149153,7 +149107,7 @@
    "src": "You need [{~} Sunrise Wheat] to refine using the mill!",
    "dst": "Değirmende işlemek için [{~} Sunrise Wheat] lazım!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "Recipe For Disaster",
    "source": "captured",
    "speaker": "Chef Hamsey",
@@ -151045,7 +150999,7 @@
   },
   "Recover the Past#057": {
    "src": "What are you going to do now",
-   "dst": "Şimdi ne yapacaksın",
+   "dst": "Şimdi ne yapacaksın?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Recover the Past",
@@ -157554,7 +157508,7 @@
    "kind": "dialogue",
    "quest": "Revelations in Fall",
    "stage": "Stage 11",
-   "speaker": "Mora",
+   "speaker": "",
    "source": "captured"
   },
   "Revelations in Fall#305": {
@@ -157564,7 +157518,7 @@
    "kind": "dialogue",
    "quest": "Revelations in Fall",
    "stage": "Stage 12",
-   "speaker": "Sui",
+   "speaker": "",
    "source": "captured"
   },
   "Revelations in Fall#306": {
@@ -158834,7 +158788,7 @@
    "kind": "Chat",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
-   "speaker": "Dado",
+   "speaker": "",
    "source": "captured"
   },
   "Rise of the Quartron#126": {
@@ -158844,7 +158798,7 @@
    "kind": "Chat",
    "quest": "Rise of the Quartron",
    "stage": "Stage 5",
-   "speaker": "Dado",
+   "speaker": "",
    "source": "captured"
   },
   "Rise of the Quartron#127": {
@@ -161539,7 +161493,7 @@
   },
   "Shrouded in Mist#078": {
    "src": "Why are you getting us to do",
-   "dst": "Bize bunu neden yaptırıyorsun",
+   "dst": "Bize bunu neden yaptırıyorsun?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Shrouded in Mist",
@@ -164024,7 +163978,7 @@
    "kind": "dialogue",
    "quest": "Solidarity of Steel",
    "stage": "",
-   "speaker": "",
+   "speaker": "Aihan",
    "source": "captured"
   },
   "Solidarity of Steel#008": {
@@ -168464,7 +168418,7 @@
    "kind": "dialogue",
    "quest": "Solidarity of Steel",
    "stage": "",
-   "speaker": "",
+   "speaker": "Aihan",
    "source": "captured"
   },
   "Solidarity of Steel#452": {
@@ -169729,7 +169683,7 @@
   },
   "Stable Story#017": {
    "src": "Now! Right Click the Feeder and place your [Horse Saddle] in there.",
-   "dst": "Şimdi! Yemliğe Sağ Tık yap ve [Horse Saddle] eşyanı içine koy.",
+   "dst": "Şimdi! Yemliğe Sağ Tık yap ve [At Eyeri] eşyanı içine koy.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Stable Story",
@@ -170664,8 +170618,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "Aa, merhaba . Sen de mi eğitime geldin? Yoksa... yüzündeki o ifade başka bir şey için geldiğini söylüyor.",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "Aa, merhaba {u}. Sen de mi eğitime geldin? Yoksa... yüzündeki o ifade başka bir şey için geldiğini söylüyor.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170755,7 +170709,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "Peki, sandığı götüreceğim",
+   "dst": "Peki, sandığı götüreceğim.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170785,7 +170739,7 @@
   },
   "Supply and Delivery#044": {
    "src": "Why can't you just take the",
-   "dst": "Neden sen götürmüyorsun",
+   "dst": "Neden sen götürmüyorsun?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170855,7 +170809,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "Bende bir erzak sandığı var",
+   "dst": "Bende bir erzak sandığı var.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -170972,6 +170926,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "O... zor biridir. Bir süre önce örümceklere kurban verdiğimiz kız kardeşimin oğlu.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "Babası da ortada olmayınca onu yanıma almak zorunda kaldım. Artık yetişkin bir adam, evet, ama... korkarım bu kayıp ikimizi de yıprattı.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "Umarım bu saçma oyunlarına yakında son verir... ama ona sert bir nutuk çekmekten öte bir şey yapmaya elim varmıyor.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "Aslında iyi bir adamdır, gerçekten. Buna tüm kalbimle inanıyorum. Keşke bu yanını başkalarına da gösterse.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   },
   "Taking the Tower#000": {
    "src": "You look like an adventurer in need of some work, pal. I have need of your services, but you'll need to be level {~} at least.",
@@ -171205,7 +171199,7 @@
   },
   "Taking the Tower#023": {
    "src": "I've got something to do her",
-   "dst": "Burada yapacak bir işim var",
+   "dst": "Burada yapacak bir işim var.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Taking the Tower",
@@ -172873,7 +172867,7 @@
   },
   "Temple of the Legends (Quest)#016": {
    "src": "If you think I'm not impress",
-   "dst": "Etkileyici olmadığımı sanıyorsan",
+   "dst": "Etkileyici olmadığımı düşünüyorsan seni neden ikna etmeye çalışayım?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Temple of the Legends (Quest)",
@@ -176333,7 +176327,7 @@
   },
   "The Breaking Point#117": {
    "src": "But the war is over. The dwa",
-   "dst": "Ama savaş bitti. Cüceler",
+   "dst": "Ama savaş bitti. Cüceler ve dogunlar barıştı.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -176853,7 +176847,7 @@
   },
   "The Breaking Point#169": {
    "src": "Rather cold in here, isn't it? A vault carved into a drake's True Ice... I suppose my ancestors hoped to seal these doguns here forever. I'll be glad to disappoint them.",
-   "dst": "Burası epey soğuk, değil mi? Bir ejderin Gerçek Buzu'na oyulmuş bir mahzen... Sanırım atalarım bu dogunları burada sonsuza dek mühürlemeyi umuyordu. Onları hayal kırıklığına uğratmaktan memnun olacağım.",
+   "dst": "Burası epey soğuk, değil mi? Bir ejderin True Ice'ına oyulmuş bir mahzen... Sanırım atalarım bu dogunları burada sonsuza dek mühürlemeyi umuyordu. Onları hayal kırıklığına uğratmaktan memnun olacağım.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177023,7 +177017,7 @@
   },
   "The Breaking Point#186": {
    "src": "This is True Ice, {u}. It has scarred this part of the Heights for centuries, ever since it was created by an ice dragon in my ancestors' conquest.",
-   "dst": "Bu Gerçek Buz, {u}. Atalarımın fethi sırasında bir buz ejderhası onu yarattığından beri yüzyıllardır Heights'ın bu kısmında bir yara gibi duruyor.",
+   "dst": "Bu True Ice, {u}. Atalarımın fethi sırasında bir buz ejderhası onu yarattığından beri yüzyıllardır Heights'ın bu kısmında bir yara gibi duruyor.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177033,7 +177027,7 @@
   },
   "The Breaking Point#187": {
    "src": "When were the elders first i",
-   "dst": "İhtiyarlar ilk ne zaman",
+   "dst": "İhtiyarlar ilk ne zaman buraya hapsedildi?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177123,7 +177117,7 @@
   },
   "The Breaking Point#196": {
    "src": "True Ice is a material which cannot be melted or burned through by any means. Not even dogun magic has been able to make a dent.",
-   "dst": "Gerçek Buz, hiçbir şekilde eritilemeyen ya da yakılarak delinemeyen bir madde. Dogun büyüsü bile onda bir çizik açamadı.",
+   "dst": "True Ice, hiçbir şekilde eritilemeyen ya da yakılarak delinemeyen bir madde. Dogun büyüsü bile onda bir çizik açamadı.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177173,7 +177167,7 @@
   },
   "The Breaking Point#201": {
    "src": "Ahem. In any case- as I said, True Ice is impossible to break through, even with the most scorching flames.",
-   "dst": "Öhö. Her neyse- dediğim gibi, Gerçek Buzu en kavurucu alevlerle bile kırmak imkânsız.",
+   "dst": "Öhö. Her neyse- dediğim gibi, True Ice'ı en kavurucu alevlerle bile kırmak imkânsız.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177183,7 +177177,7 @@
   },
   "The Breaking Point#202": {
    "src": "If an Ice Drake formed this",
-   "dst": "Bunu bir Buz Ejderi oluşturduysa",
+   "dst": "Bu buzu bir Buz Ejderi oluşturduysa... belki bir ateş ejderhası eritebilir?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177263,7 +177257,7 @@
   },
   "The Breaking Point#210": {
    "src": "Not all of the dragons are g",
-   "dst": "Ejderhaların hepsi yok olmadı",
+   "dst": "Ejderhaların hepsi yok olmadı. Birinin Thanos yakınına taşınmasına yardım ettim.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177403,7 +177397,7 @@
   },
   "The Breaking Point#224": {
    "src": "It's not nearly hot enough to melt True Ice. If it could, the Freezing Heights would have faded long ago.",
-   "dst": "Gerçek Buzu eritecek kadar sıcak olmaktan çok uzak. Eritebilseydi Freezing Heights çoktan yok olurdu.",
+   "dst": "True Ice'ı eritecek kadar sıcak olmaktan çok uzak. Eritebilseydi Freezing Heights çoktan yok olurdu.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -177793,7 +177787,7 @@
   },
   "The Breaking Point#263": {
    "src": "Just bring the Everflame to each of the cells, and melt through that True Ice.",
-   "dst": "Everflame'i hücrelerin her birine götür ve o Gerçek Buzu erit.",
+   "dst": "Everflame'i hücrelerin her birine götür ve o True Ice'ı erit.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Breaking Point",
@@ -183971,7 +183965,7 @@
   },
   "The Cursed One#059": {
    "src": "There are people like that i",
-   "dst": "Böyle insanlar var",
+   "dst": "Wynn'de böyle insanlar var. Sadece... pek yaygın değiller.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -184661,7 +184655,7 @@
   },
   "The Cursed One#128": {
    "src": "Rex is right, I'm not sure t",
-   "dst": "Rex haklı, emin değilim",
+   "dst": "Rex haklı, bunun iyi bir fikir olduğundan emin değilim.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Cursed One",
@@ -195853,7 +195847,7 @@
   },
   "The Feathers Fly Part II#493": {
    "src": "Now, the machine requires a bit more... Dexterity.",
-   "dst": "Makine artık biraz daha... Beceri istiyor.",
+   "dst": "Makine artık biraz daha... Maharet istiyor.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Feathers Fly Part II",
@@ -204085,7 +204079,7 @@
    "src": "So we're just gonna launch ourselves out of this pit? You got it!",
    "dst": "Yani kendimizi bu çukurdan fırlatacak mıyız? Tamamdır!",
    "role": "desc",
-   "kind": "objective",
+   "kind": "dialogue",
    "quest": "The Lost",
    "stage": "Stage 2",
    "speaker": "Gordon",
@@ -205933,7 +205927,7 @@
   },
   "The Mercenary#125": {
    "src": "He went off to Gavel, I thin",
-   "dst": "Sanırım Gavel'e gitti",
+   "dst": "Sanırım Gavel'e gitti.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Mercenary",
@@ -212206,26 +212200,6 @@
   "The Missing Piece#618": {
    "src": "Still as poor as the day I was born! But I have a home... and sometimes even good company. That's enough for silly old me.",
    "dst": "Hâlâ doğduğum gün kadar fakirim! Ama bir evim var... hatta bazen hoş bir misafirim de oluyor. Benim gibi saf bir ihtiyar için bu yeter.",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "The Missing Piece",
-   "stage": "",
-   "speaker": "Elise",
-   "source": "captured"
-  },
-  "The Missing Piece#619": {
-   "src": "Oh, I know! We could have a picnic underneath its canopy. Doesn't that sound nice, tZoEsb?",
-   "dst": "Ah, buldum! Dallarının altında piknik yapabiliriz. Kulağa hoş gelmiyor mu, tZoEsb?",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "The Missing Piece",
-   "stage": "",
-   "speaker": "Elise",
-   "source": "captured"
-  },
-  "The Missing Piece#620": {
-   "src": "What is it, RxmCQz?",
-   "dst": "Ne oldu, RxmCQz?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "The Missing Piece",
@@ -240636,7 +240610,7 @@
    "kind": "dialogue",
    "quest": "Through the Pipes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fichu",
    "source": "captured"
   },
   "Through the Pipes#175": {
@@ -240976,7 +240950,7 @@
    "kind": "dialogue",
    "quest": "Through the Pipes",
    "stage": "",
-   "speaker": "",
+   "speaker": "Fichu",
    "source": "captured"
   },
   "Through the Pipes#209": {
@@ -246737,7 +246711,7 @@
   },
   "True Colours#417": {
    "src": "Are you prepared for a fight",
-   "dst": "Bir kavgaya hazır mısın",
+   "dst": "Bir kavgaya hazır mısın?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "True Colours",

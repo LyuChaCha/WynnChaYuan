@@ -1,8 +1,8 @@
 {
  "_meta": {
   "quest": "Supply and Delivery",
-  "count": 63,
-  "translated": 63,
+  "count": 67,
+  "translated": 67,
   "note": "一個任務一個檔。改完跑 tools/quest-bundle.py。"
  },
  "entries": {
@@ -333,8 +333,8 @@
    "source": "wiki"
   },
   "Supply and Delivery#032": {
-   "src": "Oh, hello . Are you here for training as well? Or- that look on your face tells me you're here for something else.",
-   "dst": "Oh, hallo . Bist du auch zum Training hier? Oder- dein Blick sagt mir, du willst was anderes.",
+   "src": "Oh, hello {u}. Are you here for training as well? Or- that look on your face tells me you're here for something else.",
+   "dst": "Oh, hallo {u}. Bist du auch zum Training hier? Oder- dein Blick sagt mir, du willst was anderes.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -424,7 +424,7 @@
   },
   "Supply and Delivery#041": {
    "src": "Fine, I'll take the crate to",
-   "dst": "Gut, ich bring die Kiste nach",
+   "dst": "Gut, ich bring die Kiste hin.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -454,7 +454,7 @@
   },
   "Supply and Delivery#044": {
    "src": "Why can't you just take the",
-   "dst": "Warum bringst du nicht selbst die",
+   "dst": "Warum bringst du die Kiste nicht selbst hin?",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -524,7 +524,7 @@
   },
   "Supply and Delivery#051": {
    "src": "I have a supply crate from D",
-   "dst": "Ich habe eine Versorgungskiste aus D",
+   "dst": "Ich habe hier eine Versorgungskiste.",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Supply and Delivery",
@@ -641,6 +641,46 @@
    "stage": "Stage 4",
    "speaker": "Mayor Alvin",
    "source": "wiki"
+  },
+  "Supply and Delivery#063": {
+   "src": "He's... difficult. He's the son of my sister, who we lost to spiders some time ago.",
+   "dst": "Er ist... schwierig. Der Sohn meiner Schwester, die wir vor einiger Zeit an die Spinnen verloren.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#064": {
+   "src": "With his father out of the picture, I had to take him in. He's a grown man now, yes, but... I fear the loss has taken its toll on us both.",
+   "dst": "Da sein Vater nicht mehr da war, musste ich ihn aufnehmen. Er ist jetzt ein erwachsener Mann, ja, aber... ich fürchte, der Verlust hat uns beiden zugesetzt.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#065": {
+   "src": "I truly hope he will cease with these ridiculous ploys soon... but I can't bring myself to do more than give him a stern talking to.",
+   "dst": "Ich hoffe wirklich, dass er mit diesen lächerlichen Streichen bald aufhört... aber mehr als eine ernste Standpauke bringe ich nicht übers Herz.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
+  },
+  "Supply and Delivery#066": {
+   "src": "He's a good man, truly. I believe that with my whole heart. I only wish he would show that side of himself to others.",
+   "dst": "Er ist ein guter Mann, wirklich. Das glaube ich von ganzem Herzen. Ich wünschte nur, er würde diese Seite auch anderen zeigen.",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Supply and Delivery",
+   "stage": "",
+   "speaker": "Mayor Alvin",
+   "source": "captured"
   }
  }
 }
