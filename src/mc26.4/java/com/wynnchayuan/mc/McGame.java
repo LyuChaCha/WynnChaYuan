@@ -253,8 +253,8 @@ public final class McGame implements Game {
 
         @Override
         public void upload(int x, int y, GpuTexture texture) {
-            byte[] pixels = glyph.pixels();
-            try (NativeImage image = new NativeImage(NativeImage.Format.LUMINANCE, glyph.width(), glyph.height(), false)) {
+            byte[] pixels = glyph.rgba();
+            try (NativeImage image = new NativeImage(NativeImage.Format.RGBA, glyph.width(), glyph.height(), false)) {
                 MemoryUtil.memByteBuffer(image.getPointer(), pixels.length).put(pixels);
                 image.writeToGpuTexture(RenderSystem.getDevice().createCommandEncoder(), texture, 0, 0, x, y);
             }
@@ -262,7 +262,7 @@ public final class McGame implements Game {
 
         @Override
         public boolean isColored() {
-            return false;
+            return true;
         }
 
         @Override
