@@ -58,6 +58,12 @@ public record FontFit(int unitsPerEm, int advance, int inkTop, int inkBottom, bo
         return Math.max(-MAX_OFFSET, Math.min(MAX_OFFSET, offset));
     }
 
+    // 原版中文字的陰影是半格；對齊實際像素才不會糊
+    public static float shadowOffset(int oversample) {
+        int grid = Math.max(1, oversample);
+        return Math.max(1, grid / 2) / (float) grid;
+    }
+
     public static float snap(double value, int oversample) {
         int grid = Math.max(1, oversample);
         return (float) (Math.round(value * grid) / (double) grid);
