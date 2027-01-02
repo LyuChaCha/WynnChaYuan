@@ -1,6 +1,5 @@
 package com.wynnchayuan.capture;
 
-import com.wynnchayuan.game.Game;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynntils.core.components.Models;
 import com.wynntils.models.lootrun.type.LootrunningState;
@@ -56,6 +55,6 @@ public final class Whereabouts {
         if (mc == null || mc.player == null) {
             return null;
         }
-        return Game.get().territoryAt(mc.player.position());
+        return TerritoryLookup.nameAt(Models.Territory, mc.player.position());
     }
 }
