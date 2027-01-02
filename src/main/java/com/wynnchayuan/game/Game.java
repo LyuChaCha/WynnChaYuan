@@ -12,7 +12,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
 import net.minecraft.network.chat.Style;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.phys.Vec3;
 
 import java.nio.file.Path;
 import java.util.Optional;
@@ -74,8 +73,6 @@ public interface Game {
     GameTexture registerTexture(Identifier id, String label, NativeImage image);
 
     void releaseTexture(Identifier id);
-
-    String territoryAt(Vec3 position);
 
     void onItemTooltip(Consumer<TooltipEvent> handler);
 

@@ -13,8 +13,6 @@ import com.wynnchayuan.game.GameTexture;
 import com.wynnchayuan.game.TooltipEvent;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynntils.core.WynntilsMod;
-import com.wynntils.core.components.Models;
-import com.wynntils.models.territories.TerritoryInfo;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.components.toasts.ToastManager;
@@ -28,7 +26,6 @@ import net.minecraft.network.chat.FormattedText;
 import net.minecraft.network.chat.Style;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.phys.Vec3;
 import org.lwjgl.sdl.SDLMouse;
 import org.lwjgl.system.MemoryUtil;
 
@@ -221,12 +218,6 @@ public final class McGame implements Game {
     @Override
     public void releaseTexture(Identifier id) {
         McTexture.release(id);
-    }
-
-    @Override
-    public String territoryAt(Vec3 position) {
-        TerritoryInfo here = Models.Territory.getApiTerritoryInfoForPosition(position);
-        return here == null ? null : here.getName();
     }
 
     @Override
