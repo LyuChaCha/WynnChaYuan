@@ -13,7 +13,7 @@ import java.util.List;
 public abstract class WynntilsMenuTooltipMixin {
 
     @Redirect(
-            method = "renderTooltip",
+            method = {"renderTooltip", "extractTooltip"},
             at = @At(value = "INVOKE",
                     target = "Lcom/wynntils/screens/base/TooltipProvider;"
                             + "getTooltipLines()Ljava/util/List;"),

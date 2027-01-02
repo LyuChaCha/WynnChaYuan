@@ -9,12 +9,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(targets = "com.wynntils.overlays.CustomPlayerListOverlay", remap = false)
 public abstract class PlayerListNamesMixin {
 
-    @Inject(method = "renderPlayerNames", at = @At("HEAD"), remap = false, require = 0)
+    @Inject(method = {"renderPlayerNames", "extractPlayerNames"}, at = @At("HEAD"), remap = false, require = 0)
     private void wynnchayuan$hold(CallbackInfo ci) {
         WynntilsText.holdRawText(true);
     }
 
-    @Inject(method = "renderPlayerNames", at = @At("RETURN"), remap = false, require = 0)
+    @Inject(method = {"renderPlayerNames", "extractPlayerNames"}, at = @At("RETURN"), remap = false, require = 0)
     private void wynnchayuan$release(CallbackInfo ci) {
         WynntilsText.holdRawText(false);
     }

@@ -1,4 +1,4 @@
-package com.wynnchayuan.mixin;
+package com.wynnchayuan.mcmixin;
 
 import com.wynnchayuan.render.WynntilsText;
 import com.wynntils.models.marker.type.MarkerInfo;

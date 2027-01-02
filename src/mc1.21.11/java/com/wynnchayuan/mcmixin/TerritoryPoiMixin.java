@@ -1,4 +1,4 @@
-package com.wynnchayuan.mixin;
+package com.wynnchayuan.mcmixin;
 
 import com.wynnchayuan.render.WynntilsText;
 import org.spongepowered.asm.mixin.Mixin;

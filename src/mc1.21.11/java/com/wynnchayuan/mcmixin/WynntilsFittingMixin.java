@@ -1,4 +1,4 @@
-package com.wynnchayuan.mixin;
+package com.wynnchayuan.mcmixin;
 
 import com.wynnchayuan.render.TooltipScaleProbe;
 import com.wynnchayuan.render.WynnventoryLayout;

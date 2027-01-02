@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 @Mixin(targets = "com.wynntils.core.consumers.overlays.TextOverlay", remap = false)
 public abstract class TextOverlayMixin {
 
-    @ModifyVariable(method = "renderTemplate", at = @At("HEAD"), argsOnly = true,
+    @ModifyVariable(method = {"renderTemplate", "extractTemplate"}, at = @At("HEAD"), argsOnly = true,
                     remap = false)
     private StyledText[] wynnchayuan$translate(StyledText[] lines) {
         return WynntilsText.lines(this, lines);

@@ -1,7 +1,7 @@
 package com.wynnchayuan.mc;
 
 import com.wynnchayuan.game.TooltipEvent;
-import com.wynntils.mc.event.ItemTooltipRenderEvent;
+import com.wynntils.mc.event.ItemTooltipExtractEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.EventPriority;
@@ -13,11 +13,11 @@ import java.util.function.Consumer;
 public record McItemTooltips(Consumer<TooltipEvent> handler) {
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
-    public void onTooltip(ItemTooltipRenderEvent event) {
+    public void onTooltip(ItemTooltipExtractEvent event) {
         handler.accept(new Rendering(event));
     }
 
-    private record Rendering(ItemTooltipRenderEvent event) implements TooltipEvent {
+    private record Rendering(ItemTooltipExtractEvent event) implements TooltipEvent {
 
         @Override
         public List<Component> tooltips() {

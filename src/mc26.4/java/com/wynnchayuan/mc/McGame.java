@@ -223,6 +223,7 @@ public final class McGame implements Game {
     @Override
     public void onItemTooltip(Consumer<TooltipEvent> handler) {
         WynntilsMod.registerEventListener(new McItemTooltips(handler));
+        WynntilsMod.registerEventListener(new McWynntilsEvents());
     }
 
     @Override

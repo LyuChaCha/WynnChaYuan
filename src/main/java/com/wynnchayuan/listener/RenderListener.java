@@ -16,10 +16,8 @@ import com.wynnchayuan.render.WynnventoryLayout;
 import com.wynnchayuan.translate.ErrorDebug;
 import com.wynnchayuan.translate.LineTranslator;
 import com.wynntils.core.text.StyledText;
-import com.wynntils.mc.event.TooltipRenderEvent;
+import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner;
 import net.minecraft.network.chat.Component;
-import net.neoforged.bus.api.EventPriority;
-import net.neoforged.bus.api.SubscribeEvent;
 
 import java.util.List;
 import java.util.function.Supplier;
@@ -127,18 +125,12 @@ public final class RenderListener {
         }
     }
 
-    @SubscribeEvent(priority = EventPriority.LOWEST)
-    public void onTooltipPosition(TooltipRenderEvent.Position event) {
+    public static ClientTooltipPositioner movedTooltip(ClientTooltipPositioner current) {
         try {
-            if (TooltipScaleProbe.fittingEnabled()) {
-                return;
-            }
-            var moved = WynnventoryLayout.shift(event.getPositioner(), 1f);
-            if (moved != null) {
-                event.setPositioner(moved);
-            }
+            return TooltipScaleProbe.fittingEnabled() ? null : WynnventoryLayout.shift(current, 1f);
         } catch (Throwable t) {
-            ErrorDebug.note("RenderListener#onTooltipPosition", null, t);
+            ErrorDebug.note("RenderListener#movedTooltip", null, t);
+            return null;
         }
     }
 

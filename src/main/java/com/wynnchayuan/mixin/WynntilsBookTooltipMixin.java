@@ -14,7 +14,7 @@ import java.util.List;
 public abstract class WynntilsBookTooltipMixin {
 
     @Redirect(
-            method = "renderTooltips",
+            method = {"renderTooltips", "extractTooltips"},
             at = @At(value = "INVOKE",
                     target = "Lcom/wynntils/screens/base/TooltipProvider;"
                             + "getTooltipLines()Ljava/util/List;"),

@@ -8,7 +8,7 @@ ext.fabricDepends = [
         fabricloader: '>=0.20.1',
         minecraft   : '~26.4',
         java        : '>=25',
-        wynntils    : '>=5.0.0-beta.3',
+        wynntils    : '>=5.0.0',
 ]
 apply from: rootProject.file('gradle/fabric.gradle')
 
