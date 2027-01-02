@@ -387,7 +387,7 @@
   },
   "ability-shaman#0281": {
    "src": "Gain +{~} Mana every {~}s if you\nor a Totem are inside at least {~}\npool.",
-   "dst": "{c1}당신 또는 {c3}Totem{c1}이 최소 {c2}{~3}{c1}개의\n샘 안에 있으면 {c2}{~2}초{c1}마다\n마나를 {c2}+{~1}{c1} 얻습니다.",
+   "dst": "{c1}자신 또는 {c3}Totem{c1}이 최소 {c2}{~3}{c1}개의\n샘 안에 있으면 {c2}{~2}초{c1}마다\n마나를 {c2}+{~1}{c1} 얻습니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -485,7 +485,7 @@
   },
   "ability-shaman#0280": {
    "src": "Switching Masks will detonate the circle, inflicting\n{~} Static per hit.",
-   "dst": "가면을 바꾸면 법진이 폭발하여\n타격마다 {~} Static을 부여합니다.",
+   "dst": "가면을 바꾸면 의식의 원이 폭발하여\n타격마다 {~} Static을 부여합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -555,7 +555,7 @@
   },
   "ability-shaman#0253": {
    "src": "When wearing the {#} Mask of the Heretic,\nHaul will instead bounce you off the\nground and damage nearby enemies.\n(Hold shift to cancel)",
-   "dst": "{#} {c2}이단자의 가면{c1}을 쓴 상태에서\n{c3}Haul{c1}이 대신 당신을 땅에서 튕겨 올리고\n주변 적에게 피해를 줍니다.\n{c4}(Shift를 눌러 취소)",
+   "dst": "{#} {c2}이단자의 가면{c1}을 쓴 상태에서\n{c3}Haul{c1}이 대신 자신을 땅에서 튕겨 올리고\n주변 적에게 피해를 줍니다.\n{c4}(Shift를 누르고 있으면 취소)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1532,7 +1532,7 @@
   },
   "ability-shaman#0043": {
    "src": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} Damage Bonus to Self",
-   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} 자신의 피해 보너스",
+   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 자신의 피해 보너스 -{~}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1547,7 +1547,7 @@
   },
   "ability-shaman#0044": {
    "src": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} Resistance Bonus to Self",
-   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} 자신의 저항 보너스",
+   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 자신의 저항 보너스 -{~}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1562,7 +1562,7 @@
   },
   "ability-shaman#0042": {
    "src": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} Walk Speed to Self",
-   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ -{~} 자신의 이동 속도",
+   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 자신의 이동 속도 -{~}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2356,7 +2356,7 @@
   },
   "ability-shaman#0113": {
    "src": "Nearby Bleeding {#} enemies will take\ndamage for every {~} Health you lose.\n(Max {~} activations per second)",
-   "dst": "{c1}당신이 체력을 {c3}{~}{c1} 잃을 때마다 주변의\n{c2}출혈 {#}{c1} 상태인 적이 피해를 받습니다.\n{c4}(초당 최대 {~}회 발동)",
+   "dst": "{c1}자신이 체력을 {c3}{~}{c1} 잃을 때마다 주변의\n{c2}출혈 {#}{c1} 상태인 적이 피해를 받습니다.\n{c4}(초당 최대 {~}회 발동)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2535,7 +2535,7 @@
   },
   "ability-shaman#0130": {
    "src": "Uproot will slow down enemies. Additionally,\nincrease the damage bonus granted by Bullwhip.",
-   "dst": "Uproot가 적을 느리게 합니다. 또한\nBullwhip의 피해 보너스가 증가합니다.",
+   "dst": "Uproot가 적을 둔화시킵니다. 또한\nBullwhip의 피해 보너스가 증가합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3082,7 +3082,7 @@
   },
   "ability-shaman#0181": {
    "src": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ +{~} Jump Height to Self",
-   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ +{~} 자신의 점프 높이",
+   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 자신의 점프 높이 +{~}",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3161,7 +3161,7 @@
   },
   "ability-shaman#0189": {
    "src": "You and any allies within the beam will\nreceive +{~} Overhealth ❤ per hit.\nBonus health decays over {~}s.",
-   "dst": "{c1}광선 안에 있는 당신과 모든 아군은\n타격마다 {c3}추가 체력 {c4}❤{c1}을 {c2}+{~}{c1} 받습니다.\n추가 체력은 {c2}{~}초{c1}에 걸쳐 감소합니다.",
+   "dst": "{c1}광선 안에 있는 자신과 모든 아군은\n타격마다 {c3}추가 체력 {c4}❤{c1}을 {c2}+{~}{c1} 받습니다.\n추가 체력은 {c2}{~}초{c1}에 걸쳐 감소합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3188,7 +3188,7 @@
   },
   "ability-shaman#0191": {
    "src": "When you or your Summons kill an enemy,\nor when you kill a Puppet with Friendly Fire,\ngain +{~} Max Puppets ⚘ for {~}s. (Max +{~})",
-   "dst": "{c1}당신이나 {c2}소환수{c1}가 적을 처치하거나,\n{c3}Friendly Fire{c1}로 {c2}꼭두각시{c1}를 처치하면\n{c5}{~2}초{c1} 동안 {c2}최대 꼭두각시 수 {c4}⚘ {c2}+{~1}{c1}. (최대 +{~3})",
+   "dst": "{c1}자신이나 {c2}소환수{c1}가 적을 처치하거나,\n{c3}Friendly Fire{c1}로 {c2}꼭두각시{c1}를 처치하면\n{c5}{~2}초{c1} 동안 {c2}최대 꼭두각시 수 {c4}⚘ {c2}+{~1}{c1}. (최대 +{~3})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3324,7 +3324,7 @@
   },
   "ability-shaman#0201": {
    "src": "Haul, Blood Connection, and Frog Dance\nlaunch you further.",
-   "dst": "Haul, Blood Connection, Frog Dance가\n당신을 더 멀리 날려 보냅니다.",
+   "dst": "Haul, Blood Connection, Frog Dance가\n자신을 더 멀리 날려 보냅니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3405,7 +3405,7 @@
   },
   "ability-shaman#0208": {
    "src": "Haul slings you upwards\nbefore leaping towards Totem.",
-   "dst": "Haul이 Totem 쪽으로 도약하기 전에\n당신을 위로 쏘아 올립니다.",
+   "dst": "Haul이 Totem 쪽으로 도약하기 전에\n자신을 위로 쏘아 올립니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3444,7 +3444,7 @@
   },
   "ability-shaman#0217": {
    "src": "If your health drops to {~} or less,\nyour Effigies protect you until you\nare above {~} health again.",
-   "dst": "체력이 {~} 이하로 떨어지면\n체력이 다시 {~}을 넘을 때까지\n형상이 당신을 보호합니다.",
+   "dst": "체력이 {~} 이하로 떨어지면\n체력이 다시 {~}를 넘을 때까지\n형상이 당신을 보호합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3878,7 +3878,7 @@
   },
   "ability-shaman#0377": {
    "src": "Entering the {#} Mask of the Heretic restores {~}\nof your Mana and grants a walk speed boost\nthat starts decaying over {~}s after {~}s.",
-   "dst": "{#} 이단자의 가면을 쓸 때 마나를 {~1} 회복하고,\n이동 속도 증가를 얻습니다. 이 증가는 {~3}초 후부터\n{~2}초에 걸쳐 줄어듭니다.",
+   "dst": "{#} 이단자의 가면을 쓸 때 마나를 {~1} 회복하고,\n이동 속도가 증가합니다. 이 효과는 {~3}초 후부터\n{~2}초에 걸쳐 줄어듭니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [

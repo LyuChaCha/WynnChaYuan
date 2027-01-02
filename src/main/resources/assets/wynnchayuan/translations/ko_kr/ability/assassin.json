@@ -132,7 +132,7 @@
   },
   "ability-assassin#0009": {
    "src": "For every {~} or {~} Raw Main Attack Damage you have\nfrom items, gain +{~}/{~}s Poison Damage. (Max {~}/{~}s)",
-   "dst": "{c1}아이템의 {c2}고정값{c1} 기본 공격 피해 {c2}{~}{c1} 또는 {c2}{~}{c1}마다\n독 피해 {c2}+{~}/{~}초{c1}를 얻습니다. (최대 {~}/{~}초)",
+   "dst": "{c1}아이템의 기본 공격 피해 {c2}{~}{c1} 또는 {c2}고정값{c1} {c2}{~}{c1}마다\n독 피해 {c2}+{~}/{~}초{c1}를 얻습니다. (최대 {~}/{~}초)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1681,7 +1681,7 @@
   },
   "ability-assassin#0122": {
    "src": "Detonating {~}+ Tricks {#} on enemies will\ntemporarily reduce their damage.",
-   "dst": "적에게 쌓인 속임수 {~}+ {#}를 폭발시키면\n적의 피해를 일시적으로 낮춥니다.",
+   "dst": "적에게 쌓인 속임수 {#}를 {~}개 이상 폭발시키면\n적의 피해를 일시적으로 낮춥니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1747,7 +1747,7 @@
   },
   "ability-assassin#0127": {
    "src": "Confused {#} enemies take +{~} more",
-   "dst": "혼란 {#} 상태의 적은 자신에게서 +{~} 더 많은",
+   "dst": "혼란 {#} 상태의 적은 당신에게서 +{~} 더 많은",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1762,7 +1762,7 @@
   },
   "ability-assassin#0128": {
    "src": "Detonating {~}+ Tricks {#} on enemies\nwill make them Confused {#}.",
-   "dst": "적에게 쌓인 속임수 {~}+ {#}를 폭발시키면\n혼란 {#} 상태로 만듭니다.",
+   "dst": "적에게 쌓인 속임수 {#}를 {~}개 이상 폭발시키면\n혼란 {#} 상태로 만듭니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1995,7 +1995,7 @@
   },
   "ability-assassin#0146": {
    "src": "Contaminated {#} enemies take +{~} more",
-   "dst": "오염 {#} 상태의 적은 자신에게서 +{~} 더 많은",
+   "dst": "오염 {#} 상태의 적은 당신에게서 +{~} 더 많은",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2010,7 +2010,7 @@
   },
   "ability-assassin#0147": {
    "src": "Detonating {~}+ Tricks {#} on enemies\nContaminates {#} them with toxic ooze.",
-   "dst": "적에게 쌓인 속임수 {~}+ {#}를 폭발시키면\n독성 점액으로 오염 {#}시킵니다.",
+   "dst": "적에게 쌓인 속임수 {#}를 {~}개 이상 폭발시키면\n독성 점액으로 오염 {#}시킵니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2161,7 +2161,7 @@
   },
   "ability-assassin#0158": {
    "src": "When entering and exiting Vanish, become immune to\nknockback and gain resistance for a brief moment.",
-   "dst": "Vanish에 들어가거나 나올 때 잠시 넉백에\n면역이 되고 저항을 얻습니다.",
+   "dst": "Vanish에 들어가거나 나올 때 잠시 밀쳐내기에\n면역이 되고 저항을 얻습니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2309,7 +2309,7 @@
   },
   "ability-assassin#0169": {
    "src": "Enkindled {#} enemies take +{~} more",
-   "dst": "점화 {#} 상태의 적은 자신에게서 +{~} 더 많은",
+   "dst": "점화 {#} 상태의 적은 당신에게서 +{~} 더 많은",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2488,7 +2488,7 @@
   },
   "ability-assassin#0182": {
    "src": "After spending {~} Mana or gaining {~} Momentum {#},\nan area underneath you blooms and damages\nenemies below it every {~}s.",
-   "dst": "{c1}마나를 {c2}{~}{c1} 소모하거나 {c3}기세 {#}{c1}를 {c2}{~}{c1} 얻으면\n발밑의 영역이 피어나 {c2}{~}초{c1}마다\n그 위의 적에게 피해를 줍니다.",
+   "dst": "{c1}마나를 {c2}{~}{c1} 소모하거나 {c3}기세 {#}{c1}를 {c2}{~}{c1} 얻으면\n발밑의 영역이 피어나 {c2}{~}초{c1}마다\n그 아래의 적에게 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2543,7 +2543,7 @@
   },
   "ability-assassin#0186": {
    "src": "Detonating {~}+ Tricks {#} on enemies will\nmake them {~} Drained {#} and take\n+{~} more {#} Water damage from you.",
-   "dst": "적에게 쌓인 속임수 {~}+ {#}를 폭발시키면\n{~} 고갈 {#} 상태로 만들고, 자신에게서\n+{~} 더 많은 {#} 물 피해를 받게 합니다.",
+   "dst": "적에게 쌓인 속임수 {#}를 {~}개 이상 폭발시키면\n고갈 {#} {~} 상태로 만들고, 당신에게서\n+{~} 더 많은 {#} 물 피해를 받게 합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3019,7 +3019,7 @@
   },
   "ability-assassin#0221": {
    "src": "Enemies suffering from Hypoxia {#}\nare slowed by {~} and take +{~}\nmore {#} Air damage from you.",
-   "dst": "저산소 {#} 상태의 적은\n{~} 둔화되고 자신에게서 +{~}\n더 많은 {#} 바람 피해를 받습니다.",
+   "dst": "저산소 {#} 상태의 적은\n{~} 둔화되고 당신에게서 +{~}\n더 많은 {#} 바람 피해를 받습니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3205,7 +3205,7 @@
   },
   "ability-assassin#0234": {
    "src": "If cast while in Vanish,\nSpin Attack will consume all\nMarks {#} from nearby enemies.\nFor every {~} Mark {#} consumed,\nsummon a Knife. (Max {~} Knives)",
-   "dst": "Vanish 중에 시전하면\nSpin Attack이 주변 적의\n표식 {#}을 모두 소모합니다.\n표식 {#}{~}개를 소모할 때마다\n단검을 소환합니다. (최대 단검 {~}개)",
+   "dst": "Vanish 중에 시전하면\nSpin Attack이 주변 적의\n표식 {#}을 모두 소모합니다.\n표식 {#} {~}개를 소모할 때마다\n단검을 소환합니다. (최대 단검 {~}개)",
    "role": "desc",
    "kind": "block",
    "ctx": [
