@@ -1,6 +1,8 @@
 package com.wynnchayuan.translate;
 
 import com.wynnchayuan.ModConfig;
+import com.wynnchayuan.render.TooltipPanel;
+import net.minecraft.network.chat.Component;
 
 import java.nio.file.Path;
 import java.util.List;
@@ -29,6 +31,22 @@ public final class NameOriginalTailTest {
         String plain = TemplateLookup.lookup("Defective Sunstar", tw);
         check("★ 不是 Shiny 的也一樣（實際 " + plain + "）",
               plain != null && plain.contains("(Defective Sunstar)"));
+
+        for (boolean abilities : new boolean[] {false, true}) {
+            tw.setAbilityNamesWithOriginal(abilities);
+            for (String row : List.of("Shiny Guardian [69.8%]", "Shiny Guardian",
+                    "Shiny Sunstar [69.8%]")) {
+                String original = row.replace(" [69.8%]", "");
+                String tail = row.substring(original.length());
+                List<Component> lines = TooltipPanel.translateLines(
+                        List.of(Component.literal(row), Component.literal(row)), tw);
+                String drawn = lines.isEmpty() ? "" : lines.get(lines.size() - 1).getString();
+                check("★ 括號裡的原文不會再翻一次：" + row + "（實際 " + drawn + "）",
+                      drawn.endsWith(" (" + original + ")" + tail)
+                              && drawn.indexOf('(') == drawn.lastIndexOf('('));
+            }
+        }
+        tw.setAbilityNamesWithOriginal(false);
 
         tw.setNameMode(ModConfig.ItemNames.ON);
         String shown = tw.lookup("Shiny Sunstar [{~}]");
