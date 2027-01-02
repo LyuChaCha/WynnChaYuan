@@ -161,11 +161,12 @@ final class TermSubstitution {
     }
 
     // 譯文另外寫了英文名詞時，同字的一般用字（distorting → 扭曲）不能先把名詞的顏色搶走；插一個空的顏色結尾讓它比對不到
-    static String shieldCommonWords(String source, String translated, TranslationStore store) {
-        if (store == null || source == null || translated == null) {
-            return translated;
+    static String[] shieldCommonWords(String source, String[] lines, TranslationStore store) {
+        if (store == null || source == null) {
+            return lines;
         }
         String flat = source.replace(LineTranslator.NEWLINE, ' ');
+        String translated = String.join(LineTranslator.NL, lines);
         Set<String> words = new LinkedHashSet<>();
         int from = 0;
         TranslationStore.Term term;
@@ -173,34 +174,40 @@ final class TermSubstitution {
             from = term.end();
             String name = translated.substring(term.start(), term.end());
             String word = term.translation();
-            if (word.length() > 1 && !word.contains(name) && namesAllWritten(flat, translated, name)) {
+            if (word.length() > 1 && !word.contains(name)
+                    && !translated.contains(" (" + name + ")") && namesAllWritten(flat, translated, name)) {
                 words.add(word);
             }
         }
-        String out = translated;
+        String[] out = lines;
         for (String word : words) {
             out = shield(out, word);
         }
         return out;
     }
 
-    private static String shield(String text, String word) {
-        StringBuilder out = new StringBuilder(text.length());
+    private static String[] shield(String[] lines, String word) {
+        String[] out = new String[lines.length];
         boolean forced = false;
-        for (int i = 0; i < text.length(); ) {
-            ColourTemplate.Token colour = ColourTemplate.colourToken(text, i);
-            if (colour != null) {
-                forced = colour.index() != 0;
-                out.append(colour.text());
-                i += colour.text().length();
-            } else if (!forced && text.startsWith(word, i)) {
-                out.append(word, 0, 1).append(ColourTemplate.COLOR_END).append(word, 1, word.length());
-                i += word.length();
-            } else {
-                out.append(text.charAt(i++));
+        for (int line = 0; line < lines.length; line++) {
+            String text = lines[line];
+            StringBuilder made = new StringBuilder(text.length());
+            for (int i = 0; i < text.length(); ) {
+                ColourTemplate.Token colour = ColourTemplate.colourToken(text, i);
+                if (colour != null) {
+                    forced = colour.index() != 0;
+                    made.append(colour.text());
+                    i += colour.text().length();
+                } else if (!forced && text.startsWith(word, i)) {
+                    made.append(word, 0, 1).append(ColourTemplate.COLOR_END).append(word, 1, word.length());
+                    i += word.length();
+                } else {
+                    made.append(text.charAt(i++));
+                }
             }
+            out[line] = made.toString();
         }
-        return out.toString();
+        return out;
     }
 
     static List<LineParts.Piece> withTranslations(List<LineParts.Piece> accents,

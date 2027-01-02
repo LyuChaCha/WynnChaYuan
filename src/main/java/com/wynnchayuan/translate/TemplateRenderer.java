@@ -126,9 +126,8 @@ final class TemplateRenderer {
         accents.addAll(StyledRebuilder.wholeLineAccents(parts, allRuns, translated, blockStyle, accents));
         accents.addAll(StyledRebuilder.bracketAccents(allRuns, translated, blockStyle));
 
-        String shielded = TermSubstitution.shieldCommonWords(sourceOf(parts),
-                String.join(LineTranslator.NL, translated), store);
-        String[] flowed = keepAccentsWhole(shielded.split(LineTranslator.NL, -1), accents);
+        String[] flowed = keepAccentsWhole(
+                TermSubstitution.shieldCommonWords(sourceOf(parts), translated, store), accents);
         accents.addAll(halvesAcrossBreaks(flowed, accents));
         flowed = TermSubstitution.forcedTerms(flowed, store);
 
