@@ -87,6 +87,7 @@ final class BlockTranslator {
         FlowedDebug.note(run, extra.isEmpty() ? null : extra.get(0).text(),
                          labelStyleOf(run.get(0)), dominantStyle(parts));
         if (TextWrapper.needsWrap(translated, run.size(), flowed)) {
+            translated = TermSubstitution.shieldCommonWords(template, new String[] {translated}, store)[0];
             String swapped = TermSubstitution.termsWithin(translated, store);
             if (swapped != null) {
                 translated = swapped;

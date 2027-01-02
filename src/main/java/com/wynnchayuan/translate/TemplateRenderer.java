@@ -26,14 +26,7 @@ final class TemplateRenderer {
         if (store == null || parts.isEmpty()) {
             return;
         }
-        StringBuilder src = new StringBuilder();
-        for (LineParts part : parts) {
-            if (src.length() > 0) {
-                src.append(LineTranslator.NEWLINE);
-            }
-            src.append(part.template());
-        }
-        String key = src.toString().strip();
+        String key = sourceOf(parts).strip();
         if (UnappliedAudit.asked(key)) {
             return;
         }
@@ -41,6 +34,17 @@ final class TemplateRenderer {
         if (corpus != null && !corpus.isBlank()) {
             UnappliedAudit.note(key, corpus);
         }
+    }
+
+    private static String sourceOf(List<LineParts> parts) {
+        StringBuilder src = new StringBuilder();
+        for (LineParts part : parts) {
+            if (src.length() > 0) {
+                src.append(LineTranslator.NEWLINE);
+            }
+            src.append(part.template());
+        }
+        return src.toString();
     }
 
     static Component rebuild(String translated, LineParts parts,
@@ -122,7 +126,8 @@ final class TemplateRenderer {
         accents.addAll(StyledRebuilder.wholeLineAccents(parts, allRuns, translated, blockStyle, accents));
         accents.addAll(StyledRebuilder.bracketAccents(allRuns, translated, blockStyle));
 
-        String[] flowed = keepAccentsWhole(translated, accents);
+        String[] flowed = keepAccentsWhole(
+                TermSubstitution.shieldCommonWords(sourceOf(parts), translated, store), accents);
         accents.addAll(halvesAcrossBreaks(flowed, accents));
         flowed = TermSubstitution.forcedTerms(flowed, store);
 
