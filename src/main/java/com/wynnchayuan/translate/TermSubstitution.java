@@ -5,7 +5,9 @@ import com.wynnchayuan.capture.LineParts;
 import com.wynnchayuan.translate.ColumnAligner.Piece;
 
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
 import java.util.function.ToIntFunction;
 
 final class TermSubstitution {
@@ -135,6 +137,70 @@ final class TermSubstitution {
             }
         }
         return null;
+    }
+
+    static boolean namesAllWritten(String source, String translated, String name) {
+        int written = countName(translated, name, false);
+        return written > 0 && written >= countName(source, name, true);
+    }
+
+    private static int countName(String text, String name, boolean plurals) {
+        int count = 0;
+        for (int at = text.indexOf(name); at >= 0; at = text.indexOf(name, at + name.length())) {
+            int end = at + name.length();
+            if (plurals && end < text.length() && text.charAt(end) == 's') {
+                end++;
+            }
+            boolean head = at > 0 && Character.isLetter(text.charAt(at - 1));
+            boolean tail = end < text.length() && Character.isLetter(text.charAt(end));
+            if (!head && !tail) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    // 譯文另外寫了英文名詞時，同字的一般用字（distorting → 扭曲）不能先把名詞的顏色搶走；插一個空的顏色結尾讓它比對不到
+    static String shieldCommonWords(String source, String translated, TranslationStore store) {
+        if (store == null || source == null || translated == null) {
+            return translated;
+        }
+        String flat = source.replace(LineTranslator.NEWLINE, ' ');
+        Set<String> words = new LinkedHashSet<>();
+        int from = 0;
+        TranslationStore.Term term;
+        while (from < translated.length() && (term = store.findTerm(translated, from)) != null) {
+            from = term.end();
+            String name = translated.substring(term.start(), term.end());
+            String word = term.translation();
+            if (word.length() > 1 && !word.contains(name) && namesAllWritten(flat, translated, name)) {
+                words.add(word);
+            }
+        }
+        String out = translated;
+        for (String word : words) {
+            out = shield(out, word);
+        }
+        return out;
+    }
+
+    private static String shield(String text, String word) {
+        StringBuilder out = new StringBuilder(text.length());
+        boolean forced = false;
+        for (int i = 0; i < text.length(); ) {
+            ColourTemplate.Token colour = ColourTemplate.colourToken(text, i);
+            if (colour != null) {
+                forced = colour.index() != 0;
+                out.append(colour.text());
+                i += colour.text().length();
+            } else if (!forced && text.startsWith(word, i)) {
+                out.append(word, 0, 1).append(ColourTemplate.COLOR_END).append(word, 1, word.length());
+                i += word.length();
+            } else {
+                out.append(text.charAt(i++));
+            }
+        }
+        return out.toString();
     }
 
     static List<LineParts.Piece> withTranslations(List<LineParts.Piece> accents,

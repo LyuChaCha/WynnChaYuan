@@ -159,7 +159,7 @@ final class ItemNameRules {
         String text = hit;
         while (found.find()) {
             String name = found.group();
-            if (text.contains("(" + name + ")")) {
+            if (text.contains("(" + name + ")") || TermSubstitution.namesAllWritten(key, hit, name)) {
                 continue;
             }
             String best = null;

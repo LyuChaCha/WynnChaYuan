@@ -4,9 +4,11 @@ import com.wynnchayuan.ModConfig;
 import com.wynnchayuan.game.Game;
 import com.wynntils.core.text.StyledText;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
+import net.minecraft.resources.Identifier;
 
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -65,6 +67,7 @@ public final class AbilityNameOriginalTest {
         inDescription(store, "技能樹說明", greyBlock(SUNFLARE_TREE_ROWS), false);
         writtenOutNames(store);
         alreadyAppended(corpus, store);
+        sameWordInProse(store);
 
         finish();
     }
@@ -303,6 +306,82 @@ public final class AbilityNameOriginalTest {
         check("★ 譯文本來就寫了「譯名 (原文)」：不再附第二次（" + got + "）",
                 got.contains(term + " (" + TERM + ")")
                         && got.indexOf(TERM) == got.lastIndexOf(TERM));
+    }
+
+    private static final int TERM_COLOUR = 0x55FFFF;
+
+    private static List<StyledText> riftspawnBlock() {
+        List<StyledText> out = new ArrayList<>();
+        String[][] rows = {
+            {"The ", "*Riftspawn", " shoots homing distorting"},
+            {"blasts to nearby enemies every 0.5s,"},
+            {"dealing damage and increasing your"},
+            {"*Distortion", " ", "#\uE035", " by +1."},
+        };
+        for (String[] row : rows) {
+            MutableComponent line = Component.empty();
+            for (String piece : row) {
+                boolean term = piece.startsWith("*");
+                boolean icon = piece.startsWith("#");
+                Style style = Style.EMPTY.withColor(TextColor.fromRgb(term ? TERM_COLOUR : BODY_COLOUR));
+                line.append(Component.literal(term || icon ? piece.substring(1) : piece).withStyle(
+                        icon ? style.withFont(new FontDescription.Resource(
+                                Identifier.withDefaultNamespace("common"))) : style));
+            }
+            out.add(StyledText.fromComponent(line));
+        }
+        return out;
+    }
+
+    private static void sameWordInProse(TranslationStore store) {
+        String term = store.lookupTerm("Distortion");
+        String prose = term + "彈";
+        for (boolean original : new boolean[] {false, true}) {
+            store.setAbilityNamesWithOriginal(original);
+            try {
+                String mode = original ? "開著" : "關著";
+                List<StyledText> block = riftspawnBlock();
+                List<Component> made = LineTranslator.translateBlock(block, store,
+                        new boolean[block.size()]);
+                String flat = join(made).replace("\n", "");
+                String shown = original ? term + " (Distortion)" : term;
+                check("★ " + mode + "：「" + prose + "」沒有被拆開（" + flat + "）", flat.contains(prose));
+                check("★ " + mode + "：「" + prose + "」是說明的顏色",
+                        Integer.valueOf(BODY_COLOUR).equals(colourOf(made, prose)));
+                check("★ " + mode + "：效果名「" + shown + "」整個是效果的顏色",
+                        flat.contains("你的" + shown)
+                                && Integer.valueOf(TERM_COLOUR).equals(colourAfter(made, "你的", 0))
+                                && Integer.valueOf(TERM_COLOUR).equals(
+                                        colourAfter(made, "你的", shown.length() - 1)));
+                check(mode + "：原文附的次數", flat.split("Distortion", -1).length - 1 == (original ? 1 : 0));
+            } finally {
+                store.setAbilityNamesWithOriginal(false);
+            }
+        }
+    }
+
+    private static Integer colourAfter(List<Component> lines, String lead, int offset) {
+        for (Component line : lines) {
+            int at = line.getString().indexOf(lead);
+            if (at >= 0) {
+                return colourAt(line, at + lead.length() + offset);
+            }
+        }
+        return null;
+    }
+
+    private static Integer colourAt(Component line, int at) {
+        int[] pos = {0};
+        Integer[] found = {null};
+        Game.get().visit(line, (style, piece) -> {
+            int start = pos[0];
+            pos[0] += piece.length();
+            if (found[0] == null && at >= start && at < pos[0]) {
+                found[0] = style.getColor() == null ? null : style.getColor().getValue();
+            }
+            return Optional.empty();
+        }, Style.EMPTY);
+        return found[0];
     }
 
     private static List<StyledText> greyBlock(String[] rows) {
