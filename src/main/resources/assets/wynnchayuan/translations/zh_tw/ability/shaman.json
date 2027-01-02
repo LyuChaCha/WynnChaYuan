@@ -3028,16 +3028,16 @@
    "code": "SHAMAN-P7-R03-C06"
   },
   "ability-shaman#0177": {
-   "src": "Your Main Attack will now inflict enemies\nwith Bleeding {#} for +{~}s.",
-   "dst": "{c1}你的{c2}普攻{c1}會為敵人附加 {c4}{~} 秒{c1}的 {c3}失血 {#}{c1}。",
+   "src": "Your Main Attack will now inflict enemies\nwith Bleeding {#} for +{~}s. (Max {~}s)",
+   "dst": "{c1}你的{c2}普攻{c1}會為敵人附加\n{c5}{~} 秒{c1}的 {c3}失血 {#}{c1}。{c6}(最多 {~} 秒){/}",
    "role": "desc",
    "kind": "block",
    "ctx": [
     "shaman/Sanguine Strike"
    ],
    "lines": 2,
-   "flat": "Your Main Attack will now inflict enemies with Bleeding {#} for +{~}s.",
-   "_raw": "Your Main Attack will now inflict enemies\nwith Bleeding  for +2s.",
+   "flat": "Your Main Attack will now inflict enemies with Bleeding {#} for +{~}s. (Max {~}s)",
+   "_raw": "Your Main Attack will now inflict enemies\nwith Bleeding  for +3s. (Max 6s)",
    "tree": "04/shaman/07/003/006",
    "ability": "Sanguine Strike",
    "code": "SHAMAN-P7-R03-C06"
@@ -4042,6 +4042,121 @@
    "tree": "04/shaman/03/004/000",
    "ability": "Nature's Jolt",
    "code": "SHAMAN-P3-R04-C00"
+  },
+  "ability-shaman#0389": {
+   "src": "{#} Lunatic: +{~} Damage Bonus ({#}) to Allies",
+   "dst": "{#} 赤狂: +{~} 友軍傷害加成 ({#})",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "shaman/Tribal Chants",
+    "shaman/Chorus of the Ancients"
+   ],
+   "_raw": " Lunatic: +15% Damage Bonus () to Allies",
+   "tree": "04/shaman/06/001/004",
+   "ability": "Tribal Chants、Chorus of the Ancients",
+   "code": "SHAMAN-P6-R01-C04"
+  },
+  "ability-shaman#0390": {
+   "src": "{#} Effect: +{~} Damage Bonus ({#}) to Puppets",
+   "dst": "{#} 效果: +{~} 人偶傷害加成 ({#})",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "shaman/Friendly Fire"
+   ],
+   "_raw": " Effect: +10% Damage Bonus () to Puppets",
+   "tree": "04/shaman/06/004/002",
+   "ability": "Friendly Fire",
+   "code": "SHAMAN-P6-R04-C02"
+  },
+  "ability-shaman#0391": {
+   "src": "{#} Total Damage: {~} (of your DPS, per Surge)",
+   "dst": "{#} 總傷害: {~} (你的每秒傷害，每層 Surge)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "{#} Total Damage: {~} (of your DPS, per Surge)"
+  },
+  "ability-shaman#0392": {
+   "src": "{#} Total Damage: {~} (of your DPS, per Static)",
+   "dst": "{#} 總傷害: {~} (你的每秒傷害，每層 Static)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "{#} Total Damage: {~} (of your DPS, per Static)"
+  },
+  "ability-shaman#0393": {
+   "src": "{#} Total Damage: {~} (per Bolt)",
+   "dst": "{#} 總傷害: {~} (每道飛矢)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "{#} Total Damage: {~} (per Bolt)"
+  },
+  "ability-shaman#0394": {
+   "src": "{#} Ricochet Range: {~} Blocks",
+   "dst": "{#} 彈射距離: {~} 格",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "{#} Ricochet Range: {~} Blocks"
+  },
+  "ability-shaman#0395": {
+   "src": "{#} Max Duration: {~}s",
+   "dst": "{#} 最大持續時間: {~} 秒",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "{#} Max Duration: {~}s"
+  },
+  "ability-shaman#0396": {
+   "src": "{#} Total Damage: {~} (of your DPS, as Main Attack\ndamage)",
+   "dst": "{#} 總傷害: {~} (你的每秒傷害，\n視為普攻傷害)",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 2,
+   "flat": "{#} Total Damage: {~} (of your DPS, as Main Attack damage)"
+  },
+  "ability-shaman#0397": {
+   "src": "({#}Thunder: {~})",
+   "dst": "({#}雷屬性傷害: {~})",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "({#}Thunder: {~})"
+  },
+  "ability-shaman#0398": {
+   "src": "(Damage is split between beams)",
+   "dst": "(傷害由各道光束均分)",
+   "role": "desc",
+   "kind": "sentence",
+   "ctx": [
+    "shaman"
+   ],
+   "lines": 1,
+   "flat": "(Damage is split between beams)"
   }
  }
 }

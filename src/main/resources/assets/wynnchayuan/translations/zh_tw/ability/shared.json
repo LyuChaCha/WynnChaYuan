@@ -984,6 +984,34 @@
    "tree": "01/mage/06/001/006",
    "ability": "Arcane Speed、Tribal Chants",
    "code": "MAGE-P6-R01-C06"
+  },
+  "ability-shared#0075": {
+   "src": "{#} Effect: +{~} Damage Bonus ({#}) to Allies",
+   "dst": "{#} 效果: +{~} 傷害加成 ({#}) 給友軍",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "shaman/Vengeful Spirit",
+    "warrior/Emboldening Cry"
+   ],
+   "_raw": " Effect: +20% Damage Bonus () to Allies",
+   "tree": "00/warrior/05/005/008",
+   "ability": "Vengeful Spirit、Emboldening Cry",
+   "code": "WARRIOR-P5-R05-C08"
+  },
+  "ability-shared#0076": {
+   "src": "{#} Effect: +{~} Damage Bonus ({#}) to Self",
+   "dst": "{#} 效果: +{~} 傷害加成 ({#}) 給自己",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "warrior/Armour Breaker",
+    "assassin/Aerial Ace"
+   ],
+   "_raw": " Effect: +30% Damage Bonus () to Self",
+   "tree": "00/warrior/06/002/001",
+   "ability": "Armour Breaker、Aerial Ace",
+   "code": "WARRIOR-P6-R02-C01"
   }
  }
 }

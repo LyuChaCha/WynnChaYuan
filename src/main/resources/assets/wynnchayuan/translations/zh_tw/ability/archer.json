@@ -370,16 +370,16 @@
    "code": "ARCHER-P2-R03-C06"
   },
   "ability-archer#0026": {
-   "src": "Forms a shield around you that slightly reduces\nthe damage you take. Being hit will consume one\ncharge of the shield. Enemies that get too close\nwill take damage and be knocked away. ({~} charges)",
-   "dst": "用箭矢在你周圍形成護盾，稍微減少你\n受到的傷害。被擊中會消耗護盾\n的其中一根箭矢。同時離你太近的敵人會\n受到傷害並被擊退。 ({~} 根箭矢)",
+   "src": "Forms a shield around you that reduces the\ndamage you take and pushes enemies away.",
+   "dst": "用箭矢在你周圍形成護盾，\n減少你受到的傷害並擊退敵人。",
    "role": "desc",
    "kind": "block",
    "ctx": [
     "archer/Arrow Shield"
    ],
-   "lines": 4,
-   "flat": "Forms a shield around you that slightly reduces the damage you take. Being hit will consume one charge of the shield. Enemies that get too close will take damage and be knocked away. ({~} charges)",
-   "_raw": "Forms a shield around you that slightly reduces\nthe damage you take. Being hit will consume one\ncharge of the shield. Enemies that get too close\nwill take damage and be knocked away. (3 charges)",
+   "lines": 2,
+   "flat": "Forms a shield around you that reduces the damage you take and pushes enemies away.",
+   "_raw": "Forms a shield around you that reduces the\ndamage you take and pushes enemies away.",
    "tree": "02/archer/02/003/006",
    "ability": "Arrow Shield",
    "code": "ARCHER-P2-R03-C06"
@@ -1406,7 +1406,7 @@
    "code": "ARCHER-P5-R04-C01"
   },
   "ability-archer#0104": {
-   "src": "Casting Arrow Storm will cause them to\nshoot {~}x faster while Arrow Storm is active",
+   "src": "Casting Arrow Storm will cause them to\nshoot {~}x faster while Arrow Storm is active.",
    "dst": "施放 Arrow Storm 會讓它們在 Arrow Storm\n持續期間內射擊速度提高至 {~} 倍。",
    "role": "desc",
    "kind": "block",
@@ -1414,8 +1414,8 @@
     "archer/Divine Intervention"
    ],
    "lines": 2,
-   "flat": "Casting Arrow Storm will cause them to shoot {~}x faster while Arrow Storm is active",
-   "_raw": "Casting Arrow Storm will cause them to\nshoot 1.5x faster while Arrow Storm is active",
+   "flat": "Casting Arrow Storm will cause them to shoot {~}x faster while Arrow Storm is active.",
+   "_raw": "Casting Arrow Storm will cause them to\nshoot 1.5x faster while Arrow Storm is active.",
    "tree": "02/archer/05/004/001",
    "ability": "Divine Intervention",
    "code": "ARCHER-P5-R04-C01"
@@ -3390,6 +3390,51 @@
    "role": "desc",
    "kind": "sentence",
    "ctx": ["archer/Controlled Blast"]
+  },
+  "ability-archer#0263": {
+   "src": "Starts with {~} charges and loses a charge\nwhen getting hit or pushing enemies.",
+   "dst": "{c1}護盾最初有 {c2}{~} 層{c1}充能，\n被擊中或擊退敵人時會失去一層。",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "archer/Arrow Shield"
+   ],
+   "lines": 2,
+   "flat": "Starts with {~} charges and loses a charge when getting hit or pushing enemies.",
+   "_raw": "Starts with 3 charges and loses a charge\nwhen getting hit or pushing enemies.",
+   "tree": "02/archer/02/003/006",
+   "ability": "Arrow Shield",
+   "code": "ARCHER-P2-R03-C06"
+  },
+  "ability-archer#0264": {
+   "src": "Your spells, sharpshooter abilities,\nand Main Attacks deal more damage\nfor each Focus {#} you have.",
+   "dst": "{c1}每擁有一層{c3}專注{c1} {#}，\n你的法術、神射手技能\n和{c2}普攻{c1}就會造成更多傷害。",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "archer/Focus"
+   ],
+   "lines": 3,
+   "flat": "Your spells, sharpshooter abilities, and Main Attacks deal more damage for each Focus {#} you have.",
+   "_raw": "Your spells, sharpshooter abilities,\nand Main Attacks deal more damage\nfor each Focus  you have.",
+   "tree": "02/archer/04/001/008",
+   "ability": "Focus",
+   "code": "ARCHER-P4-R01-C08"
+  },
+  "ability-archer#0265": {
+   "src": "{#} Area of Effect: {~} Blocks >(Circle-Shaped)",
+   "dst": "{#} 技能範圍: {~} 格 (圓形)",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "archer/Rusted Maw"
+   ],
+   "lines": 1,
+   "flat": "{#} Area of Effect: {~} Blocks >(Circle-Shaped)",
+   "_raw": " Area of Effect: 2.5 Blocks >(Circle-Shaped)",
+   "tree": "02/archer/06/001/003",
+   "ability": "Rusted Maw",
+   "code": "ARCHER-P6-R01-C03"
   }
  }
 }
