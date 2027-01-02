@@ -391,16 +391,16 @@
    "code": "MAGE-P3-R03-C01"
   },
   "ability-mage#0026": {
-   "src": "Arcane Transfer will damage nearby\nenemies when transferring {~}+ Mana.",
-   "dst": "{c1}祕法回流{c2}提取{c3}至少 {~}{c2} 魔力時，對附近的敵方造成傷害。",
+   "src": "Arcane Transfer will damage nearby\nenemies when transferring {~}+ Mana,\nand deals the damage instantly.",
+   "dst": "{c1}祕法回流{c2}提取{c3}至少 {~}{c2} 魔力時，\n會對附近的敵人造成傷害，\n而且所有傷害會在瞬間打完。",
    "role": "desc",
    "kind": "block",
    "ctx": [
     "mage/Sunshower"
    ],
-   "lines": 2,
-   "flat": "Arcane Transfer will damage nearby enemies when transferring {~}+ Mana.",
-   "_raw": "Arcane Transfer will damage nearby\nenemies when transferring 30+ Mana.",
+   "lines": 3,
+   "flat": "Arcane Transfer will damage nearby enemies when transferring {~}+ Mana, and deals the damage instantly.",
+   "_raw": "Arcane Transfer will damage nearby\nenemies when transferring 30+ Mana,\nand deals the damage instantly.",
    "tree": "01/mage/03/003/001",
    "ability": "Sunshower",
    "code": "MAGE-P3-R03-C01"
@@ -546,31 +546,31 @@
    "code": "MAGE-P4-R01-C00"
   },
   "ability-mage#0039": {
-   "src": "When casting Meteor, instead summon\n{~} orbs of light with {~} Health that will\nattack when you use your Main Attack.",
-   "dst": "施放 Meteor 時改為召喚 {~1} 顆\n擁有 {~2} 點生命的光球；當你使用普攻時，\n它們會跟著攻擊。",
+   "src": "When casting Meteor, instead summon {~} orbs\nof light with {~} of your max health that will\nattack when you use your Main Attack.",
+   "dst": "{c1}施放{c2}隕石{c1}時改為召喚 {c3}{~1} 顆{c1}光球，\n每顆擁有你最大生命值 {c3}{~2}{c1} 的生命。\n當你使用{c2}普攻{c1}時，它們會跟著攻擊。",
    "role": "desc",
    "kind": "block",
    "ctx": [
     "mage/Ophanim"
    ],
    "lines": 3,
-   "flat": "When casting Meteor, instead summon {~} orbs of light with {~} Health that will attack when you use your Main Attack.",
-   "_raw": "When casting Meteor, instead summon\n2 orbs of light with 200 Health that will\nattack when you use your Main Attack.",
+   "flat": "When casting Meteor, instead summon {~} orbs of light with {~} of your max health that will attack when you use your Main Attack.",
+   "_raw": "When casting Meteor, instead summon 2 orbs\nof light with 40% of your max health that will\nattack when you use your Main Attack.",
    "tree": "01/mage/04/001/000",
    "ability": "Ophanim",
    "code": "MAGE-P4-R01-C00"
   },
   "ability-mage#0040": {
-   "src": "When they damage an enemy, they lose {~}\nof their Health. They can be healed back.",
-   "dst": "它們每對敵人造成一次傷害，就會失去 {~}\n的生命。它們可以被治療回來。",
+   "src": "When they damage an enemy, they lose {~}\nof their health. They can be healed back.",
+   "dst": "{c1}光球每對敵人造成一次傷害，就會失去 {c2}{~}{c1} 的生命，\n可以透過治療恢復。",
    "role": "desc",
    "kind": "block",
    "ctx": [
     "mage/Ophanim"
    ],
    "lines": 2,
-   "flat": "When they damage an enemy, they lose {~} of their Health. They can be healed back.",
-   "_raw": "When they damage an enemy, they lose 20%\nof their Health. They can be healed back.",
+   "flat": "When they damage an enemy, they lose {~} of their health. They can be healed back.",
+   "_raw": "When they damage an enemy, they lose 12%\nof their health. They can be healed back.",
    "tree": "01/mage/04/001/000",
    "ability": "Ophanim",
    "code": "MAGE-P4-R01-C00"
@@ -3295,6 +3295,64 @@
    "role": "desc",
    "kind": "sentence",
    "ctx": ["mage/Void Acceleration"]
+  },
+  "ability-mage#0253": {
+   "src": "Heal emits a strong light,\ndamaging nearby enemies\nevery {~}s.",
+   "dst": "{c1}治療{c2}會散發強光，\n每 {c3}{~} 秒{c2}對附近的敵人\n造成傷害。",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "mage/Sunshower"
+   ],
+   "lines": 3,
+   "flat": "Heal emits a strong light, damaging nearby enemies every {~}s.",
+   "_raw": "Heal emits a strong light,\ndamaging nearby enemies\nevery 0.25s.",
+   "tree": "01/mage/03/003/001",
+   "ability": "Sunshower",
+   "code": "MAGE-P3-R03-C01"
+  },
+  "ability-mage#0254": {
+   "src": "Sunshower now deals damage every {~}s,\nbut only lasts for {~} of Heal's duration.",
+   "dst": "{c1}太陽雨{c2}改為每 {c3}{~1} 秒{c2}造成一次傷害，\n但持續時間只有{c1}治療{c2}的 {c3}{~2}{c2}。",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "mage/Searing Light"
+   ],
+   "lines": 2,
+   "flat": "Sunshower now deals damage every {~}s, but only lasts for {~} of Heal's duration.",
+   "_raw": "Sunshower now deals damage every 0.15s,\nbut only lasts for 60% of Heal's duration.",
+   "tree": "01/mage/06/005/001",
+   "ability": "Searing Light",
+   "code": "MAGE-P6-R05-C01"
+  },
+  "ability-mage#0255": {
+   "src": "Increase the health of your orbs from\nOphanim by +{~} and reduce the damage\nthey take when attacking by -{~}.",
+   "dst": "{c2}奧法尼姆{c1}的光球生命增加 {c3}{~1}{c1}，\n光球攻擊時消耗的生命\n減少 {c3}{~2}{c1}。",
+   "role": "desc",
+   "kind": "block",
+   "ctx": [
+    "mage/Everlasting Light"
+   ],
+   "lines": 3,
+   "flat": "Increase the health of your orbs from Ophanim by +{~} and reduce the damage they take when attacking by -{~}.",
+   "_raw": "Increase the health of your orbs from\nOphanim by +10% and reduce the damage\nthey take when attacking by -2%.",
+   "tree": "01/mage/07/001/000",
+   "ability": "Everlasting Light",
+   "code": "MAGE-P7-R01-C00"
+  },
+  "ability-mage#0256": {
+   "src": "{#} Effect: {~} Damage Bonus ({#}) to Allies",
+   "dst": "{#} 效果: {~} 友軍傷害加成 ({#})",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "mage/Fortitude"
+   ],
+   "_raw": " Effect: 40% Damage Bonus () to Allies",
+   "tree": "01/mage/05/001/002",
+   "ability": "Fortitude",
+   "code": "MAGE-P5-R01-C02"
   }
  }
 }

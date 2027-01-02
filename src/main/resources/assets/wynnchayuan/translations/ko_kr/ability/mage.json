@@ -12,7 +12,7 @@
  "entries": {
   "ability-mage#0240": {
    "src": "Meteor, Main Attack and Powder Specials\nconsume Unstable {#} to deal +{~} damage.",
-   "dst": "Meteor, 기본 공격, 파우더 특수 효과가\n불안정 {#} 을 소모해 +{~} 피해를 줍니다.",
+   "dst": "Meteor, 기본 공격, 파우더 특수 효과가\n불안정 {#}을 소모해 +{~} 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -267,7 +267,7 @@
   },
   "ability-mage#0017": {
    "src": "For every {~} or {~} Raw Spell Damage you have\nfrom items, gain +{~}/{~}s Mana Regen (Max {~}/{~}s)",
-   "dst": "{c1}아이템의 {c2}고정값{c1} 주문 피해 {c2}{~}{c1} 또는 {c2}{~}{c1}마다\n마나 재생 {c2}+{~}/{~}초{c1}를 얻습니다 (최대 {~}/{~}초)",
+   "dst": "{c1}아이템의 주문 피해 {c2}{~}{c1} 또는 {c2}고정값{c1} {c2}{~}{c1}마다\n마나 재생 {c2}+{~}/{~}초{c1}를 얻습니다 (최대 {~}/{~}초)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -294,7 +294,7 @@
   },
   "ability-mage#0019": {
    "src": "Heals you and nearby allies in\na large area around you.\n(When healing others, you can't heal\nmore than {~} of their max health)",
-   "dst": "{c1}주위의 넓은 범위에 있는 자신과\n아군을 치유합니다.\n{c2}(다른 플레이어는 {c3}최대 체력{c2}의 {~}\n이상 치유할 수 없음)",
+   "dst": "{c1}주위의 넓은 범위에 있는 자신과\n아군을 치유합니다.\n{c2}(다른 플레이어는 {c3}최대 체력{c2}의\n{~}까지만 치유할 수 있음)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -589,7 +589,7 @@
   },
   "ability-mage#0042": {
    "src": "Each Distortion {#} gives +{~} Raw Damage\nand decays at a rate of -{~} per second,\nincreasing as you gain Distortion {#}.",
-   "dst": "왜곡 {#} 하나마다 고정값 피해 +{~}를 주며\n초당 -{~}씩 감소하고, 왜곡 {#}을\n많이 얻을수록 감소 속도가 빨라집니다.",
+   "dst": "왜곡 {#} 하나마다 고정 피해 +{~}를 주며\n초당 -{~}씩 감소하고, 왜곡 {#}을\n많이 얻을수록 감소 속도가 빨라집니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -866,7 +866,7 @@
   },
   "ability-mage#0062": {
    "src": "For every +{~} Distortion {#}, the tornado gains\n+{~} {#} Area of Effect and +{~} {#} Damage.",
-   "dst": "+{~} 왜곡 {#}마다 회오리가\n+{~} {#} 효과 범위와 +{~} {#} 피해를 얻습니다.",
+   "dst": "왜곡 {#} +{~}마다 회오리의 {#} 효과 범위가\n+{~}, {#} 피해가 +{~} 증가합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1211,7 +1211,7 @@
   },
   "ability-mage#0087": {
    "src": "Ice Snake will leave a sigil of ice\nbeneath you that slows and damages\nenemies every {~}s. Allies standing on\nthe sigil will be immune to knockback.",
-   "dst": "{c1}얼음 뱀{c2}이 발밑에 얼음 인장을 남겨\n{c3}{~}초{c2}마다 적을 둔화시키고 피해를\n줍니다. 인장 위에 선 아군은\n넉백에 면역이 됩니다.",
+   "dst": "{c1}얼음 뱀{c2}이 발밑에 얼음 인장을 남겨\n{c3}{~}초{c2}마다 적을 둔화시키고 피해를\n줍니다. 인장 위에 선 아군은\n밀쳐내기에 면역이 됩니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1226,7 +1226,7 @@
   },
   "ability-mage#0088": {
    "src": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ Knockback Immunity to Allies",
-   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 아군에게 넉백 면역",
+   "dst": "ÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀÀ 아군에게 밀쳐내기 면역",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1253,7 +1253,7 @@
   },
   "ability-mage#0090": {
    "src": "For every +{~} Distortion {#}, Vacuokinesis\ndeals +{~} {#} Damage.",
-   "dst": "+{~} 왜곡 {#}마다 Vacuokinesis가\n+{~} {#} 피해를 더 줍니다.",
+   "dst": "왜곡 {#} +{~}마다 Vacuokinesis의\n{#} 피해가 +{~} 증가합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1405,7 +1405,7 @@
   },
   "ability-mage#0103": {
    "src": "Meteor and Astral Fragmentation become\nsmaller, dealing -{~} {#} Damage and\nlosing -{~} {#} Area of Effect.",
-   "dst": "Meteor와 Astral Fragmentation이\n작아져 -{~} {#} 피해,\n-{~} {#} 효과 범위가 감소합니다.",
+   "dst": "Meteor와 Astral Fragmentation이\n작아져 {#} 피해가 -{~},\n{#} 효과 범위가 -{~} 감소합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1660,7 +1660,7 @@
   },
   "ability-mage#0125": {
    "src": "While Riftbound, Etheric Slash implodes your\nbound rift instead, damaging nearby enemies.",
-   "dst": "틈새 결속 상태에서는 Etheric Slash가 대신\n결속된 틈새을 내파시켜 주변 적에게 피해를 줍니다.",
+   "dst": "틈새 결속 상태에서는 Etheric Slash가 대신\n결속된 틈새를 내파시켜 주변 적에게 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2054,7 +2054,7 @@
   },
   "ability-mage#0156": {
    "src": "{#} Effect: -{~} Damage Bonus ({#}) to Enemies",
-   "dst": "{#} 효과: 적에게 피해 보너스 -{~} ({#})",
+   "dst": "{#} 효과: 적의 피해 보너스 -{~} ({#})",
    "role": "stat",
    "kind": "sentence",
    "ctx": [
@@ -2556,7 +2556,7 @@
   },
   "ability-mage#0193": {
    "src": "Nearby players gain {~}\nof the Mana you gain from\nMana Regen and Mana Steal.",
-   "dst": "주변 플레이어가\n마나 재생과 마나 흡수로 얻는\n마나의 {~}를 함께 얻습니다.",
+   "dst": "자신이 마나 재생과\n마나 흡수로 얻는 마나의 {~}를\n주변 플레이어도 얻습니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2736,7 +2736,7 @@
   },
   "ability-mage#0206": {
    "src": "For every +{~} Distortion {#}, the\nmana is refunded -{~}s faster.",
-   "dst": "+{~} 왜곡 {#}마다\n마나가 -{~}초 더 빨리 반환됩니다.",
+   "dst": "왜곡 {#} +{~}마다\n마나가 -{~}초 더 빨리 반환됩니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2874,7 +2874,7 @@
   },
   "ability-mage#0217": {
    "src": "Activate abilities or heal to charge\nyour Ultimate Meter {#} to {~}",
-   "dst": "어빌리티를 사용하거나 치유하여\n궁극기 게이지 {#}를 {~}까지 충전",
+   "dst": "어빌리티를 사용하거나 치유하여\n궁극기 게이지 {#}를 {~}까지 채우십시오",
    "role": "desc",
    "kind": "block",
    "ctx": [

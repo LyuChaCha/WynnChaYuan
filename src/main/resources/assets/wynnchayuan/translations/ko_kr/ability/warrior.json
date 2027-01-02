@@ -160,7 +160,7 @@
   },
   "ability-warrior#0011": {
    "src": "For every {~} or {~} Raw Main\nAttack Damage you have from items,\ngain +{~} Walk Speed. (Max {~})",
-   "dst": "{c1}아이템에서 얻은 기본 공격 {c2}고정{c1}\n피해 {c2}{~}{c1} 또는 {c2}{~}{c1}마다\n이동 속도 {c2}+{~}{c1}. {c3}(최대 {~})",
+   "dst": "{c1}아이템에서 얻은 기본 공격 피해\n{c2}{~}{c1} 또는 {c2}고정값{c1} {c2}{~}{c1}마다\n이동 속도 {c2}+{~}{c1}. {c3}(최대 {~})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -227,7 +227,7 @@
   },
   "ability-warrior#0016": {
    "src": "For every {~} or {~} Raw Health Regen you have\nfrom items, gain +{~} Health. (Max {~})",
-   "dst": "{c1}아이템의 체력 재생 {c2}고정값 {~}{c1} 또는 {c2}{~}{c1}마다\n체력 {c2}+{~}{c1}. (최대 {~})",
+   "dst": "{c1}아이템의 체력 재생 {c2}{~}{c1} 또는 {c2}고정값 {~}{c1}마다\n체력 {c2}+{~}{c1}. (최대 {~})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -337,7 +337,7 @@
   },
   "ability-warrior#0024": {
    "src": "Emits a roar that deals damage, pulls\nnearby enemies and gives you and\nnearby players resistance.",
-   "dst": "포효하여 피해를 주고, 주변 적을\n끌어당기며, 당신과 주변 플레이어에게\n저항을 부여합니다.",
+   "dst": "포효하여 피해를 주고, 주변 적을\n끌어당기며, 자신과 주변 플레이어에게\n저항을 부여합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -623,7 +623,7 @@
   },
   "ability-warrior#0045": {
    "src": "After casting {~} different spells\nin a row, your next spell will cost {~} Mana.",
-   "dst": "서로 다른 주문을 {~}회 연속으로 시전하면\n다음 주문의 마나 소모가 {~}이 됩니다.",
+   "dst": "서로 다른 주문을 {~}회 연속으로 시전하면\n다음 주문은 마나를 {~} 소모합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -677,7 +677,7 @@
   },
   "ability-warrior#0050": {
    "src": "When casting War Scream, create a holy\nshield around you that reduces all\nincoming damage by -{~} for {~} hits.",
-   "dst": "War Scream을 시전하면 주위에 신성한\n방패가 생겨 받는 모든 피해를\n{~2}회 타격 동안 -{~1} 줄입니다.",
+   "dst": "War Scream을 시전하면 주위에 신성한\n방패가 생겨 {~2}회 피격될 때까지\n받는 모든 피해를 -{~1} 줄입니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1249,7 +1249,7 @@
   },
   "ability-warrior#0092": {
    "src": "Charge will cleanse you of all\nnegative effects and fire, as well\nas any allies you pass through.",
-   "dst": "Charge가 당신과 지나친 모든 아군의\n모든 부정적 효과와 불을\n제거합니다.",
+   "dst": "Charge가 자신과 지나친 모든 아군의\n모든 부정적 효과와 불을\n제거합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1288,7 +1288,7 @@
   },
   "ability-warrior#0095": {
    "src": "Bash will leave a puddle of boiling blood\nafter its last explosion, slowing down and\ndamaging enemies in it every {~} seconds.",
-   "dst": "Bash의 마지막 폭발 후 끓는 피 웅덩이를\n남겨, 안에 있는 적을 느리게 하고\n{~}초마다 피해를 줍니다.",
+   "dst": "Bash의 마지막 폭발 후 끓는 피 웅덩이를\n남겨, 안에 있는 적을 둔화시키고\n{~}초마다 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1518,7 +1518,7 @@
   },
   "ability-warrior#0112": {
    "src": "Uppercut will create a strong gust of air,\nlaunching you upward with enemies.\n(Hold shift to stay grounded)",
-   "dst": "Uppercut이 강한 돌풍을 일으켜\n적과 함께 당신을 위로 띄웁니다.\n(Shift를 누르고 있으면 지상에 머무름)",
+   "dst": "Uppercut이 강한 돌풍을 일으켜\n적과 함께 자신을 위로 띄웁니다.\n(Shift를 누르고 있으면 지상에 머무름)",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -1993,7 +1993,7 @@
   },
   "ability-warrior#0149": {
    "src": "After casting War Scream, envelop yourself with\na vortex that damages nearby enemies every {~}s.",
-   "dst": "War Scream 시전 후 소용돌이가 당신을 감싸\n{~}초마다 주변 적에게 피해를 줍니다.",
+   "dst": "War Scream 시전 후 소용돌이가 몸을 감싸\n{~}초마다 주변 적에게 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2228,7 +2228,7 @@
   },
   "ability-warrior#0166": {
    "src": "Damaging enemies will inflict them\nwith +{~} Discombobulated ⚙. (Max {~})",
-   "dst": "적에게 피해를 주면\n혼란 ⚙을 +{~} 부여합니다. (최대 {~})",
+   "dst": "적에게 피해를 주면\n착란 ⚙을 +{~} 부여합니다. (최대 {~})",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2243,7 +2243,7 @@
   },
   "ability-warrior#0167": {
    "src": "You will deal +{~} damage to enemies\nfor every Discombobulated ⚙ they have.\n-{~} of the bonus decays every second.",
-   "dst": "적이 가진 혼란 ⚙ 하나마다\n그 적에게 주는 피해가 +{~} 증가합니다.\n보너스는 매초 -{~}씩 감소합니다.",
+   "dst": "적이 가진 착란 ⚙ 하나마다\n그 적에게 주는 피해가 +{~} 증가합니다.\n보너스는 매초 -{~}씩 감소합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2497,7 +2497,7 @@
   },
   "ability-warrior#0187": {
    "src": "Increase Bash's damage by {~}\nper {~} {#} Area of Effect it has.",
-   "dst": "Bash가 가진 {#} 효과 범위 {~2}마다\n피해가 {~1} 증가합니다.",
+   "dst": "Bash의 {#} 효과 범위 {~2}마다\n피해가 {~1} 증가합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2700,7 +2700,7 @@
   },
   "ability-warrior#0202": {
    "src": "Increase your maximum\nDiscombobulated ⚙ by +{~}.",
-   "dst": "혼란 ⚙ 최대치가\n+{~} 증가합니다.",
+   "dst": "착란 ⚙ 최대치가\n+{~} 증가합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2864,7 +2864,7 @@
   },
   "ability-warrior#0214": {
    "src": "{~} of damage taken by nearby\nallies is redirected to you.",
-   "dst": "주변 아군이 받는 피해의 {~}가\n당신에게 전가됩니다.",
+   "dst": "주변 아군이 받는 피해의 {~}가\n자신에게 전가됩니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -2948,7 +2948,7 @@
   },
   "ability-warrior#0220": {
    "src": "Summons {~} Corrupted Spikes that rise from\nthe earth around you, dealing damage.",
-   "dst": "당신 주위의 땅에서 솟아오르는 타락한 가시\n{~}개를 소환하여 피해를 줍니다.",
+   "dst": "주위의 땅에서 솟아오르는 타락한 가시\n{~}개를 소환하여 피해를 줍니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [
@@ -3084,7 +3084,7 @@
   },
   "ability-warrior#0230": {
    "src": "In Spell form, casting a spell performs\nan attack. In Main Attack form,\nMain Attacks perform an attack instead.",
-   "dst": "주문 형태에서는 주문을 시전하면\n공격을 합니다. 기본 공격 형태에서는\n기본 공격이 대신 공격을 합니다.",
+   "dst": "주문 형태에서는 주문을 시전할 때\n주먹이 공격합니다. 기본 공격 형태에서는\n대신 기본 공격을 할 때 공격합니다.",
    "role": "desc",
    "kind": "block",
    "ctx": [

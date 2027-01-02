@@ -904,10 +904,10 @@
    "_raw": "Arrow Hurricane becomes a consistent, straight stream of arrows with a slower fire rate, dealing greater knockback and triple damage per arrow. Additionally, Arsenal Synergy requires 10 less arrows for each flint arrow."
   },
   "major-id#0172": {
-   "src": "Arrow Shield and Snowstorm's radius' increase by {~} blocks. Arrow Shield's charges are doubled, but no longer give defense.",
-   "dst": "Arrow Shield 與 Snowstorm 的半徑各增加 {~} 格。Arrow Shield 的層數加倍，但不再提供防禦。",
+   "src": "Arrow Shield's radius is increased by {~} blocks, and enemies in range will be slowed by {~}. Arrow Shield's charges are doubled, but no longer give defense.",
+   "dst": "Arrow Shield 的半徑增加 {~1} 格，範圍內的敵人會被減速 {~2}。Arrow Shield 的層數加倍，但不再提供防禦。",
    "role": "desc",
-   "_raw": "Arrow Shield and Snowstorm's radius' increase by 6 blocks. Arrow Shield's charges are doubled, but no longer give defense."
+   "_raw": "Arrow Shield's radius is increased by 6 blocks, and enemies in range will be slowed by 40%. Arrow Shield's charges are doubled, but no longer give defense."
   },
   "major-id#0173": {
    "src": "Arrow Shield is set to {~} charges but deals doubled damage. Arrow Wall instead triples Arrow Shield damage and doubles Guardian Angels ammo.",
@@ -1838,7 +1838,7 @@
    "role": "name"
   },
   "Mayday::desc": {
-   "src": "Jasmine Bloom deals no damage but makes enemies {~} more vulnerable, and causes Swan Dive to only activate at max Momemtum, dealing {#}+{~}.",
+   "src": "Jasmine Bloom deals no damage but makes enemies {~} more vulnerable, and causes Swan Dive to only activate at max Momentum, dealing {#}+{~}.",
    "dst": "Jasmine Bloom 不再造成傷害，但會讓敵人受到的傷害增加 {~}，且 Swan Dive 只會在 Momentum 滿層時發動，造成 {#}+{~}。",
    "role": "desc"
   },
@@ -1923,7 +1923,7 @@
    "role": "name"
   },
   "Sigil Of Undying::desc": {
-   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil gain {~} resistance and are healed for {~} your total Health Regen ID every {~}s.",
+   "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil gain {~} resistance and are healed for {~} of your total Health Regen ID every {~}s.",
    "dst": "施放 Arrow Shield 時會在地面留下印記，持續 {~1} 秒(冷卻 {~2} 秒)。印記內的隊友獲得 {~3} 抗性，並每 {~5} 秒回復你生命回復屬性總和的 {~4}。",
    "role": "desc"
   },
@@ -1934,7 +1934,7 @@
   },
   "Soulbinder::desc": {
    "src": "Hit enemies become Soulbound for {~}s, causing them to take damage whenever you take damage or lose health in any way - equal to {~}x the health lost.",
-   "dst": "被擊中的敵人會進入魂繫狀態 {~1} 秒，你受到傷害或以任何方式失去生命時，牠們也會受到傷害，數值為你失去生命的 {~2} 倍。",
+   "dst": "被擊中的敵人會進入魂繫狀態 {~1} 秒，你受到傷害或以任何方式失去生命時，他們也會受到傷害，數值為你失去生命的 {~2} 倍。",
    "role": "desc"
   },
   "Thunderous Strike": {

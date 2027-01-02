@@ -3216,6 +3216,19 @@
    "_raw": "If cast while in Vanish,\nSpin Attack will consume all\nMarks  from nearby enemies.\nFor every 1 Mark  consumed,\nsummon a Knife. (Max 5 Knives)",
    "ability": "Nightcloak Knives",
    "code": "ASSASSIN"
+  },
+  "ability-assassin#0235": {
+   "src": "{#} Effect: {~} Damage Bonus ({#}) to Self",
+   "dst": "{#} 效果: {~} 傷害加成 ({#}) 給自己",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "assassin/Mirror Image"
+   ],
+   "_raw": " Effect: 30% Damage Bonus () to Self",
+   "tree": "03/assassin/04/001/004",
+   "ability": "Mirror Image",
+   "code": "ASSASSIN-P4-R01-C04"
   }
  }
 }

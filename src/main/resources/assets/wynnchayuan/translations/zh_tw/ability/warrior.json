@@ -3180,6 +3180,32 @@
    "_raw": "Ending the effect with no stored damage\nactivates effects that happen\nwhen leaving Corrupted ,\notherwise you die.",
    "ability": "Brink of Madness",
    "code": "WARRIOR"
+  },
+  "ability-warrior#0237": {
+   "src": "{#} Effect: +{~} Damage Bonus ({#}) to Players",
+   "dst": "{#} 效果: +{~} 傷害加成 ({#}) 給玩家",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "warrior/Pressure"
+   ],
+   "_raw": " Effect: +10% Damage Bonus () to Players",
+   "tree": "00/warrior/07/002/003",
+   "ability": "Pressure",
+   "code": "WARRIOR-P7-R02-C03"
+  },
+  "ability-warrior#0238": {
+   "src": "{#} Effects: +{~} Damage Bonus ({#}) to Allies",
+   "dst": "{#} 效果: +{~} 傷害加成 ({#}) 給友軍",
+   "role": "stat",
+   "kind": "sentence",
+   "ctx": [
+    "warrior/Judgement"
+   ],
+   "_raw": " Effects: +20% Damage Bonus () to Allies",
+   "tree": "00/warrior/09/002/007",
+   "ability": "Judgement",
+   "code": "WARRIOR-P9-R02-C07"
   }
  }
 }

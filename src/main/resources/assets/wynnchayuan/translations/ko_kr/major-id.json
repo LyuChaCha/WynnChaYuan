@@ -864,12 +864,12 @@
   },
   "Stagnant Air::desc": {
    "src": "Air Shout gains doubled area and damage, but is delayed with decreased velocity and hit rate.",
-   "dst": "Air Shout의 범위와 피해가 두 배가 되지만, 발동이 지연되고 속도와 타격 횟수가 감소합니다.",
+   "dst": "Air Shout의 범위와 피해가 두 배가 되지만, 발동이 지연되고 속도와 타격 빈도가 감소합니다.",
    "role": "desc"
   },
   "major-id#0166": {
    "src": "All Ophanim orbs deal {~} damage, gain +{~} Crystallize per hit, and instead orbit around you. Using Main Attack causes all orbs to travel faster.",
-   "dst": "모든 Ophanim 오브가 {~}의 피해를 주고 명중할 때마다 Crystallize를 +{~} 얻으며, 대신 자신의 주위를 공전합니다. 기본 공격을 사용하면 모든 오브가 더 빠르게 이동합니다.",
+   "dst": "모든 Ophanim 구체가 {~}의 피해를 주고 명중할 때마다 Crystallize를 +{~} 쌓으며, 대신 자신의 주위를 공전합니다. 기본 공격을 사용하면 모든 구체가 더 빠르게 이동합니다.",
    "role": "desc",
    "_raw": "All Ophanim orbs deal 250% damage, gain +5 Crystallize per hit, and instead orbit around you. Using Main Attack causes all orbs to travel faster."
   },
@@ -950,7 +950,7 @@
   },
   "major-id#0180": {
    "src": "Mantra will charge Masks {~} faster, but decays them {~} faster and halves their grace period.",
-   "dst": "Mantra가 Masks를 {~} 더 빠르게 과부하시키지만, 소멸도 {~} 더 빨라지고 유예 시간이 절반으로 줄어듭니다.",
+   "dst": "Mantra가 Masks를 {~} 더 빠르게 충전하지만, 감소도 {~} 더 빨라지고 유예 시간이 절반으로 줄어듭니다.",
    "role": "desc",
    "_raw": "Mantra will overload Masks 150% faster, but decays them 100% faster and halves their grace period."
   },
@@ -996,19 +996,19 @@
   },
   "major-id#0188": {
    "src": "Blood Sorrow has {~} times the damage and overhealth, but its duration is shortened by {~}.",
-   "dst": "Blood Sorrow의 피해와 초과 체력이 {~}배가 되지만, 지속 시간이 {~} 짧아집니다.",
+   "dst": "Blood Sorrow의 피해와 추가 체력이 {~}배가 되지만, 지속 시간이 {~} 짧아집니다.",
    "role": "desc",
    "_raw": "Blood Sorrow has 4 times the damage and overhealth, but its duration is shortened by 75%."
   },
   "major-id#0189": {
    "src": "Blood Sorrow spends {~} less points of Blood Pool and inflicts enemies with {~} seconds of Bleeding per hit, but no longer grants overhealth.",
-   "dst": "Blood Sorrow의 Blood Pool 소모가 {~} 감소하고 명중할 때마다 적에게 {~}초의 Bleeding을 입히지만, 더 이상 초과 체력을 주지 않습니다.",
+   "dst": "Blood Sorrow의 Blood Pool 소모가 {~} 감소하고 명중할 때마다 적에게 {~}초의 Bleeding을 입히지만, 더 이상 추가 체력을 주지 않습니다.",
    "role": "desc",
    "_raw": "Blood Sorrow spends 20 less points of Blood Pool and inflicts enemies with 0.3 seconds of Bleeding per hit, but no longer grants overhealth."
   },
   "major-id#0190": {
    "src": "Bloodlust has doubled corrupted scaling and knockback, but deals {#}-{~} {#}-{~}.",
-   "dst": "Bloodlust의 Corrupted 배율과 밀쳐내기가 두 배가 되지만 {#}-{~} {#}-{~}가 됩니다.",
+   "dst": "Bloodlust의 Corrupted 배율과 밀쳐내기가 두 배가 되지만 피해가 {#}-{~} {#}-{~} 감소합니다.",
    "role": "desc",
    "_raw": "Bloodlust has doubled corrupted scaling and knockback, but deals -100% -60%."
   },
@@ -1020,7 +1020,7 @@
   },
   "major-id#0192": {
    "src": "Bomb Arrow gains +{~} area, {#}+{~}, severely increased recoil, and {#}{~} self-damage.",
-   "dst": "Bomb Arrow의 범위가 +{~} 증가하고 {#}+{~}를 얻지만, 반동이 크게 늘고 {#}{~}의 자해 피해를 입습니다.",
+   "dst": "Bomb Arrow의 범위가 +{~}, 피해가 {#}+{~} 증가하지만, 반동이 크게 늘고 자신이 {#}{~}의 피해를 입습니다.",
    "role": "desc",
    "_raw": "Bomb Arrow gains +7.5 area, +50%, severely increased recoil, and 25% self-damage."
   },
@@ -1055,7 +1055,7 @@
   },
   "major-id#0198": {
    "src": "Chain Lightning channels three massive lightning bolts through you, arcing to enemies within {~} blocks for {#}{~} and stunning them for {~}s. You take {~} more damage for {~}s.",
-   "dst": "Chain Lightning이 거대한 번개 세 줄기를 자신에게 통과시켜 {~}블록 이내의 적에게 호를 그리며 {#}{~}의 피해를 주고 {~}초 동안 기절시킵니다. 자신은 받는 피해가 {~} 증가하며 {~}초 동안 지속됩니다.",
+   "dst": "Chain Lightning이 거대한 번개 세 줄기를 자신에게 통과시켜 {~1}블록 이내의 적에게 호를 그리며 {#}{~2}의 피해를 주고 {~3}초 동안 기절시킵니다. 자신은 {~5}초 동안 받는 피해가 {~4} 증가합니다.",
    "role": "desc",
    "_raw": "Chain Lightning channels three massive lightning bolts through you, arcing to enemies within 8 blocks for 270% and stunning them for 1s. You take 10% more damage for 4s."
   },
@@ -1089,7 +1089,7 @@
   },
   "major-id#0204": {
    "src": "Courage casts a series of {~} infernos that expand after the last, dealing {#}{~} each, and grants {~} resistance instead of a damage boost.",
-   "dst": "Courage가 {~}번 연속으로 화염을 일으키고 마지막 이후 확산되어 각각 {#}{~}의 피해를 주며, 피해 증가 대신 {~}의 저항을 부여합니다.",
+   "dst": "Courage가 점점 더 넓어지는 화염을 {~}번 연속으로 일으켜 각각 {#}{~}의 피해를 주며, 피해 증가 대신 {~}의 저항을 부여합니다.",
    "role": "desc",
    "_raw": "Dead the last, dealing 150% each, and grants 20% resistance instead of a damage boost."
   },
@@ -1101,7 +1101,7 @@
   },
   "major-id#0206": {
    "src": "Curse instead releases a calming wave with a radius of {~} blocks. Allies affected will have their Mana Regen and Mana Steal increased by {~} for {~}s.",
-   "dst": "Curse가 대신 반경 {~}블록의 진정의 파동을 방출합니다. 영향을 받은 아군은 마나 재생과 마나 흡수가 {~} 증가하며 {~}초 동안 지속됩니다.",
+   "dst": "Curse가 대신 반경 {~1}블록의 진정의 파동을 방출합니다. 영향을 받은 아군은 {~3}초 동안 마나 재생과 마나 흡수가 {~2} 증가합니다.",
    "role": "desc",
    "_raw": "Curse instead releases a calming wave with a radius of 8 blocks. Allies affected will have their Mana Regen and Mana Steal increased by 25% for 6s."
   },
@@ -1180,13 +1180,13 @@
   },
   "major-id#0220": {
    "src": "Failing to backstab an enemy from behind blinds them for {~}s and slows them by {~} for {~}s.",
-   "dst": "뒤에서 급소 찌르기에 실패하면 그 적을 {~}초 동안 실명시키고 {~}의 둔화를 {~}초 동안 겁니다.",
+   "dst": "뒤에서 등 찌르기에 실패하면 그 적을 {~}초 동안 실명시키고 {~}의 둔화를 {~}초 동안 겁니다.",
    "role": "desc",
    "_raw": "Failing to backstab an enemy from behind blinds them for 0.5s and slows them by 20% for 5s."
   },
   "major-id#0221": {
    "src": "Fire Creep increases Arrow Bomb damage by {#}+{~}, but deals {~} times the self-damage and lowers velocity. Scorched Earth radius is increased and deals {#}+{~}.",
-   "dst": "Fire Creep이 Arrow Bomb의 피해를 {#}+{~} 증가시키지만, 자해 피해가 {~}배가 되고 속도가 감소합니다. Scorched Earth는 반경이 증가하고 {#}+{~}의 피해를 줍니다.",
+   "dst": "Fire Creep이 Arrow Bomb의 피해를 {#}+{~} 증가시키지만, 자신에게 주는 피해가 {~}배가 되고 속도가 감소합니다. Scorched Earth는 반경이 증가하고 {#}+{~}의 피해를 줍니다.",
    "role": "desc",
    "_raw": "Fire Creep increases Arrow Bomb damage by +15%, but deals 15 times the self-damage and lowers velocity. Scorched Earth radius is increased and deals +65%."
   },
@@ -1277,7 +1277,7 @@
   },
   "major-id#0237": {
    "src": "Haunting Memory links up to {~} enemies together. While linked, enemies take +{~} damage from Malediction and share this damage with every other linked enemy.",
-   "dst": "Haunting Memory가 최대 {~}명의 적을 서로 연결합니다. 연결된 동안 적은 Malediction으로부터 받는 피해가 +{~} 증가하며, 이 피해를 연결된 다른 모든 적과 나눕니다.",
+   "dst": "Haunting Memory가 최대 {~}명의 적을 서로 연결합니다. 연결된 동안 적은 Malediction으로부터 받는 피해가 +{~} 증가하며, 이 피해를 연결된 다른 모든 적과 공유합니다.",
    "role": "desc",
    "_raw": "Haunting Memory links up to 8 enemies together. While linked, enemies take +50% damage from Malediction and share this damage with every other linked enemy."
   },
@@ -1304,7 +1304,7 @@
   },
   "major-id#0242": {
    "src": "Increases the bonus from Radiance by {~}. Bash deals {#}-{~} per hit.",
-   "dst": "Radiance의 보너스가 {~} 증가합니다. Bash는 타격당 {#}-{~}가 됩니다.",
+   "dst": "Radiance의 보너스가 {~} 증가합니다. Bash의 타격당 피해가 {#}-{~} 감소합니다.",
    "role": "desc",
    "_raw": "Increases the bonus from Radiance by 5%. Bash deals {#}-15% per hit."
   },
@@ -1360,7 +1360,7 @@
   },
   "major-id#0252": {
    "src": "Lightweaver Orbs gain +{~} area of effect, {#}{~}, and {#}{~}, but move slower.",
-   "dst": "Lightweaver 구체의 효과 범위가 +{~} 증가하고 {#}{~}, {#}{~}를 얻지만, 이동이 느려집니다.",
+   "dst": "Lightweaver 구체의 효과 범위가 +{~}, 피해가 {#}{~}, {#}{~} 증가하지만, 이동이 느려집니다.",
    "role": "desc",
    "_raw": "Lightweaver Orbs gain +1 area of effect, 20%, and 20%, but move slower."
   },
@@ -1474,7 +1474,7 @@
   },
   "major-id#0272": {
    "src": "Pressure grants additional effects: Bash gains +{~} radius, Uppercut gains {#}+{~}, and War Scream's buff gains +{~}s duration.",
-   "dst": "Pressure에 추가 효과가 붙습니다. Bash의 반경이 +{~}, Uppercut이 {#}+{~}, War Scream 강화의 지속 시간이 +{~}초 증가합니다",
+   "dst": "Pressure에 추가 효과가 붙습니다. Bash의 반경이 +{~}, Uppercut의 피해가 {#}+{~}, War Scream 강화의 지속 시간이 +{~}초 증가합니다.",
    "role": "desc",
    "_raw": "Pressure grants additional effects: Bash gains +4 radius, Uppercut gains +75%, and War Scream's buff gains +12s duration"
   },
@@ -1491,7 +1491,7 @@
   },
   "major-id#0275": {
    "src": "Pyrokinesis moves much slower, but has an increased Area of Effect and {#} +{~}.",
-   "dst": "Pyrokinesis의 이동이 훨씬 느려지지만, 효과 범위가 넓어지고 {#} +{~}를 얻습니다.",
+   "dst": "Pyrokinesis의 이동이 훨씬 느려지지만, 효과 범위가 넓어지고 피해가 {#} +{~} 증가합니다.",
    "role": "desc",
    "_raw": "Pyrokinesis moves much slower, but has an increased Area of Effect and  +50%."
   },
@@ -1509,13 +1509,13 @@
   },
   "major-id#0278": {
    "src": "Radiance's radius extends {~} blocks beyond Bash and buffs allies with your stats instead of theirs.",
-   "dst": "Radiance의 반경이 Bash보다 {~}블록 넓어지고, 아군을 그들 자신이 아닌 자신의 능력치로 강화합니다.",
+   "dst": "Radiance의 반경이 Bash보다 {~}블록 넓어지고, 아군을 강화할 때 아군이 아닌 당신의 능력치를 기준으로 합니다.",
    "role": "desc",
    "_raw": "Radiance's radius extends 4 blocks beyond Bash and buffs allies with your stats instead of theirs."
   },
   "major-id#0279": {
    "src": "Reflected damage blinds enemies for {~}s and makes them {~} more vulnerable to attacks for {~}s.",
-   "dst": "반사된 피해가 적을 {~}초 동안 실명시키고, 공격에 {~} 더 취약하게 만들며 이 효과는 {~}초 동안 지속됩니다.",
+   "dst": "반사된 피해가 적을 {~1}초 동안 실명시키고, {~3}초 동안 공격에 {~2} 더 취약하게 만듭니다.",
    "role": "desc",
    "_raw": "Reflected damage blinds enemies for 1s and makes them 10% more vulnerable to attacks for 3s."
   },
@@ -1766,7 +1766,7 @@
   },
   "Chain Reaction::desc": {
    "src": "Basaltic Traps arm twice as fast and detonate immediately after arming.",
-   "dst": "Basaltic Traps가 두 배 빠르게 설치되고 설치 직후 즉시 폭발합니다.",
+   "dst": "Basaltic Traps가 두 배 빠르게 활성화되고 활성화되는 즉시 폭발합니다.",
    "role": "desc",
    "_raw": "Basaltic Traps arm twice as fast and detonate immediately after arming."
   },
@@ -1789,7 +1789,7 @@
   },
   "Dust to Dust::desc": {
    "src": "Feedback Loop causes Arrow Storm to fire {~} waves of arrows, but can grant up to {~} more arrows.",
-   "dst": "Feedback Loop로 Arrow Storm이 화살을 {~}차례에 걸쳐 발사하지만, 추가로 얻는 화살은 최대 {~}발까지입니다.",
+   "dst": "Feedback Loop로 Arrow Storm이 화살을 {~}차례에 걸쳐 발사하지만, 대신 화살을 최대 {~}발까지 더 얻을 수 있습니다.",
    "role": "desc"
   },
   "Fractured Halo": {
@@ -1799,7 +1799,7 @@
   },
   "Fractured Halo::desc": {
    "src": "Ophanim gains +{~} orbs, no longer increases mana cost and has increased fire speed, but shatters immediately upon contact.",
-   "dst": "Ophanim의 오브가 +{~}개 늘어나고 마나 소모가 더 이상 증가하지 않으며 발사 속도가 빨라지지만, 무언가에 닿는 즉시 부서집니다.",
+   "dst": "Ophanim의 구체가 +{~}개 늘어나고 마나 소모가 더 이상 증가하지 않으며 발사 속도가 빨라지지만, 무언가에 닿는 즉시 부서집니다.",
    "role": "desc"
   },
   "Galvanized": {
@@ -1884,7 +1884,7 @@
   },
   "Runic Symphony::desc": {
    "src": "Arrow Bomb gains rotating effects with each cast: {#}: Direct hits deal {#}+{~} damage and freezes for {~}s {#}: Becomes a piercing arrow with increased velocity. {#}: Gains +{~} area and {#}+{~}.",
-   "dst": "Arrow Bomb이 시전할 때마다 효과가 바뀝니다: {#}: 직격 시 {#}+{~}의 피해를 주고 {~}초 동안 빙결시킵니다. {#}: 속도가 빨라진 관통 화살이 됩니다. {#}: 범위가 +{~} 증가하고 {#}+{~}를 얻습니다.",
+   "dst": "Arrow Bomb이 시전할 때마다 효과가 바뀝니다: {#}: 직격 시 {#}+{~}의 피해를 주고 {~}초 동안 빙결시킵니다. {#}: 속도가 빨라진 관통 화살이 됩니다. {#}: 범위가 +{~}, 피해가 {#}+{~} 증가합니다.",
    "role": "desc"
   },
   "Seeking Totem": {
@@ -1964,7 +1964,7 @@
   },
   "major-id#0323": {
    "src": "Casting Arrow Shield creates a sigil on the ground for {~}s ({~}s cooldown). Allies within the sigil are healed for {~} of your total Health Regen ID every {~}s.",
-   "dst": "Arrow Shield를 시전하면 {~1}초 동안 땅에 인장이 생깁니다 (재사용 대기시간 {~2}초). 인장 안의 아군은 {~4}초마다 총 체력 재생 수치의 {~3}만큼 회복합니다.",
+   "dst": "Arrow Shield를 시전하면 바닥에 인장이 {~}초 동안 생성됩니다 (재사용 대기시간 {~}초). 인장 안의 아군은 당신의 총 체력 재생 ID의 {~}만큼을 {~}초마다 치유받습니다.",
    "role": "desc"
   },
   "major-id#0324": {
